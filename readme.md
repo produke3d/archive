@@ -1,7 +1,0 @@
-# ProDuke Public Archive
-
-This repository holds demos, maps and rts created by the community.
-
-Integrated launchers will automatically upload the latests demos to this repository.
-
-You can view the archive through produke's official website: https://produke.com.br/en/archive/
