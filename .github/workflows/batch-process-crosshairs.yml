@@ -37,24 +37,14 @@ jobs:
       - name: Run processing script
         run: node scripts/batch-process-crosshairs.js
 
-      - name: Check out website repository
-        uses: actions/checkout@v4
-        with:
-          repository: produke3d/website
-          token: ${{ secrets.WEBSITE_REPOSITORY_TOKEN }}
-          path: website
-
-      - name: Push crosshairs.json.gz to website
+      - name: Commit changes
         run: |
-          mkdir -p website/res/databases
-          cp crosshairs.json.gz website/res/databases/crosshairs.json.gz
-          cd website
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add res/databases/crosshairs.json.gz
+          git add -A -- crosshairs.json.gz
           if git diff --cached --quiet; then
-            echo "crosshairs.json.gz is unchanged; nothing to push."
-            exit 0
+            echo "Already up to date."
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Batch Process Crosshairs"
+            git push
           fi
-          git commit -m "Update crosshairs database"
-          git push

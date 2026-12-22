@@ -39,7 +39,7 @@ jobs:
 
       - name: Commit changes
         run: |
-          git add -A -- demos/
+          git add -A -- demos/ demos.json.gz
           if git diff --cached --quiet; then
             echo "Already up to date."
           else
@@ -49,24 +49,9 @@ jobs:
             git push
           fi
 
-      - name: Check out website repository
-        uses: actions/checkout@v4
-        with:
-          repository: produke3d/website
-          token: ${{ secrets.WEBSITE_REPOSITORY_TOKEN }}
-          path: website
-
-      - name: Push demos.json.gz to website
+      - name: Fail if maps are missing
         run: |
-          mkdir -p website/res/databases
-          cp demos.json.gz website/res/databases/demos.json.gz
-          cd website
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add res/databases/demos.json.gz
-          if git diff --cached --quiet; then
-            echo "demos.json.gz is unchanged; nothing to push."
-            exit 0
+          if [ -f missing-maps.json ]; then
+            echo "Missing maps were found. See missing-maps.json."
+            exit 1
           fi
-          git commit -m "Update demos database"
-          git push
