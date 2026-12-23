@@ -1,0 +1,215 @@
+{
+	"Id": "18cfb8f610b9cb26a9df81efc29a9f75c697efe389a8210c2bafb905455f8dcd",
+	"Name": "proDuke(v0.3) 2026.03.23 20h57m58s MANSION-FIXED DM [ZeChibata(12) vs LARD(20) vs REU(11) vs PaDeRo_MaN(9)].dmo",
+	"Inputs": 82672,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 12,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 11,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "PaDeRo_MaN",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 9,
+			"Winner": false
+		}
+	],
+	"Tics": 20668,
+	"StartDateTime": "2026-03-23 20:57:58",
+	"EndDateTime": "2026-03-23 21:11:12",
+	"Duration": "00:13:14",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 835,
+			"type": "chat",
+			"pid": 1,
+			"message": "KRL"
+		},
+		{
+			"tic": 871,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKK"
+		},
+		{
+			"tic": 918,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 2505,
+			"type": "chat",
+			"pid": 3,
+			"message": "SAI DAI]"
+		},
+		{
+			"tic": 5657,
+			"type": "macro",
+			"pid": 3,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH\u001f\u0016"
+		},
+		{
+			"tic": 5663,
+			"type": "macro",
+			"pid": 3,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH#\u0016"
+		},
+		{
+			"tic": 5667,
+			"type": "macro",
+			"pid": 3,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH(\u0016"
+		},
+		{
+			"tic": 5672,
+			"type": "macro",
+			"pid": 3,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH-\u0016"
+		},
+		{
+			"tic": 5677,
+			"type": "macro",
+			"pid": 3,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH2\u0016"
+		},
+		{
+			"tic": 5682,
+			"type": "macro",
+			"pid": 3,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH5\u0016"
+		},
+		{
+			"tic": 5685,
+			"type": "macro",
+			"pid": 3,
+			"message": "HAHAHA VC E FRACO..."
+		},
+		{
+			"tic": 5685,
+			"type": "macro",
+			"pid": 3,
+			"message": "VOU ARRANCAR SUAS TRIPA"
+		},
+		{
+			"tic": 5690,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKK CARAI"
+		},
+		{
+			"tic": 5692,
+			"type": "macro",
+			"pid": 3,
+			"message": "VOU ARRANCAR SUAS TRIPA"
+		},
+		{
+			"tic": 5697,
+			"type": "macro",
+			"pid": 3,
+			"message": "VOU ARRANCAR SUAS TRIPA"
+		},
+		{
+			"tic": 15594,
+			"type": "chat",
+			"pid": 2,
+			"message": "SAFAD KKKK"
+		},
+		{
+			"tic": 15811,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKK"
+		},
+		{
+			"tic": 20184,
+			"type": "chat",
+			"pid": 2,
+			"message": "FODA"
+		},
+		{
+			"tic": 20204,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKK"
+		},
+		{
+			"tic": 20344,
+			"type": "chat",
+			"pid": 1,
+			"message": "TRIP APELATION"
+		},
+		{
+			"tic": 20429,
+			"type": "chat",
+			"pid": 2,
+			"message": "TOTAL"
+		},
+		{
+			"tic": 20550,
+			"type": "chat",
+			"pid": 3,
+			"message": "E HJ N TO MAL MAS N VAI PRA FR"
+		},
+		{
+			"tic": 20586,
+			"type": "chat",
+			"pid": 3,
+			"message": "FRENTE"
+		}
+	],
+	"Obituaries": []
+}

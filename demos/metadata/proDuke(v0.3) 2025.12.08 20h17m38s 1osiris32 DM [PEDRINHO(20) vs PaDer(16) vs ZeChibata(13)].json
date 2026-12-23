@@ -1,0 +1,133 @@
+{
+	"Id": "42ce101e8e15010cfd661a3dd8cf1a7a30d20ceea24e39885fdd075128e353d9",
+	"Name": "proDuke(v0.3) 2025.12.08 20h17m38s 1osiris32 DM [PEDRINHO(20) vs PaDer(16) vs ZeChibata(13)].dmo",
+	"Inputs": 32277,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "1OSIRIS32",
+	"MapCRC": 1002530821,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PEDRINHO",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 1,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 16,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 2,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 13,
+			"Winner": false
+		}
+	],
+	"Tics": 10759,
+	"StartDateTime": "2025-12-08 20:17:38",
+	"EndDateTime": "2025-12-08 20:24:31",
+	"Duration": "00:06:53",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 131,
+			"type": "chat",
+			"pid": 0,
+			"message": "EU N SEI OQ VCS VEEM"
+		},
+		{
+			"tic": 190,
+			"type": "chat",
+			"pid": 0,
+			"message": "NESSE MAPA"
+		},
+		{
+			"tic": 228,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKK"
+		},
+		{
+			"tic": 4453,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHX\u0019"
+		},
+		{
+			"tic": 6488,
+			"type": "chat",
+			"pid": 2,
+			"message": "PADERO USANDO RAPOOO COM"
+		},
+		{
+			"tic": 6522,
+			"type": "chat",
+			"pid": 2,
+			"message": "ENSIDADE"
+		},
+		{
+			"tic": 10005,
+			"type": "chat",
+			"pid": 1,
+			"message": "BOA"
+		},
+		{
+			"tic": 10016,
+			"type": "chat",
+			"pid": 0,
+			"message": "GG"
+		},
+		{
+			"tic": 10365,
+			"type": "chat",
+			"pid": 0,
+			"message": "PROX"
+		},
+		{
+			"tic": 10401,
+			"type": "chat",
+			"pid": 1,
+			"message": "KARNAGE OU IOD"
+		},
+		{
+			"tic": 10417,
+			"type": "chat",
+			"pid": 2,
+			"message": "KARNAGE?"
+		}
+	],
+	"Obituaries": []
+}

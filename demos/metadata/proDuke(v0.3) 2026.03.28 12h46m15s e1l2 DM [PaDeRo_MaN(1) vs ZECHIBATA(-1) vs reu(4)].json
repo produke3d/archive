@@ -1,0 +1,79 @@
+{
+	"Id": "f36a4b803d1d2ae64c73065c6584e0184db31ded17865c56b14f13ebfae3e5c0",
+	"Name": "proDuke(v0.3) 2026.03.28 12h46m15s e1l2 DM [PaDeRo_MaN(1) vs ZECHIBATA(-1) vs reu(4)].dmo",
+	"Inputs": 12669,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 1,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2725301659,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 24,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PaDeRo_MaN",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": -1,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 4,
+			"Winner": false
+		}
+	],
+	"Tics": 4223,
+	"StartDateTime": "2026-03-28 12:46:15",
+	"EndDateTime": "2026-03-28 12:48:57",
+	"Duration": "00:02:42",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 3908,
+			"type": "chat",
+			"pid": 1,
+			"message": "VIX"
+		},
+		{
+			"tic": 3976,
+			"type": "chat",
+			"pid": 2,
+			"message": "LAG"
+		}
+	],
+	"Obituaries": []
+}

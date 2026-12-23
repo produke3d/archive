@@ -1,0 +1,131 @@
+{
+	"Id": "cf7f1a9aa60b0835f5cc979b21dbe5137917449ba309252ae23cbc88c31a1d33",
+	"Name": "proDuke(v0.3) 2025.12.25 00h07m38s 1osiris32 DM [Jiraya(15) vs LARD(16) vs ZECHIBATA(20) vs PaDer(17)].dmo",
+	"Inputs": 41084,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "1OSIRIS32",
+	"MapCRC": 1002530821,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "Jiraya",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 15,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 16,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 3,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 17,
+			"Winner": false
+		}
+	],
+	"Tics": 10271,
+	"StartDateTime": "2025-12-25 00:07:38",
+	"EndDateTime": "2025-12-25 00:14:13",
+	"Duration": "00:06:35",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 846,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 851,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 856,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 9962,
+			"type": "chat",
+			"pid": 1,
+			"message": "GG"
+		},
+		{
+			"tic": 9999,
+			"type": "chat",
+			"pid": 0,
+			"message": "GG"
+		},
+		{
+			"tic": 10018,
+			"type": "chat",
+			"pid": 1,
+			"message": "SAFADISSIMO"
+		},
+		{
+			"tic": 10053,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKK"
+		},
+		{
+			"tic": 10161,
+			"type": "chat",
+			"pid": 0,
+			"message": "TEM DOIS VERMELHORS"
+		},
+		{
+			"tic": 10187,
+			"type": "chat",
+			"pid": 3,
+			"message": ""
+		}
+	],
+	"Obituaries": []
+}

@@ -1,0 +1,127 @@
+{
+	"Id": "a52428898db3b75e5933e4d771cd3bc011f9396ca06b35c802aef1c9cd973dbd",
+	"Name": "proDuke(v0.3.1) 2026.04.27 20h51m47s e3l4 DM [PaDeR(6) vs LARD(8) vs reu(20)].dmo",
+	"Inputs": 55899,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 2,
+	"Level": 3,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 84795113,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PaDeR_MaN",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 8,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 18633,
+	"StartDateTime": "2026-04-27 20:51:47",
+	"EndDateTime": "2026-04-27 21:03:43",
+	"Duration": "00:11:56",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 9568,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHe%"
+		},
+		{
+			"tic": 9573,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH´>"
+		},
+		{
+			"tic": 16052,
+			"type": "chat",
+			"pid": 1,
+			"message": "NEXT"
+		},
+		{
+			"tic": 16511,
+			"type": "chat",
+			"pid": 2,
+			"message": "QUAL"
+		},
+		{
+			"tic": 17040,
+			"type": "chat",
+			"pid": 1,
+			"message": "PADER?"
+		},
+		{
+			"tic": 17464,
+			"type": "chat",
+			"pid": 1,
+			"message": "NOSSA TINHA ESQUECID"
+		},
+		{
+			"tic": 17558,
+			"type": "chat",
+			"pid": 1,
+			"message": "DUURANTE O GAMEOVER"
+		},
+		{
+			"tic": 17612,
+			"type": "chat",
+			"pid": 1,
+			"message": "DA PRA USAR K"
+		},
+		{
+			"tic": 17693,
+			"type": "chat",
+			"pid": 2,
+			"message": "SIM"
+		},
+		{
+			"tic": 17804,
+			"type": "chat",
+			"pid": 1,
+			"message": "DAHORA"
+		}
+	],
+	"Obituaries": []
+}

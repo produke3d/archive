@@ -1,0 +1,577 @@
+{
+	"Id": "6c96dfde5e8c74688fe384c5969b9db9d47ddcd142c997f5b09e244fbfafe953",
+	"Name": "proDuke(v0.3.1) 2026.05.08 22h01m50s e4l11 DM [LARD(20) vs PaDeR(8) vs ZECHIBATA(7)].dmo",
+	"Inputs": 94578,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 3,
+	"Level": 10,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 3848014213,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 2,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 8,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 3,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 7,
+			"Winner": false
+		}
+	],
+	"Tics": 31526,
+	"StartDateTime": "2026-05-08 22:01:50",
+	"EndDateTime": "2026-05-08 22:22:02",
+	"Duration": "00:20:12",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 43,
+			"type": "chat",
+			"pid": 3,
+			"message": "AREA51"
+		},
+		{
+			"tic": 10475,
+			"type": "chat",
+			"pid": 2,
+			"message": "SAI DAIOI"
+		},
+		{
+			"tic": 16628,
+			"type": "chat",
+			"pid": 2,
+			"message": "TERMINA LOGO LARD ESSA PORRA"
+		},
+		{
+			"tic": 16946,
+			"type": "chat",
+			"pid": 1,
+			"message": "VC N QUERIA TREINAR PADER?"
+		},
+		{
+			"tic": 17255,
+			"type": "chat",
+			"pid": 2,
+			"message": "A CARA EU N GOSTO DO MAPA "
+		},
+		{
+			"tic": 17330,
+			"type": "chat",
+			"pid": 2,
+			"message": "N TEM JEITO"
+		},
+		{
+			"tic": 17339,
+			"type": "chat",
+			"pid": 3,
+			"message": "APESAR DE 3 FRAGS"
+		},
+		{
+			"tic": 17403,
+			"type": "chat",
+			"pid": 3,
+			"message": "EU GOSTO MTO DO MAPA"
+		},
+		{
+			"tic": 17444,
+			"type": "chat",
+			"pid": 2,
+			"message": "TUDO APERDADO"
+		},
+		{
+			"tic": 17609,
+			"type": "chat",
+			"pid": 2,
+			"message": "N GOSTO MAPA ASSIMN"
+		},
+		{
+			"tic": 17866,
+			"type": "chat",
+			"pid": 3,
+			"message": "NAO EH PRA JOGAR SEMPRE"
+		},
+		{
+			"tic": 17910,
+			"type": "chat",
+			"pid": 1,
+			"message": "VC NUNCA JOGA ATE O FINAL"
+		},
+		{
+			"tic": 17938,
+			"type": "chat",
+			"pid": 3,
+			"message": "EH PRA SABER COMO ELA "
+		},
+		{
+			"tic": 17961,
+			"type": "chat",
+			"pid": 1,
+			"message": "SACANAGEM"
+		},
+		{
+			"tic": 17983,
+			"type": "chat",
+			"pid": 3,
+			"message": "EH."
+		},
+		{
+			"tic": 18050,
+			"type": "chat",
+			"pid": 3,
+			"message": "PARA JOGAR RARAMENTE"
+		},
+		{
+			"tic": 18084,
+			"type": "chat",
+			"pid": 2,
+			"message": "EU TO JOGANDOI"
+		},
+		{
+			"tic": 18234,
+			"type": "chat",
+			"pid": 1,
+			"message": "JA DESISTIU"
+		},
+		{
+			"tic": 18304,
+			"type": "chat",
+			"pid": 1,
+			"message": "AI ESTRAGOU JA"
+		},
+		{
+			"tic": 18305,
+			"type": "chat",
+			"pid": 2,
+			"message": "N"
+		},
+		{
+			"tic": 18393,
+			"type": "chat",
+			"pid": 2,
+			"message": "TO NO JOGO"
+		},
+		{
+			"tic": 18625,
+			"type": "chat",
+			"pid": 1,
+			"message": "TA NO MSN AI"
+		},
+		{
+			"tic": 18822,
+			"type": "chat",
+			"pid": 2,
+			"message": "N TO NO MAPA"
+		},
+		{
+			"tic": 24620,
+			"type": "chat",
+			"pid": 2,
+			"message": "TA LOCO"
+		},
+		{
+			"tic": 24897,
+			"type": "chat",
+			"pid": 2,
+			"message": "ANDEI UM,, MONTE ME CAREGANDO "
+		},
+		{
+			"tic": 25028,
+			"type": "chat",
+			"pid": 2,
+			"message": "PRA DO ND MORRER"
+		},
+		{
+			"tic": 25260,
+			"type": "chat",
+			"pid": 2,
+			"message": "ESSE MAPA VC VIRA A ESQUINA E"
+		},
+		{
+			"tic": 25330,
+			"type": "chat",
+			"pid": 2,
+			"message": "MORRE"
+		},
+		{
+			"tic": 25430,
+			"type": "chat",
+			"pid": 1,
+			"message": "IGUAL HOLLY"
+		},
+		{
+			"tic": 25668,
+			"type": "chat",
+			"pid": 2,
+			"message": "HOLLY EU POSSO ME ORGANIZAR"
+		},
+		{
+			"tic": 25807,
+			"type": "chat",
+			"pid": 1,
+			"message": "AQUI EH A MESMA COISA"
+		},
+		{
+			"tic": 25914,
+			"type": "chat",
+			"pid": 1,
+			"message": "VC SOH N ACEITA"
+		},
+		{
+			"tic": 25917,
+			"type": "chat",
+			"pid": 2,
+			"message": "AQUI N TEM COMO SABER "
+		},
+		{
+			"tic": 26148,
+			"type": "chat",
+			"pid": 1,
+			"message": "EH SOH MEMORIZAR A PORRA DO MA"
+		},
+		{
+			"tic": 26177,
+			"type": "chat",
+			"pid": 1,
+			"message": "MAPA"
+		},
+		{
+			"tic": 26282,
+			"type": "chat",
+			"pid": 1,
+			"message": "IGUAL VC MEMORIZOU HOLLY"
+		},
+		{
+			"tic": 26301,
+			"type": "chat",
+			"pid": 3,
+			"message": "EU DECOREI TUDO"
+		},
+		{
+			"tic": 26510,
+			"type": "chat",
+			"pid": 3,
+			"message": "TEM 1000 ESTRATEGIAS"
+		},
+		{
+			"tic": 26686,
+			"type": "chat",
+			"pid": 2,
+			"message": "CARA QD EU FALO MAPA OCORREDOR"
+		},
+		{
+			"tic": 26774,
+			"type": "chat",
+			"pid": 2,
+			"message": "VC N ENTENDE"
+		},
+		{
+			"tic": 27032,
+			"type": "chat",
+			"pid": 1,
+			"message": "ESSE MAPA EH IGUALZINHO HOLLY"
+		},
+		{
+			"tic": 27208,
+			"type": "chat",
+			"pid": 2,
+			"message": "50 E CORREDOR"
+		},
+		{
+			"tic": 27242,
+			"type": "chat",
+			"pid": 1,
+			"message": "HOLLY TBM TEM VARIOS CORREDOR"
+		},
+		{
+			"tic": 27521,
+			"type": "chat",
+			"pid": 2,
+			"message": "VAI LOGO"
+		},
+		{
+			"tic": 27568,
+			"type": "chat",
+			"pid": 2,
+			"message": ""
+		},
+		{
+			"tic": 27574,
+			"type": "chat",
+			"pid": 1,
+			"message": "PROJETOR APERTADO"
+		},
+		{
+			"tic": 27813,
+			"type": "chat",
+			"pid": 1,
+			"message": "ATRAS DA TELA APERTADO"
+		},
+		{
+			"tic": 28021,
+			"type": "chat",
+			"pid": 1,
+			"message": "BANHEIRO APERTADO"
+		},
+		{
+			"tic": 28114,
+			"type": "chat",
+			"pid": 1,
+			"message": "TUBULACAO APERTADA"
+		},
+		{
+			"tic": 28317,
+			"type": "chat",
+			"pid": 1,
+			"message": "AREA ABERTA SOH TEM 2"
+		},
+		{
+			"tic": 28415,
+			"type": "chat",
+			"pid": 1,
+			"message": "CINEMA E RUA"
+		},
+		{
+			"tic": 28466,
+			"type": "chat",
+			"pid": 2,
+			"message": "AQUI E FODA PELAS ARMAS TB Q T"
+		},
+		{
+			"tic": 28527,
+			"type": "chat",
+			"pid": 2,
+			"message": "Q TEMM,"
+		},
+		{
+			"tic": 28563,
+			"type": "chat",
+			"pid": 2,
+			"message": "\\"
+		},
+		{
+			"tic": 28568,
+			"type": "chat",
+			"pid": 1,
+			"message": "O RESTO EH TUDO APERTADO"
+		},
+		{
+			"tic": 28691,
+			"type": "chat",
+			"pid": 3,
+			"message": "TALVEZ SEM EXPANDER"
+		},
+		{
+			"tic": 28701,
+			"type": "chat",
+			"pid": 1,
+			"message": "MAS TEM TODAS"
+		},
+		{
+			"tic": 28803,
+			"type": "chat",
+			"pid": 3,
+			"message": "AQUI FIQUEI AINDA MELHOR"
+		},
+		{
+			"tic": 28812,
+			"type": "chat",
+			"pid": 2,
+			"message": "SE TIVESSE ENCOLHEDORA NA HOLL"
+		},
+		{
+			"tic": 28904,
+			"type": "chat",
+			"pid": 2,
+			"message": "IA SER CHATO TB"
+		},
+		{
+			"tic": 29056,
+			"type": "chat",
+			"pid": 3,
+			"message": "SIM"
+		},
+		{
+			"tic": 29217,
+			"type": "chat",
+			"pid": 3,
+			"message": "DE REPENTE VOU EDITAR"
+		},
+		{
+			"tic": 29307,
+			"type": "chat",
+			"pid": 3,
+			"message": "ESSE MAPA E TIRAR"
+		},
+		{
+			"tic": 29386,
+			"type": "chat",
+			"pid": 3,
+			"message": "A EXPADNER"
+		},
+		{
+			"tic": 29577,
+			"type": "chat",
+			"pid": 2,
+			"message": "TEM Q TIRAR E MUITO PODRE"
+		},
+		{
+			"tic": 29595,
+			"type": "chat",
+			"pid": 1,
+			"message": "VC SOH GOSTA DE 10% DO DUKE"
+		},
+		{
+			"tic": 29694,
+			"type": "chat",
+			"pid": 1,
+			"message": "OS OUTROS 90% IGNORA"
+		},
+		{
+			"tic": 29703,
+			"type": "chat",
+			"pid": 2,
+			"message": "ND A V ESSA ARMA"
+		},
+		{
+			"tic": 29959,
+			"type": "chat",
+			"pid": 3,
+			"message": "CALMA LARD"
+		},
+		{
+			"tic": 30032,
+			"type": "chat",
+			"pid": 1,
+			"message": "PRA VC DUKE EH SOH 12 E HOLLY"
+		},
+		{
+			"tic": 30055,
+			"type": "chat",
+			"pid": 3,
+			"message": "TALVEZ AQUI SEM EXPANDER"
+		},
+		{
+			"tic": 30161,
+			"type": "chat",
+			"pid": 3,
+			"message": "PADER FINALMENTE TREINE"
+		},
+		{
+			"tic": 30188,
+			"type": "chat",
+			"pid": 3,
+			"message": "AQUI"
+		},
+		{
+			"tic": 30320,
+			"type": "chat",
+			"pid": 1,
+			"message": "TA VO DESLIGAR EXPANDER"
+		},
+		{
+			"tic": 30410,
+			"type": "chat",
+			"pid": 2,
+			"message": ""
+		},
+		{
+			"tic": 30418,
+			"type": "chat",
+			"pid": 1,
+			"message": "E VAMO OUTRA AQUI"
+		},
+		{
+			"tic": 30561,
+			"type": "chat",
+			"pid": 3,
+			"message": "E DA?"
+		},
+		{
+			"tic": 30637,
+			"type": "chat",
+			"pid": 1,
+			"message": "DA"
+		},
+		{
+			"tic": 30711,
+			"type": "chat",
+			"pid": 1,
+			"message": "JA MOSTREIU PRA VC"
+		},
+		{
+			"tic": 30753,
+			"type": "chat",
+			"pid": 1,
+			"message": "VCS"
+		},
+		{
+			"tic": 30801,
+			"type": "chat",
+			"pid": 3,
+			"message": "SIM SIM"
+		},
+		{
+			"tic": 31032,
+			"type": "chat",
+			"pid": 1,
+			"message": "DEIXA PELO MENOS"
+		},
+		{
+			"tic": 31102,
+			"type": "chat",
+			"pid": 1,
+			"message": "EU GANHAR"
+		},
+		{
+			"tic": 31271,
+			"type": "chat",
+			"pid": 3,
+			"message": "OK"
+		},
+		{
+			"tic": 31414,
+			"type": "chat",
+			"pid": 3,
+			"message": "DESATIV EXP"
+		}
+	],
+	"Obituaries": []
+}

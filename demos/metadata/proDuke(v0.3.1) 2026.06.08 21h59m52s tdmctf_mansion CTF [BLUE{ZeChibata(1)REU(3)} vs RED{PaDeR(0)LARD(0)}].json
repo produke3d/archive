@@ -1,0 +1,185 @@
+{
+	"Id": "0fb8cc0c0ea588c706f8b2bb5e2d90a104012efe205fc89659df32ab2dce10cf",
+	"Name": "proDuke(v0.3.1) 2026.06.08 21h59m52s tdmctf_mansion CTF [BLUE{ZeChibata(1)REU(3)} vs RED{PaDeR(0)LARD(0)}].dmo",
+	"Inputs": 35116,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 3,
+	"Map": "TDMCTF_MANSION",
+	"MapCRC": 64486710,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 8438780,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 3,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 8779,
+	"StartDateTime": "2026-06-08 21:59:52",
+	"EndDateTime": "2026-06-08 22:05:29",
+	"Duration": "00:05:37",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 386,
+			"type": "private",
+			"pid": 0,
+			"message": "1:VAI LA REU, FICAREI"
+		},
+		{
+			"tic": 596,
+			"type": "private",
+			"pid": 0,
+			"message": "2:VAI LA REU EU FICAREI"
+		},
+		{
+			"tic": 672,
+			"type": "private",
+			"pid": 0,
+			"message": "2:MAIS NA DEFENSIVA"
+		},
+		{
+			"tic": 3520,
+			"type": "chat",
+			"pid": 1,
+			"message": ""
+		},
+		{
+			"tic": 6493,
+			"type": "chat",
+			"pid": 1,
+			"message": ""
+		},
+		{
+			"tic": 6671,
+			"type": "chat",
+			"pid": 1,
+			"message": "PEGA A BANDERA LARD"
+		},
+		{
+			"tic": 8163,
+			"type": "chat",
+			"pid": 1,
+			"message": "TA LOCO"
+		},
+		{
+			"tic": 8211,
+			"type": "chat",
+			"pid": 1,
+			"message": ""
+		},
+		{
+			"tic": 8612,
+			"type": "chat",
+			"pid": 1,
+			"message": "\\O LARD"
+		},
+		{
+			"tic": 8715,
+			"type": "macro",
+			"pid": 0,
+			"message": "HAHHAHAAHAHAAHAHAHAHAHHAHAAAH!!#\""
+		},
+		{
+			"tic": 8739,
+			"type": "chat",
+			"pid": 1,
+			"message": "TEM Q COMBIRA"
+		},
+		{
+			"tic": 8779,
+			"type": "macro",
+			"pid": 0,
+			"message": "HAHHAHAAHAHAAHAHAHAHAHHAHAAAH!!K\""
+		},
+		{
+			"tic": 8779,
+			"type": "chat",
+			"pid": 2,
+			"message": "AHHHH"
+		},
+		{
+			"tic": 8779,
+			"type": "chat",
+			"pid": 3,
+			"message": "PUTA MERDA"
+		},
+		{
+			"tic": 8779,
+			"type": "chat",
+			"pid": 2,
+			"message": "TAVA DAHORA KKKK"
+		},
+		{
+			"tic": 8779,
+			"type": "chat",
+			"pid": 0,
+			"message": "SO PQ FRAGUEEI UM"
+		},
+		{
+			"tic": 8779,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKKKKK"
+		},
+		{
+			"tic": 8779,
+			"type": "chat",
+			"pid": 2,
+			"message": "FODA GG"
+		}
+	],
+	"Obituaries": []
+}

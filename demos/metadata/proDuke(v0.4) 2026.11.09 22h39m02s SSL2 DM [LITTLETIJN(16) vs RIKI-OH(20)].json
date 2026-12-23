@@ -1,0 +1,814 @@
+{
+	"Id": "b6141a82392e95e04e6cbe40b505e07377601cb2723101dd6ef7646ac42cd87a",
+	"Name": "proDuke(v0.4) 2026.11.09 22h39m02s SSL2 DM [LITTLETIJN(16) vs RIKI-OH(20)].dmo",
+	"Inputs": 41250,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "SSL2",
+	"MapCRC": 3380941664,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 1,
+	"NetFlagsC": 65536,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LITTLETIJN",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 16,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "RIKI-OH",
+			"Type": 0,
+			"Team": 1,
+			"Color": 16,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		}
+	],
+	"Tics": 20625,
+	"StartDateTime": "2026-11-09 16:39:02",
+	"EndDateTime": "2026-11-09 16:52:15",
+	"Duration": "00:13:13",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 12269,
+			"type": "chat",
+			"pid": 1,
+			"message": "GG"
+		},
+		{
+			"tic": 12328,
+			"type": "chat",
+			"pid": 0,
+			"message": "CLOSE"
+		},
+		{
+			"tic": 12332,
+			"type": "chat",
+			"pid": 1,
+			"message": "TOUGH"
+		},
+		{
+			"tic": 12401,
+			"type": "chat",
+			"pid": 0,
+			"message": "GG"
+		},
+		{
+			"tic": 12872,
+			"type": "chat",
+			"pid": 1,
+			"message": "THAT CRASH THINGS HAPPENS TO"
+		},
+		{
+			"tic": 12954,
+			"type": "chat",
+			"pid": 1,
+			"message": "OTHER GUYS TOO"
+		},
+		{
+			"tic": 13003,
+			"type": "chat",
+			"pid": 1,
+			"message": "SOMETIMES"
+		},
+		{
+			"tic": 13090,
+			"type": "chat",
+			"pid": 1,
+			"message": "IDK WHY IT HAPPENS"
+		},
+		{
+			"tic": 13180,
+			"type": "chat",
+			"pid": 1,
+			"message": "NEVER HAPPENED TO ME"
+		},
+		{
+			"tic": 13279,
+			"type": "chat",
+			"pid": 0,
+			"message": "I HAD THE GAME IN ON FULLSCREE"
+		},
+		{
+			"tic": 13395,
+			"type": "chat",
+			"pid": 1,
+			"message": "AHH"
+		},
+		{
+			"tic": 13447,
+			"type": "chat",
+			"pid": 0,
+			"message": "AND HAVE HIGH DPI"
+		},
+		{
+			"tic": 13492,
+			"type": "chat",
+			"pid": 1,
+			"message": "THAT MIGHT BE IT LOL"
+		},
+		{
+			"tic": 13675,
+			"type": "chat",
+			"pid": 0,
+			"message": "OTHERWISE I MISS MOST OF"
+		},
+		{
+			"tic": 13716,
+			"type": "chat",
+			"pid": 1,
+			"message": "I RUN IT WINDOWED"
+		},
+		{
+			"tic": 13764,
+			"type": "chat",
+			"pid": 0,
+			"message": "THE SCREEN"
+		},
+		{
+			"tic": 14030,
+			"type": "chat",
+			"pid": 0,
+			"message": "JUST LIKE ME, IN A WINDOW"
+		},
+		{
+			"tic": 14218,
+			"type": "chat",
+			"pid": 1,
+			"message": "WELL ITS XDUKE BASED"
+		},
+		{
+			"tic": 14391,
+			"type": "chat",
+			"pid": 0,
+			"message": "I DID SEE IT"
+		},
+		{
+			"tic": 14438,
+			"type": "chat",
+			"pid": 1,
+			"message": "XDUKE IS REALLY OLD"
+		},
+		{
+			"tic": 14778,
+			"type": "chat",
+			"pid": 0,
+			"message": "AROUND 2010 OR SOMETING"
+		},
+		{
+			"tic": 14883,
+			"type": "chat",
+			"pid": 1,
+			"message": "YEAH"
+		},
+		{
+			"tic": 14987,
+			"type": "chat",
+			"pid": 1,
+			"message": "LAST UPDATE"
+		},
+		{
+			"tic": 15156,
+			"type": "chat",
+			"pid": 1,
+			"message": "ALSO MOUSE GOOD?"
+		},
+		{
+			"tic": 15312,
+			"type": "chat",
+			"pid": 1,
+			"message": "THERE IS A MOUSE BUG IF"
+		},
+		{
+			"tic": 15520,
+			"type": "chat",
+			"pid": 0,
+			"message": "IT IS A BIT GLITVHY"
+		},
+		{
+			"tic": 15695,
+			"type": "chat",
+			"pid": 1,
+			"message": "YOU USE SPECIFIC WINDOWS SETT"
+		},
+		{
+			"tic": 15704,
+			"type": "chat",
+			"pid": 0,
+			"message": "GLICHTY"
+		},
+		{
+			"tic": 15806,
+			"type": "chat",
+			"pid": 1,
+			"message": "SETTING"
+		},
+		{
+			"tic": 15912,
+			"type": "chat",
+			"pid": 1,
+			"message": "IN WHAT WAY?"
+		},
+		{
+			"tic": 15969,
+			"type": "chat",
+			"pid": 0,
+			"message": ""
+		},
+		{
+			"tic": 16040,
+			"type": "chat",
+			"pid": 0,
+			"message": "LET MEE SEE"
+		},
+		{
+			"tic": 16682,
+			"type": "chat",
+			"pid": 0,
+			"message": "NOPE, JUST DEFAUKT"
+		},
+		{
+			"tic": 16935,
+			"type": "chat",
+			"pid": 0,
+			"message": "WITHOUT MOUSE ACCELERATION"
+		},
+		{
+			"tic": 17219,
+			"type": "chat",
+			"pid": 1,
+			"message": "YEA BUT I MEAN"
+		},
+		{
+			"tic": 17473,
+			"type": "chat",
+			"pid": 1,
+			"message": "GLITCHY IN WHAT WAY? SKIPS "
+		},
+		{
+			"tic": 17525,
+			"type": "chat",
+			"pid": 1,
+			"message": "INPUTS?"
+		},
+		{
+			"tic": 17649,
+			"type": "chat",
+			"pid": 0,
+			"message": "AHH.. MOUSE ISN'T GLITCHY"
+		},
+		{
+			"tic": 17759,
+			"type": "chat",
+			"pid": 1,
+			"message": "AH"
+		},
+		{
+			"tic": 17843,
+			"type": "chat",
+			"pid": 1,
+			"message": "GOOD"
+		},
+		{
+			"tic": 17924,
+			"type": "chat",
+			"pid": 0,
+			"message": "IS IS THE WALKING SPEED SOMETI"
+		},
+		{
+			"tic": 18126,
+			"type": "chat",
+			"pid": 1,
+			"message": "YEAH WE HAVE WEIRD PING"
+		},
+		{
+			"tic": 18131,
+			"type": "chat",
+			"pid": 0,
+			"message": "AND JUMPING"
+		},
+		{
+			"tic": 18394,
+			"type": "chat",
+			"pid": 1,
+			"message": "YEAH CONNECTION IS UNSTABLE "
+		},
+		{
+			"tic": 18483,
+			"type": "chat",
+			"pid": 1,
+			"message": "FOR WHATEVER REASON"
+		},
+		{
+			"tic": 18490,
+			"type": "chat",
+			"pid": 0,
+			"message": "THAT MAKES IT A BIT JUMPY"
+		},
+		{
+			"tic": 18665,
+			"type": "chat",
+			"pid": 1,
+			"message": "THATS WHAT MADE NETDUKE LAG "
+		},
+		{
+			"tic": 18717,
+			"type": "chat",
+			"pid": 1,
+			"message": "FOR US TOO"
+		},
+		{
+			"tic": 18924,
+			"type": "chat",
+			"pid": 0,
+			"message": "EXACTLY"
+		},
+		{
+			"tic": 19124,
+			"type": "chat",
+			"pid": 1,
+			"message": "ITS JUST THAT PRODUKE IS "
+		},
+		{
+			"tic": 19217,
+			"type": "chat",
+			"pid": 1,
+			"message": "VANILLA NETCODE"
+		},
+		{
+			"tic": 19325,
+			"type": "chat",
+			"pid": 0,
+			"message": "ALTHOUGH I NOTICES IT HERE A"
+		},
+		{
+			"tic": 19350,
+			"type": "chat",
+			"pid": 1,
+			"message": "LIKE DOS"
+		},
+		{
+			"tic": 19423,
+			"type": "chat",
+			"pid": 0,
+			"message": "BIT DIFFERENT"
+		},
+		{
+			"tic": 19521,
+			"type": "chat",
+			"pid": 0,
+			"message": "THEN NETDUKE32"
+		},
+		{
+			"tic": 19702,
+			"type": "chat",
+			"pid": 0,
+			"message": "LIKE VANILLA :)"
+		},
+		{
+			"tic": 19785,
+			"type": "chat",
+			"pid": 1,
+			"message": "YEA"
+		},
+		{
+			"tic": 20107,
+			"type": "chat",
+			"pid": 1,
+			"message": "WANNA DO IOD IN PRODUKE?"
+		},
+		{
+			"tic": 20306,
+			"type": "chat",
+			"pid": 0,
+			"message": "LIKE NETDUKE32 A BIT MORE"
+		},
+		{
+			"tic": 20456,
+			"type": "chat",
+			"pid": 0,
+			"message": "BUT SURE!"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 636,
+			"pid": 0,
+			"kid": 1,
+			"type": 3,
+			"frozen": 0,
+			"sect": 4,
+			"x": 4951,
+			"y": 8171,
+			"z": -22016
+		},
+		{
+			"tic": 1100,
+			"pid": 1,
+			"kid": 0,
+			"type": 3,
+			"frozen": 0,
+			"sect": 7,
+			"x": 6103,
+			"y": 4709,
+			"z": -31779
+		},
+		{
+			"tic": 1275,
+			"pid": 0,
+			"kid": 1,
+			"type": 3,
+			"frozen": 0,
+			"sect": 1,
+			"x": 3369,
+			"y": 9587,
+			"z": -652
+		},
+		{
+			"tic": 1475,
+			"pid": 1,
+			"kid": 0,
+			"type": 3,
+			"frozen": 0,
+			"sect": 7,
+			"x": 7796,
+			"y": -1041,
+			"z": -20481
+		},
+		{
+			"tic": 1685,
+			"pid": 1,
+			"kid": 0,
+			"type": 3,
+			"frozen": 0,
+			"sect": 34,
+			"x": 2477,
+			"y": 3042,
+			"z": -1096
+		},
+		{
+			"tic": 2199,
+			"pid": 0,
+			"kid": 1,
+			"type": 3,
+			"frozen": 0,
+			"sect": 34,
+			"x": -987,
+			"y": 7369,
+			"z": -13025
+		},
+		{
+			"tic": 2994,
+			"pid": 0,
+			"kid": 1,
+			"type": 3,
+			"frozen": 0,
+			"sect": 15,
+			"x": 4792,
+			"y": -7068,
+			"z": -35395
+		},
+		{
+			"tic": 3497,
+			"pid": 0,
+			"kid": 1,
+			"type": 3,
+			"frozen": 0,
+			"sect": 34,
+			"x": -34,
+			"y": -2239,
+			"z": -652
+		},
+		{
+			"tic": 3929,
+			"pid": 1,
+			"kid": 0,
+			"type": 3,
+			"frozen": 0,
+			"sect": 34,
+			"x": 442,
+			"y": 3183,
+			"z": -6075
+		},
+		{
+			"tic": 4018,
+			"pid": 0,
+			"kid": 1,
+			"type": 2,
+			"frozen": 0,
+			"sect": 34,
+			"x": 2055,
+			"y": 5604,
+			"z": -17262
+		},
+		{
+			"tic": 4708,
+			"pid": 0,
+			"kid": 1,
+			"type": 4,
+			"frozen": 0,
+			"sect": 15,
+			"x": 6253,
+			"y": -3278,
+			"z": -25671
+		},
+		{
+			"tic": 5310,
+			"pid": 0,
+			"kid": 1,
+			"type": 4,
+			"frozen": 0,
+			"sect": 1,
+			"x": 1509,
+			"y": 10195,
+			"z": -1200
+		},
+		{
+			"tic": 5610,
+			"pid": 0,
+			"kid": 1,
+			"type": 4,
+			"frozen": 0,
+			"sect": 1,
+			"x": -2342,
+			"y": 8091,
+			"z": -1096
+		},
+		{
+			"tic": 5948,
+			"pid": 1,
+			"kid": 0,
+			"type": 2,
+			"frozen": 0,
+			"sect": 34,
+			"x": 3573,
+			"y": 454,
+			"z": -478
+		},
+		{
+			"tic": 6492,
+			"pid": 1,
+			"kid": 0,
+			"type": 3,
+			"frozen": 0,
+			"sect": 34,
+			"x": -1649,
+			"y": 5256,
+			"z": -1321
+		},
+		{
+			"tic": 6598,
+			"pid": 0,
+			"kid": 1,
+			"type": 2,
+			"frozen": 0,
+			"sect": 34,
+			"x": 1008,
+			"y": -1286,
+			"z": -14331
+		},
+		{
+			"tic": 6749,
+			"pid": 0,
+			"kid": 1,
+			"type": 3,
+			"frozen": 0,
+			"sect": 34,
+			"x": -2033,
+			"y": 7338,
+			"z": -631
+		},
+		{
+			"tic": 6996,
+			"pid": 1,
+			"kid": 0,
+			"type": 3,
+			"frozen": 0,
+			"sect": 26,
+			"x": 7455,
+			"y": 5866,
+			"z": -31122
+		},
+		{
+			"tic": 7306,
+			"pid": 1,
+			"kid": 0,
+			"type": 3,
+			"frozen": 0,
+			"sect": 34,
+			"x": 2186,
+			"y": 7894,
+			"z": -1090
+		},
+		{
+			"tic": 7787,
+			"pid": 0,
+			"kid": 1,
+			"type": 3,
+			"frozen": 0,
+			"sect": 34,
+			"x": -403,
+			"y": 6254,
+			"z": -17595
+		},
+		{
+			"tic": 7979,
+			"pid": 1,
+			"kid": 0,
+			"type": 2,
+			"frozen": 0,
+			"sect": 34,
+			"x": 1554,
+			"y": 6307,
+			"z": -11065
+		},
+		{
+			"tic": 8141,
+			"pid": 0,
+			"kid": 1,
+			"type": 2,
+			"frozen": 0,
+			"sect": 34,
+			"x": -56,
+			"y": 3387,
+			"z": -1165
+		},
+		{
+			"tic": 8194,
+			"pid": 1,
+			"kid": 0,
+			"type": 2,
+			"frozen": 0,
+			"sect": 34,
+			"x": 1399,
+			"y": 6296,
+			"z": -1161
+		},
+		{
+			"tic": 8459,
+			"pid": 0,
+			"kid": 1,
+			"type": 3,
+			"frozen": 0,
+			"sect": 15,
+			"x": 5042,
+			"y": -7984,
+			"z": -41950
+		},
+		{
+			"tic": 8687,
+			"pid": 1,
+			"kid": 0,
+			"type": 3,
+			"frozen": 0,
+			"sect": 34,
+			"x": 190,
+			"y": 3812,
+			"z": -2171
+		},
+		{
+			"tic": 8857,
+			"pid": 1,
+			"kid": 0,
+			"type": 3,
+			"frozen": 0,
+			"sect": 1,
+			"x": 679,
+			"y": 8727,
+			"z": -1240
+		},
+		{
+			"tic": 9326,
+			"pid": 0,
+			"kid": 1,
+			"type": 4,
+			"frozen": 0,
+			"sect": 34,
+			"x": -4464,
+			"y": 6501,
+			"z": -17375
+		},
+		{
+			"tic": 9444,
+			"pid": 1,
+			"kid": 0,
+			"type": 2,
+			"frozen": 0,
+			"sect": 34,
+			"x": -6173,
+			"y": 4258,
+			"z": -1275
+		},
+		{
+			"tic": 9615,
+			"pid": 1,
+			"kid": 0,
+			"type": 3,
+			"frozen": 0,
+			"sect": 34,
+			"x": -289,
+			"y": 1533,
+			"z": -7118
+		},
+		{
+			"tic": 9703,
+			"pid": 0,
+			"kid": 1,
+			"type": 2,
+			"frozen": 0,
+			"sect": 34,
+			"x": -4853,
+			"y": 4981,
+			"z": -10819
+		},
+		{
+			"tic": 10020,
+			"pid": 1,
+			"kid": 0,
+			"type": 2,
+			"frozen": 0,
+			"sect": 34,
+			"x": 2801,
+			"y": 4501,
+			"z": -91
+		},
+		{
+			"tic": 10093,
+			"pid": 0,
+			"kid": 1,
+			"type": 2,
+			"frozen": 0,
+			"sect": 1,
+			"x": 3268,
+			"y": 8692,
+			"z": -3516
+		},
+		{
+			"tic": 10470,
+			"pid": 1,
+			"kid": 0,
+			"type": 2,
+			"frozen": 0,
+			"sect": 34,
+			"x": 23,
+			"y": 3701,
+			"z": 232
+		},
+		{
+			"tic": 10796,
+			"pid": 0,
+			"kid": 1,
+			"type": 3,
+			"frozen": 0,
+			"sect": 34,
+			"x": 366,
+			"y": 1916,
+			"z": -1094
+		},
+		{
+			"tic": 11255,
+			"pid": 0,
+			"kid": 1,
+			"type": 3,
+			"frozen": 0,
+			"sect": 34,
+			"x": -1643,
+			"y": 6369,
+			"z": -10848
+		},
+		{
+			"tic": 12177,
+			"pid": 0,
+			"kid": 1,
+			"type": 3,
+			"frozen": 0,
+			"sect": 34,
+			"x": 2025,
+			"y": 7439,
+			"z": -15030
+		}
+	]
+}

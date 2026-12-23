@@ -1,0 +1,66 @@
+{
+	"Id": "272170577939e539c89807b638f806173102aeb4f75abf12aaa893a618f18bdd",
+	"Name": "proDuke(v0.3.1) 2026.05.03 21h12m38s 1OSIRIS32 DM [PaDeR(11) vs LARD(20) vs ZeChibata(7)].dmo",
+	"Inputs": 23601,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "1OSIRIS32",
+	"MapCRC": 1002530821,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 11,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 2,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 7,
+			"Winner": false
+		}
+	],
+	"Tics": 7867,
+	"StartDateTime": "2026-05-03 21:12:38",
+	"EndDateTime": "2026-05-03 21:17:40",
+	"Duration": "00:05:02",
+	"Finished": true,
+	"Chat": [],
+	"Obituaries": []
+}

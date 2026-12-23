@@ -1,0 +1,163 @@
+{
+	"Id": "947811a34dd1e97a15b2665eb30b2951426f563fc7ff859486f5d7f6581d480b",
+	"Name": "proDuke(v0.3) 2025.11.30 22h28m24s mansion2-fix DM [Pader(5) vs PEDRINHO(2) vs IOD_P4ft_(6)].dmo",
+	"Inputs": 32664,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "MANSION2-FIX",
+	"MapCRC": 2858509641,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "Pader",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 5,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PEDRINHO",
+			"Type": 0,
+			"Team": 5,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "IOD*P4ft*",
+			"Type": 0,
+			"Team": 1,
+			"Color": 11,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 10888,
+	"StartDateTime": "2025-11-30 22:28:24",
+	"EndDateTime": "2025-11-30 22:35:22",
+	"Duration": "00:06:58",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 3054,
+			"type": "chat",
+			"pid": 0,
+			"message": "VISAO ALEM DO ALCANCE"
+		},
+		{
+			"tic": 3477,
+			"type": "chat",
+			"pid": 1,
+			"message": "ASSISTE A DMO"
+		},
+		{
+			"tic": 3680,
+			"type": "chat",
+			"pid": 1,
+			"message": "DAVA P[RA VER SUA ARMA"
+		},
+		{
+			"tic": 3866,
+			"type": "chat",
+			"pid": 1,
+			"message": "E TILE GIGANTE"
+		},
+		{
+			"tic": 3938,
+			"type": "chat",
+			"pid": 1,
+			"message": "QUADRADO AMARELO"
+		},
+		{
+			"tic": 4034,
+			"type": "chat",
+			"pid": 0,
+			"message": "OPK"
+		},
+		{
+			"tic": 4115,
+			"type": "chat",
+			"pid": 1,
+			"message": "CULPA DOS TILES"
+		},
+		{
+			"tic": 9033,
+			"type": "chat",
+			"pid": 0,
+			"message": "NOSSA ME MATEI DE BURRO KKK"
+		},
+		{
+			"tic": 10177,
+			"type": "chat",
+			"pid": 1,
+			"message": "WTF"
+		},
+		{
+			"tic": 10190,
+			"type": "chat",
+			"pid": 2,
+			"message": "LLKLLLKK"
+		},
+		{
+			"tic": 10222,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKK"
+		},
+		{
+			"tic": 10363,
+			"type": "chat",
+			"pid": 1,
+			"message": "FUCK"
+		},
+		{
+			"tic": 10507,
+			"type": "chat",
+			"pid": 0,
+			"message": "NA AGUA DEU"
+		},
+		{
+			"tic": 10614,
+			"type": "chat",
+			"pid": 1,
+			"message": "Q MERDA"
+		},
+		{
+			"tic": 10732,
+			"type": "chat",
+			"pid": 2,
+			"message": "PADER CRASH KK"
+		},
+		{
+			"tic": 10822,
+			"type": "chat",
+			"pid": 0,
+			"message": "N"
+		}
+	],
+	"Obituaries": []
+}

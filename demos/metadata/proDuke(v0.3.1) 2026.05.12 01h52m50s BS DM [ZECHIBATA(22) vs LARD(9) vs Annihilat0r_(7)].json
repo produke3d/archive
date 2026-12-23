@@ -1,0 +1,151 @@
+{
+	"Id": "2279f7e13463a1a3e0187b20ba70e49c2f450b6338b16faa71de26e0acec678b",
+	"Name": "proDuke(v0.3.1) 2026.05.12 01h52m50s BS DM [ZECHIBATA(22) vs LARD(9) vs Annihilat0r_(7)].dmo",
+	"Inputs": 30597,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "BS",
+	"MapCRC": 3538036201,
+	"ScoreLimit": 0,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 3,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 22,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 9,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "Annihilat0r_",
+			"Type": 0,
+			"Team": 0,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 7,
+			"Winner": false
+		}
+	],
+	"Tics": 10199,
+	"StartDateTime": "2026-05-12 01:52:50",
+	"EndDateTime": "2026-05-12 01:59:22",
+	"Duration": "00:06:32",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 85,
+			"type": "chat",
+			"pid": 0,
+			"message": "SO MAIS IESSA"
+		},
+		{
+			"tic": 131,
+			"type": "chat",
+			"pid": 0,
+			"message": "TOU MTO CANSADO"
+		},
+		{
+			"tic": 217,
+			"type": "chat",
+			"pid": 1,
+			"message": "TBM"
+		},
+		{
+			"tic": 6103,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKK"
+		},
+		{
+			"tic": 9648,
+			"type": "chat",
+			"pid": 2,
+			"message": "22"
+		},
+		{
+			"tic": 9715,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 9779,
+			"type": "chat",
+			"pid": 0,
+			"message": "JA FOI KKKK"
+		},
+		{
+			"tic": 9797,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKK"
+		},
+		{
+			"tic": 9860,
+			"type": "chat",
+			"pid": 0,
+			"message": "NUNCA NEM VI"
+		},
+		{
+			"tic": 9926,
+			"type": "chat",
+			"pid": 1,
+			"message": "PERAI"
+		},
+		{
+			"tic": 10041,
+			"type": "chat",
+			"pid": 2,
+			"message": "ZE SE EMPOLGOU"
+		},
+		{
+			"tic": 10099,
+			"type": "chat",
+			"pid": 0,
+			"message": "CANSED MASTER"
+		},
+		{
+			"tic": 10120,
+			"type": "chat",
+			"pid": 0,
+			"message": "SIM"
+		},
+		{
+			"tic": 10186,
+			"type": "chat",
+			"pid": 0,
+			"message": "ENCAPETED"
+		}
+	],
+	"Obituaries": []
+}

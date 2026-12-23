@@ -1,0 +1,295 @@
+{
+	"Id": "b8982e6e30b6640a12efe1d728af2979edb293b2acc4baf017a437c67ef6a4ba",
+	"Name": "proDuke(v0.3.1) 2026.04.25 22h21m39s mansion-fixed DM [LARD(12) vs PaDeR(18) vs REU(20)].dmo",
+	"Inputs": 53818,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 2147324,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 12,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 18,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		}
+	],
+	"Tics": 17948,
+	"StartDateTime": "2026-04-25 22:21:39",
+	"EndDateTime": "2026-04-25 22:33:09",
+	"Duration": "00:11:30",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 111,
+			"type": "macro",
+			"pid": 0,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 115,
+			"type": "macro",
+			"pid": 0,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 118,
+			"type": "macro",
+			"pid": 0,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 122,
+			"type": "macro",
+			"pid": 0,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 126,
+			"type": "macro",
+			"pid": 0,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 129,
+			"type": "macro",
+			"pid": 0,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 731,
+			"type": "chat",
+			"pid": 1,
+			"message": "PARABENS LARD "
+		},
+		{
+			"tic": 1137,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHw\u0004"
+		},
+		{
+			"tic": 1143,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHÇ\u0004"
+		},
+		{
+			"tic": 1223,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 1228,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 3351,
+			"type": "chat",
+			"pid": 0,
+			"message": "EITA"
+		},
+		{
+			"tic": 3446,
+			"type": "chat",
+			"pid": 0,
+			"message": "BUG DETECTED"
+		},
+		{
+			"tic": 3531,
+			"type": "chat",
+			"pid": 2,
+			"message": "OXE"
+		},
+		{
+			"tic": 3555,
+			"type": "chat",
+			"pid": 2,
+			"message": "QUAL"
+		},
+		{
+			"tic": 3577,
+			"type": "chat",
+			"pid": 2,
+			"message": "OND"
+		},
+		{
+			"tic": 3666,
+			"type": "chat",
+			"pid": 0,
+			"message": "BEM ESPECIFICO"
+		},
+		{
+			"tic": 3915,
+			"type": "chat",
+			"pid": 0,
+			"message": "SE VC ESTIVER ENCOLHIDO"
+		},
+		{
+			"tic": 3957,
+			"type": "chat",
+			"pid": 0,
+			"message": "NO TETO"
+		},
+		{
+			"tic": 4098,
+			"type": "chat",
+			"pid": 0,
+			"message": "E COMECAR A CRESCER"
+		},
+		{
+			"tic": 4165,
+			"type": "chat",
+			"pid": 0,
+			"message": "E DESLIGAR JET"
+		},
+		{
+			"tic": 4249,
+			"type": "chat",
+			"pid": 0,
+			"message": "VC AINDA LEVA SQUISH"
+		},
+		{
+			"tic": 4285,
+			"type": "chat",
+			"pid": 0,
+			"message": "OOOK"
+		},
+		{
+			"tic": 4312,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAS"
+		},
+		{
+			"tic": 4320,
+			"type": "chat",
+			"pid": 2,
+			"message": "EITA"
+		},
+		{
+			"tic": 4449,
+			"type": "chat",
+			"pid": 0,
+			"message": "N APARECE NOS FRAG MESSAGES"
+		},
+		{
+			"tic": 4775,
+			"type": "chat",
+			"pid": 0,
+			"message": "BOM TEM A DEMO PRA DEBUGAR KK"
+		},
+		{
+			"tic": 4869,
+			"type": "chat",
+			"pid": 2,
+			"message": "BIZARRO"
+		},
+		{
+			"tic": 4937,
+			"type": "chat",
+			"pid": 2,
+			"message": "ALGUM TIPO DE MORTE"
+		},
+		{
+			"tic": 4998,
+			"type": "chat",
+			"pid": 2,
+			"message": "NAO DETECTADA"
+		},
+		{
+			"tic": 5068,
+			"type": "chat",
+			"pid": 2,
+			"message": "MAS BOM Q TEM DMO"
+		},
+		{
+			"tic": 5073,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH"
+		},
+		{
+			"tic": 5153,
+			"type": "chat",
+			"pid": 2,
+			"message": "E OCORRE RAPIDO"
+		},
+		{
+			"tic": 9053,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKKK"
+		},
+		{
+			"tic": 9086,
+			"type": "chat",
+			"pid": 0,
+			"message": "PQP"
+		},
+		{
+			"tic": 17816,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKK"
+		},
+		{
+			"tic": 17845,
+			"type": "chat",
+			"pid": 0,
+			"message": "PEGAE ZE"
+		},
+		{
+			"tic": 17881,
+			"type": "chat",
+			"pid": 2,
+			"message": "TENSO"
+		}
+	],
+	"Obituaries": []
+}

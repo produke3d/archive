@@ -1,0 +1,56 @@
+{
+	"Id": "55f3b323c8ee046f3f7028ba07953e34da0c5d5f3e33a1e0dbbf3f2dafde3fff",
+	"Name": "proDuke(v0.4) 2026.07.11 17h42m15s E1L1 SP [LAAARDE vs REU].dmo",
+	"Inputs": 1502,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 0,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 0,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 0,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LAAARDE",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 750,
+	"StartDateTime": "2026-07-11 17:42:15",
+	"EndDateTime": "2026-07-11 17:42:43",
+	"Duration": "00:00:28",
+	"Finished": false,
+	"Chat": [],
+	"Obituaries": []
+}

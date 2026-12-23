@@ -1,0 +1,125 @@
+{
+	"Id": "e6f92483f729ebe2db3c609554db5ef38052100312e23e35ade99a04a20b786e",
+	"Name": "proDuke(v0.3.1) 2026.06.17 23h04m10s mansion-fixed DM [Jiraya(0) vs LARD(1) vs ZECHIBATA(3) vs Xitah(0)].dmo",
+	"Inputs": 7512,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 49660,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "Jiraya",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 3,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "Xitah",
+			"Type": 0,
+			"Team": 2,
+			"Color": 3,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 1878,
+	"StartDateTime": "2026-06-17 23:04:10",
+	"EndDateTime": "2026-06-17 23:05:22",
+	"Duration": "00:01:12",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 50,
+			"type": "chat",
+			"pid": 2,
+			"message": "BOA"
+		},
+		{
+			"tic": 94,
+			"type": "chat",
+			"pid": 2,
+			"message": "AGORA FUDEU"
+		},
+		{
+			"tic": 184,
+			"type": "chat",
+			"pid": 2,
+			"message": "CHEETAH VAI DETONAR"
+		},
+		{
+			"tic": 240,
+			"type": "chat",
+			"pid": 2,
+			"message": "TODO MUNDO"
+		},
+		{
+			"tic": 325,
+			"type": "chat",
+			"pid": 2,
+			"message": "20 A 0 A 0 A0"
+		},
+		{
+			"tic": 1878,
+			"type": "chat",
+			"pid": 1,
+			"message": "LEO CAIU"
+		},
+		{
+			"tic": 1878,
+			"type": "chat",
+			"pid": 2,
+			"message": "JIRAYA"
+		},
+		{
+			"tic": 1878,
+			"type": "chat",
+			"pid": 2,
+			"message": "BORA MOVEFIFOSIZ, SEGURE"
+		}
+	],
+	"Obituaries": []
+}

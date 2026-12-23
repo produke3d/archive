@@ -1,0 +1,265 @@
+{
+	"Id": "635bed6369f4506a8ad48cf1d40f92d70df2b72c2d21948e829fc2d53dfbe37b",
+	"Name": "proDuke(v0.3.1) 2026.04.27 20h23m09s mansion-fixed DM [REU(20) vs PaDeR(14) vs LARD(19)].dmo",
+	"Inputs": 86135,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 1,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 14,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 19,
+			"Winner": false
+		}
+	],
+	"Tics": 28798,
+	"StartDateTime": "2026-04-27 20:23:09",
+	"EndDateTime": "2026-04-27 20:41:36",
+	"Duration": "00:18:27",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 121,
+			"type": "chat",
+			"pid": 1,
+			"message": "N MUDA MAPA"
+		},
+		{
+			"tic": 3754,
+			"type": "chat",
+			"pid": 0,
+			"message": "OXE"
+		},
+		{
+			"tic": 3825,
+			"type": "chat",
+			"pid": 0,
+			"message": "AGROA MORRI NO TETO"
+		},
+		{
+			"tic": 3861,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 6343,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKKKK"
+		},
+		{
+			"tic": 12360,
+			"type": "chat",
+			"pid": 1,
+			"message": " VAI SE LASCA"
+		},
+		{
+			"tic": 19776,
+			"type": "chat",
+			"pid": 1,
+			"message": "O HELK"
+		},
+		{
+			"tic": 19886,
+			"type": "chat",
+			"pid": 1,
+			"message": ""
+		},
+		{
+			"tic": 19922,
+			"type": "chat",
+			"pid": 0,
+			"message": "Q"
+		},
+		{
+			"tic": 20068,
+			"type": "chat",
+			"pid": 1,
+			"message": "ONDE VC TAVA AGORA"
+		},
+		{
+			"tic": 20197,
+			"type": "chat",
+			"pid": 0,
+			"message": "ATRAS DO POSTER"
+		},
+		{
+			"tic": 20246,
+			"type": "chat",
+			"pid": 0,
+			"message": "DA MUIE"
+		},
+		{
+			"tic": 20306,
+			"type": "chat",
+			"pid": 0,
+			"message": "ATIRANDO DA OUTRA SALA"
+		},
+		{
+			"tic": 20418,
+			"type": "chat",
+			"pid": 1,
+			"message": "EU PASSEI NO POSTER"
+		},
+		{
+			"tic": 20583,
+			"type": "chat",
+			"pid": 0,
+			"message": "NAO EU TAVA ALI"
+		},
+		{
+			"tic": 20618,
+			"type": "chat",
+			"pid": 2,
+			"message": "VE DEMO GOGOGOGOGO"
+		},
+		{
+			"tic": 20773,
+			"type": "chat",
+			"pid": 0,
+			"message": "VC TAVA ZANZANDO"
+		},
+		{
+			"tic": 20814,
+			"type": "chat",
+			"pid": 0,
+			"message": "NA SALA DO JET"
+		},
+		{
+			"tic": 21018,
+			"type": "chat",
+			"pid": 1,
+			"message": "EU TAVA TE PPRIOCURANDO"
+		},
+		{
+			"tic": 21114,
+			"type": "chat",
+			"pid": 0,
+			"message": "SIM"
+		},
+		{
+			"tic": 21181,
+			"type": "chat",
+			"pid": 2,
+			"message": "VE DEMO"
+		},
+		{
+			"tic": 21209,
+			"type": "chat",
+			"pid": 0,
+			"message": "E EU TAVA ATIURANDO"
+		},
+		{
+			"tic": 21293,
+			"type": "chat",
+			"pid": 0,
+			"message": "DE TRAS DO POSTER"
+		},
+		{
+			"tic": 21328,
+			"type": "chat",
+			"pid": 1,
+			"message": "AI FUI NO POSTER E PAS"
+		},
+		{
+			"tic": 21467,
+			"type": "chat",
+			"pid": 1,
+			"message": "PPASSEI POR ELE E NG TAVA"
+		},
+		{
+			"tic": 21506,
+			"type": "chat",
+			"pid": 0,
+			"message": "VEJA DEMO"
+		},
+		{
+			"tic": 21668,
+			"type": "chat",
+			"pid": 1,
+			"message": "POR ISSO A PERGUNTA"
+		},
+		{
+			"tic": 21737,
+			"type": "chat",
+			"pid": 2,
+			"message": "VE DEMO COM OUTLINE"
+		},
+		{
+			"tic": 21772,
+			"type": "chat",
+			"pid": 1,
+			"message": "MAS BLZ"
+		},
+		{
+			"tic": 21811,
+			"type": "chat",
+			"pid": 1,
+			"message": "GO"
+		},
+		{
+			"tic": 21997,
+			"type": "chat",
+			"pid": 0,
+			"message": "GOL"
+		},
+		{
+			"tic": 25965,
+			"type": "chat",
+			"pid": 1,
+			"message": "TA LOCO"
+		},
+		{
+			"tic": 28614,
+			"type": "chat",
+			"pid": 2,
+			"message": "KRL KKK"
+		}
+	],
+	"Obituaries": []
+}

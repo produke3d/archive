@@ -1,0 +1,169 @@
+{
+	"Id": "f3acfe852d9bc9552c213ed21e035e0e281635128612332d69d9dbe05151cb84",
+	"Name": "proDuke(v0.3.1) 2026.04.22 21h24m21s mansion-fixed DM [PaDeR(0) vs LARD(2) vs reu(20)].dmo",
+	"Inputs": 40704,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 2147324,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		}
+	],
+	"Tics": 13568,
+	"StartDateTime": "2026-04-22 21:24:21",
+	"EndDateTime": "2026-04-22 21:33:02",
+	"Duration": "00:08:41",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 5164,
+			"type": "chat",
+			"pid": 0,
+			"message": "VAI CAGA"
+		},
+		{
+			"tic": 5166,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKKKKK"
+		},
+		{
+			"tic": 5187,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKK Q ISSO"
+		},
+		{
+			"tic": 5232,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKKKKKKKKK"
+		},
+		{
+			"tic": 5288,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKKKKKKK"
+		},
+		{
+			"tic": 5404,
+			"type": "chat",
+			"pid": 1,
+			"message": "FECHEI A PORTA ENCOLHIDO"
+		},
+		{
+			"tic": 5521,
+			"type": "chat",
+			"pid": 1,
+			"message": "ESQUISHOU EU E ELE JUNTO"
+		},
+		{
+			"tic": 6044,
+			"type": "chat",
+			"pid": 1,
+			"message": "IFOOD, 1 SEG"
+		},
+		{
+			"tic": 8739,
+			"type": "chat",
+			"pid": 1,
+			"message": "VOLTED"
+		},
+		{
+			"tic": 9124,
+			"type": "chat",
+			"pid": 2,
+			"message": "PARADMAN"
+		},
+		{
+			"tic": 11384,
+			"type": "chat",
+			"pid": 1,
+			"message": "CADE PADER"
+		},
+		{
+			"tic": 11539,
+			"type": "chat",
+			"pid": 2,
+			"message": "PARADOMAN"
+		},
+		{
+			"tic": 11644,
+			"type": "chat",
+			"pid": 1,
+			"message": "PQQQQ"
+		},
+		{
+			"tic": 11751,
+			"type": "chat",
+			"pid": 2,
+			"message": "SEILA"
+		},
+		{
+			"tic": 13452,
+			"type": "chat",
+			"pid": 1,
+			"message": "PADER TA AI?"
+		},
+		{
+			"tic": 13535,
+			"type": "chat",
+			"pid": 1,
+			"message": "AGORA ELE VOLTA"
+		},
+		{
+			"tic": 13551,
+			"type": "chat",
+			"pid": 0,
+			"message": "TO"
+		}
+	],
+	"Obituaries": []
+}

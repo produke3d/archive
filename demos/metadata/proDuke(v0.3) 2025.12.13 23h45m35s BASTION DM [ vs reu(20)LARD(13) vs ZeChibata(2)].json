@@ -1,0 +1,319 @@
+{
+	"Id": "6fc4fea7947b6f43fb1ac701dcd5c0838e98559d58f62838896c9b58d6d2e637",
+	"Name": "proDuke(v0.3) 2025.12.13 23h45m35s BASTION DM [ vs reu(20)LARD(13) vs ZeChibata(2)].dmo",
+	"Inputs": 63410,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "BASTION",
+	"MapCRC": 4238098559,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 2,
+			"Color": 14,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 1,
+			"Name": "LARDE",
+			"Type": 0,
+			"Team": 5,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 4,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		}
+	],
+	"Tics": 21146,
+	"StartDateTime": "2025-12-13 23:45:35",
+	"EndDateTime": "2025-12-13 23:59:08",
+	"Duration": "00:13:33",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 121,
+			"type": "chat",
+			"pid": 2,
+			"message": "2SEG"
+		},
+		{
+			"tic": 406,
+			"type": "chat",
+			"pid": 0,
+			"message": "PAUSEBY ROXXXXX"
+		},
+		{
+			"tic": 849,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKK"
+		},
+		{
+			"tic": 905,
+			"type": "chat",
+			"pid": 1,
+			"message": "POD GO?"
+		},
+		{
+			"tic": 1195,
+			"type": "chat",
+			"pid": 2,
+			"message": "POD"
+		},
+		{
+			"tic": 10262,
+			"type": "chat",
+			"pid": 1,
+			"message": "CARAIO"
+		},
+		{
+			"tic": 10354,
+			"type": "chat",
+			"pid": 1,
+			"message": "WARPEI"
+		},
+		{
+			"tic": 10432,
+			"type": "chat",
+			"pid": 1,
+			"message": "E FIQUEI PRESO KKK"
+		},
+		{
+			"tic": 10559,
+			"type": "chat",
+			"pid": 0,
+			"message": "EU TBM"
+		},
+		{
+			"tic": 10915,
+			"type": "chat",
+			"pid": 0,
+			"message": "BAH N TENMHO"
+		},
+		{
+			"tic": 10961,
+			"type": "chat",
+			"pid": 0,
+			"message": "RPG"
+		},
+		{
+			"tic": 11007,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 11008,
+			"type": "chat",
+			"pid": 0,
+			"message": "NEM PIPE"
+		},
+		{
+			"tic": 11038,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKK"
+		},
+		{
+			"tic": 11047,
+			"type": "chat",
+			"pid": 1,
+			"message": "PQPQ"
+		},
+		{
+			"tic": 11594,
+			"type": "chat",
+			"pid": 1,
+			"message": "VOUY TE TIRAR"
+		},
+		{
+			"tic": 11614,
+			"type": "chat",
+			"pid": 1,
+			"message": "DAI"
+		},
+		{
+			"tic": 12739,
+			"type": "chat",
+			"pid": 1,
+			"message": "PQP"
+		},
+		{
+			"tic": 12759,
+			"type": "chat",
+			"pid": 0,
+			"message": "NAO MORRI"
+		},
+		{
+			"tic": 12802,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 12806,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKKKKKKKKK"
+		},
+		{
+			"tic": 12893,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKKKK"
+		},
+		{
+			"tic": 12988,
+			"type": "chat",
+			"pid": 1,
+			"message": "VAI LA AGORA ZE"
+		},
+		{
+			"tic": 12989,
+			"type": "chat",
+			"pid": 0,
+			"message": "N PRECISA VIR AQ N"
+		},
+		{
+			"tic": 13027,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKK"
+		},
+		{
+			"tic": 13067,
+			"type": "chat",
+			"pid": 0,
+			"message": "ATIRA PELA JKANELA"
+		},
+		{
+			"tic": 13429,
+			"type": "chat",
+			"pid": 1,
+			"message": "VEM DO OUTROI LADOI"
+		},
+		{
+			"tic": 13756,
+			"type": "chat",
+			"pid": 0,
+			"message": "VLWE"
+		},
+		{
+			"tic": 16442,
+			"type": "chat",
+			"pid": 2,
+			"message": "FASE NOVA EU SEMPRE"
+		},
+		{
+			"tic": 16493,
+			"type": "chat",
+			"pid": 2,
+			"message": "ME ESTREPO"
+		},
+		{
+			"tic": 16550,
+			"type": "chat",
+			"pid": 2,
+			"message": "DEMORO PARA TREINAR"
+		},
+		{
+			"tic": 17218,
+			"type": "chat",
+			"pid": 1,
+			"message": "CARAIO TEM ROIDS"
+		},
+		{
+			"tic": 17358,
+			"type": "chat",
+			"pid": 1,
+			"message": "UMA PA DE SECRET"
+		},
+		{
+			"tic": 18461,
+			"type": "chat",
+			"pid": 1,
+			"message": "KRL"
+		},
+		{
+			"tic": 18495,
+			"type": "chat",
+			"pid": 1,
+			"message": "SKKK"
+		},
+		{
+			"tic": 18502,
+			"type": "chat",
+			"pid": 0,
+			"message": "CARAI"
+		},
+		{
+			"tic": 18542,
+			"type": "chat",
+			"pid": 0,
+			"message": "Q XIT"
+		},
+		{
+			"tic": 20877,
+			"type": "chat",
+			"pid": 1,
+			"message": "GG"
+		},
+		{
+			"tic": 20948,
+			"type": "chat",
+			"pid": 2,
+			"message": "FAE HORRIVEL KKK"
+		},
+		{
+			"tic": 21003,
+			"type": "chat",
+			"pid": 1,
+			"message": "TEM OUTROS MAPA NEW AQUI"
+		},
+		{
+			"tic": 21016,
+			"type": "chat",
+			"pid": 0,
+			"message": "HGGG"
+		},
+		{
+			"tic": 21049,
+			"type": "chat",
+			"pid": 1,
+			"message": "GO NN"
+		}
+	],
+	"Obituaries": []
+}

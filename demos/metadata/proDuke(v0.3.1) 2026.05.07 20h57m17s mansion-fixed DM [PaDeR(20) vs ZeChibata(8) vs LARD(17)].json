@@ -1,0 +1,103 @@
+{
+	"Id": "f6c7d52ef6b8edcf42f9f6f051b7c248150c22086d90f83693491ffaba3845b1",
+	"Name": "proDuke(v0.3.1) 2026.05.07 20h57m17s mansion-fixed DM [PaDeR(20) vs ZeChibata(8) vs LARD(17)].dmo",
+	"Inputs": 54681,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 58364,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 1,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 8,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 17,
+			"Winner": false
+		}
+	],
+	"Tics": 18227,
+	"StartDateTime": "2026-05-07 20:57:17",
+	"EndDateTime": "2026-05-07 21:08:58",
+	"Duration": "00:11:41",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 5500,
+			"type": "chat",
+			"pid": 1,
+			"message": "EEEE FIZ 1"
+		},
+		{
+			"tic": 5572,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH¢$"
+		},
+		{
+			"tic": 9378,
+			"type": "chat",
+			"pid": 1,
+			"message": "BIIIIIIG ENTROU"
+		},
+		{
+			"tic": 9432,
+			"type": "chat",
+			"pid": 1,
+			"message": "EVE SER HUNTER"
+		},
+		{
+			"tic": 14200,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH~7"
+		},
+		{
+			"tic": 14206,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH"
+		}
+	],
+	"Obituaries": []
+}

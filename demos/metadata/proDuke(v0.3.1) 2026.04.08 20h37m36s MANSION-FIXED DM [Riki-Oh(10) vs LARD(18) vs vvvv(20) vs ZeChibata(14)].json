@@ -1,0 +1,131 @@
+{
+	"Id": "ea395680be571905648f1712cfb336bac9bfe3da6ec77fef8effa062dbcfc469",
+	"Name": "proDuke(v0.3.1) 2026.04.08 20h37m36s MANSION-FIXED DM [Riki-Oh(10) vs LARD(18) vs vvvv(20) vs ZeChibata(14)].dmo",
+	"Inputs": 108632,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "Riki-Oh",
+			"Type": 0,
+			"Team": 1,
+			"Color": 16,
+			"Spectator": 0,
+			"Score": 10,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 18,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "vvvv",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 3,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 14,
+			"Winner": false
+		}
+	],
+	"Tics": 27158,
+	"StartDateTime": "2026-04-08 20:37:36",
+	"EndDateTime": "2026-04-08 20:55:00",
+	"Duration": "00:17:24",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 1418,
+			"type": "chat",
+			"pid": 3,
+			"message": "OPEN THE ORMUZ STRAIT"
+		},
+		{
+			"tic": 1450,
+			"type": "chat",
+			"pid": 3,
+			"message": "LOL"
+		},
+		{
+			"tic": 7120,
+			"type": "chat",
+			"pid": 1,
+			"message": "LAG"
+		},
+		{
+			"tic": 7332,
+			"type": "chat",
+			"pid": 3,
+			"message": "OK SOME SECONDS THE LIBERATE"
+		},
+		{
+			"tic": 7525,
+			"type": "chat",
+			"pid": 1,
+			"message": "3"
+		},
+		{
+			"tic": 7553,
+			"type": "chat",
+			"pid": 1,
+			"message": "2"
+		},
+		{
+			"tic": 7576,
+			"type": "chat",
+			"pid": 1,
+			"message": "1"
+		},
+		{
+			"tic": 27089,
+			"type": "chat",
+			"pid": 1,
+			"message": "GG"
+		},
+		{
+			"tic": 27118,
+			"type": "chat",
+			"pid": 3,
+			"message": "GOOD"
+		}
+	],
+	"Obituaries": []
+}

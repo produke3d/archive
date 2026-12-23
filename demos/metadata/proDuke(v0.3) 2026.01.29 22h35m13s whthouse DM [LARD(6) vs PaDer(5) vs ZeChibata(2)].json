@@ -1,0 +1,97 @@
+{
+	"Id": "1ad9350fbf4f6489b5448eaa42f52d0f7ffca273c421bb3f2347ee37534bb788",
+	"Name": "proDuke(v0.3) 2026.01.29 22h35m13s whthouse DM [LARD(6) vs PaDer(5) vs ZeChibata(2)].dmo",
+	"Inputs": 27744,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "WHTHOUSE",
+	"MapCRC": 3351009957,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 6,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 5,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		}
+	],
+	"Tics": 9247,
+	"StartDateTime": "2026-01-29 22:35:13",
+	"EndDateTime": "2026-01-29 22:41:08",
+	"Duration": "00:05:55",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 3435,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKK"
+		},
+		{
+			"tic": 4489,
+			"type": "chat",
+			"pid": 0,
+			"message": "O CARA QUE FEZ ESSE MAPA"
+		},
+		{
+			"tic": 4580,
+			"type": "chat",
+			"pid": 0,
+			"message": "FEZ UM MONTE DE CAGADA"
+		},
+		{
+			"tic": 9154,
+			"type": "chat",
+			"pid": 2,
+			"message": "REU"
+		},
+		{
+			"tic": 9222,
+			"type": "chat",
+			"pid": 0,
+			"message": "BORA LA"
+		}
+	],
+	"Obituaries": []
+}

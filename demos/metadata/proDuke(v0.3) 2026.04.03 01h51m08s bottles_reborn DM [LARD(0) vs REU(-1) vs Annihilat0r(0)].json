@@ -1,0 +1,277 @@
+{
+	"Id": "3cf76955c096f667231e9651330e7b424630acb0a32bb7ed89998e61733b3938",
+	"Name": "proDuke(v0.3) 2026.04.03 01h51m08s bottles_reborn DM [LARD(0) vs REU(-1) vs Annihilat0r(0)].dmo",
+	"Inputs": 15504,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "BOTTLES_REBORN",
+	"MapCRC": 3314713507,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 1,
+	"WeapFlags": 33,
+	"InvFlags": 25,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": -1,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "Annihilat0r",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 5168,
+	"StartDateTime": "2026-04-03 01:51:08",
+	"EndDateTime": "2026-04-03 01:54:26",
+	"Duration": "00:03:18",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 469,
+			"type": "chat",
+			"pid": 0,
+			"message": "VEM VER ANNI"
+		},
+		{
+			"tic": 832,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKKKKKK"
+		},
+		{
+			"tic": 972,
+			"type": "chat",
+			"pid": 2,
+			"message": "HAHAHAHAHAHA"
+		},
+		{
+			"tic": 1063,
+			"type": "chat",
+			"pid": 0,
+			"message": "HOLODUKE ENCOLHIDO"
+		},
+		{
+			"tic": 1168,
+			"type": "chat",
+			"pid": 1,
+			"message": "FICOU MTO ROX"
+		},
+		{
+			"tic": 1192,
+			"type": "chat",
+			"pid": 2,
+			"message": "MINIHOLODUKE"
+		},
+		{
+			"tic": 1207,
+			"type": "chat",
+			"pid": 1,
+			"message": "ESSA IDEIA"
+		},
+		{
+			"tic": 1700,
+			"type": "chat",
+			"pid": 0,
+			"message": "ME ENCOLHE"
+		},
+		{
+			"tic": 1945,
+			"type": "chat",
+			"pid": 0,
+			"message": "MOSQUITO DUKE"
+		},
+		{
+			"tic": 2052,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKK"
+		},
+		{
+			"tic": 2055,
+			"type": "chat",
+			"pid": 1,
+			"message": "KLKKKKKKKKKKK"
+		},
+		{
+			"tic": 2148,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKKKKKKK"
+		},
+		{
+			"tic": 2275,
+			"type": "chat",
+			"pid": 2,
+			"message": "MUITO DA HORA!!!!"
+		},
+		{
+			"tic": 2348,
+			"type": "chat",
+			"pid": 0,
+			"message": "ELKE PERMANECE"
+		},
+		{
+			"tic": 2482,
+			"type": "chat",
+			"pid": 2,
+			"message": "ISSO PAVORO KRA"
+		},
+		{
+			"tic": 2489,
+			"type": "chat",
+			"pid": 1,
+			"message": "LEM,BRNADO"
+		},
+		{
+			"tic": 2606,
+			"type": "chat",
+			"pid": 1,
+			"message": "Q TEMN Q LIGAR"
+		},
+		{
+			"tic": 2640,
+			"type": "chat",
+			"pid": 1,
+			"message": "O MODO"
+		},
+		{
+			"tic": 2737,
+			"type": "chat",
+			"pid": 1,
+			"message": "REBALANCED ARSENAL NE"
+		},
+		{
+			"tic": 2770,
+			"type": "chat",
+			"pid": 2,
+			"message": "SIMSIM"
+		},
+		{
+			"tic": 2864,
+			"type": "chat",
+			"pid": 1,
+			"message": "NO NORMAL EH ORIGINAL"
+		},
+		{
+			"tic": 2952,
+			"type": "chat",
+			"pid": 1,
+			"message": "ORIGINAL NIGHTMARE"
+		},
+		{
+			"tic": 2991,
+			"type": "chat",
+			"pid": 1,
+			"message": "EDITION"
+		},
+		{
+			"tic": 3049,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKK"
+		},
+		{
+			"tic": 3226,
+			"type": "chat",
+			"pid": 2,
+			"message": "SHOWZAO"
+		},
+		{
+			"tic": 4098,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKK"
+		},
+		{
+			"tic": 4113,
+			"type": "chat",
+			"pid": 0,
+			"message": "ACHO Q DE NOVIDADE ERA ISSO"
+		},
+		{
+			"tic": 4147,
+			"type": "chat",
+			"pid": 1,
+			"message": "ME ACERTA"
+		},
+		{
+			"tic": 4596,
+			"type": "chat",
+			"pid": 1,
+			"message": "QUERIA VE"
+		},
+		{
+			"tic": 4660,
+			"type": "chat",
+			"pid": 1,
+			"message": "SE ELE CAIA"
+		},
+		{
+			"tic": 4691,
+			"type": "chat",
+			"pid": 1,
+			"message": "RAPIDAO"
+		},
+		{
+			"tic": 4877,
+			"type": "chat",
+			"pid": 0,
+			"message": "CAI"
+		},
+		{
+			"tic": 4889,
+			"type": "chat",
+			"pid": 1,
+			"message": "ISSO EU NA OCODEI"
+		},
+		{
+			"tic": 5019,
+			"type": "chat",
+			"pid": 1,
+			"message": "NAO SEI SE JA VAI NORMAL"
+		},
+		{
+			"tic": 5134,
+			"type": "chat",
+			"pid": 0,
+			"message": "TAVA INDO"
+		}
+	],
+	"Obituaries": []
+}

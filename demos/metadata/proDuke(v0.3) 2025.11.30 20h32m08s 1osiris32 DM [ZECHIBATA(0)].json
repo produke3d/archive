@@ -1,0 +1,73 @@
+{
+	"Id": "5d0167e77c3d3da901b49d881efc9384611a64b8d687559465937b671ff1f635",
+	"Name": "proDuke(v0.3) 2025.11.30 20h32m08s 1osiris32 DM [ZECHIBATA(0)].dmo",
+	"Inputs": 433,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "1OSIRIS32",
+	"MapCRC": 1002530821,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 1,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "NNGamer",
+			"Type": 0,
+			"Team": 3,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "Pedrinho",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 205,
+	"StartDateTime": "2025-11-30 20:32:08",
+	"EndDateTime": "2025-11-30 20:32:15",
+	"Duration": "00:00:07",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 152,
+			"type": "chat",
+			"pid": 0,
+			"message": "EIUN"
+		}
+	],
+	"Obituaries": []
+}

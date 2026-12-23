@@ -1,0 +1,91 @@
+{
+	"Id": "039ef9f6e0127187f9e5282c18273da3e61286b3626656742c4b9fd6965af4a4",
+	"Name": "proDuke(v0.3) 2026.02.22 21h23m44s 1osiris32 DM [Pader(0) vs ZECHIBATA(0) vs Xitah(0)].dmo",
+	"Inputs": 873,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "1OSIRIS32",
+	"MapCRC": 1002530821,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 32,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 0,
+	"SessionFlags": 24,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "Pader",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "Xitah",
+			"Type": 0,
+			"Team": 1,
+			"Color": 3,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 291,
+	"StartDateTime": "2026-02-22 21:23:44",
+	"EndDateTime": "2026-02-22 21:23:55",
+	"Duration": "00:00:11",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 98,
+			"type": "chat",
+			"pid": 1,
+			"message": "OK CHEQUEMOS SE TA"
+		},
+		{
+			"tic": 138,
+			"type": "chat",
+			"pid": 0,
+			"message": "MANSION"
+		},
+		{
+			"tic": 140,
+			"type": "chat",
+			"pid": 1,
+			"message": "JOGAVEL"
+		},
+		{
+			"tic": 216,
+			"type": "chat",
+			"pid": 1,
+			"message": "OK MANSION"
+		}
+	],
+	"Obituaries": []
+}

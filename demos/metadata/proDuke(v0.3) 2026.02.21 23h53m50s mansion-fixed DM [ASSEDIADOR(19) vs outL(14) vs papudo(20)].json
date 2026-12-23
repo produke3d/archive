@@ -1,0 +1,145 @@
+{
+	"Id": "a6c5ab78dd913b72de9690eb1ba6600b0ee575a614edddf4aaba1340e176fa53",
+	"Name": "proDuke(v0.3) 2026.02.21 23h53m50s mansion-fixed DM [ASSEDIADOR(19) vs outL(14) vs papudo(20)].dmo",
+	"Inputs": 57516,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 50172,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ASSEDIADOR",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 19,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "outL",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 14,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "papudo",
+			"Type": 0,
+			"Team": 2,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		}
+	],
+	"Tics": 19171,
+	"StartDateTime": "2026-02-21 23:53:50",
+	"EndDateTime": "2026-02-22 00:06:07",
+	"Duration": "00:12:17",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 12740,
+			"type": "macro",
+			"pid": 0,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 12745,
+			"type": "macro",
+			"pid": 0,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 12749,
+			"type": "macro",
+			"pid": 0,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 12754,
+			"type": "macro",
+			"pid": 0,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 12758,
+			"type": "macro",
+			"pid": 0,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 12763,
+			"type": "macro",
+			"pid": 0,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 12767,
+			"type": "macro",
+			"pid": 0,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 12772,
+			"type": "macro",
+			"pid": 0,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 18956,
+			"type": "chat",
+			"pid": 2,
+			"message": "SOU ROX"
+		},
+		{
+			"tic": 18992,
+			"type": "chat",
+			"pid": 2,
+			"message": "HDUKE ROX"
+		},
+		{
+			"tic": 19087,
+			"type": "chat",
+			"pid": 2,
+			"message": "PRODUKE SUX"
+		},
+		{
+			"tic": 19133,
+			"type": "chat",
+			"pid": 1,
+			"message": "PARA "
+		},
+		{
+			"tic": 19134,
+			"type": "chat",
+			"pid": 0,
+			"message": "YUPI"
+		}
+	],
+	"Obituaries": []
+}

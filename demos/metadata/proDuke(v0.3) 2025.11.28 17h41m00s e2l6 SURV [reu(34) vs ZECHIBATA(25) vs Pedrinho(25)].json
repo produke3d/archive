@@ -1,0 +1,493 @@
+{
+	"Id": "b33fec21ba92985093150c82c880b5fa8fec57a8cb0a9d2cfba2ccad58ecbbc5",
+	"Name": "proDuke(v0.3) 2025.11.28 17h41m00s e2l6 SURV [reu(34) vs ZECHIBATA(25) vs Pedrinho(25)].dmo",
+	"Inputs": 38523,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 1,
+	"Level": 5,
+	"Skill": 3,
+	"Mode": 6,
+	"Map": null,
+	"MapCRC": 1960916973,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 7375625,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 0,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 2,
+			"Color": 14,
+			"Spectator": 0,
+			"Score": 34,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 25,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "Pedrinho",
+			"Type": 0,
+			"Team": 3,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 25,
+			"Winner": false
+		}
+	],
+	"Tics": 12841,
+	"StartDateTime": "2025-11-28 17:41:00",
+	"EndDateTime": "2025-11-28 17:49:13",
+	"Duration": "00:08:13",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 3301,
+			"type": "chat",
+			"pid": 2,
+			"message": "KRL"
+		},
+		{
+			"tic": 4219,
+			"type": "chat",
+			"pid": 0,
+			"message": "AHHH NAO"
+		},
+		{
+			"tic": 4401,
+			"type": "chat",
+			"pid": 0,
+			"message": "VAI LA ZE"
+		},
+		{
+			"tic": 4499,
+			"type": "chat",
+			"pid": 0,
+			"message": "ITSIN YOUR HANDS"
+		},
+		{
+			"tic": 4590,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 4663,
+			"type": "chat",
+			"pid": 1,
+			"message": "FUDU ENTAO KKK"
+		},
+		{
+			"tic": 4927,
+			"type": "chat",
+			"pid": 0,
+			"message": "SURVIVAL TA DAGHORA"
+		},
+		{
+			"tic": 4999,
+			"type": "chat",
+			"pid": 0,
+			"message": "MNELHROI Q COOP"
+		},
+		{
+			"tic": 5093,
+			"type": "chat",
+			"pid": 1,
+			"message": "CADE CHAVE AZUL"
+		},
+		{
+			"tic": 5370,
+			"type": "chat",
+			"pid": 0,
+			"message": "NGM PEGOU"
+		},
+		{
+			"tic": 5410,
+			"type": "chat",
+			"pid": 0,
+			"message": "TA NO MAP"
+		},
+		{
+			"tic": 5473,
+			"type": "chat",
+			"pid": 0,
+			"message": "SO N SEI OND KK"
+		},
+		{
+			"tic": 6139,
+			"type": "chat",
+			"pid": 0,
+			"message": "ESSE SWITH ALI"
+		},
+		{
+			"tic": 6198,
+			"type": "chat",
+			"pid": 0,
+			"message": "ABRE AQUELA PORTA"
+		},
+		{
+			"tic": 6269,
+			"type": "chat",
+			"pid": 0,
+			"message": "Q VC CHUTOU"
+		},
+		{
+			"tic": 6299,
+			"type": "chat",
+			"pid": 0,
+			"message": "AI"
+		},
+		{
+			"tic": 6364,
+			"type": "chat",
+			"pid": 0,
+			"message": "NESSA SALA"
+		},
+		{
+			"tic": 6520,
+			"type": "chat",
+			"pid": 0,
+			"message": "ABRIU"
+		},
+		{
+			"tic": 6563,
+			"type": "chat",
+			"pid": 0,
+			"message": "VIU?"
+		},
+		{
+			"tic": 6614,
+			"type": "chat",
+			"pid": 0,
+			"message": "NAO ESSA"
+		},
+		{
+			"tic": 6648,
+			"type": "chat",
+			"pid": 0,
+			"message": "LA FORA"
+		},
+		{
+			"tic": 7045,
+			"type": "chat",
+			"pid": 0,
+			"message": "ESSAP ORTA AI"
+		},
+		{
+			"tic": 7079,
+			"type": "chat",
+			"pid": 0,
+			"message": "CLARA"
+		},
+		{
+			"tic": 7123,
+			"type": "chat",
+			"pid": 0,
+			"message": "Q VC XCHUTOU"
+		},
+		{
+			"tic": 7196,
+			"type": "chat",
+			"pid": 0,
+			"message": "VC ABRE ELA ALI DE CIMA"
+		},
+		{
+			"tic": 7224,
+			"type": "chat",
+			"pid": 0,
+			"message": "ESSA"
+		},
+		{
+			"tic": 7253,
+			"type": "chat",
+			"pid": 0,
+			"message": "IUSSO"
+		},
+		{
+			"tic": 7338,
+			"type": "chat",
+			"pid": 0,
+			"message": "SOEB O ELEVADOR"
+		},
+		{
+			"tic": 7402,
+			"type": "chat",
+			"pid": 0,
+			"message": "APERTRA"
+		},
+		{
+			"tic": 7603,
+			"type": "chat",
+			"pid": 0,
+			"message": "CORRE LA"
+		},
+		{
+			"tic": 7694,
+			"type": "chat",
+			"pid": 0,
+			"message": "ELA FECHA SOZIN"
+		},
+		{
+			"tic": 7772,
+			"type": "chat",
+			"pid": 0,
+			"message": "N POD LERDAR"
+		},
+		{
+			"tic": 8435,
+			"type": "chat",
+			"pid": 0,
+			"message": "JURAVA Q ERA AI"
+		},
+		{
+			"tic": 8491,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKK"
+		},
+		{
+			"tic": 8653,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 8810,
+			"type": "chat",
+			"pid": 0,
+			"message": "BNAH N LEMBRO"
+		},
+		{
+			"tic": 8967,
+			"type": "chat",
+			"pid": 0,
+			"message": "AHHH"
+		},
+		{
+			"tic": 9007,
+			"type": "chat",
+			"pid": 0,
+			"message": "ACHO Q TA"
+		},
+		{
+			"tic": 9045,
+			"type": "chat",
+			"pid": 0,
+			"message": "NA AGHUA"
+		},
+		{
+			"tic": 9088,
+			"type": "chat",
+			"pid": 0,
+			"message": "O CARTD"
+		},
+		{
+			"tic": 9253,
+			"type": "chat",
+			"pid": 0,
+			"message": "SOBE NA PONTE"
+		},
+		{
+			"tic": 9381,
+			"type": "chat",
+			"pid": 0,
+			"message": "ALI"
+		},
+		{
+			"tic": 9431,
+			"type": "chat",
+			"pid": 0,
+			"message": "PONTE"
+		},
+		{
+			"tic": 9604,
+			"type": "chat",
+			"pid": 0,
+			"message": "VOA ALIU"
+		},
+		{
+			"tic": 9619,
+			"type": "chat",
+			"pid": 2,
+			"message": "VC TA DE JET ZE"
+		},
+		{
+			"tic": 9720,
+			"type": "chat",
+			"pid": 0,
+			"message": "BLZ"
+		},
+		{
+			"tic": 9759,
+			"type": "chat",
+			"pid": 0,
+			"message": "OUTRO LADO"
+		},
+		{
+			"tic": 9853,
+			"type": "chat",
+			"pid": 0,
+			"message": "CAI NA AGUA"
+		},
+		{
+			"tic": 9886,
+			"type": "chat",
+			"pid": 0,
+			"message": "AI"
+		},
+		{
+			"tic": 9976,
+			"type": "chat",
+			"pid": 2,
+			"message": "JA VOLTO"
+		},
+		{
+			"tic": 10132,
+			"type": "chat",
+			"pid": 0,
+			"message": "AGUA ALI"
+		},
+		{
+			"tic": 10190,
+			"type": "chat",
+			"pid": 0,
+			"message": "RPOZ"
+		},
+		{
+			"tic": 10369,
+			"type": "chat",
+			"pid": 0,
+			"message": "AE"
+		},
+		{
+			"tic": 10524,
+			"type": "chat",
+			"pid": 0,
+			"message": "ROX"
+		},
+		{
+			"tic": 10618,
+			"type": "chat",
+			"pid": 0,
+			"message": "AGORA A PORTA"
+		},
+		{
+			"tic": 10683,
+			"type": "chat",
+			"pid": 0,
+			"message": "TA NA PONTE TB"
+		},
+		{
+			"tic": 10733,
+			"type": "chat",
+			"pid": 0,
+			"message": "DO OUTRO LADO"
+		},
+		{
+			"tic": 10819,
+			"type": "chat",
+			"pid": 0,
+			"message": "CUIDADO COM OS BOSS"
+		},
+		{
+			"tic": 11710,
+			"type": "chat",
+			"pid": 0,
+			"message": "CARAI KKK"
+		},
+		{
+			"tic": 11831,
+			"type": "chat",
+			"pid": 0,
+			"message": "SHRINEKR"
+		},
+		{
+			"tic": 11983,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAS ATIRA ABAIXADO"
+		},
+		{
+			"tic": 12019,
+			"type": "chat",
+			"pid": 0,
+			"message": "DE PERTO"
+		},
+		{
+			"tic": 12155,
+			"type": "chat",
+			"pid": 1,
+			"message": "PUTZ"
+		},
+		{
+			"tic": 12351,
+			"type": "chat",
+			"pid": 0,
+			"message": "ERA O JEITO"
+		},
+		{
+			"tic": 12452,
+			"type": "chat",
+			"pid": 0,
+			"message": "COMO VC USA AUTOAIM FUL"
+		},
+		{
+			"tic": 12488,
+			"type": "chat",
+			"pid": 1,
+			"message": "POIS E"
+		},
+		{
+			"tic": 12517,
+			"type": "chat",
+			"pid": 0,
+			"message": "ERA A UNICA FORMA"
+		},
+		{
+			"tic": 12588,
+			"type": "chat",
+			"pid": 1,
+			"message": "TEM RAZAO"
+		},
+		{
+			"tic": 12630,
+			"type": "chat",
+			"pid": 0,
+			"message": "EU USO HITSCAN ONLY"
+		},
+		{
+			"tic": 12702,
+			"type": "chat",
+			"pid": 0,
+			"message": "DAI POSSO MIRAR NO PE"
+		},
+		{
+			"tic": 12806,
+			"type": "chat",
+			"pid": 0,
+			"message": "BOM E HA VIDA"
+		}
+	],
+	"Obituaries": []
+}

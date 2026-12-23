@@ -1,0 +1,293 @@
+{
+	"Id": "ce40857468276550043313bdcf572fcf1e9661f89853443dd77279428eaa94f3",
+	"Name": "proDuke(v0.3) 2025.12.20 22h20m40s mansion2-fix DM [PaDer(0) vs ZeChibata(3) vs reu(3) vs LARD(1)].dmo",
+	"Inputs": 16109,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "MANSION2-FIX",
+	"MapCRC": 2858509641,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 4,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 3,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 4,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 3,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "LARDNHO",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 4031,
+	"StartDateTime": "2025-12-20 22:20:40",
+	"EndDateTime": "2025-12-20 22:23:15",
+	"Duration": "00:02:35",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 61,
+			"type": "chat",
+			"pid": 3,
+			"message": "KRL"
+		},
+		{
+			"tic": 104,
+			"type": "chat",
+			"pid": 3,
+			"message": "VAMO OUTRO"
+		},
+		{
+			"tic": 356,
+			"type": "chat",
+			"pid": 0,
+			"message": "RSPIMEIRA N CONTA"
+		},
+		{
+			"tic": 485,
+			"type": "chat",
+			"pid": 0,
+			"message": "SO PRA AQUECER"
+		},
+		{
+			"tic": 649,
+			"type": "chat",
+			"pid": 3,
+			"message": "MAS JA EH A TERCEIRA"
+		},
+		{
+			"tic": 954,
+			"type": "chat",
+			"pid": 0,
+			"message": "2"
+		},
+		{
+			"tic": 1079,
+			"type": "chat",
+			"pid": 0,
+			"message": "1 N CONTA"
+		},
+		{
+			"tic": 1144,
+			"type": "chat",
+			"pid": 3,
+			"message": "ESSA EH A TERCEIRA"
+		},
+		{
+			"tic": 1298,
+			"type": "chat",
+			"pid": 1,
+			"message": "OK EH A SEGUNDA"
+		},
+		{
+			"tic": 1765,
+			"type": "chat",
+			"pid": 0,
+			"message": "PORRA"
+		},
+		{
+			"tic": 1789,
+			"type": "chat",
+			"pid": 2,
+			"message": "CARAI KKK"
+		},
+		{
+			"tic": 1837,
+			"type": "chat",
+			"pid": 0,
+			"message": ""
+		},
+		{
+			"tic": 1978,
+			"type": "chat",
+			"pid": 0,
+			"message": "NEM DEI UM TIRO"
+		},
+		{
+			"tic": 2076,
+			"type": "chat",
+			"pid": 0,
+			"message": "REU TEM 2"
+		},
+		{
+			"tic": 2130,
+			"type": "chat",
+			"pid": 0,
+			"message": "3"
+		},
+		{
+			"tic": 2479,
+			"type": "chat",
+			"pid": 0,
+			"message": "TO CANSADO DE FFA"
+		},
+		{
+			"tic": 2514,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 2583,
+			"type": "chat",
+			"pid": 0,
+			"message": "E INJUSTO"
+		},
+		{
+			"tic": 2674,
+			"type": "chat",
+			"pid": 0,
+			"message": "EU NEM JOGO "
+		},
+		{
+			"tic": 2678,
+			"type": "chat",
+			"pid": 1,
+			"message": "PARA DE PERSEGUIR"
+		},
+		{
+			"tic": 2706,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKK"
+		},
+		{
+			"tic": 2788,
+			"type": "chat",
+			"pid": 2,
+			"message": "VM 2X2 ENTAO"
+		},
+		{
+			"tic": 2796,
+			"type": "chat",
+			"pid": 0,
+			"message": "DAO FRAG PRA ELE"
+		},
+		{
+			"tic": 2864,
+			"type": "chat",
+			"pid": 0,
+			"message": "VAO SE LASCA"
+		},
+		{
+			"tic": 3078,
+			"type": "chat",
+			"pid": 1,
+			"message": "BORA TDN"
+		},
+		{
+			"tic": 3179,
+			"type": "chat",
+			"pid": 2,
+			"message": "SE QUISEREM GO 2X2"
+		},
+		{
+			"tic": 3275,
+			"type": "chat",
+			"pid": 2,
+			"message": "E UE ZE"
+		},
+		{
+			"tic": 3326,
+			"type": "chat",
+			"pid": 0,
+			"message": "CLARO"
+		},
+		{
+			"tic": 3357,
+			"type": "chat",
+			"pid": 2,
+			"message": "EU E ZE"
+		},
+		{
+			"tic": 3419,
+			"type": "chat",
+			"pid": 0,
+			"message": "N JOGA MAIS FFA"
+		},
+		{
+			"tic": 3648,
+			"type": "chat",
+			"pid": 0,
+			"message": "DAO P-ONTOS PRA ELE TEMPO TODO"
+		},
+		{
+			"tic": 3751,
+			"type": "chat",
+			"pid": 3,
+			"message": "QUANTO MIMIMIM"
+		},
+		{
+			"tic": 3843,
+			"type": "chat",
+			"pid": 1,
+			"message": "NAO EXISTE ISSO PADER"
+		},
+		{
+			"tic": 3865,
+			"type": "chat",
+			"pid": 2,
+			"message": "VAMO TDM"
+		},
+		{
+			"tic": 3947,
+			"type": "chat",
+			"pid": 0,
+			"message": "BORA LA 2X2 NN"
+		},
+		{
+			"tic": 3988,
+			"type": "chat",
+			"pid": 1,
+			"message": "MAS VAMOS TDM"
+		}
+	],
+	"Obituaries": []
+}

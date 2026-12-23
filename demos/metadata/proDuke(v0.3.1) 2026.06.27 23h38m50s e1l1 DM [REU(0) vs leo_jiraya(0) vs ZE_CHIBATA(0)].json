@@ -1,0 +1,66 @@
+{
+	"Id": "90c211b9354c953e213f90e53358a68942fe2acf96a038f33637c629396902d0",
+	"Name": "proDuke(v0.3.1) 2026.06.27 23h38m50s e1l1 DM [REU(0) vs leo_jiraya(0) vs ZE_CHIBATA(0)].dmo",
+	"Inputs": 150,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 3,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 0,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "leo_jiraya",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 50,
+	"StartDateTime": "2026-06-27 23:38:50",
+	"EndDateTime": "2026-06-27 23:38:51",
+	"Duration": "00:00:01",
+	"Finished": false,
+	"Chat": [],
+	"Obituaries": []
+}

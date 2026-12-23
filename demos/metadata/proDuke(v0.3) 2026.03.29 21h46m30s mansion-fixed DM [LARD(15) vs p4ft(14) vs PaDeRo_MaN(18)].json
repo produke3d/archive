@@ -1,0 +1,169 @@
+{
+	"Id": "c5d1e761bd631082e74907ae3cec8990a500fe78bacf9317c73cbe3debe74cb6",
+	"Name": "proDuke(v0.3) 2026.03.29 21h46m30s mansion-fixed DM [LARD(15) vs p4ft(14) vs PaDeRo_MaN(18)].dmo",
+	"Inputs": 115866,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 15,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "p4ft",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 14,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "PaDeRo_MaN",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 18,
+			"Winner": false
+		}
+	],
+	"Tics": 38621,
+	"StartDateTime": "2026-03-29 21:46:30",
+	"EndDateTime": "2026-03-29 22:11:15",
+	"Duration": "00:24:45",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 11519,
+			"type": "chat",
+			"pid": 0,
+			"message": "SRRY, BACK"
+		},
+		{
+			"tic": 15630,
+			"type": "chat",
+			"pid": 2,
+			"message": "PORRA"
+		},
+		{
+			"tic": 17800,
+			"type": "chat",
+			"pid": 2,
+			"message": "TOM,A NO CU"
+		},
+		{
+			"tic": 18171,
+			"type": "chat",
+			"pid": 0,
+			"message": "OLHA A BOCA"
+		},
+		{
+			"tic": 18393,
+			"type": "chat",
+			"pid": 2,
+			"message": "PTOMA DE NOVO"
+		},
+		{
+			"tic": 18681,
+			"type": "macro",
+			"pid": 0,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 18686,
+			"type": "macro",
+			"pid": 0,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 18690,
+			"type": "macro",
+			"pid": 0,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 18694,
+			"type": "macro",
+			"pid": 0,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 18699,
+			"type": "macro",
+			"pid": 0,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 18703,
+			"type": "macro",
+			"pid": 0,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 18707,
+			"type": "macro",
+			"pid": 0,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 35848,
+			"type": "macro",
+			"pid": 2,
+			"message": "SE LASCOUUUUU KKKKKKKK"
+		},
+		{
+			"tic": 35896,
+			"type": "macro",
+			"pid": 2,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 37917,
+			"type": "chat",
+			"pid": 0,
+			"message": "TEST"
+		},
+		{
+			"tic": 38027,
+			"type": "chat",
+			"pid": 0,
+			"message": "LAG"
+		},
+		{
+			"tic": 38493,
+			"type": "chat",
+			"pid": 2,
+			"message": ""
+		}
+	],
+	"Obituaries": []
+}

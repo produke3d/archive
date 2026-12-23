@@ -1,0 +1,135 @@
+{
+	"Id": "a12bddde0202e22f01e2c805b1854a8b607b7a0417364cfa3bd2edfe1905ce41",
+	"Name": "proDuke(v0.5) 2026.11.04 20h43m59s MANSION-FIXED DM [REU(0) vs ZECHIBATA(-1)].dmo",
+	"Inputs": 1654,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 508,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": -1,
+			"Winner": false
+		}
+	],
+	"Tics": 827,
+	"StartDateTime": "2026-11-04 20:43:59",
+	"EndDateTime": "2026-11-04 20:44:30",
+	"Duration": "00:00:31",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 72,
+			"type": "chat",
+			"pid": 0,
+			"message": "VAI SPEC"
+		},
+		{
+			"tic": 115,
+			"type": "chat",
+			"pid": 0,
+			"message": "E DAI"
+		},
+		{
+			"tic": 184,
+			"type": "chat",
+			"pid": 0,
+			"message": "APERTA BACKSPACVVE"
+		},
+		{
+			"tic": 274,
+			"type": "chat",
+			"pid": 0,
+			"message": "PRA VIR PRA MINHA TELA"
+		},
+		{
+			"tic": 399,
+			"type": "chat",
+			"pid": 1,
+			"message": "TA DE BOA"
+		},
+		{
+			"tic": 502,
+			"type": "chat",
+			"pid": 1,
+			"message": "BACKSPACE FUNCIONOU"
+		},
+		{
+			"tic": 513,
+			"type": "chat",
+			"pid": 0,
+			"message": "HMMM"
+		},
+		{
+			"tic": 534,
+			"type": "chat",
+			"pid": 1,
+			"message": "DE PRIMEIRA"
+		},
+		{
+			"tic": 649,
+			"type": "chat",
+			"pid": 1,
+			"message": "AGORA POE HOLLY"
+		},
+		{
+			"tic": 698,
+			"type": "chat",
+			"pid": 0,
+			"message": "SERA Q EH SOH NO PLAEYR1? ESQU"
+		},
+		{
+			"tic": 744,
+			"type": "chat",
+			"pid": 0,
+			"message": "ESQUISITO"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 244,
+			"pid": 1,
+			"kid": 1,
+			"type": 32,
+			"frozen": 0,
+			"sect": 226,
+			"x": 5836,
+			"y": 9801,
+			"z": -5797
+		}
+	]
+}

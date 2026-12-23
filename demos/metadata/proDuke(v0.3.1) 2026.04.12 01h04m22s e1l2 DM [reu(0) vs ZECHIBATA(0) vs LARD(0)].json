@@ -1,0 +1,66 @@
+{
+	"Id": "fd2bb594c024f85b1af01ee418f2c4e6615f2b4eddc2c4c6002c9c71a1c26e7b",
+	"Name": "proDuke(v0.3.1) 2026.04.12 01h04m22s e1l2 DM [reu(0) vs ZECHIBATA(0) vs LARD(0)].dmo",
+	"Inputs": 333,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 1,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2725301659,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 50172,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 4,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 111,
+	"StartDateTime": "2026-04-12 01:04:22",
+	"EndDateTime": "2026-04-12 01:04:26",
+	"Duration": "00:00:04",
+	"Finished": false,
+	"Chat": [],
+	"Obituaries": []
+}

@@ -1,0 +1,87 @@
+{
+	"Id": "0fd2367e34ff8ce9775a69e7b6dbb13b30127176a563e56e66c3c056aa45d002",
+	"Name": "proDuke(v0.3.1) 2026.06.25 01h39m20s IOD2 DM [ZECHIBATA(0) vs Annihilat0r_(0)].dmo",
+	"Inputs": 1294,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 3,
+	"Mode": 0,
+	"Map": "IOD2",
+	"MapCRC": 2973208575,
+	"ScoreLimit": 10,
+	"TimeLimit": 10,
+	"ExtraLives": 0,
+	"NetFlagsA": 131084,
+	"NetFlagsB": 56,
+	"NetFlagsC": 1,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "Annihilat0r_",
+			"Type": 0,
+			"Team": 0,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 647,
+	"StartDateTime": "2026-06-25 01:39:20",
+	"EndDateTime": "2026-06-25 01:39:44",
+	"Duration": "00:00:24",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 225,
+			"type": "chat",
+			"pid": 1,
+			"message": "AINDA TEM ITENS"
+		},
+		{
+			"tic": 260,
+			"type": "chat",
+			"pid": 0,
+			"message": "OPS PERA"
+		},
+		{
+			"tic": 262,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKK"
+		},
+		{
+			"tic": 569,
+			"type": "chat",
+			"pid": 1,
+			"message": "TAMO FICANDO TUDO DOIDO"
+		},
+		{
+			"tic": 607,
+			"type": "chat",
+			"pid": 1,
+			"message": "HAHAHA"
+		}
+	],
+	"Obituaries": []
+}

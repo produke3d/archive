@@ -1,0 +1,91 @@
+{
+	"Id": "34be2e94c8eec59bcc4bba05c8c39905608864da7bce7a2cbc0f32971ee8945d",
+	"Name": "proDuke(v0.3.1) 2026.06.15 21h56m17s 1OSIRIS32 DM [ZE_CHIBATA(9) vs LARD(20) vs reu(16)].dmo",
+	"Inputs": 24420,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "1OSIRIS32",
+	"MapCRC": 1002530821,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 9,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 8140,
+	"StartDateTime": "2026-06-15 21:56:17",
+	"EndDateTime": "2026-06-15 22:01:30",
+	"Duration": "00:05:13",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 7993,
+			"type": "chat",
+			"pid": 2,
+			"message": "CARAI"
+		},
+		{
+			"tic": 8039,
+			"type": "chat",
+			"pid": 1,
+			"message": "GG"
+		},
+		{
+			"tic": 8073,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKK"
+		},
+		{
+			"tic": 8112,
+			"type": "chat",
+			"pid": 2,
+			"message": "HGG"
+		}
+	],
+	"Obituaries": []
+}

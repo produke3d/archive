@@ -1,0 +1,127 @@
+{
+	"Id": "6f30bd5a1c7e80b8266e109c70fc2fc57814bf691efe4075084cec4845b24f84",
+	"Name": "proDuke(v0.3) 2025.12.17 21h35m09s mansion2-fix DM [LARD(2) vs ZECHIBATA(3) vs PaDer(1)].dmo",
+	"Inputs": 5329,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "MANSION2-FIX",
+	"MapCRC": 2858509641,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 4,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 3,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 3,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		}
+	],
+	"Tics": 1818,
+	"StartDateTime": "2025-12-17 21:35:09",
+	"EndDateTime": "2025-12-17 21:36:18",
+	"Duration": "00:01:09",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 125,
+			"type": "chat",
+			"pid": 1,
+			"message": "A PROVA DOS 9 HEIN"
+		},
+		{
+			"tic": 228,
+			"type": "chat",
+			"pid": 0,
+			"message": "VAMOVE"
+		},
+		{
+			"tic": 810,
+			"type": "chat",
+			"pid": 0,
+			"message": "SEM OUT"
+		},
+		{
+			"tic": 1033,
+			"type": "chat",
+			"pid": 1,
+			"message": "MAIS UM TIRO"
+		},
+		{
+			"tic": 1475,
+			"type": "chat",
+			"pid": 2,
+			"message": "HELL BUGADOO"
+		},
+		{
+			"tic": 1499,
+			"type": "chat",
+			"pid": 2,
+			"message": ""
+		},
+		{
+			"tic": 1563,
+			"type": "chat",
+			"pid": 2,
+			"message": "SAFADO"
+		},
+		{
+			"tic": 1581,
+			"type": "chat",
+			"pid": 0,
+			"message": "CARAIO"
+		},
+		{
+			"tic": 1671,
+			"type": "chat",
+			"pid": 0,
+			"message": "VAMO AVISA ELE"
+		},
+		{
+			"tic": 1762,
+			"type": "chat",
+			"pid": 1,
+			"message": "SO UMA RAPIDA"
+		}
+	],
+	"Obituaries": []
+}

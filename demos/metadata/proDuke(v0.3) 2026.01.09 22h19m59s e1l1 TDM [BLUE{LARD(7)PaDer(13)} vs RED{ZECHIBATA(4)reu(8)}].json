@@ -1,0 +1,383 @@
+{
+	"Id": "834aead77ef699753396253ec57ad58d74e58f5e596bebe27c4145f928227da5",
+	"Name": "proDuke(v0.3) 2026.01.09 22h19m59s e1l1 TDM [BLUE{LARD(7)PaDer(13)} vs RED{ZECHIBATA(4)reu(8)}].dmo",
+	"Inputs": 92979,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 0,
+	"Mode": 2,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 201884668,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 7,
+			"Winner": true
+		},
+		{
+			"Id": 1,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 2,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 13,
+			"Winner": true
+		},
+		{
+			"Id": 3,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 23315,
+	"StartDateTime": "2026-01-09 22:19:59",
+	"EndDateTime": "2026-01-09 22:34:55",
+	"Duration": "00:14:56",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 4485,
+			"type": "chat",
+			"pid": 1,
+			"message": "MAL"
+		},
+		{
+			"tic": 8152,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 8155,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHá\u001f"
+		},
+		{
+			"tic": 8161,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH~#"
+		},
+		{
+			"tic": 9086,
+			"type": "chat",
+			"pid": 2,
+			"message": "P[ORRA "
+		},
+		{
+			"tic": 9150,
+			"type": "chat",
+			"pid": 2,
+			"message": "Q VACILO"
+		},
+		{
+			"tic": 10070,
+			"type": "chat",
+			"pid": 3,
+			"message": "AHH NAO"
+		},
+		{
+			"tic": 10096,
+			"type": "chat",
+			"pid": 3,
+			"message": "PQP"
+		},
+		{
+			"tic": 10124,
+			"type": "chat",
+			"pid": 3,
+			"message": "DUAS X"
+		},
+		{
+			"tic": 11041,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 11046,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 11049,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 11053,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 11058,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 11062,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 11066,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 11070,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 11074,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 11078,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 11083,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 11088,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 11092,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 11097,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 11101,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 11105,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 11110,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 11114,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 11119,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 11124,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 11127,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 11132,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 11136,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 11140,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 11145,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 11150,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 11154,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 14835,
+			"type": "chat",
+			"pid": 2,
+			"message": "BOA LARD"
+		},
+		{
+			"tic": 14900,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 14905,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 22747,
+			"type": "chat",
+			"pid": 1,
+			"message": "QUSAE KK"
+		},
+		{
+			"tic": 22783,
+			"type": "chat",
+			"pid": 0,
+			"message": "GG"
+		},
+		{
+			"tic": 22812,
+			"type": "chat",
+			"pid": 1,
+			"message": "DE 6 PRA 12"
+		},
+		{
+			"tic": 22873,
+			"type": "chat",
+			"pid": 3,
+			"message": "GG"
+		},
+		{
+			"tic": 22969,
+			"type": "chat",
+			"pid": 3,
+			"message": "TENHO Q IR PIAZADA"
+		},
+		{
+			"tic": 23046,
+			"type": "chat",
+			"pid": 3,
+			"message": "MINA ME CHAMA"
+		},
+		{
+			"tic": 23084,
+			"type": "chat",
+			"pid": 1,
+			"message": "OK GG"
+		},
+		{
+			"tic": 23095,
+			"type": "chat",
+			"pid": 2,
+			"message": "PRA "
+		},
+		{
+			"tic": 23216,
+			"type": "chat",
+			"pid": 2,
+			"message": "POOR PADERO ]"
+		},
+		{
+			"tic": 23227,
+			"type": "chat",
+			"pid": 2,
+			"message": ""
+		},
+		{
+			"tic": 23297,
+			"type": "chat",
+			"pid": 2,
+			"message": "DORMIR"
+		},
+		{
+			"tic": 23315,
+			"type": "chat",
+			"pid": 2,
+			"message": ""
+		}
+	],
+	"Obituaries": []
+}

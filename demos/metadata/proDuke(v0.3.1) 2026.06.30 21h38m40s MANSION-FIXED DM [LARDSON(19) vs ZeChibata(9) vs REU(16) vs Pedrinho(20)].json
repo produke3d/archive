@@ -1,0 +1,239 @@
+{
+	"Id": "1543a794564b8606c9d5282cdd1a2d58d8ee65dd775eddf32b409586a8933fe3",
+	"Name": "proDuke(v0.3.1) 2026.06.30 21h38m40s MANSION-FIXED DM [LARDSON(19) vs ZeChibata(9) vs REU(16) vs Pedrinho(20)].dmo",
+	"Inputs": 58300,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 3,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARDSON",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 19,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 3,
+			"Spectator": 0,
+			"Score": 9,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 16,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "Pedrinho",
+			"Type": 0,
+			"Team": 4,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		}
+	],
+	"Tics": 14575,
+	"StartDateTime": "2026-06-30 21:38:40",
+	"EndDateTime": "2026-06-30 21:48:00",
+	"Duration": "00:09:20",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 71,
+			"type": "chat",
+			"pid": 1,
+			"message": "NORA UMAS 10"
+		},
+		{
+			"tic": 156,
+			"type": "chat",
+			"pid": 1,
+			"message": "ESQUENTING 10%"
+		},
+		{
+			"tic": 283,
+			"type": "chat",
+			"pid": 1,
+			"message": "DPS OD SER OUTRA FASE"
+		},
+		{
+			"tic": 362,
+			"type": "chat",
+			"pid": 1,
+			"message": "Q SE FODA KKK"
+		},
+		{
+			"tic": 439,
+			"type": "chat",
+			"pid": 1,
+			"message": "PODE"
+		},
+		{
+			"tic": 2462,
+			"type": "chat",
+			"pid": 1,
+			"message": "EITA"
+		},
+		{
+			"tic": 2485,
+			"type": "chat",
+			"pid": 0,
+			"message": "LAG"
+		},
+		{
+			"tic": 2486,
+			"type": "chat",
+			"pid": 1,
+			"message": "NAO FOI AQUI"
+		},
+		{
+			"tic": 2654,
+			"type": "chat",
+			"pid": 0,
+			"message": "ZE RED"
+		},
+		{
+			"tic": 2736,
+			"type": "chat",
+			"pid": 1,
+			"message": "MOVEFIFOSUZ SEGUROU"
+		},
+		{
+			"tic": 2815,
+			"type": "chat",
+			"pid": 1,
+			"message": "PLC"
+		},
+		{
+			"tic": 2891,
+			"type": "chat",
+			"pid": 1,
+			"message": "2MS COM ROTEADOR"
+		},
+		{
+			"tic": 2929,
+			"type": "chat",
+			"pid": 1,
+			"message": "MAS ENFIM"
+		},
+		{
+			"tic": 2971,
+			"type": "chat",
+			"pid": 2,
+			"message": "GO"
+		},
+		{
+			"tic": 2983,
+			"type": "chat",
+			"pid": 1,
+			"message": "HUTER DIZIA"
+		},
+		{
+			"tic": 3074,
+			"type": "chat",
+			"pid": 1,
+			"message": "Q PODE SER FURADEIRA"
+		},
+		{
+			"tic": 3121,
+			"type": "chat",
+			"pid": 1,
+			"message": "ALGUEM USANDO"
+		},
+		{
+			"tic": 3170,
+			"type": "chat",
+			"pid": 1,
+			"message": "NO POSTE KK"
+		},
+		{
+			"tic": 5480,
+			"type": "macro",
+			"pid": 3,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHm\u0015"
+		},
+		{
+			"tic": 5485,
+			"type": "macro",
+			"pid": 3,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH­\u001f"
+		},
+		{
+			"tic": 8109,
+			"type": "macro",
+			"pid": 0,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 8114,
+			"type": "macro",
+			"pid": 0,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 8118,
+			"type": "macro",
+			"pid": 0,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 8122,
+			"type": "macro",
+			"pid": 0,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 8329,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR: Po parahh! Deixa !"
+		},
+		{
+			"tic": 8583,
+			"type": "chat",
+			"pid": 0,
+			"message": "NUM DA NUMDA NUMDA NUMDA"
+		},
+		{
+			"tic": 8936,
+			"type": "chat",
+			"pid": 1,
+			"message": "PEGA PEGA PEGA"
+		}
+	],
+	"Obituaries": []
+}

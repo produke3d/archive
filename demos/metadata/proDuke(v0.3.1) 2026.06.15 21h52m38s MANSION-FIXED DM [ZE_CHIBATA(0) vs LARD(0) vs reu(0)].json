@@ -1,0 +1,391 @@
+{
+	"Id": "99f593d2b43e1219125341b0addd89f3842aa0748418cfb136dbe7379533146b",
+	"Name": "proDuke(v0.3.1) 2026.06.15 21h52m38s MANSION-FIXED DM [ZE_CHIBATA(0) vs LARD(0) vs reu(0)].dmo",
+	"Inputs": 18651,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 6217,
+	"StartDateTime": "2026-06-15 21:52:38",
+	"EndDateTime": "2026-06-15 21:56:37",
+	"Duration": "00:03:59",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 86,
+			"type": "chat",
+			"pid": 1,
+			"message": "COZINHA"
+		},
+		{
+			"tic": 122,
+			"type": "chat",
+			"pid": 1,
+			"message": "2 MIN"
+		},
+		{
+			"tic": 167,
+			"type": "chat",
+			"pid": 1,
+			"message": "VAO JOGANDO"
+		},
+		{
+			"tic": 199,
+			"type": "chat",
+			"pid": 0,
+			"message": "OK"
+		},
+		{
+			"tic": 281,
+			"type": "chat",
+			"pid": 0,
+			"message": "OPDIAMOS IR RTS"
+		},
+		{
+			"tic": 301,
+			"type": "chat",
+			"pid": 2,
+			"message": "\\PIOR Q TENHO Q"
+		},
+		{
+			"tic": 311,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKK"
+		},
+		{
+			"tic": 432,
+			"type": "chat",
+			"pid": 2,
+			"message": "IR NO AIRFIER"
+		},
+		{
+			"tic": 477,
+			"type": "chat",
+			"pid": 2,
+			"message": "1 SEG"
+		},
+		{
+			"tic": 735,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH SO CRIAR PASTE SEPARADA"
+		},
+		{
+			"tic": 935,
+			"type": "chat",
+			"pid": 0,
+			"message": "PRODUKE.EXE ATUALIZADO"
+		},
+		{
+			"tic": 981,
+			"type": "chat",
+			"pid": 0,
+			"message": "E GRP"
+		},
+		{
+			"tic": 1392,
+			"type": "chat",
+			"pid": 0,
+			"message": "JA MANDEI TODO OS RTS CRIADOS"
+		},
+		{
+			"tic": 1512,
+			"type": "chat",
+			"pid": 0,
+			"message": "ATE AGORA PARA REU"
+		},
+		{
+			"tic": 2821,
+			"type": "chat",
+			"pid": 2,
+			"message": "AEWAE"
+		},
+		{
+			"tic": 3067,
+			"type": "chat",
+			"pid": 0,
+			"message": "VAMOS UMA RTS?"
+		},
+		{
+			"tic": 3219,
+			"type": "chat",
+			"pid": 1,
+			"message": "N PRECISAVA PAUSAR"
+		},
+		{
+			"tic": 3250,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKK"
+		},
+		{
+			"tic": 3278,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH UMA BOA PRA TESTAR"
+		},
+		{
+			"tic": 3384,
+			"type": "chat",
+			"pid": 2,
+			"message": "EU FUI NA COZINAH TBM DRAL"
+		},
+		{
+			"tic": 3391,
+			"type": "chat",
+			"pid": 0,
+			"message": "OFI RUE"
+		},
+		{
+			"tic": 3496,
+			"type": "chat",
+			"pid": 0,
+			"message": "REU"
+		},
+		{
+			"tic": 3708,
+			"type": "chat",
+			"pid": 2,
+			"message": "TIPO"
+		},
+		{
+			"tic": 3822,
+			"type": "chat",
+			"pid": 2,
+			"message": "FALTOU IMPLEMENTAR"
+		},
+		{
+			"tic": 3881,
+			"type": "chat",
+			"pid": 2,
+			"message": "DE SALVAR O CRC"
+		},
+		{
+			"tic": 3984,
+			"type": "chat",
+			"pid": 2,
+			"message": "DA RTS"
+		},
+		{
+			"tic": 4031,
+			"type": "chat",
+			"pid": 2,
+			"message": "NA DMO"
+		},
+		{
+			"tic": 4034,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAS EH SO TESTE"
+		},
+		{
+			"tic": 4094,
+			"type": "chat",
+			"pid": 2,
+			"message": "TENHO Q VER ISSO AINDA"
+		},
+		{
+			"tic": 4259,
+			"type": "chat",
+			"pid": 1,
+			"message": "MAS"
+		},
+		{
+			"tic": 4343,
+			"type": "chat",
+			"pid": 1,
+			"message": "HMMMM"
+		},
+		{
+			"tic": 4377,
+			"type": "chat",
+			"pid": 1,
+			"message": "EH"
+		},
+		{
+			"tic": 4412,
+			"type": "chat",
+			"pid": 1,
+			"message": "PRECISA"
+		},
+		{
+			"tic": 4550,
+			"type": "chat",
+			"pid": 0,
+			"message": "EU FACO ASSIM NO MOMENTO"
+		},
+		{
+			"tic": 4586,
+			"type": "chat",
+			"pid": 2,
+			"message": "EU PERCEBI ISSO ONTEM"
+		},
+		{
+			"tic": 4697,
+			"type": "chat",
+			"pid": 2,
+			"message": "FILOSOFANDO"
+		},
+		{
+			"tic": 4924,
+			"type": "chat",
+			"pid": 0,
+			"message": "USO OUTRA PASTA"
+		},
+		{
+			"tic": 5034,
+			"type": "chat",
+			"pid": 0,
+			"message": "TEM O PRODUKE.EXE"
+		},
+		{
+			"tic": 5046,
+			"type": "chat",
+			"pid": 1,
+			"message": "TEM INPUT PRO RTS?"
+		},
+		{
+			"tic": 5080,
+			"type": "chat",
+			"pid": 0,
+			"message": "E O GRP LA"
+		},
+		{
+			"tic": 5164,
+			"type": "chat",
+			"pid": 2,
+			"message": "TEM"
+		},
+		{
+			"tic": 5283,
+			"type": "chat",
+			"pid": 0,
+			"message": "A GENTE PODE REVER A DEMO"
+		},
+		{
+			"tic": 5325,
+			"type": "chat",
+			"pid": 2,
+			"message": "TOU POR VCS"
+		},
+		{
+			"tic": 5390,
+			"type": "chat",
+			"pid": 0,
+			"message": "E O QUE A GALERA TAVA"
+		},
+		{
+			"tic": 5473,
+			"type": "chat",
+			"pid": 0,
+			"message": "FALANDO NAS RTS"
+		},
+		{
+			"tic": 5546,
+			"type": "chat",
+			"pid": 0,
+			"message": "MTO DAHORA PQ"
+		},
+		{
+			"tic": 5591,
+			"type": "chat",
+			"pid": 1,
+			"message": "VAMO AQUI MSM"
+		},
+		{
+			"tic": 5609,
+			"type": "chat",
+			"pid": 0,
+			"message": "CRIA MAIS CONTEXTO"
+		},
+		{
+			"tic": 5669,
+			"type": "chat",
+			"pid": 0,
+			"message": "OK"
+		},
+		{
+			"tic": 5750,
+			"type": "chat",
+			"pid": 2,
+			"message": "VM AMANHA ZE"
+		},
+		{
+			"tic": 5760,
+			"type": "chat",
+			"pid": 1,
+			"message": "DPS TESTAMOS MELHOR O RTS"
+		},
+		{
+			"tic": 5955,
+			"type": "chat",
+			"pid": 2,
+			"message": "AMANHA TESTO CTG"
+		},
+		{
+			"tic": 6040,
+			"type": "chat",
+			"pid": 2,
+			"message": "MESMO Q NAO TNEHA MAIS NGM"
+		},
+		{
+			"tic": 6112,
+			"type": "chat",
+			"pid": 0,
+			"message": "BORA OUTRA"
+		}
+	],
+	"Obituaries": []
+}

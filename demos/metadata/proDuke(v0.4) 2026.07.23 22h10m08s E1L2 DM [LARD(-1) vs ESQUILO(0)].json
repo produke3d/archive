@@ -1,0 +1,97 @@
+{
+	"Id": "b5246ecec60a13ec6941c88412329f6058132e9a08d5befaac40f4435a3f1e50",
+	"Name": "proDuke(v0.4) 2026.07.23 22h10m08s E1L2 DM [LARD(-1) vs ESQUILO(0)].dmo",
+	"Inputs": 9110,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 1,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2725301659,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": -1,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ESQUILO",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 4555,
+	"StartDateTime": "2026-07-23 22:10:08",
+	"EndDateTime": "2026-07-23 22:13:03",
+	"Duration": "00:02:55",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 442,
+			"type": "chat",
+			"pid": 0,
+			"message": "TESTE"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 717,
+			"pid": 1,
+			"kid": 1,
+			"type": 42,
+			"frozen": 0,
+			"sect": 67,
+			"x": -5111,
+			"y": 10803,
+			"z": -1143
+		},
+		{
+			"tic": 2151,
+			"pid": 0,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 179,
+			"x": -8967,
+			"y": 34674,
+			"z": -33972
+		},
+		{
+			"tic": 4281,
+			"pid": 0,
+			"kid": 1,
+			"type": 2,
+			"frozen": 0,
+			"sect": 99,
+			"x": -5410,
+			"y": 33973,
+			"z": -22537
+		}
+	]
+}

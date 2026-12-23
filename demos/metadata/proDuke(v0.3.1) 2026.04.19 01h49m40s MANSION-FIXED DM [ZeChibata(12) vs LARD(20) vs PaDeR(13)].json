@@ -1,0 +1,211 @@
+{
+	"Id": "071774c6ff2c50f162715d132fd4f2cf8538fdd21825b6bfb36567b3405a95d9",
+	"Name": "proDuke(v0.3.1) 2026.04.19 01h49m40s MANSION-FIXED DM [ZeChibata(12) vs LARD(20) vs PaDeR(13)].dmo",
+	"Inputs": 82539,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 50172,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 12,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 2,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 13,
+			"Winner": false
+		}
+	],
+	"Tics": 27547,
+	"StartDateTime": "2026-04-19 01:49:40",
+	"EndDateTime": "2026-04-19 02:07:19",
+	"Duration": "00:17:39",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 10694,
+			"type": "chat",
+			"pid": 1,
+			"message": "AAAAA KKKKK"
+		},
+		{
+			"tic": 10734,
+			"type": "chat",
+			"pid": 1,
+			"message": "ME FODI"
+		},
+		{
+			"tic": 17248,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 17253,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 17255,
+			"type": "macro",
+			"pid": 1,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 17257,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 17260,
+			"type": "macro",
+			"pid": 1,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 17262,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 17264,
+			"type": "macro",
+			"pid": 1,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 17266,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 17268,
+			"type": "macro",
+			"pid": 1,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 17270,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 17272,
+			"type": "macro",
+			"pid": 1,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 17275,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 17277,
+			"type": "macro",
+			"pid": 1,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 17283,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 17284,
+			"type": "macro",
+			"pid": 1,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 17288,
+			"type": "macro",
+			"pid": 1,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 17599,
+			"type": "chat",
+			"pid": 2,
+			"message": "ZE NA FRENTE"
+		},
+		{
+			"tic": 19413,
+			"type": "chat",
+			"pid": 1,
+			"message": "Q SUSTO"
+		},
+		{
+			"tic": 27292,
+			"type": "chat",
+			"pid": 1,
+			"message": "GG"
+		},
+		{
+			"tic": 27420,
+			"type": "chat",
+			"pid": 2,
+			"message": "CHEGA FALOW"
+		},
+		{
+			"tic": 27446,
+			"type": "chat",
+			"pid": 0,
+			"message": "JOGUEI MEU MAXIMO"
+		},
+		{
+			"tic": 27516,
+			"type": "chat",
+			"pid": 0,
+			"message": "GG"
+		}
+	],
+	"Obituaries": []
+}

@@ -1,0 +1,66 @@
+{
+	"Id": "a7d2d294d4bdbec9cc634c8ba8515dd8b06f0348cf458df1a71bbc9ada4c7ea0",
+	"Name": "proDuke(v0.4) 2026.09.21 21h41m09s HFIOD2 DM [REU(0) vs LARD(0) vs ZECHIBATA(0)].dmo",
+	"Inputs": 342,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "HFIOD2",
+	"MapCRC": 3450001864,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 508,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 4,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 114,
+	"StartDateTime": "2026-09-21 21:41:09",
+	"EndDateTime": "2026-09-21 21:41:13",
+	"Duration": "00:00:04",
+	"Finished": false,
+	"Chat": [],
+	"Obituaries": []
+}

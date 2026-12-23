@@ -1,0 +1,97 @@
+{
+	"Id": "0b6930bd82d39de1cda5d42a13cd1f5fded79d55493a9e0e2cc3849b35541582",
+	"Name": "proDuke(v0.4) 2026.09.19 20h41m01s UKUDBDED DM [ZECHIBATA(-1) vs LARD(0) vs REU(0)].dmo",
+	"Inputs": 1920,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "UKUDBDED",
+	"MapCRC": 1933730859,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 58364,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": -1,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 640,
+	"StartDateTime": "2026-09-19 20:41:01",
+	"EndDateTime": "2026-09-19 20:41:25",
+	"Duration": "00:00:24",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 331,
+			"type": "chat",
+			"pid": 1,
+			"message": "LAGGED"
+		},
+		{
+			"tic": 364,
+			"type": "chat",
+			"pid": 0,
+			"message": "XI JA VI Q TA FODA"
+		},
+		{
+			"tic": 462,
+			"type": "chat",
+			"pid": 2,
+			"message": "TRISTE"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 463,
+			"pid": 0,
+			"kid": 0,
+			"type": 42,
+			"frozen": 0,
+			"sect": 105,
+			"x": 8447,
+			"y": 41102,
+			"z": -49308
+		}
+	]
+}

@@ -1,0 +1,333 @@
+{
+	"Id": "1ebe3f3967b32bc282a894d1d0d9c35b4e4ea804fe243119dd5101f4d1487de9",
+	"Name": "proDuke(v0.4) 2026.10.25 14h29m24s LEDGEBOB DM [ZECHIBATA(-3) vs PADER 3.0(3) vs LARD(-3)].dmo",
+	"Inputs": 11577,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "LEDGEBOB",
+	"MapCRC": 1362740825,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 58236,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": -3,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PADER 3.0",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 3,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 3,
+			"Spectator": 0,
+			"Score": -3,
+			"Winner": false
+		}
+	],
+	"Tics": 3859,
+	"StartDateTime": "2026-10-25 14:29:24",
+	"EndDateTime": "2026-10-25 14:31:52",
+	"Duration": "00:02:28",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 1249,
+			"type": "rts",
+			"pid": 0,
+			"message": "padero_1.rts:0xdb7852c3:-1"
+		},
+		{
+			"tic": 1312,
+			"type": "chat",
+			"pid": 2,
+			"message": "SE LIGA"
+		},
+		{
+			"tic": 1389,
+			"type": "chat",
+			"pid": 2,
+			"message": "TEM COMO SE SALVAR"
+		},
+		{
+			"tic": 1424,
+			"type": "chat",
+			"pid": 2,
+			"message": "DA QUEDA"
+		},
+		{
+			"tic": 1497,
+			"type": "chat",
+			"pid": 2,
+			"message": "VCS SABEM COMO?"
+		},
+		{
+			"tic": 1635,
+			"type": "chat",
+			"pid": 0,
+			"message": "TRIPS??"
+		},
+		{
+			"tic": 1696,
+			"type": "chat",
+			"pid": 2,
+			"message": "NAO"
+		},
+		{
+			"tic": 1804,
+			"type": "chat",
+			"pid": 2,
+			"message": "DEIXA EU MOSTRAR"
+		},
+		{
+			"tic": 1869,
+			"type": "chat",
+			"pid": 1,
+			"message": "COM TRIP"
+		},
+		{
+			"tic": 1932,
+			"type": "chat",
+			"pid": 2,
+			"message": "ACABEI DE APRENDER"
+		},
+		{
+			"tic": 1957,
+			"type": "chat",
+			"pid": 2,
+			"message": "NAO"
+		},
+		{
+			"tic": 2047,
+			"type": "chat",
+			"pid": 2,
+			"message": "DESPAUSA"
+		},
+		{
+			"tic": 2131,
+			"type": "chat",
+			"pid": 2,
+			"message": "SE LIGA"
+		},
+		{
+			"tic": 2292,
+			"type": "chat",
+			"pid": 2,
+			"message": "ESSE BAGULHO RODANDO"
+		},
+		{
+			"tic": 2463,
+			"type": "chat",
+			"pid": 2,
+			"message": "SE VC ENCOSTAR NA PAREDE"
+		},
+		{
+			"tic": 2623,
+			"type": "chat",
+			"pid": 2,
+			"message": "NO LADO QUE TA VINDO"
+		},
+		{
+			"tic": 2704,
+			"type": "chat",
+			"pid": 2,
+			"message": "NA SUA DIRECAO"
+		},
+		{
+			"tic": 2725,
+			"type": "chat",
+			"pid": 0,
+			"message": "ENTENDI, VC SOBE"
+		},
+		{
+			"tic": 2751,
+			"type": "chat",
+			"pid": 0,
+			"message": "WARP"
+		},
+		{
+			"tic": 2768,
+			"type": "chat",
+			"pid": 2,
+			"message": "VC VOLTA PRA CIMA"
+		},
+		{
+			"tic": 3039,
+			"type": "chat",
+			"pid": 0,
+			"message": "VEJAM Q O CHAO EH BUGADO"
+		},
+		{
+			"tic": 3064,
+			"type": "chat",
+			"pid": 2,
+			"message": "OLHA AI PADER"
+		},
+		{
+			"tic": 3143,
+			"type": "chat",
+			"pid": 0,
+			"message": "ELE RODA MAS O CHAO FICA PARAD"
+		},
+		{
+			"tic": 3789,
+			"type": "chat",
+			"pid": 1,
+			"message": "GO"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 498,
+			"pid": 0,
+			"kid": 1,
+			"type": 5,
+			"frozen": 0,
+			"sect": 2,
+			"x": 41549,
+			"y": 31067,
+			"z": -57554
+		},
+		{
+			"tic": 515,
+			"pid": 2,
+			"kid": 2,
+			"type": 5,
+			"frozen": 0,
+			"sect": 2,
+			"x": 27045,
+			"y": 31082,
+			"z": -52225
+		},
+		{
+			"tic": 656,
+			"pid": 0,
+			"kid": 0,
+			"type": 43,
+			"frozen": 0,
+			"sect": 4,
+			"x": 37685,
+			"y": 33403,
+			"z": 485120
+		},
+		{
+			"tic": 787,
+			"pid": 2,
+			"kid": 2,
+			"type": 43,
+			"frozen": 0,
+			"sect": 4,
+			"x": 35956,
+			"y": 30943,
+			"z": 485120
+		},
+		{
+			"tic": 1245,
+			"pid": 1,
+			"kid": 1,
+			"type": 5,
+			"frozen": 0,
+			"sect": 2,
+			"x": 40283,
+			"y": 39803,
+			"z": -57417
+		},
+		{
+			"tic": 1351,
+			"pid": 2,
+			"kid": 2,
+			"type": 43,
+			"frozen": 0,
+			"sect": 4,
+			"x": 38843,
+			"y": 37424,
+			"z": 485120
+		},
+		{
+			"tic": 1375,
+			"pid": 0,
+			"kid": 1,
+			"type": 8,
+			"frozen": 0,
+			"sect": 2,
+			"x": 34916,
+			"y": 26625,
+			"z": -57476
+		},
+		{
+			"tic": 1456,
+			"pid": 0,
+			"kid": 1,
+			"type": 8,
+			"frozen": 0,
+			"sect": 2,
+			"x": 32943,
+			"y": 34056,
+			"z": -57536
+		},
+		{
+			"tic": 1608,
+			"pid": 2,
+			"kid": 1,
+			"type": 8,
+			"frozen": 0,
+			"sect": 2,
+			"x": 43082,
+			"y": 28069,
+			"z": -57628
+		},
+		{
+			"tic": 2605,
+			"pid": 0,
+			"kid": 0,
+			"type": 43,
+			"frozen": 0,
+			"sect": 4,
+			"x": 34653,
+			"y": 30066,
+			"z": 485087
+		},
+		{
+			"tic": 3408,
+			"pid": 0,
+			"kid": 0,
+			"type": 43,
+			"frozen": 0,
+			"sect": 4,
+			"x": 33432,
+			"y": 30359,
+			"z": 485120
+		}
+	]
+}

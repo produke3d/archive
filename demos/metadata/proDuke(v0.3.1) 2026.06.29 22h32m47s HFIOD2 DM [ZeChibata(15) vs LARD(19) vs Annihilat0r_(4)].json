@@ -1,0 +1,103 @@
+{
+	"Id": "e3e6dc4f3dcc2522c3e1c2114707556c7742ebfbf568c57ac6203f35f7154077",
+	"Name": "proDuke(v0.3.1) 2026.06.29 22h32m47s HFIOD2 DM [ZeChibata(15) vs LARD(19) vs Annihilat0r_(4)].dmo",
+	"Inputs": 28611,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 3,
+	"Mode": 0,
+	"Map": "HFIOD2",
+	"MapCRC": 3450001864,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 0,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 3,
+			"Spectator": 0,
+			"Score": 15,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 19,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "Annihilat0r_",
+			"Type": 0,
+			"Team": 0,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 4,
+			"Winner": false
+		}
+	],
+	"Tics": 9537,
+	"StartDateTime": "2026-06-29 22:32:47",
+	"EndDateTime": "2026-06-29 22:38:53",
+	"Duration": "00:06:06",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 9100,
+			"type": "chat",
+			"pid": 0,
+			"message": "EITA"
+		},
+		{
+			"tic": 9219,
+			"type": "chat",
+			"pid": 1,
+			"message": "LAGZAO"
+		},
+		{
+			"tic": 9287,
+			"type": "chat",
+			"pid": 1,
+			"message": "HUNTER INVADIU"
+		},
+		{
+			"tic": 9321,
+			"type": "chat",
+			"pid": 2,
+			"message": "LAG"
+		},
+		{
+			"tic": 9355,
+			"type": "chat",
+			"pid": 0,
+			"message": "MOVEFIFOSIZ INSUFICIENTE"
+		},
+		{
+			"tic": 9414,
+			"type": "chat",
+			"pid": 2,
+			"message": "EITA"
+		}
+	],
+	"Obituaries": []
+}

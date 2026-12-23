@@ -1,0 +1,89 @@
+{
+	"Id": "48b0b1d4377b19c47a877ef59edac3c1bee873cc18b227f040e18c1d04d94fd7",
+	"Name": "proDuke(v0.3) 2025.12.25 00h34m03s e1l2 DM [Jiraya(0) vs LARD(0) vs ZECHIBATA(0) vs PaDer(0)].dmo",
+	"Inputs": 1208,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 1,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2725301659,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "Jiraya",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 302,
+	"StartDateTime": "2025-12-25 00:34:03",
+	"EndDateTime": "2025-12-25 00:34:14",
+	"Duration": "00:00:11",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 83,
+			"type": "chat",
+			"pid": 1,
+			"message": "MAL"
+		},
+		{
+			"tic": 161,
+			"type": "chat",
+			"pid": 1,
+			"message": "COLOCA DE NOVO"
+		}
+	],
+	"Obituaries": []
+}

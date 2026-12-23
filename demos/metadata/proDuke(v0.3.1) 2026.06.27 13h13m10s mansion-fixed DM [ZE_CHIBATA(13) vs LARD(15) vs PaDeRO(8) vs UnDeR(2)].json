@@ -1,0 +1,341 @@
+{
+	"Id": "5fbb7d7c65f4cdcac1c1ee00601643f8438c3f86a5f8b9935c8ca02bb84d5aa2",
+	"Name": "proDuke(v0.3.1) 2026.06.27 13h13m10s mansion-fixed DM [ZE_CHIBATA(13) vs LARD(15) vs PaDeRO(8) vs UnDeR(2)].dmo",
+	"Inputs": 62992,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 3,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 10,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 13,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 15,
+			"Winner": true
+		},
+		{
+			"Id": 2,
+			"Name": "PaDeRO",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 8,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "UnDeR",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		}
+	],
+	"Tics": 15748,
+	"StartDateTime": "2026-06-27 13:13:10",
+	"EndDateTime": "2026-06-27 13:23:15",
+	"Duration": "00:10:05",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 863,
+			"type": "chat",
+			"pid": 2,
+			"message": "PUTS N LIGO MED"
+		},
+		{
+			"tic": 1084,
+			"type": "chat",
+			"pid": 0,
+			"message": "SERIO?"
+		},
+		{
+			"tic": 1317,
+			"type": "chat",
+			"pid": 0,
+			"message": "TA AQUI POW"
+		},
+		{
+			"tic": 1384,
+			"type": "chat",
+			"pid": 0,
+			"message": "TOU VENDO O EDKIT"
+		},
+		{
+			"tic": 1452,
+			"type": "chat",
+			"pid": 0,
+			"message": "AH SI VC NAO APERTOU"
+		},
+		{
+			"tic": 1545,
+			"type": "chat",
+			"pid": 2,
+			"message": "N"
+		},
+		{
+			"tic": 1616,
+			"type": "chat",
+			"pid": 2,
+			"message": "N E ISSO"
+		},
+		{
+			"tic": 1759,
+			"type": "chat",
+			"pid": 0,
+			"message": "EITA"
+		},
+		{
+			"tic": 3190,
+			"type": "macro",
+			"pid": 1,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 3194,
+			"type": "macro",
+			"pid": 1,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 3198,
+			"type": "macro",
+			"pid": 1,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 3339,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: Tiles pra que?"
+		},
+		{
+			"tic": 3458,
+			"type": "chat",
+			"pid": 2,
+			"message": "TO CONFIGURANDO AQUI"
+		},
+		{
+			"tic": 3667,
+			"type": "chat",
+			"pid": 2,
+			"message": "POR ISSO TO LENTAO"
+		},
+		{
+			"tic": 3749,
+			"type": "chat",
+			"pid": 0,
+			"message": "TUDO BEM"
+		},
+		{
+			"tic": 4957,
+			"type": "macro",
+			"pid": 0,
+			"message": "RB: So vou se for EPISODIO 4!"
+		},
+		{
+			"tic": 5300,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: Tiles pra que?"
+		},
+		{
+			"tic": 9357,
+			"type": "macro",
+			"pid": 0,
+			"message": "HAHHAHAAHAHAAHAHAHAHAHHAHAAAH!!%"
+		},
+		{
+			"tic": 9624,
+			"type": "macro",
+			"pid": 0,
+			"message": "LALALALALALALA"
+		},
+		{
+			"tic": 9725,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH\u0003&"
+		},
+		{
+			"tic": 9731,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH,&"
+		},
+		{
+			"tic": 9772,
+			"type": "macro",
+			"pid": 1,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 9777,
+			"type": "macro",
+			"pid": 1,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 9781,
+			"type": "macro",
+			"pid": 1,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 11950,
+			"type": "chat",
+			"pid": 0,
+			"message": "EITA CINEMA"
+		},
+		{
+			"tic": 12453,
+			"type": "macro",
+			"pid": 1,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 12457,
+			"type": "macro",
+			"pid": 1,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 12461,
+			"type": "macro",
+			"pid": 1,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 12466,
+			"type": "macro",
+			"pid": 1,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 12468,
+			"type": "chat",
+			"pid": 2,
+			"message": "POORRA"
+		},
+		{
+			"tic": 12470,
+			"type": "macro",
+			"pid": 1,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 12524,
+			"type": "chat",
+			"pid": 0,
+			"message": "FOCAR O LARD"
+		},
+		{
+			"tic": 12530,
+			"type": "chat",
+			"pid": 2,
+			"message": "CARA"
+		},
+		{
+			"tic": 12658,
+			"type": "chat",
+			"pid": 2,
+			"message": "ESSA FOI BIZARA"
+		},
+		{
+			"tic": 12803,
+			"type": "chat",
+			"pid": 2,
+			"message": "SO ACONTECE COMIGO"
+		},
+		{
+			"tic": 13003,
+			"type": "chat",
+			"pid": 2,
+			"message": "O CARA ME MATO DE RPG "
+		},
+		{
+			"tic": 13016,
+			"type": "chat",
+			"pid": 0,
+			"message": "ESQUENTING MODE, PADERS"
+		},
+		{
+			"tic": 13185,
+			"type": "chat",
+			"pid": 2,
+			"message": "E NASCI DO OUTRO LADO"
+		},
+		{
+			"tic": 13367,
+			"type": "chat",
+			"pid": 2,
+			"message": "E MORRI COM MINHA PROPRIA"
+		},
+		{
+			"tic": 13431,
+			"type": "chat",
+			"pid": 2,
+			"message": "RPG"
+		},
+		{
+			"tic": 13441,
+			"type": "chat",
+			"pid": 0,
+			"message": "FODA"
+		},
+		{
+			"tic": 13496,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKKKKKKKK"
+		},
+		{
+			"tic": 13542,
+			"type": "chat",
+			"pid": 1,
+			"message": "ACONTECE"
+		},
+		{
+			"tic": 13788,
+			"type": "chat",
+			"pid": 1,
+			"message": "IOD ACONTECE SEMPRE COMIGO"
+		}
+	],
+	"Obituaries": []
+}

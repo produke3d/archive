@@ -1,0 +1,66 @@
+{
+	"Id": "30a982da68b023a0c707ef7c84f8d3b2a83c10a596a7f84e267f2c21072d0d33",
+	"Name": "proDuke(v0.3.1) 2026.06.10 21h19m07s e1l1 DM [ZE_CHIBATA(0) vs PaDeR(0) vs LARD(0)].dmo",
+	"Inputs": 330,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 0,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 110,
+	"StartDateTime": "2026-06-10 21:19:07",
+	"EndDateTime": "2026-06-10 21:19:11",
+	"Duration": "00:00:04",
+	"Finished": false,
+	"Chat": [],
+	"Obituaries": []
+}

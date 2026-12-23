@@ -1,0 +1,79 @@
+{
+	"Id": "9c268fd88d25df4872abd7ee0935d88ffa5b499ca5aa781d108ce522f38647e5",
+	"Name": "proDuke(v0.5) 2026.12.19 20h52m31s IOD2.MAP DM [ZECHIBATA(0) vs LARD(0) vs PADER 3.1(0)].dmo",
+	"Inputs": 1110,
+	"Version": 152,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 1,
+	"Mode": 0,
+	"Map": "IOD2",
+	"MapCRC": 702272830,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 33788,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "PADER 3.1",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 383,
+	"StartDateTime": "2026-12-19 20:52:31",
+	"EndDateTime": "2026-12-19 20:52:45",
+	"Duration": "00:00:14",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 181,
+			"type": "chat",
+			"pid": 2,
+			"message": "ICHE"
+		},
+		{
+			"tic": 307,
+			"type": "chat",
+			"pid": 2,
+			"message": "SEM TILES TO FORA"
+		}
+	],
+	"Obituaries": []
+}

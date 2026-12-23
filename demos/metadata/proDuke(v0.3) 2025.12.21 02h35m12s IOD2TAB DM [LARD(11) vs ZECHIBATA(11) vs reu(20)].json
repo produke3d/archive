@@ -1,0 +1,127 @@
+{
+	"Id": "6c746fb30bd685c73b5727988172c3fdca314a003c804f668ca19d7574ad91a6",
+	"Name": "proDuke(v0.3) 2025.12.21 02h35m12s IOD2TAB DM [LARD(11) vs ZECHIBATA(11) vs reu(20)].dmo",
+	"Inputs": 26982,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "IOD2TAB",
+	"MapCRC": 2011489293,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 99324,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 11,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 9005,
+	"StartDateTime": "2025-12-21 02:35:12",
+	"EndDateTime": "2025-12-21 02:40:58",
+	"Duration": "00:05:46",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 7859,
+			"type": "chat",
+			"pid": 0,
+			"message": "GG"
+		},
+		{
+			"tic": 7953,
+			"type": "chat",
+			"pid": 2,
+			"message": "GG"
+		},
+		{
+			"tic": 8074,
+			"type": "chat",
+			"pid": 1,
+			"message": "QUAL ERA O NOME"
+		},
+		{
+			"tic": 8130,
+			"type": "chat",
+			"pid": 1,
+			"message": "DAQUELA FASE"
+		},
+		{
+			"tic": 8177,
+			"type": "chat",
+			"pid": 1,
+			"message": "DO TERMINATOR"
+		},
+		{
+			"tic": 8292,
+			"type": "chat",
+			"pid": 1,
+			"message": "IOD2 OUTRA COISA"
+		},
+		{
+			"tic": 8336,
+			"type": "chat",
+			"pid": 0,
+			"message": "XO ACHAR"
+		},
+		{
+			"tic": 8378,
+			"type": "chat",
+			"pid": 0,
+			"message": "PERAI"
+		},
+		{
+			"tic": 8873,
+			"type": "chat",
+			"pid": 0,
+			"message": "VCS TAO SEM"
+		},
+		{
+			"tic": 8909,
+			"type": "chat",
+			"pid": 0,
+			"message": "GO NN"
+		}
+	],
+	"Obituaries": []
+}

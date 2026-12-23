@@ -1,0 +1,154 @@
+{
+	"Id": "bfbe81aa7e8bdd1377f3fdeb6f9b93b560d9d642ff72b05bb4cefe6f8b52f8ef",
+	"Name": "proDuke(v0.4) 2026.08.29 21h07m26s 1OSIRIS32 DM [PADER (1) vs LARD(0) vs ZECHIBATA(1)].dmo",
+	"Inputs": 3177,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "1OSIRIS32",
+	"MapCRC": 1002530821,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PADER ",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		}
+	],
+	"Tics": 1059,
+	"StartDateTime": "2026-08-29 21:07:26",
+	"EndDateTime": "2026-08-29 21:08:06",
+	"Duration": "00:00:40",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 70,
+			"type": "chat",
+			"pid": 2,
+			"message": "BORA NAS Q CONHECEMOS"
+		},
+		{
+			"tic": 404,
+			"type": "chat",
+			"pid": 1,
+			"message": "PADER CONHECE PIG"
+		},
+		{
+			"tic": 512,
+			"type": "chat",
+			"pid": 1,
+			"message": "JA JOGOU TANTAS LA..."
+		},
+		{
+			"tic": 545,
+			"type": "chat",
+			"pid": 2,
+			"message": "SIM ELE TEM Q TREINAR"
+		},
+		{
+			"tic": 848,
+			"type": "chat",
+			"pid": 1,
+			"message": "PADER TEM Q PARAR DE SER"
+		},
+		{
+			"tic": 851,
+			"type": "chat",
+			"pid": 0,
+			"message": "VAMOS TRIFORT KKKK"
+		},
+		{
+			"tic": 912,
+			"type": "chat",
+			"pid": 1,
+			"message": "FRESCO"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 179,
+			"pid": 2,
+			"kid": 1,
+			"type": 3,
+			"frozen": 0,
+			"sect": 54,
+			"x": 38839,
+			"y": 50851,
+			"z": 39864
+		},
+		{
+			"tic": 312,
+			"pid": 1,
+			"kid": 2,
+			"type": 2,
+			"frozen": 0,
+			"sect": 6,
+			"x": 41418,
+			"y": 44123,
+			"z": 39866
+		},
+		{
+			"tic": 520,
+			"pid": 2,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 6,
+			"x": 41819,
+			"y": 43977,
+			"z": 39778
+		},
+		{
+			"tic": 704,
+			"pid": 1,
+			"kid": 1,
+			"type": 5,
+			"frozen": 0,
+			"sect": 19,
+			"x": 28051,
+			"y": 45736,
+			"z": 44374
+		}
+	]
+}

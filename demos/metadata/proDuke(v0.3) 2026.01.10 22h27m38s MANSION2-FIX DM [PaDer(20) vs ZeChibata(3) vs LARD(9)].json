@@ -1,0 +1,103 @@
+{
+	"Id": "9e426d1f2d4aa414b2918618da14c6ec6a888ccf281b59c0fa70ea18acd88214",
+	"Name": "proDuke(v0.3) 2026.01.10 22h27m38s MANSION2-FIX DM [PaDer(20) vs ZeChibata(3) vs LARD(9)].dmo",
+	"Inputs": 51715,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "MANSION2-FIX",
+	"MapCRC": 2858509641,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 1,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 2,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 3,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 9,
+			"Winner": false
+		}
+	],
+	"Tics": 17300,
+	"StartDateTime": "2026-01-10 22:27:38",
+	"EndDateTime": "2026-01-10 22:38:43",
+	"Duration": "00:11:05",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 7769,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH^\u001e"
+		},
+		{
+			"tic": 7774,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHH#"
+		},
+		{
+			"tic": 9032,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHM#"
+		},
+		{
+			"tic": 9037,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH0"
+		},
+		{
+			"tic": 12432,
+			"type": "chat",
+			"pid": 0,
+			"message": "VENAHM"
+		},
+		{
+			"tic": 17248,
+			"type": "chat",
+			"pid": 2,
+			"message": "PRECISO IR BUISCAR A MINA"
+		}
+	],
+	"Obituaries": []
+}

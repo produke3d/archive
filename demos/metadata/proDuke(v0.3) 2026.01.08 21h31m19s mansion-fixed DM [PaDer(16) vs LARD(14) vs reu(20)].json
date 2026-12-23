@@ -1,0 +1,229 @@
+{
+	"Id": "e306b19db5825b923514c3f06d88b62ede12534e8a3a5f0278869e15541478bf",
+	"Name": "proDuke(v0.3) 2026.01.08 21h31m19s mansion-fixed DM [PaDer(16) vs LARD(14) vs reu(20)].dmo",
+	"Inputs": 69843,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 16,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 14,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 16,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 23281,
+	"StartDateTime": "2026-01-08 21:31:19",
+	"EndDateTime": "2026-01-08 21:46:14",
+	"Duration": "00:14:55",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 19,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 24,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 32,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 36,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 40,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 45,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 49,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 53,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 58,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 63,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 1716,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHº\u0006"
+		},
+		{
+			"tic": 1722,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHI\u0011"
+		},
+		{
+			"tic": 4425,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHN\u0011"
+		},
+		{
+			"tic": 4430,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH\u0014"
+		},
+		{
+			"tic": 5272,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH\u0014"
+		},
+		{
+			"tic": 5278,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH£\u0014"
+		},
+		{
+			"tic": 5283,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH\u0012-"
+		},
+		{
+			"tic": 11538,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH\u0019-"
+		},
+		{
+			"tic": 11545,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH\u001e-"
+		},
+		{
+			"tic": 11550,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHQ1"
+		},
+		{
+			"tic": 12625,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH¥W"
+		},
+		{
+			"tic": 22437,
+			"type": "chat",
+			"pid": 1,
+			"message": "PROX"
+		},
+		{
+			"tic": 22508,
+			"type": "chat",
+			"pid": 2,
+			"message": "GO"
+		},
+		{
+			"tic": 22767,
+			"type": "chat",
+			"pid": 0,
+			"message": "PORQ N START"
+		},
+		{
+			"tic": 22912,
+			"type": "chat",
+			"pid": 1,
+			"message": "QUAL"
+		},
+		{
+			"tic": 22915,
+			"type": "chat",
+			"pid": 0,
+			"message": "HABILITADO"
+		},
+		{
+			"tic": 23166,
+			"type": "chat",
+			"pid": 0,
+			"message": "DE NOVO AQUI"
+		}
+	],
+	"Obituaries": []
+}

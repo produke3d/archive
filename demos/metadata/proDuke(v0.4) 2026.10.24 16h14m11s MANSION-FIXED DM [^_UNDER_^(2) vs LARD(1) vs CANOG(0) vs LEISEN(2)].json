@@ -1,0 +1,257 @@
+{
+	"Id": "8c6b75321b1543f01a3c81d0a04854dcd9a709dd00c380391c8e7a3c0f33995f",
+	"Name": "proDuke(v0.4) 2026.10.24 16h14m11s MANSION-FIXED DM [^_UNDER_^(2) vs LARD(1) vs CANOG(0) vs LEISEN(2)].dmo",
+	"Inputs": 13732,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "^|UNDER|^",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 3,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "CANOG",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "LEISEN",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		}
+	],
+	"Tics": 3433,
+	"StartDateTime": "2026-10-24 16:14:11",
+	"EndDateTime": "2026-10-24 16:16:23",
+	"Duration": "00:02:12",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 417,
+			"type": "chat",
+			"pid": 2,
+			"message": "PERA"
+		},
+		{
+			"tic": 424,
+			"type": "chat",
+			"pid": 1,
+			"message": "DPS VAMO 2X2 AQUI"
+		},
+		{
+			"tic": 752,
+			"type": "chat",
+			"pid": 2,
+			"message": "O MEU DESLIGOU O AUTORUN"
+		},
+		{
+			"tic": 1107,
+			"type": "chat",
+			"pid": 2,
+			"message": "PRONTO"
+		},
+		{
+			"tic": 1672,
+			"type": "chat",
+			"pid": 2,
+			"message": "TO NO TIME DO LARD??"
+		},
+		{
+			"tic": 1783,
+			"type": "chat",
+			"pid": 1,
+			"message": "FFA"
+		},
+		{
+			"tic": 1940,
+			"type": "chat",
+			"pid": 0,
+			"message": "TA FFA"
+		},
+		{
+			"tic": 1988,
+			"type": "chat",
+			"pid": 2,
+			"message": "EH QUE TAVA VERDE"
+		},
+		{
+			"tic": 2257,
+			"type": "chat",
+			"pid": 1,
+			"message": "EH O CUSTOM COLORS"
+		},
+		{
+			"tic": 2312,
+			"type": "chat",
+			"pid": 1,
+			"message": "DESLIGA "
+		},
+		{
+			"tic": 2429,
+			"type": "chat",
+			"pid": 1,
+			"message": "EU USO SEMPRE DESLIGADO"
+		},
+		{
+			"tic": 2808,
+			"type": "chat",
+			"pid": 2,
+			"message": "REINCIIA AE"
+		},
+		{
+			"tic": 2873,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKK"
+		},
+		{
+			"tic": 2947,
+			"type": "chat",
+			"pid": 1,
+			"message": "GAME OPTIONS > CUSTOMPLAYER"
+		},
+		{
+			"tic": 3010,
+			"type": "chat",
+			"pid": 1,
+			"message": "COLORS"
+		},
+		{
+			"tic": 3046,
+			"type": "chat",
+			"pid": 1,
+			"message": "DEIXA OFF"
+		},
+		{
+			"tic": 3118,
+			"type": "chat",
+			"pid": 2,
+			"message": "DESLIGUEI AQUI"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 523,
+			"pid": 1,
+			"kid": 3,
+			"type": 5,
+			"frozen": 0,
+			"sect": 234,
+			"x": -3609,
+			"y": -4914,
+			"z": -35056
+		},
+		{
+			"tic": 595,
+			"pid": 3,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 234,
+			"x": -5350,
+			"y": -4952,
+			"z": -34977
+		},
+		{
+			"tic": 1646,
+			"pid": 1,
+			"kid": 1,
+			"type": 5,
+			"frozen": 0,
+			"sect": 234,
+			"x": 7927,
+			"y": -4726,
+			"z": -34987
+		},
+		{
+			"tic": 2145,
+			"pid": 2,
+			"kid": 1,
+			"type": 2,
+			"frozen": 0,
+			"sect": 116,
+			"x": 16999,
+			"y": 1445,
+			"z": 25352
+		},
+		{
+			"tic": 2308,
+			"pid": 0,
+			"kid": 3,
+			"type": 5,
+			"frozen": 0,
+			"sect": 245,
+			"x": 11355,
+			"y": -8343,
+			"z": -34892
+		},
+		{
+			"tic": 2574,
+			"pid": 3,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 234,
+			"x": 9947,
+			"y": -4261,
+			"z": -29697
+		},
+		{
+			"tic": 3351,
+			"pid": 2,
+			"kid": 1,
+			"type": 5,
+			"frozen": 0,
+			"sect": 151,
+			"x": 6845,
+			"y": -7402,
+			"z": -35046
+		}
+	]
+}

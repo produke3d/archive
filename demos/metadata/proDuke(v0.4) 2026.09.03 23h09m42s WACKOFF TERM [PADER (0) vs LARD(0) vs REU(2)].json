@@ -1,0 +1,114 @@
+{
+	"Id": "c5e1201562eff722b5839e21a13c59760970da94cfd5490a816e11a34989bf45",
+	"Name": "proDuke(v0.4) 2026.09.03 23h09m42s WACKOFF TERM [PADER (0) vs LARD(0) vs REU(2)].dmo",
+	"Inputs": 4200,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 9,
+	"Map": "WACKOFF",
+	"MapCRC": 3566386397,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 6349820,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PADER ",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 3,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		}
+	],
+	"Tics": 1400,
+	"StartDateTime": "2026-09-03 23:09:42",
+	"EndDateTime": "2026-09-03 23:10:35",
+	"Duration": "00:00:53",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 155,
+			"type": "chat",
+			"pid": 2,
+			"message": "PADER TA SEM OS MAPS"
+		},
+		{
+			"tic": 182,
+			"type": "chat",
+			"pid": 1,
+			"message": "PORRA PADER TA SEM NADA"
+		},
+		{
+			"tic": 540,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAPAS Q VCS PASSARAM"
+		},
+		{
+			"tic": 727,
+			"type": "chat",
+			"pid": 1,
+			"message": "HMMMM"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 602,
+			"pid": 0,
+			"kid": 2,
+			"type": 5,
+			"frozen": 0,
+			"sect": 0,
+			"x": 30103,
+			"y": 27813,
+			"z": -1096
+		},
+		{
+			"tic": 602,
+			"pid": 1,
+			"kid": 2,
+			"type": 5,
+			"frozen": 0,
+			"sect": 0,
+			"x": 30011,
+			"y": 28234,
+			"z": -1096
+		}
+	]
+}

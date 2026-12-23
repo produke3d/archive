@@ -1,0 +1,273 @@
+{
+	"Id": "ed5cc46089fd616630e86c3721ff7da11105b1c3fd015f30d8af76763d9887fc",
+	"Name": "proDuke(v0.4) 2026.07.12 12h54m12s HFIOD2 DM [REU(0) vs ZE_CHIBATA(0)].dmo",
+	"Inputs": 6236,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "HFIOD2",
+	"MapCRC": 3450001864,
+	"ScoreLimit": 0,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 3118,
+	"StartDateTime": "2026-07-12 12:54:12",
+	"EndDateTime": "2026-07-12 12:56:11",
+	"Duration": "00:01:59",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 58,
+			"type": "chat",
+			"pid": 1,
+			"message": "DEMOROU MTO"
+		},
+		{
+			"tic": 140,
+			"type": "chat",
+			"pid": 1,
+			"message": "2 SEG ACHO Q DEMORA"
+		},
+		{
+			"tic": 186,
+			"type": "chat",
+			"pid": 1,
+			"message": "PODE SER 1 SEG"
+		},
+		{
+			"tic": 375,
+			"type": "chat",
+			"pid": 0,
+			"message": "HM"
+		},
+		{
+			"tic": 464,
+			"type": "chat",
+			"pid": 1,
+			"message": "HUNTER NA HORA VAI CHIAR"
+		},
+		{
+			"tic": 542,
+			"type": "chat",
+			"pid": 1,
+			"message": "ATE EU CHIEI KKK"
+		},
+		{
+			"tic": 719,
+			"type": "chat",
+			"pid": 0,
+			"message": "BOM SE N FOSSE ISSO"
+		},
+		{
+			"tic": 798,
+			"type": "chat",
+			"pid": 0,
+			"message": "DEMORARIA PRA SEMRPE KKKKK"
+		},
+		{
+			"tic": 911,
+			"type": "chat",
+			"pid": 1,
+			"message": "SIM SIM SIM"
+		},
+		{
+			"tic": 947,
+			"type": "chat",
+			"pid": 0,
+			"message": "EM TESE TODOS VAO APERTAR"
+		},
+		{
+			"tic": 975,
+			"type": "chat",
+			"pid": 0,
+			"message": "SEMPRE"
+		},
+		{
+			"tic": 1145,
+			"type": "chat",
+			"pid": 0,
+			"message": "ISSO EH SOH P SE ALGUEM DORMIR"
+		},
+		{
+			"tic": 1247,
+			"type": "chat",
+			"pid": 1,
+			"message": "AAAAAAAAH ENTENDI"
+		},
+		{
+			"tic": 1317,
+			"type": "chat",
+			"pid": 1,
+			"message": "ALI DEMOROU PQ VC"
+		},
+		{
+			"tic": 1412,
+			"type": "chat",
+			"pid": 1,
+			"message": "Q DEIXOU PASSAR"
+		},
+		{
+			"tic": 1460,
+			"type": "chat",
+			"pid": 0,
+			"message": "ISSO"
+		},
+		{
+			"tic": 1505,
+			"type": "chat",
+			"pid": 1,
+			"message": "OS 5 SEG"
+		},
+		{
+			"tic": 1566,
+			"type": "chat",
+			"pid": 1,
+			"message": "TA ROOOOX PORRA"
+		},
+		{
+			"tic": 1605,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 1872,
+			"type": "chat",
+			"pid": 0,
+			"message": "E O NOVO ICONE NO CANTO"
+		},
+		{
+			"tic": 1921,
+			"type": "chat",
+			"pid": 0,
+			"message": "DIREITO SUPERIOR"
+		},
+		{
+			"tic": 1977,
+			"type": "chat",
+			"pid": 0,
+			"message": "DE GRAVANDO DMO"
+		},
+		{
+			"tic": 2271,
+			"type": "chat",
+			"pid": 1,
+			"message": "SIM"
+		},
+		{
+			"tic": 2321,
+			"type": "chat",
+			"pid": 1,
+			"message": "Q MASSA"
+		},
+		{
+			"tic": 2393,
+			"type": "chat",
+			"pid": 1,
+			"message": "MAE"
+		},
+		{
+			"tic": 2406,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAS ENFIM"
+		},
+		{
+			"tic": 2467,
+			"type": "chat",
+			"pid": 1,
+			"message": "TOU AO VIVO"
+		},
+		{
+			"tic": 2474,
+			"type": "chat",
+			"pid": 0,
+			"message": "TEM MUITA COISA NOVA"
+		},
+		{
+			"tic": 2531,
+			"type": "chat",
+			"pid": 1,
+			"message": "NA GROBO"
+		},
+		{
+			"tic": 2550,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKKKK"
+		},
+		{
+			"tic": 2573,
+			"type": "chat",
+			"pid": 1,
+			"message": "SIM "
+		},
+		{
+			"tic": 2714,
+			"type": "chat",
+			"pid": 0,
+			"message": "DEMO PLAEYR TA ROX"
+		},
+		{
+			"tic": 2765,
+			"type": "chat",
+			"pid": 0,
+			"message": "FUNFNADO ROX"
+		},
+		{
+			"tic": 2890,
+			"type": "chat",
+			"pid": 1,
+			"message": "DEIXA EU VER UNS RTS"
+		},
+		{
+			"tic": 2932,
+			"type": "chat",
+			"pid": 1,
+			"message": "O SOM DELES"
+		},
+		{
+			"tic": 3033,
+			"type": "chat",
+			"pid": 0,
+			"message": "TA"
+		}
+	],
+	"Obituaries": []
+}

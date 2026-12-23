@@ -1,0 +1,69 @@
+{
+	"Id": "807876071f5e3f16b3bce4603ee80744342e59ea4aa5224a8cfcde77d36347a3",
+	"Name": "proDuke(v0.3) 2025.12.17 21h36m11s IOD2 DM [ZECHIBATA(0) vs PaDer(0)].dmo",
+	"Inputs": 298,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "IOD2",
+	"MapCRC": 2973208575,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 3,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 148,
+	"StartDateTime": "2025-12-17 21:36:11",
+	"EndDateTime": "2025-12-17 21:36:16",
+	"Duration": "00:00:05",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 39,
+			"type": "chat",
+			"pid": 1,
+			"message": "VAI"
+		},
+		{
+			"tic": 121,
+			"type": "chat",
+			"pid": 1,
+			"message": "AH ELE SAIU"
+		}
+	],
+	"Obituaries": []
+}

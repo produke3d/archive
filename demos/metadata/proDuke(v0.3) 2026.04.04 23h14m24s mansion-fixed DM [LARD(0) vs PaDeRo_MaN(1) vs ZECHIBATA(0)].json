@@ -1,0 +1,97 @@
+{
+	"Id": "c12c34532ccf5d5b8efb07ead5593716c78a936cb4c1c5598a3b9f3936cd540a",
+	"Name": "proDuke(v0.3) 2026.04.04 23h14m24s mansion-fixed DM [LARD(0) vs PaDeRo_MaN(1) vs ZECHIBATA(0)].dmo",
+	"Inputs": 1581,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 508,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 24,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PaDeRo_MaN",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 527,
+	"StartDateTime": "2026-04-04 23:14:24",
+	"EndDateTime": "2026-04-04 23:14:44",
+	"Duration": "00:00:20",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 120,
+			"type": "chat",
+			"pid": 0,
+			"message": "A;GUEM TA COM JS ZOADO AINDA"
+		},
+		{
+			"tic": 144,
+			"type": "chat",
+			"pid": 2,
+			"message": "TA VOLTANDO ESSE BUG"
+		},
+		{
+			"tic": 178,
+			"type": "chat",
+			"pid": 2,
+			"message": "SIM"
+		},
+		{
+			"tic": 396,
+			"type": "chat",
+			"pid": 0,
+			"message": "PQP"
+		},
+		{
+			"tic": 422,
+			"type": "chat",
+			"pid": 2,
+			"message": "EITA"
+		}
+	],
+	"Obituaries": []
+}

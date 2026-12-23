@@ -1,0 +1,66 @@
+{
+	"Id": "7a4f6f74de983c693f77428015db0299b132d814b98d561212b33ec822e8564d",
+	"Name": "proDuke(v0.4) 2026.12.19 14h13m51s SLL2 TDM [BLUE{LARD(0)} vs RED{^_UNDER_^(0)ZECHIBATA(0)}].dmo",
+	"Inputs": 123,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 1,
+	"Mode": 2,
+	"Map": "SLL2",
+	"MapCRC": 3704144697,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 558076,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "^|UNDER|^",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 41,
+	"StartDateTime": "2026-12-19 14:13:51",
+	"EndDateTime": "2026-12-19 14:13:52",
+	"Duration": "00:00:01",
+	"Finished": false,
+	"Chat": [],
+	"Obituaries": []
+}

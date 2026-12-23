@@ -1,0 +1,89 @@
+{
+	"Id": "a4108b91c12af955d6bd4a85663ebc7c483b2260596e28a068de03fd4a7de3c5",
+	"Name": "proDuke(v0.3) 2026.01.12 21h58m48s e1l2 TDM [BLUE{LARD(-2)PaDer(-2)} vs RED{REU(6)rb(2)}].dmo",
+	"Inputs": 21176,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 1,
+	"Skill": 0,
+	"Mode": 2,
+	"Map": null,
+	"MapCRC": 2725301659,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 201884668,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": -2,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 6,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "rb",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": -2,
+			"Winner": false
+		}
+	],
+	"Tics": 5294,
+	"StartDateTime": "2026-01-12 21:58:48",
+	"EndDateTime": "2026-01-12 22:02:11",
+	"Duration": "00:03:23",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 1362,
+			"type": "chat",
+			"pid": 3,
+			"message": "ISSO ME MATA "
+		},
+		{
+			"tic": 1481,
+			"type": "chat",
+			"pid": 3,
+			"message": "CARA DO CEU "
+		}
+	],
+	"Obituaries": []
+}

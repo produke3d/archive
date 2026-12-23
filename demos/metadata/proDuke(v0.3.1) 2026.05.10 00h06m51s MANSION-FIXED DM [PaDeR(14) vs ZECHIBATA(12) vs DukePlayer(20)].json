@@ -1,0 +1,487 @@
+{
+	"Id": "7c107b9deed8928d2916e9d8249c22b73a2d9ed0d53773ecf463821768e50585",
+	"Name": "proDuke(v0.3.1) 2026.05.10 00h06m51s MANSION-FIXED DM [PaDeR(14) vs ZECHIBATA(12) vs DukePlayer(20)].dmo",
+	"Inputs": 86154,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 0,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 14,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 3,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 12,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "DukePlayer",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": false
+		}
+	],
+	"Tics": 28718,
+	"StartDateTime": "2026-05-10 00:06:51",
+	"EndDateTime": "2026-05-10 00:25:15",
+	"Duration": "00:18:24",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 3414,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 3415,
+			"type": "macro",
+			"pid": 2,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 3418,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 3421,
+			"type": "macro",
+			"pid": 2,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 3423,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 3425,
+			"type": "macro",
+			"pid": 2,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 3426,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 3428,
+			"type": "macro",
+			"pid": 2,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 3430,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 3433,
+			"type": "macro",
+			"pid": 2,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 3434,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 3438,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 3440,
+			"type": "macro",
+			"pid": 2,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 3442,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 3445,
+			"type": "macro",
+			"pid": 2,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 3446,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 3449,
+			"type": "macro",
+			"pid": 2,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 3450,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 3454,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 3457,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 3461,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 3464,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 3469,
+			"type": "macro",
+			"pid": 2,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 3472,
+			"type": "macro",
+			"pid": 2,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 3475,
+			"type": "macro",
+			"pid": 2,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 3540,
+			"type": "chat",
+			"pid": 2,
+			"message": "PATOOOOOOOO"
+		},
+		{
+			"tic": 3584,
+			"type": "chat",
+			"pid": 2,
+			"message": "-1"
+		},
+		{
+			"tic": 4186,
+			"type": "chat",
+			"pid": 1,
+			"message": "VOU FOCAR NO VERDE AGORA"
+		},
+		{
+			"tic": 4242,
+			"type": "chat",
+			"pid": 1,
+			"message": "TA MTO MARRENTO"
+		},
+		{
+			"tic": 6332,
+			"type": "macro",
+			"pid": 2,
+			"message": "Lucky Son of a Bitch."
+		},
+		{
+			"tic": 6332,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 6336,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 6342,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 6345,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 6348,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 6352,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 6355,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 6359,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 6364,
+			"type": "macro",
+			"pid": 2,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 6366,
+			"type": "macro",
+			"pid": 2,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 6371,
+			"type": "macro",
+			"pid": 2,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 6373,
+			"type": "macro",
+			"pid": 2,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 6377,
+			"type": "macro",
+			"pid": 2,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 6381,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 6384,
+			"type": "macro",
+			"pid": 2,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 6386,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 6388,
+			"type": "macro",
+			"pid": 2,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 6389,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 6392,
+			"type": "macro",
+			"pid": 2,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 6393,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 6396,
+			"type": "macro",
+			"pid": 2,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 6397,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 6400,
+			"type": "macro",
+			"pid": 2,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 6401,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 6405,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 6408,
+			"type": "macro",
+			"pid": 2,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 6409,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 6412,
+			"type": "macro",
+			"pid": 2,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 6414,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 13993,
+			"type": "chat",
+			"pid": 0,
+			"message": "AZAR E POUCO"
+		},
+		{
+			"tic": 14499,
+			"type": "macro",
+			"pid": 0,
+			"message": "VOU TE PEGAR !"
+		},
+		{
+			"tic": 14500,
+			"type": "macro",
+			"pid": 0,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 14507,
+			"type": "macro",
+			"pid": 0,
+			"message": "VOU TE PEGAR !"
+		},
+		{
+			"tic": 14509,
+			"type": "macro",
+			"pid": 0,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 16153,
+			"type": "chat",
+			"pid": 2,
+			"message": "LAG"
+		},
+		{
+			"tic": 26289,
+			"type": "chat",
+			"pid": 0,
+			"message": "VAI ZE"
+		},
+		{
+			"tic": 26402,
+			"type": "chat",
+			"pid": 0,
+			"message": "PEGA VERDE"
+		},
+		{
+			"tic": 26525,
+			"type": "chat",
+			"pid": 1,
+			"message": "TOU TENTANDO"
+		},
+		{
+			"tic": 28056,
+			"type": "chat",
+			"pid": 1,
+			"message": "EH O VERDE RPZ"
+		},
+		{
+			"tic": 28573,
+			"type": "chat",
+			"pid": 2,
+			"message": "20"
+		}
+	],
+	"Obituaries": []
+}

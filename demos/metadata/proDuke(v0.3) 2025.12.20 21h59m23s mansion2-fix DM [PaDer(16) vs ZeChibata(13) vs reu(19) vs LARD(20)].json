@@ -1,0 +1,371 @@
+{
+	"Id": "004bad4cff90e19c2b997a8b5b30fc0b5b32f400b28f17a09365c19da4ecceba",
+	"Name": "proDuke(v0.3) 2025.12.20 21h59m23s mansion2-fix DM [PaDer(16) vs ZeChibata(13) vs reu(19) vs LARD(20)].dmo",
+	"Inputs": 90332,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "MANSION2-FIX",
+	"MapCRC": 2858509641,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 16,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 4,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 13,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 4,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 19,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "LARDNHO",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 22583,
+	"StartDateTime": "2025-12-20 21:59:23",
+	"EndDateTime": "2025-12-20 22:13:51",
+	"Duration": "00:14:28",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 3799,
+			"type": "chat",
+			"pid": 0,
+			"message": "A [E "
+		},
+		{
+			"tic": 3901,
+			"type": "chat",
+			"pid": 0,
+			"message": "WALLHACK"
+		},
+		{
+			"tic": 4316,
+			"type": "chat",
+			"pid": 3,
+			"message": "SEJA HOMI"
+		},
+		{
+			"tic": 4479,
+			"type": "chat",
+			"pid": 2,
+			"message": "COMECOU KKKKKK"
+		},
+		{
+			"tic": 4615,
+			"type": "chat",
+			"pid": 0,
+			"message": "VOU V DEMO"
+		},
+		{
+			"tic": 4617,
+			"type": "chat",
+			"pid": 3,
+			"message": "SE ME CHAMAR DE HACKER"
+		},
+		{
+			"tic": 4785,
+			"type": "chat",
+			"pid": 3,
+			"message": "VOU CHAMAR DE BOIOLA"
+		},
+		{
+			"tic": 4875,
+			"type": "chat",
+			"pid": 0,
+			"message": "CARA ACERTA ADIVINHANDO"
+		},
+		{
+			"tic": 5248,
+			"type": "chat",
+			"pid": 3,
+			"message": "VC NUNCA ACERTA ASSIM NEH?"
+		},
+		{
+			"tic": 9705,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHï%"
+		},
+		{
+			"tic": 9711,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHe&"
+		},
+		{
+			"tic": 9829,
+			"type": "macro",
+			"pid": 0,
+			"message": "SE LASCOUUUUU KKKKKKKK"
+		},
+		{
+			"tic": 9844,
+			"type": "macro",
+			"pid": 0,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 9846,
+			"type": "chat",
+			"pid": 3,
+			"message": "HACKER"
+		},
+		{
+			"tic": 9855,
+			"type": "macro",
+			"pid": 0,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 9860,
+			"type": "macro",
+			"pid": 0,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 9865,
+			"type": "macro",
+			"pid": 0,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 9870,
+			"type": "macro",
+			"pid": 0,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 9875,
+			"type": "macro",
+			"pid": 0,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 9880,
+			"type": "macro",
+			"pid": 0,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 9885,
+			"type": "macro",
+			"pid": 0,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 10029,
+			"type": "macro",
+			"pid": 0,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 10035,
+			"type": "macro",
+			"pid": 0,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 10039,
+			"type": "macro",
+			"pid": 0,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 10044,
+			"type": "macro",
+			"pid": 0,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 10150,
+			"type": "macro",
+			"pid": 3,
+			"message": "You're gonna die for that!"
+		},
+		{
+			"tic": 10155,
+			"type": "macro",
+			"pid": 3,
+			"message": "You're gonna die for that!"
+		},
+		{
+			"tic": 10160,
+			"type": "macro",
+			"pid": 3,
+			"message": "You're gonna die for that!"
+		},
+		{
+			"tic": 10164,
+			"type": "macro",
+			"pid": 3,
+			"message": "You're gonna die for that!"
+		},
+		{
+			"tic": 10241,
+			"type": "macro",
+			"pid": 3,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 13564,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 13614,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH55"
+		},
+		{
+			"tic": 13621,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH]5"
+		},
+		{
+			"tic": 13661,
+			"type": "macro",
+			"pid": 0,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 13667,
+			"type": "macro",
+			"pid": 0,
+			"message": "SE LASCOUUUUU KKKKKKKK"
+		},
+		{
+			"tic": 14939,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHÆ:"
+		},
+		{
+			"tic": 15046,
+			"type": "chat",
+			"pid": 0,
+			"message": "OUTRO BOCO"
+		},
+		{
+			"tic": 16160,
+			"type": "chat",
+			"pid": 1,
+			"message": "REU PERSEGUIDOR"
+		},
+		{
+			"tic": 19570,
+			"type": "chat",
+			"pid": 0,
+			"message": "DENOVO WALLHJACKLK"
+		},
+		{
+			"tic": 19776,
+			"type": "chat",
+			"pid": 3,
+			"message": "VA A MERDA"
+		},
+		{
+			"tic": 19889,
+			"type": "chat",
+			"pid": 2,
+			"message": "PO ADER"
+		},
+		{
+			"tic": 19927,
+			"type": "chat",
+			"pid": 2,
+			"message": "PADER"
+		},
+		{
+			"tic": 20308,
+			"type": "chat",
+			"pid": 0,
+			"message": "SAI DA PORTA CINEMA CARA ENTRA"
+		},
+		{
+			"tic": 20369,
+			"type": "chat",
+			"pid": 0,
+			"message": "ATIRANBDO"
+		},
+		{
+			"tic": 20567,
+			"type": "chat",
+			"pid": 3,
+			"message": "EU OUVI VC NASCENDO"
+		},
+		{
+			"tic": 20747,
+			"type": "chat",
+			"pid": 3,
+			"message": "N SABE JOGA DUKE N?"
+		},
+		{
+			"tic": 20776,
+			"type": "chat",
+			"pid": 3,
+			"message": "KRL"
+		},
+		{
+			"tic": 20964,
+			"type": "chat",
+			"pid": 3,
+			"message": "AGR TUDO EH HACK"
+		},
+		{
+			"tic": 21033,
+			"type": "chat",
+			"pid": 3,
+			"message": "VA CAGA"
+		}
+	],
+	"Obituaries": []
+}

@@ -1,0 +1,159 @@
+{
+	"Id": "800164589c8f7566f5d360b5448195bbe629682a84c6a029191cb05417d3241e",
+	"Name": "proDuke(v0.3.1) 2026.04.18 20h24m32s DEADMAN1 DM [LARD(-1) vs ZECHIBATA(0)].dmo",
+	"Inputs": 5000,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "DEADMAN1",
+	"MapCRC": 1721598146,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 50172,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD6789012",
+			"Type": 0,
+			"Team": 0,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 2506,
+	"StartDateTime": "2026-04-18 20:24:32",
+	"EndDateTime": "2026-04-18 20:26:08",
+	"Duration": "00:01:36",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 324,
+			"type": "chat",
+			"pid": 1,
+			"message": "DPS VAMOS NA D-CHALET"
+		},
+		{
+			"tic": 433,
+			"type": "chat",
+			"pid": 0,
+			"message": "OK"
+		},
+		{
+			"tic": 534,
+			"type": "chat",
+			"pid": 1,
+			"message": "NAO SEI SE VC REALMENTE"
+		},
+		{
+			"tic": 573,
+			"type": "chat",
+			"pid": 1,
+			"message": "A CONHECE"
+		},
+		{
+			"tic": 638,
+			"type": "chat",
+			"pid": 1,
+			"message": "EU Q FIZ"
+		},
+		{
+			"tic": 679,
+			"type": "chat",
+			"pid": 1,
+			"message": "BASEADO NUMA"
+		},
+		{
+			"tic": 791,
+			"type": "chat",
+			"pid": 0,
+			"message": "ACHO Q NUNCA VI"
+		},
+		{
+			"tic": 804,
+			"type": "chat",
+			"pid": 1,
+			"message": "OLD MYHOUSE.MAP"
+		},
+		{
+			"tic": 926,
+			"type": "chat",
+			"pid": 1,
+			"message": "OK"
+		},
+		{
+			"tic": 1323,
+			"type": "chat",
+			"pid": 1,
+			"message": "POUCA OU NENHUMA ARMA KK"
+		},
+		{
+			"tic": 1848,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH"
+		},
+		{
+			"tic": 1893,
+			"type": "chat",
+			"pid": 0,
+			"message": "MEIO COCO"
+		},
+		{
+			"tic": 2107,
+			"type": "chat",
+			"pid": 1,
+			"message": "SIM"
+		},
+		{
+			"tic": 2209,
+			"type": "chat",
+			"pid": 1,
+			"message": "DA PARA NOTAR ARVORES GRANDES"
+		},
+		{
+			"tic": 2225,
+			"type": "chat",
+			"pid": 0,
+			"message": "VAMO VE OUTRO"
+		},
+		{
+			"tic": 2315,
+			"type": "chat",
+			"pid": 1,
+			"message": "HIDRANTES FORA DE ESQUADRO"
+		},
+		{
+			"tic": 2420,
+			"type": "chat",
+			"pid": 1,
+			"message": "BORA NA D-CHALET"
+		}
+	],
+	"Obituaries": []
+}

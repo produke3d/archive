@@ -1,0 +1,187 @@
+{
+	"Id": "325788d309951cca2e8933d5a43dfc994ab135267098a498971a52d78047cce2",
+	"Name": "proDuke(v0.3.1) 2026.04.20 21h22m50s MANSION-FIXED DM [ZeChibata(1) vs PaDeR(3) vs LARD(10)].dmo",
+	"Inputs": 35532,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 50172,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 3,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 10,
+			"Winner": false
+		}
+	],
+	"Tics": 12004,
+	"StartDateTime": "2026-04-20 21:22:50",
+	"EndDateTime": "2026-04-20 21:30:31",
+	"Duration": "00:07:41",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 587,
+			"type": "chat",
+			"pid": 1,
+			"message": "SAI DAI XITER"
+		},
+		{
+			"tic": 1210,
+			"type": "chat",
+			"pid": 1,
+			"message": "VOU  OLHAR DEMOO"
+		},
+		{
+			"tic": 1453,
+			"type": "chat",
+			"pid": 2,
+			"message": "DEMO ROX"
+		},
+		{
+			"tic": 1719,
+			"type": "chat",
+			"pid": 2,
+			"message": "LIGA AS OUTLINES"
+		},
+		{
+			"tic": 1840,
+			"type": "chat",
+			"pid": 2,
+			"message": "PRA VC VER Q N TO XITANDO"
+		},
+		{
+			"tic": 2333,
+			"type": "chat",
+			"pid": 2,
+			"message": "EU TO EH CAGANDO KKKKKKK"
+		},
+		{
+			"tic": 8089,
+			"type": "chat",
+			"pid": 1,
+			"message": "SDEU GAYU"
+		},
+		{
+			"tic": 8355,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR: Po parahh! Deixa |*"
+		},
+		{
+			"tic": 10876,
+			"type": "chat",
+			"pid": 1,
+			"message": "PARA "
+		},
+		{
+			"tic": 11040,
+			"type": "chat",
+			"pid": 1,
+			"message": "RPG N FUCA E N MORREI "
+		},
+		{
+			"tic": 11154,
+			"type": "chat",
+			"pid": 1,
+			"message": "ASSIMN NO JOGO"
+		},
+		{
+			"tic": 11269,
+			"type": "chat",
+			"pid": 1,
+			"message": "VO VER DEMO"
+		},
+		{
+			"tic": 11319,
+			"type": "chat",
+			"pid": 1,
+			"message": ""
+		},
+		{
+			"tic": 11374,
+			"type": "chat",
+			"pid": 2,
+			"message": "VE LA"
+		},
+		{
+			"tic": 11527,
+			"type": "chat",
+			"pid": 1,
+			"message": "VOU LA ENTAO"
+		},
+		{
+			"tic": 11659,
+			"type": "chat",
+			"pid": 2,
+			"message": "CHORAO"
+		},
+		{
+			"tic": 11680,
+			"type": "chat",
+			"pid": 0,
+			"message": "VIX"
+		},
+		{
+			"tic": 11726,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKKKKKKKKK"
+		},
+		{
+			"tic": 11927,
+			"type": "chat",
+			"pid": 0,
+			"message": "JESUS"
+		},
+		{
+			"tic": 11944,
+			"type": "chat",
+			"pid": 2,
+			"message": "PADERO EH MT CHORAO"
+		}
+	],
+	"Obituaries": []
+}

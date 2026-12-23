@@ -1,0 +1,145 @@
+{
+	"Id": "e2eef8e3dfd786f7154a359ba5eaec4f957b59b5f102f1caf04b671977bc78ce",
+	"Name": "proDuke(v0.3.1) 2026.04.15 22h26m27s e1l2 DM [LARD(9) vs reu(20) vs ZeChibata(3)].dmo",
+	"Inputs": 101127,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 1,
+	"Skill": 4,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2725301659,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 50172,
+	"NetFlagsB": 0,
+	"NetFlagsC": 1,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 9,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 4,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 2,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 3,
+			"Winner": false
+		}
+	],
+	"Tics": 33709,
+	"StartDateTime": "2026-04-15 22:26:27",
+	"EndDateTime": "2026-04-15 22:48:03",
+	"Duration": "00:21:36",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 16421,
+			"type": "chat",
+			"pid": 0,
+			"message": "CARALHO"
+		},
+		{
+			"tic": 16466,
+			"type": "chat",
+			"pid": 0,
+			"message": "DO ESCURO"
+		},
+		{
+			"tic": 16525,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKKKKK"
+		},
+		{
+			"tic": 18926,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKK CARALHO"
+		},
+		{
+			"tic": 18951,
+			"type": "chat",
+			"pid": 1,
+			"message": "BOA"
+		},
+		{
+			"tic": 19052,
+			"type": "chat",
+			"pid": 2,
+			"message": "KK"
+		},
+		{
+			"tic": 26463,
+			"type": "chat",
+			"pid": 1,
+			"message": "ESSE HOLO DUKE FUNCIONA MSM"
+		},
+		{
+			"tic": 26522,
+			"type": "chat",
+			"pid": 1,
+			"message": "PENSEI Q O ZE"
+		},
+		{
+			"tic": 26587,
+			"type": "chat",
+			"pid": 1,
+			"message": "ERA UM HOLO ABAIXADO"
+		},
+		{
+			"tic": 33590,
+			"type": "chat",
+			"pid": 0,
+			"message": "MALDICAO"
+		},
+		{
+			"tic": 33624,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKK"
+		},
+		{
+			"tic": 33652,
+			"type": "chat",
+			"pid": 0,
+			"message": "GG"
+		},
+		{
+			"tic": 33673,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKKKKKK"
+		}
+	],
+	"Obituaries": []
+}

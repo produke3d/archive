@@ -1,0 +1,114 @@
+{
+	"Id": "b7dae8aa03d7ac12d5007074aba3cd4e992a0abbbce55400c0daf1a9d17297e5",
+	"Name": "proDuke(v0.4) 2026.10.08 22h02m55s MANSION-FIXED DM [REU(0) vs ZECHIBATA(0) vs LARD(0)].dmo",
+	"Inputs": 4419,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 58364,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 1473,
+	"StartDateTime": "2026-10-08 22:02:55",
+	"EndDateTime": "2026-10-08 22:03:51",
+	"Duration": "00:00:56",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 163,
+			"type": "chat",
+			"pid": 2,
+			"message": "OPS"
+		},
+		{
+			"tic": 216,
+			"type": "chat",
+			"pid": 2,
+			"message": "PERAI"
+		},
+		{
+			"tic": 301,
+			"type": "chat",
+			"pid": 2,
+			"message": "1 SEG"
+		},
+		{
+			"tic": 1425,
+			"type": "chat",
+			"pid": 2,
+			"message": "GOL"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 912,
+			"pid": 0,
+			"kid": 1,
+			"type": 5,
+			"frozen": 0,
+			"sect": 234,
+			"x": 9224,
+			"y": -5087,
+			"z": -35003
+		},
+		{
+			"tic": 912,
+			"pid": 1,
+			"kid": 1,
+			"type": 5,
+			"frozen": 0,
+			"sect": 234,
+			"x": 8938,
+			"y": -4517,
+			"z": -35311
+		}
+	]
+}

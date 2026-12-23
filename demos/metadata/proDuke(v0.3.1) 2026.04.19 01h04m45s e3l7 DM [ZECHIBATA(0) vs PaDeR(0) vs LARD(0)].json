@@ -1,0 +1,115 @@
+{
+	"Id": "cfeaef79a60cccf6d41fc215e98c41a7351141cc24714282e6c99692af35f10d",
+	"Name": "proDuke(v0.3.1) 2026.04.19 01h04m45s e3l7 DM [ZECHIBATA(0) vs PaDeR(0) vs LARD(0)].dmo",
+	"Inputs": 3420,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 2,
+	"Level": 6,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 1851396474,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 50172,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 1140,
+	"StartDateTime": "2026-04-19 01:04:45",
+	"EndDateTime": "2026-04-19 01:05:28",
+	"Duration": "00:00:43",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 122,
+			"type": "chat",
+			"pid": 2,
+			"message": "FAREN EH DO BOMBEIRO"
+		},
+		{
+			"tic": 191,
+			"type": "chat",
+			"pid": 1,
+			"message": "N ESSA"
+		},
+		{
+			"tic": 277,
+			"type": "chat",
+			"pid": 2,
+			"message": "VAMO UMA AQUI"
+		},
+		{
+			"tic": 392,
+			"type": "chat",
+			"pid": 2,
+			"message": "EU N SEI NADA DO MAPA"
+		},
+		{
+			"tic": 580,
+			"type": "chat",
+			"pid": 0,
+			"message": "A GENTE APRENDE"
+		},
+		{
+			"tic": 766,
+			"type": "chat",
+			"pid": 2,
+			"message": "SE FOR RUIM A GENTE TROCA"
+		},
+		{
+			"tic": 857,
+			"type": "rts",
+			"pid": 0,
+			"message": "rts\\bolsonaro.rts:-1"
+		},
+		{
+			"tic": 902,
+			"type": "chat",
+			"pid": 2,
+			"message": "GOGOGOGO"
+		}
+	],
+	"Obituaries": []
+}

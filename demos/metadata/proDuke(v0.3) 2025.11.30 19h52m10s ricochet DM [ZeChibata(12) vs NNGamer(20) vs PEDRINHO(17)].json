@@ -1,0 +1,259 @@
+{
+	"Id": "446008987db823be624408ae6f65f37d5202329d99ec81fddc292f7e2e8df1f5",
+	"Name": "proDuke(v0.3) 2025.11.30 19h52m10s ricochet DM [ZeChibata(12) vs NNGamer(20) vs PEDRINHO(17)].dmo",
+	"Inputs": 85848,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "RICOCHET",
+	"MapCRC": 2351049020,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 3,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 12,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "NNGamer",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 2,
+			"Name": "PEDRINHO",
+			"Type": 0,
+			"Team": 3,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 17,
+			"Winner": false
+		}
+	],
+	"Tics": 28616,
+	"StartDateTime": "2025-11-30 19:52:10",
+	"EndDateTime": "2025-11-30 20:10:30",
+	"Duration": "00:18:20",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 92,
+			"type": "chat",
+			"pid": 0,
+			"message": "ENTROU EM 2SEG"
+		},
+		{
+			"tic": 315,
+			"type": "chat",
+			"pid": 2,
+			"message": "E NAO TA IPV6 DIRECT"
+		},
+		{
+			"tic": 375,
+			"type": "chat",
+			"pid": 2,
+			"message": "EU FIZ M"
+		},
+		{
+			"tic": 442,
+			"type": "chat",
+			"pid": 2,
+			"message": "TA COM TUNEL"
+		},
+		{
+			"tic": 517,
+			"type": "chat",
+			"pid": 2,
+			"message": "MSM ASSIM FOI RAPIDO"
+		},
+		{
+			"tic": 597,
+			"type": "chat",
+			"pid": 0,
+			"message": "SIM"
+		},
+		{
+			"tic": 815,
+			"type": "chat",
+			"pid": 0,
+			"message": "SINISTROIO!"
+		},
+		{
+			"tic": 2001,
+			"type": "chat",
+			"pid": 1,
+			"message": "TA EM TIME??"
+		},
+		{
+			"tic": 2094,
+			"type": "chat",
+			"pid": 2,
+			"message": "FFA"
+		},
+		{
+			"tic": 2281,
+			"type": "chat",
+			"pid": 1,
+			"message": "UE TA VERMELHO SAU"
+		},
+		{
+			"tic": 2354,
+			"type": "chat",
+			"pid": 1,
+			"message": "AQUI"
+		},
+		{
+			"tic": 2425,
+			"type": "chat",
+			"pid": 2,
+			"message": "EH A COR"
+		},
+		{
+			"tic": 2601,
+			"type": "chat",
+			"pid": 2,
+			"message": "VAI EM "
+		},
+		{
+			"tic": 2923,
+			"type": "chat",
+			"pid": 2,
+			"message": "OPTIONS > GAME OPTIONS"
+		},
+		{
+			"tic": 3033,
+			"type": "chat",
+			"pid": 2,
+			"message": "DISABLE PLAYER COLORS"
+		},
+		{
+			"tic": 7963,
+			"type": "chat",
+			"pid": 0,
+			"message": "ODIO ESSAF ASE"
+		},
+		{
+			"tic": 8116,
+			"type": "chat",
+			"pid": 0,
+			"message": "ODEIO"
+		},
+		{
+			"tic": 8380,
+			"type": "chat",
+			"pid": 0,
+			"message": "JOGO NA DOIDA"
+		},
+		{
+			"tic": 8385,
+			"type": "chat",
+			"pid": 2,
+			"message": "EH APELATIVA MESMO"
+		},
+		{
+			"tic": 8703,
+			"type": "chat",
+			"pid": 0,
+			"message": "QUAL A OPCAO DE DESATIVAR FRAG"
+		},
+		{
+			"tic": 8746,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKK"
+		},
+		{
+			"tic": 8815,
+			"type": "chat",
+			"pid": 2,
+			"message": "TEM Q PEGA O CHEETA"
+		},
+		{
+			"tic": 8870,
+			"type": "chat",
+			"pid": 2,
+			"message": "ESSE SAFADO"
+		},
+		{
+			"tic": 8942,
+			"type": "chat",
+			"pid": 2,
+			"message": "HAAAAAAGEN"
+		},
+		{
+			"tic": 9312,
+			"type": "chat",
+			"pid": 0,
+			"message": "SCOREBAR OFF"
+		},
+		{
+			"tic": 9359,
+			"type": "chat",
+			"pid": 0,
+			"message": "PRONTINHO."
+		},
+		{
+			"tic": 27891,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKK"
+		},
+		{
+			"tic": 27940,
+			"type": "chat",
+			"pid": 2,
+			"message": "SAFADO"
+		},
+		{
+			"tic": 28198,
+			"type": "chat",
+			"pid": 2,
+			"message": "PROX MAPA?"
+		},
+		{
+			"tic": 28366,
+			"type": "chat",
+			"pid": 0,
+			"message": "ATIVEI O SCOREBAR"
+		},
+		{
+			"tic": 28412,
+			"type": "chat",
+			"pid": 0,
+			"message": "CARALH OFIZ 12"
+		},
+		{
+			"tic": 28488,
+			"type": "chat",
+			"pid": 0,
+			"message": "POE DRAL"
+		}
+	],
+	"Obituaries": []
+}

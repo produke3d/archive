@@ -1,0 +1,107 @@
+{
+	"Id": "e3579b42dad40697e4fcce738f448bdb31fc0978525a3b64c3fa7077b85336e1",
+	"Name": "proDuke(v0.3) 2026.02.18 21h36m28s 1OSIRIS32 DM [Hyper(1) vs reu(2) vs lard(0) vs ZECHIBATA(1)].dmo",
+	"Inputs": 3216,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "1OSIRIS32",
+	"MapCRC": 1002530821,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 58364,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "Hyper",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "lard",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		}
+	],
+	"Tics": 804,
+	"StartDateTime": "2026-02-18 21:36:28",
+	"EndDateTime": "2026-02-18 21:36:58",
+	"Duration": "00:00:30",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 478,
+			"type": "chat",
+			"pid": 3,
+			"message": "MAS NA FASE PASSADA"
+		},
+		{
+			"tic": 495,
+			"type": "chat",
+			"pid": 0,
+			"message": "CARA "
+		},
+		{
+			"tic": 514,
+			"type": "chat",
+			"pid": 3,
+			"message": "FOI LISA"
+		},
+		{
+			"tic": 621,
+			"type": "chat",
+			"pid": 0,
+			"message": "AQUI TA TREMENDO"
+		},
+		{
+			"tic": 786,
+			"type": "chat",
+			"pid": 3,
+			"message": "AQUI UM POUCO"
+		}
+	],
+	"Obituaries": []
+}

@@ -1,0 +1,281 @@
+{
+	"Id": "abb8bfc2bc0dca10289ff81beafce61402622d6812b08659e95e8b49e116858c",
+	"Name": "proDuke(v0.3) 2026.01.04 22h41m58s e1l1 TDM [BLUE{PaDer(9)ZECHIBATA(11)} vs RED{Maduro(8)rb(9)}].dmo",
+	"Inputs": 107472,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 0,
+	"Mode": 2,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 201884668,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 9,
+			"Winner": true
+		},
+		{
+			"Id": 1,
+			"Name": "Maduro",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 8,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 11,
+			"Winner": true
+		},
+		{
+			"Id": 3,
+			"Name": "rb",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 9,
+			"Winner": false
+		}
+	],
+	"Tics": 26868,
+	"StartDateTime": "2026-01-04 22:41:58",
+	"EndDateTime": "2026-01-04 22:59:11",
+	"Duration": "00:17:13",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 237,
+			"type": "chat",
+			"pid": 1,
+			"message": "TESTE"
+		},
+		{
+			"tic": 569,
+			"type": "chat",
+			"pid": 2,
+			"message": "PADER, PEGAR VERMELHOS"
+		},
+		{
+			"tic": 10888,
+			"type": "chat",
+			"pid": 0,
+			"message": "BPA"
+		},
+		{
+			"tic": 10927,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 10931,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 10936,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 10939,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 10944,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 10949,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 17182,
+			"type": "chat",
+			"pid": 2,
+			"message": "DISPUTED"
+		},
+		{
+			"tic": 17441,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHE"
+		},
+		{
+			"tic": 17801,
+			"type": "chat",
+			"pid": 0,
+			"message": "CARLALHO"
+		},
+		{
+			"tic": 17825,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 17831,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 17834,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 17839,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 17843,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 20986,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH"
+		},
+		{
+			"tic": 20992,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH\u0004R"
+		},
+		{
+			"tic": 20996,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH,e"
+		},
+		{
+			"tic": 25900,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 25904,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 25909,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 25913,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 26693,
+			"type": "chat",
+			"pid": 1,
+			"message": "ZE GANHOU"
+		},
+		{
+			"tic": 26733,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 26783,
+			"type": "chat",
+			"pid": 2,
+			"message": "PADER QUIETO"
+		},
+		{
+			"tic": 26801,
+			"type": "chat",
+			"pid": 1,
+			"message": "11"
+		},
+		{
+			"tic": 26820,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 26868,
+			"type": "chat",
+			"pid": 0,
+			"message": "SIM"
+		},
+		{
+			"tic": 26868,
+			"type": "chat",
+			"pid": 0,
+			"message": "ME MATEI DEMAIS"
+		},
+		{
+			"tic": 26868,
+			"type": "chat",
+			"pid": 2,
+			"message": "JOGUEI TUDO Q PUDE"
+		},
+		{
+			"tic": 26868,
+			"type": "chat",
+			"pid": 2,
+			"message": "TREMENDO AQUI"
+		},
+		{
+			"tic": 26868,
+			"type": "chat",
+			"pid": 2,
+			"message": "VALEU FALERA"
+		}
+	],
+	"Obituaries": []
+}

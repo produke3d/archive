@@ -1,0 +1,357 @@
+{
+	"Id": "ba294b5a62e935ca32b9715044c52fb4c0ca7f6a493da06f3190bc6c739063e1",
+	"Name": "proDuke(v0.3) 2025.12.26 22h53m32s DCV12 DM [ZECHIBATA(0) vs LARD(-1)].dmo",
+	"Inputs": 24177,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "DCV12",
+	"MapCRC": 3515615080,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": -1,
+			"Winner": false
+		}
+	],
+	"Tics": 12109,
+	"StartDateTime": "2025-12-26 22:53:32",
+	"EndDateTime": "2025-12-26 23:01:17",
+	"Duration": "00:07:45",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 109,
+			"type": "chat",
+			"pid": 1,
+			"message": "VAMO SOH OLHAR"
+		},
+		{
+			"tic": 186,
+			"type": "chat",
+			"pid": 0,
+			"message": "OK"
+		},
+		{
+			"tic": 941,
+			"type": "chat",
+			"pid": 0,
+			"message": "FORA A MULHER ANA, OK"
+		},
+		{
+			"tic": 1375,
+			"type": "chat",
+			"pid": 0,
+			"message": "ANA + PEQUENA"
+		},
+		{
+			"tic": 1503,
+			"type": "chat",
+			"pid": 0,
+			"message": "VIXE, NAO CONSIGO ESCREVER"
+		},
+		{
+			"tic": 1577,
+			"type": "chat",
+			"pid": 0,
+			"message": "O SIMBOLOD E IGUAL"
+		},
+		{
+			"tic": 1710,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH COMO SE SHIFT TIVESSE"
+		},
+		{
+			"tic": 1770,
+			"type": "chat",
+			"pid": 0,
+			"message": "PRESSIONADO"
+		},
+		{
+			"tic": 1846,
+			"type": "chat",
+			"pid": 1,
+			"message": "EITA"
+		},
+		{
+			"tic": 2815,
+			"type": "chat",
+			"pid": 0,
+			"message": "FASE BOAZINHA, TEM GRILL E TUD"
+		},
+		{
+			"tic": 2856,
+			"type": "chat",
+			"pid": 0,
+			"message": "TUDO"
+		},
+		{
+			"tic": 2905,
+			"type": "chat",
+			"pid": 1,
+			"message": "EH"
+		},
+		{
+			"tic": 3041,
+			"type": "chat",
+			"pid": 1,
+			"message": "BEM DETALHADA"
+		},
+		{
+			"tic": 3202,
+			"type": "chat",
+			"pid": 0,
+			"message": "SO A MULHER PEQUENA Q"
+		},
+		{
+			"tic": 3291,
+			"type": "chat",
+			"pid": 0,
+			"message": "FICOU MAL FEITA"
+		},
+		{
+			"tic": 3645,
+			"type": "chat",
+			"pid": 0,
+			"message": "EITA"
+		},
+		{
+			"tic": 3674,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKK"
+		},
+		{
+			"tic": 3697,
+			"type": "chat",
+			"pid": 1,
+			"message": "PORRA"
+		},
+		{
+			"tic": 3803,
+			"type": "chat",
+			"pid": 1,
+			"message": "EXPLOSAO DA PORRA"
+		},
+		{
+			"tic": 3843,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 3965,
+			"type": "chat",
+			"pid": 1,
+			"message": "CARA EXAGERADO"
+		},
+		{
+			"tic": 4537,
+			"type": "chat",
+			"pid": 0,
+			"message": "TEM JEITO DE SER FASE PARA 4 O"
+		},
+		{
+			"tic": 4615,
+			"type": "chat",
+			"pid": 0,
+			"message": "OU 5 PESSOAS"
+		},
+		{
+			"tic": 4811,
+			"type": "chat",
+			"pid": 0,
+			"message": "OU MAIS"
+		},
+		{
+			"tic": 4878,
+			"type": "chat",
+			"pid": 1,
+			"message": "EH"
+		},
+		{
+			"tic": 5020,
+			"type": "chat",
+			"pid": 1,
+			"message": "SOH TESTANDO PRA VER"
+		},
+		{
+			"tic": 5067,
+			"type": "chat",
+			"pid": 1,
+			"message": "DAHORA"
+		},
+		{
+			"tic": 5103,
+			"type": "chat",
+			"pid": 0,
+			"message": "SIM"
+		},
+		{
+			"tic": 5203,
+			"type": "chat",
+			"pid": 1,
+			"message": "TELEPORTE NO ESPELHO"
+		},
+		{
+			"tic": 5330,
+			"type": "chat",
+			"pid": 0,
+			"message": "EU VI TB"
+		},
+		{
+			"tic": 5530,
+			"type": "chat",
+			"pid": 0,
+			"message": "RELOGIO ANTIGO"
+		},
+		{
+			"tic": 8016,
+			"type": "chat",
+			"pid": 0,
+			"message": "AREA DA BIBLIOTECA EH GRANDE"
+		},
+		{
+			"tic": 8110,
+			"type": "chat",
+			"pid": 1,
+			"message": "SECRETS BEM FEITOS"
+		},
+		{
+			"tic": 8159,
+			"type": "chat",
+			"pid": 1,
+			"message": "MAPA DAHORA"
+		},
+		{
+			"tic": 8589,
+			"type": "chat",
+			"pid": 1,
+			"message": "SECTOR OVER SECTOR"
+		},
+		{
+			"tic": 8662,
+			"type": "chat",
+			"pid": 1,
+			"message": "PRA CAARAAAALHO"
+		},
+		{
+			"tic": 9526,
+			"type": "chat",
+			"pid": 1,
+			"message": "TEM UM COFRE AQUI"
+		},
+		{
+			"tic": 9603,
+			"type": "chat",
+			"pid": 1,
+			"message": "Q N SEI ABRIR"
+		},
+		{
+			"tic": 9655,
+			"type": "chat",
+			"pid": 0,
+			"message": "SIM TB VI"
+		},
+		{
+			"tic": 9867,
+			"type": "chat",
+			"pid": 1,
+			"message": "ACHBEI"
+		},
+		{
+			"tic": 9976,
+			"type": "chat",
+			"pid": 1,
+			"message": "EH NO QUADRO"
+		},
+		{
+			"tic": 10077,
+			"type": "chat",
+			"pid": 0,
+			"message": "MASSA"
+		},
+		{
+			"tic": 10455,
+			"type": "chat",
+			"pid": 0,
+			"message": "ESSA PORTA PISCA"
+		},
+		{
+			"tic": 10645,
+			"type": "chat",
+			"pid": 1,
+			"message": "BUGADA"
+		},
+		{
+			"tic": 11422,
+			"type": "chat",
+			"pid": 0,
+			"message": "NAO TEM MOUSE HOLES"
+		},
+		{
+			"tic": 11552,
+			"type": "chat",
+			"pid": 1,
+			"message": "OPOISE"
+		},
+		{
+			"tic": 11615,
+			"type": "chat",
+			"pid": 1,
+			"message": "TBM N ENTENDI"
+		},
+		{
+			"tic": 12006,
+			"type": "chat",
+			"pid": 1,
+			"message": "PADER"
+		},
+		{
+			"tic": 12032,
+			"type": "chat",
+			"pid": 1,
+			"message": "NN"
+		},
+		{
+			"tic": 12078,
+			"type": "chat",
+			"pid": 0,
+			"message": "OK"
+		}
+	],
+	"Obituaries": []
+}

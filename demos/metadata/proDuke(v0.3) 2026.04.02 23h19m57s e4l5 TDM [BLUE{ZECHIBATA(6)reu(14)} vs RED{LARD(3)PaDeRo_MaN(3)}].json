@@ -1,0 +1,521 @@
+{
+	"Id": "a52067d74d14babe2ab422d79a822bf9fba7cb192af1a7db706d2f2b527974aa",
+	"Name": "proDuke(v0.3) 2026.04.02 23h19m57s e4l5 TDM [BLUE{ZECHIBATA(6)reu(14)} vs RED{LARD(3)PaDeRo_MaN(3)}].dmo",
+	"Inputs": 87812,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 3,
+	"Level": 4,
+	"Skill": 2,
+	"Mode": 2,
+	"Map": null,
+	"MapCRC": 2433707549,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 201884670,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 6,
+			"Winner": true
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 3,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "PaDeRo_MaN",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 3,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 14,
+			"Winner": true
+		}
+	],
+	"Tics": 21953,
+	"StartDateTime": "2026-04-02 23:19:57",
+	"EndDateTime": "2026-04-02 23:34:01",
+	"Duration": "00:14:04",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 51,
+			"type": "chat",
+			"pid": 3,
+			"message": "COISA DE JS"
+		},
+		{
+			"tic": 84,
+			"type": "chat",
+			"pid": 3,
+			"message": "EVE SER"
+		},
+		{
+			"tic": 176,
+			"type": "chat",
+			"pid": 1,
+			"message": "S"
+		},
+		{
+			"tic": 1211,
+			"type": "chat",
+			"pid": 2,
+			"message": "CARA N CONHECO ND DESSE MAPA K"
+		},
+		{
+			"tic": 1443,
+			"type": "chat",
+			"pid": 1,
+			"message": "SOH JOGA PADER"
+		},
+		{
+			"tic": 1457,
+			"type": "chat",
+			"pid": 0,
+			"message": "APRENDE PADER"
+		},
+		{
+			"tic": 1569,
+			"type": "chat",
+			"pid": 3,
+			"message": "QEUR Q EUI TE MOSTRE"
+		},
+		{
+			"tic": 1589,
+			"type": "chat",
+			"pid": 0,
+			"message": "SE ATE EU Q SOU MEDIANO"
+		},
+		{
+			"tic": 1595,
+			"type": "chat",
+			"pid": 2,
+			"message": "E Q TO FAZENDO"
+		},
+		{
+			"tic": 1626,
+			"type": "chat",
+			"pid": 3,
+			"message": "UM TOUR RAPIDO"
+		},
+		{
+			"tic": 1635,
+			"type": "chat",
+			"pid": 1,
+			"message": "SE DIVERTE AI"
+		},
+		{
+			"tic": 1648,
+			"type": "chat",
+			"pid": 0,
+			"message": "CURTO PRA CARALHO"
+		},
+		{
+			"tic": 1683,
+			"type": "chat",
+			"pid": 2,
+			"message": "MAS N SEI ND"
+		},
+		{
+			"tic": 1923,
+			"type": "chat",
+			"pid": 0,
+			"message": "SE EU Q NAO JOGO BEM..."
+		},
+		{
+			"tic": 1928,
+			"type": "chat",
+			"pid": 2,
+			"message": "NEM ONDE TEM ARMA NUNCA JOGUEI"
+		},
+		{
+			"tic": 1965,
+			"type": "chat",
+			"pid": 3,
+			"message": "VM MOSTRA PRA ELE"
+		},
+		{
+			"tic": 1971,
+			"type": "chat",
+			"pid": 2,
+			"message": "MAS VAI"
+		},
+		{
+			"tic": 1992,
+			"type": "chat",
+			"pid": 0,
+			"message": "CURTO PRA CARALHO"
+		},
+		{
+			"tic": 2018,
+			"type": "chat",
+			"pid": 2,
+			"message": "LOGO"
+		},
+		{
+			"tic": 2051,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH PQ O MAPA EH BOM"
+		},
+		{
+			"tic": 2186,
+			"type": "chat",
+			"pid": 0,
+			"message": "VAI DECORANDO"
+		},
+		{
+			"tic": 2574,
+			"type": "chat",
+			"pid": 0,
+			"message": "SE SINTA NUM TRIBUNAL"
+		},
+		{
+			"tic": 2691,
+			"type": "chat",
+			"pid": 0,
+			"message": "NUMA CIDADE DOS ANOS 90"
+		},
+		{
+			"tic": 2747,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHß\u000f"
+		},
+		{
+			"tic": 4063,
+			"type": "chat",
+			"pid": 1,
+			"message": "VC FOI HAULKERADO"
+		},
+		{
+			"tic": 4242,
+			"type": "chat",
+			"pid": 3,
+			"message": "KKKK"
+		},
+		{
+			"tic": 4287,
+			"type": "chat",
+			"pid": 3,
+			"message": "EXATO"
+		},
+		{
+			"tic": 4754,
+			"type": "chat",
+			"pid": 1,
+			"message": "TREMDEIRA SUX"
+		},
+		{
+			"tic": 4840,
+			"type": "chat",
+			"pid": 1,
+			"message": "1 SEG"
+		},
+		{
+			"tic": 4903,
+			"type": "chat",
+			"pid": 1,
+			"message": "LAG CHATO"
+		},
+		{
+			"tic": 4944,
+			"type": "chat",
+			"pid": 3,
+			"message": "JANELA"
+		},
+		{
+			"tic": 5019,
+			"type": "chat",
+			"pid": 1,
+			"message": "JA TO"
+		},
+		{
+			"tic": 5077,
+			"type": "chat",
+			"pid": 3,
+			"message": "KRA"
+		},
+		{
+			"tic": 5126,
+			"type": "chat",
+			"pid": 3,
+			"message": "EVE TER ALGO AI"
+		},
+		{
+			"tic": 5188,
+			"type": "chat",
+			"pid": 3,
+			"message": "AQUI NUNCA DEU ISSO"
+		},
+		{
+			"tic": 5199,
+			"type": "chat",
+			"pid": 1,
+			"message": "DEVE TER"
+		},
+		{
+			"tic": 5307,
+			"type": "chat",
+			"pid": 3,
+			"message": "FORMATA ISSO AE"
+		},
+		{
+			"tic": 5319,
+			"type": "chat",
+			"pid": 0,
+			"message": "TOURETTE NO MONITOR"
+		},
+		{
+			"tic": 5350,
+			"type": "chat",
+			"pid": 0,
+			"message": "OD LARD"
+		},
+		{
+			"tic": 5446,
+			"type": "chat",
+			"pid": 1,
+			"message": "3"
+		},
+		{
+			"tic": 5470,
+			"type": "chat",
+			"pid": 0,
+			"message": "CHAMA MEDICO DE MONITOR"
+		},
+		{
+			"tic": 5477,
+			"type": "chat",
+			"pid": 1,
+			"message": "2"
+		},
+		{
+			"tic": 5505,
+			"type": "chat",
+			"pid": 1,
+			"message": "1"
+		},
+		{
+			"tic": 5520,
+			"type": "chat",
+			"pid": 2,
+			"message": "GO"
+		},
+		{
+			"tic": 6855,
+			"type": "chat",
+			"pid": 0,
+			"message": "REU E SUA PONTARY"
+		},
+		{
+			"tic": 7302,
+			"type": "chat",
+			"pid": 3,
+			"message": "\\LAG"
+		},
+		{
+			"tic": 7302,
+			"type": "chat",
+			"pid": 0,
+			"message": "EITA"
+		},
+		{
+			"tic": 7406,
+			"type": "chat",
+			"pid": 1,
+			"message": "LAG"
+		},
+		{
+			"tic": 7725,
+			"type": "chat",
+			"pid": 0,
+			"message": "MOVEFIFOSIZ SEGUROU"
+		},
+		{
+			"tic": 8053,
+			"type": "chat",
+			"pid": 3,
+			"message": "CARAI"
+		},
+		{
+			"tic": 11040,
+			"type": "private",
+			"pid": 1,
+			"message": "2:BOTEI LASER NO MED"
+		},
+		{
+			"tic": 14553,
+			"type": "chat",
+			"pid": 0,
+			"message": "KK"
+		},
+		{
+			"tic": 14645,
+			"type": "chat",
+			"pid": 0,
+			"message": "QUASE SEMPRE OCORRE ISSO"
+		},
+		{
+			"tic": 14690,
+			"type": "chat",
+			"pid": 0,
+			"message": "COM A GENTE"
+		},
+		{
+			"tic": 15496,
+			"type": "chat",
+			"pid": 3,
+			"message": "OPS"
+		},
+		{
+			"tic": 15559,
+			"type": "chat",
+			"pid": 0,
+			"message": "OK"
+		},
+		{
+			"tic": 16748,
+			"type": "chat",
+			"pid": 0,
+			"message": "CARAI"
+		},
+		{
+			"tic": 16857,
+			"type": "chat",
+			"pid": 0,
+			"message": "OS 4 ALI"
+		},
+		{
+			"tic": 17297,
+			"type": "chat",
+			"pid": 0,
+			"message": "JAJA PADER DECORA O MAPA"
+		},
+		{
+			"tic": 17337,
+			"type": "chat",
+			"pid": 0,
+			"message": "DAI ADEUS"
+		},
+		{
+			"tic": 17432,
+			"type": "chat",
+			"pid": 2,
+			"message": "CAPAZ"
+		},
+		{
+			"tic": 17509,
+			"type": "chat",
+			"pid": 2,
+			"message": "TO PERDIDO"
+		},
+		{
+			"tic": 17702,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAPA PEQUENO"
+		},
+		{
+			"tic": 17980,
+			"type": "chat",
+			"pid": 1,
+			"message": "ESSA TREMEDEIRA"
+		},
+		{
+			"tic": 18075,
+			"type": "chat",
+			"pid": 1,
+			"message": "ME DA UM DESANIMO"
+		},
+		{
+			"tic": 18277,
+			"type": "chat",
+			"pid": 1,
+			"message": "QND PASSA PARECE OPENGL"
+		},
+		{
+			"tic": 18305,
+			"type": "chat",
+			"pid": 1,
+			"message": "FODA"
+		},
+		{
+			"tic": 18361,
+			"type": "chat",
+			"pid": 0,
+			"message": "CAI NUM PLAYER ALEATORY"
+		},
+		{
+			"tic": 18416,
+			"type": "chat",
+			"pid": 0,
+			"message": "JA OCORREU COMIGO"
+		},
+		{
+			"tic": 18667,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAL"
+		},
+		{
+			"tic": 21736,
+			"type": "chat",
+			"pid": 3,
+			"message": "VM NUM Q"
+		},
+		{
+			"tic": 21781,
+			"type": "chat",
+			"pid": 3,
+			"message": "PADER MANJE"
+		},
+		{
+			"tic": 21919,
+			"type": "chat",
+			"pid": 2,
+			"message": "VAI UM DECENTE"
+		},
+		{
+			"tic": 21939,
+			"type": "chat",
+			"pid": 3,
+			"message": "Q TAL RED"
+		}
+	],
+	"Obituaries": []
+}

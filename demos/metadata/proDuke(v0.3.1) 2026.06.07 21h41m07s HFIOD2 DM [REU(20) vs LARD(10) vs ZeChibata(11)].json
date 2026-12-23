@@ -1,0 +1,127 @@
+{
+	"Id": "6b5b56ea437dbe0d7c2df0974e9a3d72075f5c7b137a5580c8edadddf7107665",
+	"Name": "proDuke(v0.3.1) 2026.06.07 21h41m07s HFIOD2 DM [REU(20) vs LARD(10) vs ZeChibata(11)].dmo",
+	"Inputs": 24070,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "HFIOD2",
+	"MapCRC": 3450001864,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 50172,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 10,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 11,
+			"Winner": false
+		}
+	],
+	"Tics": 8058,
+	"StartDateTime": "2026-06-07 21:41:07",
+	"EndDateTime": "2026-06-07 21:46:16",
+	"Duration": "00:05:09",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 2060,
+			"type": "chat",
+			"pid": 1,
+			"message": "QUE DEGRAUZINHO FDPPPPPPP"
+		},
+		{
+			"tic": 2123,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKKKKKKK"
+		},
+		{
+			"tic": 2146,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 2221,
+			"type": "chat",
+			"pid": 3,
+			"message": "SIM"
+		},
+		{
+			"tic": 7625,
+			"type": "chat",
+			"pid": 0,
+			"message": "1 SEG"
+		},
+		{
+			"tic": 7733,
+			"type": "chat",
+			"pid": 1,
+			"message": "DESCANSAR"
+		},
+		{
+			"tic": 7772,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKK"
+		},
+		{
+			"tic": 7857,
+			"type": "chat",
+			"pid": 1,
+			"message": "ESPERAR PADER"
+		},
+		{
+			"tic": 7861,
+			"type": "chat",
+			"pid": 3,
+			"message": "EY TB KKKK"
+		},
+		{
+			"tic": 7972,
+			"type": "chat",
+			"pid": 0,
+			"message": "KK TAG"
+		}
+	],
+	"Obituaries": []
+}

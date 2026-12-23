@@ -1,0 +1,193 @@
+{
+	"Id": "a86387a45ba20c7ed21cc09e8e60daa31166d5da11d253a83bdaf24556d1e239",
+	"Name": "proDuke(v0.3.1) 2026.06.10 21h36m45s MANSION-FIXED DM [ZE_CHIBATA(6) vs PaDeR(18) vs LARD(20)].dmo",
+	"Inputs": 60207,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 6,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 18,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		}
+	],
+	"Tics": 20069,
+	"StartDateTime": "2026-06-10 21:36:45",
+	"EndDateTime": "2026-06-10 21:49:36",
+	"Duration": "00:12:51",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 1600,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKK PORRA"
+		},
+		{
+			"tic": 5537,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH¦\u0015"
+		},
+		{
+			"tic": 5542,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH( "
+		},
+		{
+			"tic": 8232,
+			"type": "macro",
+			"pid": 2,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 8238,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 8240,
+			"type": "macro",
+			"pid": 2,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 8242,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 8245,
+			"type": "macro",
+			"pid": 2,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 8249,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 8250,
+			"type": "macro",
+			"pid": 2,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 8251,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 8253,
+			"type": "macro",
+			"pid": 2,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 8255,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 8256,
+			"type": "macro",
+			"pid": 2,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 8263,
+			"type": "macro",
+			"pid": 2,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 8266,
+			"type": "macro",
+			"pid": 2,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 8270,
+			"type": "macro",
+			"pid": 2,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 8777,
+			"type": "chat",
+			"pid": 1,
+			"message": "CARALHO QUIS DESVIAR"
+		},
+		{
+			"tic": 10785,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH&*"
+		},
+		{
+			"tic": 10790,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH¯J"
+		},
+		{
+			"tic": 19119,
+			"type": "chat",
+			"pid": 1,
+			"message": "PORRA Q SORTE"
+		}
+	],
+	"Obituaries": []
+}

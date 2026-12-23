@@ -1,0 +1,85 @@
+{
+	"Id": "e10b356c992f3eb62dcaf9b625c1ec39ef82f9a044c5a4d5052cc14a7bf575fb",
+	"Name": "proDuke(v0.3.1) 2026.05.08 22h36m20s e4l6 DM [LARD(0) vs PaDeR(0) vs ZECHIBATA(0)].dmo",
+	"Inputs": 1470,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 3,
+	"Level": 5,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 3427111769,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 32,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 3,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 490,
+	"StartDateTime": "2026-05-08 22:36:20",
+	"EndDateTime": "2026-05-08 22:36:38",
+	"Duration": "00:00:18",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 66,
+			"type": "chat",
+			"pid": 3,
+			"message": "KKKK"
+		},
+		{
+			"tic": 96,
+			"type": "chat",
+			"pid": 2,
+			"message": "VENCI"
+		},
+		{
+			"tic": 386,
+			"type": "chat",
+			"pid": 2,
+			"message": "OU VENCEMOS"
+		}
+	],
+	"Obituaries": []
+}

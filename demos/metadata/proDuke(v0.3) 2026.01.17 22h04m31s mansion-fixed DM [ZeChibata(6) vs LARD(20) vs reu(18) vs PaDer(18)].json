@@ -1,0 +1,179 @@
+{
+	"Id": "91654b04801cbc304db479a10d39bee89ac1ac71208e8dc615b7114456087967",
+	"Name": "proDuke(v0.3) 2026.01.17 22h04m31s mansion-fixed DM [ZeChibata(6) vs LARD(20) vs reu(18) vs PaDer(18)].dmo",
+	"Inputs": 77160,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 2,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 6,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 2,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 18,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 18,
+			"Winner": false
+		}
+	],
+	"Tics": 19290,
+	"StartDateTime": "2026-01-17 22:04:31",
+	"EndDateTime": "2026-01-17 22:16:52",
+	"Duration": "00:12:21",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 161,
+			"type": "chat",
+			"pid": 0,
+			"message": "MOVEFIFOSIZ"
+		},
+		{
+			"tic": 205,
+			"type": "chat",
+			"pid": 0,
+			"message": "POE 512"
+		},
+		{
+			"tic": 4489,
+			"type": "chat",
+			"pid": 3,
+			"message": "Q  MERDA "
+		},
+		{
+			"tic": 7472,
+			"type": "chat",
+			"pid": 3,
+			"message": "TOPMA"
+		},
+		{
+			"tic": 11829,
+			"type": "macro",
+			"pid": 3,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHd."
+		},
+		{
+			"tic": 11876,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 11880,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 11885,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 11889,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 11894,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 11898,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 11902,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 11907,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 12839,
+			"type": "macro",
+			"pid": 3,
+			"message": "SE LASCOUUUUU KKKKKKKK"
+		},
+		{
+			"tic": 12845,
+			"type": "macro",
+			"pid": 3,
+			"message": "SE LASCOUUUUU KKKKKKKK"
+		},
+		{
+			"tic": 19251,
+			"type": "chat",
+			"pid": 1,
+			"message": "GG KKK"
+		},
+		{
+			"tic": 19279,
+			"type": "chat",
+			"pid": 3,
+			"message": "JOGAO"
+		}
+	],
+	"Obituaries": []
+}

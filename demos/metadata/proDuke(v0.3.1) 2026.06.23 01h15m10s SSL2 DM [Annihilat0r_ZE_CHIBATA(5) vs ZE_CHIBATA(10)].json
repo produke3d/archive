@@ -1,0 +1,93 @@
+{
+	"Id": "6f2e0cd05776871b46dd1274b624869d5a40f54c6387184b359c7cbed0b5f7fb",
+	"Name": "proDuke(v0.3.1) 2026.06.23 01h15m10s SSL2 DM [Annihilat0r_ZE_CHIBATA(5) vs ZE_CHIBATA(10)].dmo",
+	"Inputs": 16020,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "SSL2",
+	"MapCRC": 3380941664,
+	"ScoreLimit": 10,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "Annihilat0r_",
+			"Type": 0,
+			"Team": 0,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 5,
+			"Winner": false
+		}
+	],
+	"Tics": 8010,
+	"StartDateTime": "2026-06-23 01:15:10",
+	"EndDateTime": "2026-06-23 01:20:18",
+	"Duration": "00:05:08",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 2728,
+			"type": "chat",
+			"pid": 0,
+			"message": "BOAAA"
+		},
+		{
+			"tic": 3017,
+			"type": "chat",
+			"pid": 1,
+			"message": "EITA KK"
+		},
+		{
+			"tic": 7609,
+			"type": "chat",
+			"pid": 0,
+			"message": "SHOWWWW"
+		},
+		{
+			"tic": 7776,
+			"type": "chat",
+			"pid": 1,
+			"message": "FOI PARECIDO"
+		},
+		{
+			"tic": 7865,
+			"type": "chat",
+			"pid": 0,
+			"message": "SIM"
+		},
+		{
+			"tic": 7882,
+			"type": "chat",
+			"pid": 1,
+			"message": "DE PONTOS"
+		}
+	],
+	"Obituaries": []
+}

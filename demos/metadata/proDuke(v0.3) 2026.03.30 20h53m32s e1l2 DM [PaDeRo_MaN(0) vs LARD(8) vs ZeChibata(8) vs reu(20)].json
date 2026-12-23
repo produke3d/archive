@@ -1,0 +1,149 @@
+{
+	"Id": "2a48738252228d165d3e455c45161c0750ecbbe91e41bf908756bf72b467b78b",
+	"Name": "proDuke(v0.3) 2026.03.30 20h53m32s e1l2 DM [PaDeRo_MaN(0) vs LARD(8) vs ZeChibata(8) vs reu(20)].dmo",
+	"Inputs": 81888,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 1,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2725301659,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PaDeRo_MaN",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 8,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 8,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		}
+	],
+	"Tics": 20472,
+	"StartDateTime": "2026-03-30 20:53:32",
+	"EndDateTime": "2026-03-30 21:06:39",
+	"Duration": "00:13:07",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 1051,
+			"type": "chat",
+			"pid": 3,
+			"message": "SUXI"
+		},
+		{
+			"tic": 1377,
+			"type": "chat",
+			"pid": 0,
+			"message": "P;ORRA"
+		},
+		{
+			"tic": 2854,
+			"type": "chat",
+			"pid": 3,
+			"message": "NMOSSA"
+		},
+		{
+			"tic": 3087,
+			"type": "chat",
+			"pid": 0,
+			"message": "CAGADO "
+		},
+		{
+			"tic": 3345,
+			"type": "chat",
+			"pid": 2,
+			"message": "PRO EH ISSO AE"
+		},
+		{
+			"tic": 3487,
+			"type": "chat",
+			"pid": 3,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 3750,
+			"type": "chat",
+			"pid": 0,
+			"message": "VAI CHUPA DE OUTRO ZE"
+		},
+		{
+			"tic": 3938,
+			"type": "chat",
+			"pid": 2,
+			"message": "OK ENTAO ELE EH PATO"
+		},
+		{
+			"tic": 4051,
+			"type": "chat",
+			"pid": 0,
+			"message": "SIOM"
+		},
+		{
+			"tic": 11781,
+			"type": "chat",
+			"pid": 0,
+			"message": "PUTA TO FEIO"
+		},
+		{
+			"tic": 12042,
+			"type": "chat",
+			"pid": 0,
+			"message": "ME MATEI 4 EU ACHOE DE BYRRO"
+		},
+		{
+			"tic": 18049,
+			"type": "chat",
+			"pid": 3,
+			"message": "CARAI"
+		}
+	],
+	"Obituaries": []
+}

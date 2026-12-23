@@ -1,0 +1,169 @@
+{
+	"Id": "4b0ae473339852be47d33914142220da4906111caa28254267a938ff0c58fc44",
+	"Name": "proDuke(v0.3) 2026.02.03 23h24m56s JABS DM [LARD(1) vs PaDer(3) vs REU(2)].dmo",
+	"Inputs": 13491,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "JABS",
+	"MapCRC": 3848798127,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 58364,
+	"NetFlagsB": 0,
+	"NetFlagsC": 1,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 3,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		}
+	],
+	"Tics": 4520,
+	"StartDateTime": "2026-02-03 23:24:56",
+	"EndDateTime": "2026-02-03 23:27:49",
+	"Duration": "00:02:53",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 794,
+			"type": "chat",
+			"pid": 0,
+			"message": "Q MERDA"
+		},
+		{
+			"tic": 877,
+			"type": "chat",
+			"pid": 0,
+			"message": "MIJEI SEM QUERER"
+		},
+		{
+			"tic": 919,
+			"type": "chat",
+			"pid": 0,
+			"message": "LKKKK"
+		},
+		{
+			"tic": 968,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKKKK"
+		},
+		{
+			"tic": 1015,
+			"type": "chat",
+			"pid": 1,
+			"message": "KK"
+		},
+		{
+			"tic": 1042,
+			"type": "chat",
+			"pid": 1,
+			"message": ""
+		},
+		{
+			"tic": 1459,
+			"type": "chat",
+			"pid": 2,
+			"message": "BANHEIRO.MAP"
+		},
+		{
+			"tic": 1863,
+			"type": "chat",
+			"pid": 0,
+			"message": "SE FOR SUX TROCA"
+		},
+		{
+			"tic": 2508,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKKKKKKK"
+		},
+		{
+			"tic": 2685,
+			"type": "chat",
+			"pid": 0,
+			"message": "KJJJK"
+		},
+		{
+			"tic": 2782,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH MEI SUX O MAPA HEIN"
+		},
+		{
+			"tic": 2866,
+			"type": "chat",
+			"pid": 2,
+			"message": "TO CIANDO DEM AIS NISS"
+		},
+		{
+			"tic": 3040,
+			"type": "chat",
+			"pid": 2,
+			"message": "CAIDNO DE MAIS NISSO"
+		},
+		{
+			"tic": 3114,
+			"type": "chat",
+			"pid": 2,
+			"message": "DA PIPE PELO TELEPORT"
+		},
+		{
+			"tic": 4257,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH PODRED O MAPA"
+		},
+		{
+			"tic": 4345,
+			"type": "chat",
+			"pid": 2,
+			"message": "EH"
+		},
+		{
+			"tic": 4423,
+			"type": "chat",
+			"pid": 0,
+			"message": "TROCAR"
+		}
+	],
+	"Obituaries": []
+}

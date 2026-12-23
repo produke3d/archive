@@ -1,0 +1,203 @@
+{
+	"Id": "dce8631c851dd87e7b377e0e6a7bbd025368df9a7f4c9668612320388169a58d",
+	"Name": "proDuke(v0.3) 2026.01.04 22h08m58s e4l11 TDM [BLUE{PaDer(0)Maduro(0)ZECHIBATA(0)} vs RED{rb(0)}].dmo",
+	"Inputs": 8016,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 3,
+	"Level": 10,
+	"Skill": 0,
+	"Mode": 2,
+	"Map": null,
+	"MapCRC": 3848014213,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 201884668,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "Maduro",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "rb",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 2004,
+	"StartDateTime": "2026-01-04 22:08:58",
+	"EndDateTime": "2026-01-04 22:10:15",
+	"Duration": "00:01:17",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 115,
+			"type": "chat",
+			"pid": 2,
+			"message": "DA ISM PADER"
+		},
+		{
+			"tic": 155,
+			"type": "chat",
+			"pid": 1,
+			"message": "GOGOG"
+		},
+		{
+			"tic": 186,
+			"type": "chat",
+			"pid": 0,
+			"message": "AQUI PERDEMOS FEIO"
+		},
+		{
+			"tic": 221,
+			"type": "chat",
+			"pid": 2,
+			"message": "SO TREINAR UM POUCO CARA"
+		},
+		{
+			"tic": 275,
+			"type": "chat",
+			"pid": 2,
+			"message": "NAO TEM PROBLEMA"
+		},
+		{
+			"tic": 289,
+			"type": "chat",
+			"pid": 1,
+			"message": "GOGOGOGOGO"
+		},
+		{
+			"tic": 344,
+			"type": "chat",
+			"pid": 0,
+			"message": "OS DOIS MAIS RUIM NESSE MAPA"
+		},
+		{
+			"tic": 448,
+			"type": "chat",
+			"pid": 2,
+			"message": "DPS VAMOS HOLLY"
+		},
+		{
+			"tic": 476,
+			"type": "chat",
+			"pid": 2,
+			"message": "SEI LA"
+		},
+		{
+			"tic": 638,
+			"type": "chat",
+			"pid": 1,
+			"message": "QUER TROCAR O TIME ENTAO?"
+		},
+		{
+			"tic": 725,
+			"type": "chat",
+			"pid": 2,
+			"message": "ISSO"
+		},
+		{
+			"tic": 942,
+			"type": "chat",
+			"pid": 1,
+			"message": "EU E PADER?"
+		},
+		{
+			"tic": 1133,
+			"type": "chat",
+			"pid": 1,
+			"message": "OU EU E ZE"
+		},
+		{
+			"tic": 1172,
+			"type": "chat",
+			"pid": 2,
+			"message": "NEM PRECISA SAIR DO JOGO"
+		},
+		{
+			"tic": 1263,
+			"type": "chat",
+			"pid": 2,
+			"message": "SO MUDAR A COR DO TIME"
+		},
+		{
+			"tic": 1300,
+			"type": "chat",
+			"pid": 2,
+			"message": "E RESTART"
+		},
+		{
+			"tic": 1520,
+			"type": "chat",
+			"pid": 1,
+			"message": "TA VC VIRA RED ZE"
+		},
+		{
+			"tic": 1601,
+			"type": "chat",
+			"pid": 1,
+			"message": "E EU BLUE"
+		},
+		{
+			"tic": 1649,
+			"type": "chat",
+			"pid": 2,
+			"message": "OK VO VIRAR RED"
+		},
+		{
+			"tic": 1855,
+			"type": "chat",
+			"pid": 1,
+			"message": "AVISA AI"
+		},
+		{
+			"tic": 1937,
+			"type": "chat",
+			"pid": 2,
+			"message": "FEITO"
+		}
+	],
+	"Obituaries": []
+}

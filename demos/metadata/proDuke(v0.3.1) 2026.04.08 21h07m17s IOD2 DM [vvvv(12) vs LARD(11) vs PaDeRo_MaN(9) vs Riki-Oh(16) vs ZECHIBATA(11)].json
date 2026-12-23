@@ -1,0 +1,177 @@
+{
+	"Id": "6501bb1f92e3666543ccdaa50ba9ef070d20a97ad8d462a97e1e331170e7fa9c",
+	"Name": "proDuke(v0.3.1) 2026.04.08 21h07m17s IOD2 DM [vvvv(12) vs LARD(11) vs PaDeRo_MaN(9) vs Riki-Oh(16) vs ZECHIBATA(11)].dmo",
+	"Inputs": 35032,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "IOD2",
+	"MapCRC": 2973208575,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "vvvv",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 12,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 11,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "PaDeRo_MaN",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 9,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "Riki-Oh",
+			"Type": 0,
+			"Team": 1,
+			"Color": 16,
+			"Spectator": 0,
+			"Score": 16,
+			"Winner": false
+		},
+		{
+			"Id": 4,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 11,
+			"Winner": false
+		}
+	],
+	"Tics": 7009,
+	"StartDateTime": "2026-04-08 21:07:17",
+	"EndDateTime": "2026-04-08 21:11:46",
+	"Duration": "00:04:29",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 2291,
+			"type": "chat",
+			"pid": 1,
+			"message": "WE SHOUD DO 3V2 ON TDM MANSION"
+		},
+		{
+			"tic": 2424,
+			"type": "chat",
+			"pid": 4,
+			"message": "CAN BE"
+		},
+		{
+			"tic": 2516,
+			"type": "chat",
+			"pid": 0,
+			"message": "ME AND PADER"
+		},
+		{
+			"tic": 2980,
+			"type": "chat",
+			"pid": 1,
+			"message": "LETS SEE IF ALL HAVE MAP"
+		},
+		{
+			"tic": 3216,
+			"type": "chat",
+			"pid": 0,
+			"message": "GOGOO"
+		},
+		{
+			"tic": 3636,
+			"type": "chat",
+			"pid": 1,
+			"message": "I HAVE WRONG VERSIONS"
+		},
+		{
+			"tic": 3811,
+			"type": "chat",
+			"pid": 1,
+			"message": "GONNA REENTER NN"
+		},
+		{
+			"tic": 3932,
+			"type": "chat",
+			"pid": 4,
+			"message": "THIS IS FRENETIC MAP WITH 5"
+		},
+		{
+			"tic": 3986,
+			"type": "chat",
+			"pid": 4,
+			"message": "PTOPLE LOL"
+		},
+		{
+			"tic": 6898,
+			"type": "chat",
+			"pid": 0,
+			"message": "LOL"
+		},
+		{
+			"tic": 6899,
+			"type": "chat",
+			"pid": 4,
+			"message": "OH LAG"
+		},
+		{
+			"tic": 6957,
+			"type": "chat",
+			"pid": 4,
+			"message": "HEY WE CAN GO 3X2"
+		},
+		{
+			"tic": 6970,
+			"type": "chat",
+			"pid": 0,
+			"message": "GOGO 3V2"
+		},
+		{
+			"tic": 6999,
+			"type": "chat",
+			"pid": 0,
+			"message": "YE"
+		},
+		{
+			"tic": 7009,
+			"type": "chat",
+			"pid": 4,
+			"message": "BUT WE NEED TO CHANGE TEAMS"
+		}
+	],
+	"Obituaries": []
+}

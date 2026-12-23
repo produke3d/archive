@@ -1,0 +1,363 @@
+{
+	"Id": "cadd48f09b3beb13415314db80d083de60f5950589ff7d988f10279ad5ef36d1",
+	"Name": "proDuke(v0.3.1) 2026.06.28 03h31m13s redveil_v21 DM [Annihilat0r_ZE_CHIBATA(9) vs ZE_CHIBATA(10)].dmo",
+	"Inputs": 65200,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "REDVEIL_V21",
+	"MapCRC": 1251762036,
+	"ScoreLimit": 0,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "Annihilat0r_",
+			"Type": 0,
+			"Team": 0,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 9,
+			"Winner": false
+		}
+	],
+	"Tics": 32599,
+	"StartDateTime": "2026-06-28 03:31:13",
+	"EndDateTime": "2026-06-28 03:52:06",
+	"Duration": "00:20:53",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 104,
+			"type": "chat",
+			"pid": 1,
+			"message": "EH BUG DO PRODUKE"
+		},
+		{
+			"tic": 179,
+			"type": "chat",
+			"pid": 1,
+			"message": "DA ERRO DE MAPA"
+		},
+		{
+			"tic": 303,
+			"type": "chat",
+			"pid": 1,
+			"message": "DAI VC CLICA PARA PROCURAR"
+		},
+		{
+			"tic": 407,
+			"type": "chat",
+			"pid": 1,
+			"message": "DIGITA R DE REDVEIL"
+		},
+		{
+			"tic": 497,
+			"type": "chat",
+			"pid": 1,
+			"message": "ACHA O MAPA E SELECIONA"
+		},
+		{
+			"tic": 623,
+			"type": "chat",
+			"pid": 1,
+			"message": "DAI ELE DEVE SINCRONIZAR"
+		},
+		{
+			"tic": 707,
+			"type": "chat",
+			"pid": 0,
+			"message": "SIM"
+		},
+		{
+			"tic": 742,
+			"type": "chat",
+			"pid": 1,
+			"message": "E ENTENDER Q VC JA TEM O MAPA"
+		},
+		{
+			"tic": 820,
+			"type": "chat",
+			"pid": 1,
+			"message": "GO"
+		},
+		{
+			"tic": 9399,
+			"type": "macro",
+			"pid": 1,
+			"message": "HAHHAHAAHAHAAHAHAHAHAHHAHAAAH!!w<"
+		},
+		{
+			"tic": 15479,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKK"
+		},
+		{
+			"tic": 20080,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKKK"
+		},
+		{
+			"tic": 20137,
+			"type": "macro",
+			"pid": 1,
+			"message": "HAHHAHAAHAHAAHAHAHAHAHHAHAAAH!!\u0005O"
+		},
+		{
+			"tic": 20229,
+			"type": "chat",
+			"pid": 0,
+			"message": "ESSA FOI BOA"
+		},
+		{
+			"tic": 20722,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUNTER: Tiles pra que?"
+		},
+		{
+			"tic": 20965,
+			"type": "chat",
+			"pid": 0,
+			"message": "NE"
+		},
+		{
+			"tic": 26827,
+			"type": "chat",
+			"pid": 1,
+			"message": "ACABOU KK"
+		},
+		{
+			"tic": 26960,
+			"type": "chat",
+			"pid": 0,
+			"message": "XD"
+		},
+		{
+			"tic": 26975,
+			"type": "chat",
+			"pid": 1,
+			"message": "CANSED"
+		},
+		{
+			"tic": 27135,
+			"type": "chat",
+			"pid": 0,
+			"message": "OQ ACHOU"
+		},
+		{
+			"tic": 27150,
+			"type": "chat",
+			"pid": 1,
+			"message": "JOGUEI BASTANTE 2X"
+		},
+		{
+			"tic": 27197,
+			"type": "chat",
+			"pid": 1,
+			"message": "LA PELAS 12H"
+		},
+		{
+			"tic": 27265,
+			"type": "chat",
+			"pid": 1,
+			"message": "E 23H"
+		},
+		{
+			"tic": 27300,
+			"type": "chat",
+			"pid": 1,
+			"message": "CARA"
+		},
+		{
+			"tic": 27353,
+			"type": "chat",
+			"pid": 1,
+			"message": "ACHEI DAHORA"
+		},
+		{
+			"tic": 27420,
+			"type": "chat",
+			"pid": 1,
+			"message": "TEM UM STYLE"
+		},
+		{
+			"tic": 27498,
+			"type": "chat",
+			"pid": 1,
+			"message": "COMOE U COSTUMO FALAR"
+		},
+		{
+			"tic": 27566,
+			"type": "chat",
+			"pid": 1,
+			"message": "EH UM MAPA TEMATICO"
+		},
+		{
+			"tic": 27762,
+			"type": "chat",
+			"pid": 1,
+			"message": "ELE NAO EH PEQUENAO"
+		},
+		{
+			"tic": 27785,
+			"type": "chat",
+			"pid": 0,
+			"message": "SIM"
+		},
+		{
+			"tic": 27848,
+			"type": "chat",
+			"pid": 1,
+			"message": "DA PRA JOGAR X1"
+		},
+		{
+			"tic": 28100,
+			"type": "chat",
+			"pid": 1,
+			"message": "ACHO Q SE AUMENTAR MTO, NO MAX"
+		},
+		{
+			"tic": 28212,
+			"type": "chat",
+			"pid": 1,
+			"message": "UMA TORRE DE MADEIRA"
+		},
+		{
+			"tic": 28360,
+			"type": "chat",
+			"pid": 1,
+			"message": "OU UM SUBSOLO PEQUENO"
+		},
+		{
+			"tic": 28494,
+			"type": "chat",
+			"pid": 1,
+			"message": "DE REPENTE DUNGEON"
+		},
+		{
+			"tic": 28552,
+			"type": "chat",
+			"pid": 1,
+			"message": "PRISAO, SEI LA"
+		},
+		{
+			"tic": 28719,
+			"type": "chat",
+			"pid": 0,
+			"message": "SIM"
+		},
+		{
+			"tic": 28845,
+			"type": "chat",
+			"pid": 1,
+			"message": "E AQUELE EFEITO DE LUZ FORTE"
+		},
+		{
+			"tic": 28964,
+			"type": "chat",
+			"pid": 1,
+			"message": "NESSES FAROLETES"
+		},
+		{
+			"tic": 29056,
+			"type": "chat",
+			"pid": 1,
+			"message": "PARA, QUANDO ABRIR A LUZ"
+		},
+		{
+			"tic": 29207,
+			"type": "chat",
+			"pid": 1,
+			"message": "SABER Q A LUZ FORTE VEM DELES"
+		},
+		{
+			"tic": 29307,
+			"type": "chat",
+			"pid": 1,
+			"message": "DE REPENTE DEIXAR MENOS CLARO"
+		},
+		{
+			"tic": 29428,
+			"type": "chat",
+			"pid": 1,
+			"message": "MAS DEIXR TOTALEMTNE CLARO"
+		},
+		{
+			"tic": 29517,
+			"type": "chat",
+			"pid": 1,
+			"message": "EM TRIANGULO"
+		},
+		{
+			"tic": 29574,
+			"type": "chat",
+			"pid": 1,
+			"message": "VOU MANDAR NO ZAP"
+		},
+		{
+			"tic": 29724,
+			"type": "chat",
+			"pid": 0,
+			"message": "BLZ"
+		},
+		{
+			"tic": 29914,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAS FICOU LEGALZINHO NE"
+		},
+		{
+			"tic": 32388,
+			"type": "chat",
+			"pid": 1,
+			"message": "GO ZAP KKKK"
+		},
+		{
+			"tic": 32489,
+			"type": "chat",
+			"pid": 1,
+			"message": "GG"
+		},
+		{
+			"tic": 32509,
+			"type": "chat",
+			"pid": 0,
+			"message": "TA"
+		},
+		{
+			"tic": 32559,
+			"type": "chat",
+			"pid": 0,
+			"message": "GG"
+		}
+	],
+	"Obituaries": []
+}

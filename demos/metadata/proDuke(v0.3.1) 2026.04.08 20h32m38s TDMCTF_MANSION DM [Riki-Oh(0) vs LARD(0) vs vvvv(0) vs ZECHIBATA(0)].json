@@ -1,0 +1,101 @@
+{
+	"Id": "1197919fb7af234b42a0e53b6c17891e9160ee474e86a402dce33c7ab4fa42da",
+	"Name": "proDuke(v0.3.1) 2026.04.08 20h32m38s TDMCTF_MANSION DM [Riki-Oh(0) vs LARD(0) vs vvvv(0) vs ZECHIBATA(0)].dmo",
+	"Inputs": 5144,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "TDMCTF_MANSION",
+	"MapCRC": 64486710,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "Riki-Oh",
+			"Type": 0,
+			"Team": 1,
+			"Color": 16,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "vvvv",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 1286,
+	"StartDateTime": "2026-04-08 20:32:38",
+	"EndDateTime": "2026-04-08 20:33:27",
+	"Duration": "00:00:49",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 813,
+			"type": "chat",
+			"pid": 2,
+			"message": "TOO BIG_"
+		},
+		{
+			"tic": 935,
+			"type": "chat",
+			"pid": 1,
+			"message": "FOR 4 MAYBE"
+		},
+		{
+			"tic": 1101,
+			"type": "chat",
+			"pid": 2,
+			"message": "2V2___"
+		},
+		{
+			"tic": 1147,
+			"type": "chat",
+			"pid": 1,
+			"message": "LETS DO COMMON MANSION"
+		}
+	],
+	"Obituaries": []
+}

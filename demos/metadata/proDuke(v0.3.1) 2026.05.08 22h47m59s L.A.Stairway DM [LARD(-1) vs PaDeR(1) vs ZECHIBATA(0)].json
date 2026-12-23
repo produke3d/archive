@@ -1,0 +1,145 @@
+{
+	"Id": "054482c5f6855ad227a9048b7c52c99694c2c9d9eba4d437e876b9117a30495f",
+	"Name": "proDuke(v0.3.1) 2026.05.08 22h47m59s L.A.Stairway DM [LARD(-1) vs PaDeR(1) vs ZECHIBATA(0)].dmo",
+	"Inputs": 8568,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "L.A.STAIRWAY",
+	"MapCRC": 1635563449,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 32,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": -1,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 3,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 2856,
+	"StartDateTime": "2026-05-08 22:47:59",
+	"EndDateTime": "2026-05-08 22:49:48",
+	"Duration": "00:01:49",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 110,
+			"type": "chat",
+			"pid": 1,
+			"message": "NOSSA"
+		},
+		{
+			"tic": 261,
+			"type": "chat",
+			"pid": 1,
+			"message": "NEM SABIA Q ESSE MAPA ABRIA"
+		},
+		{
+			"tic": 365,
+			"type": "chat",
+			"pid": 3,
+			"message": "STAIRWAY TO HEAVEN?"
+		},
+		{
+			"tic": 389,
+			"type": "chat",
+			"pid": 2,
+			"message": "FOI ALEATORIO"
+		},
+		{
+			"tic": 556,
+			"type": "chat",
+			"pid": 1,
+			"message": "EU QUE FIZ ESSE MAPA"
+		},
+		{
+			"tic": 625,
+			"type": "chat",
+			"pid": 1,
+			"message": "A ANOS ATRAS"
+		},
+		{
+			"tic": 1982,
+			"type": "chat",
+			"pid": 1,
+			"message": "EXPERIMENTA CAIR NO ABISMO"
+		},
+		{
+			"tic": 1987,
+			"type": "chat",
+			"pid": 2,
+			"message": "MAPA DOIDO"
+		},
+		{
+			"tic": 2076,
+			"type": "chat",
+			"pid": 2,
+			"message": "DIFICIL"
+		},
+		{
+			"tic": 2434,
+			"type": "chat",
+			"pid": 3,
+			"message": "MAPA BACKROOMS"
+		},
+		{
+			"tic": 2453,
+			"type": "chat",
+			"pid": 1,
+			"message": "ESSE MAPA FICA BOM COM JET"
+		},
+		{
+			"tic": 2577,
+			"type": "chat",
+			"pid": 1,
+			"message": "VO POR"
+		},
+		{
+			"tic": 2659,
+			"type": "chat",
+			"pid": 1,
+			"message": "PRA COMECAR COM JAT"
+		}
+	],
+	"Obituaries": []
+}

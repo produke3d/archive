@@ -1,0 +1,317 @@
+{
+	"Id": "61c98ae5a3168eebb2e2cdb4c3e501c3310d13e1db42221339b07f1c8489e857",
+	"Name": "proDuke(v0.3) 2026.02.10 22h45m43s e4l11 DM [papudo(20) vs reu(16) vs LARD(10) vs ZeChibata(4)].dmo",
+	"Inputs": 128657,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 3,
+	"Level": 10,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 3848014213,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "papudo",
+			"Type": 0,
+			"Team": 2,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 1,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 16,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 10,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 4,
+			"Winner": false
+		}
+	],
+	"Tics": 32187,
+	"StartDateTime": "2026-02-10 22:45:43",
+	"EndDateTime": "2026-02-10 23:06:20",
+	"Duration": "00:20:37",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 587,
+			"type": "chat",
+			"pid": 0,
+			"message": "LAGADO"
+		},
+		{
+			"tic": 630,
+			"type": "chat",
+			"pid": 0,
+			"message": "PCCNET"
+		},
+		{
+			"tic": 637,
+			"type": "chat",
+			"pid": 2,
+			"message": "S"
+		},
+		{
+			"tic": 4300,
+			"type": "chat",
+			"pid": 0,
+			"message": "LAG"
+		},
+		{
+			"tic": 4300,
+			"type": "chat",
+			"pid": 1,
+			"message": "TESTE"
+		},
+		{
+			"tic": 4300,
+			"type": "chat",
+			"pid": 2,
+			"message": "LAG"
+		},
+		{
+			"tic": 4488,
+			"type": "chat",
+			"pid": 0,
+			"message": "NET BUFADA"
+		},
+		{
+			"tic": 4571,
+			"type": "chat",
+			"pid": 0,
+			"message": "IC2 ROX"
+		},
+		{
+			"tic": 4670,
+			"type": "chat",
+			"pid": 0,
+			"message": "HDUKE ROX"
+		},
+		{
+			"tic": 5216,
+			"type": "chat",
+			"pid": 1,
+			"message": "GO"
+		},
+		{
+			"tic": 12856,
+			"type": "chat",
+			"pid": 2,
+			"message": "SEM PADER SEM OUT"
+		},
+		{
+			"tic": 12987,
+			"type": "chat",
+			"pid": 3,
+			"message": "EH"
+		},
+		{
+			"tic": 13920,
+			"type": "chat",
+			"pid": 0,
+			"message": "Q LAG"
+		},
+		{
+			"tic": 13920,
+			"type": "chat",
+			"pid": 0,
+			"message": "PCCNET"
+		},
+		{
+			"tic": 14225,
+			"type": "chat",
+			"pid": 2,
+			"message": "ORUAM NET"
+		},
+		{
+			"tic": 14330,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 14552,
+			"type": "chat",
+			"pid": 3,
+			"message": "MARACANA NET"
+		},
+		{
+			"tic": 14721,
+			"type": "chat",
+			"pid": 0,
+			"message": "TA MALUCO"
+		},
+		{
+			"tic": 14895,
+			"type": "chat",
+			"pid": 0,
+			"message": "XINGNET"
+		},
+		{
+			"tic": 15038,
+			"type": "chat",
+			"pid": 0,
+			"message": "KD O PLC ZE"
+		},
+		{
+			"tic": 15231,
+			"type": "chat",
+			"pid": 0,
+			"message": "PLC URGENTE"
+		},
+		{
+			"tic": 15234,
+			"type": "chat",
+			"pid": 3,
+			"message": "TA VINDO DE NAVIO"
+		},
+		{
+			"tic": 15313,
+			"type": "chat",
+			"pid": 3,
+			"message": "SHIPPING"
+		},
+		{
+			"tic": 15465,
+			"type": "chat",
+			"pid": 3,
+			"message": "AQUI TA MIMO"
+		},
+		{
+			"tic": 15466,
+			"type": "chat",
+			"pid": 0,
+			"message": "TA VINDO DE CARRO DE BOI DA "
+		},
+		{
+			"tic": 15510,
+			"type": "chat",
+			"pid": 0,
+			"message": "CHINA"
+		},
+		{
+			"tic": 15638,
+			"type": "chat",
+			"pid": 2,
+			"message": "TO USANDO PLC DA SABESP"
+		},
+		{
+			"tic": 15663,
+			"type": "chat",
+			"pid": 3,
+			"message": "WIFI 5GHZ"
+		},
+		{
+			"tic": 15785,
+			"type": "chat",
+			"pid": 2,
+			"message": "VIA LUMINARIA DE AGUA"
+		},
+		{
+			"tic": 15912,
+			"type": "chat",
+			"pid": 0,
+			"message": "RAFABNET"
+		},
+		{
+			"tic": 16078,
+			"type": "chat",
+			"pid": 2,
+			"message": "GOL"
+		},
+		{
+			"tic": 16169,
+			"type": "chat",
+			"pid": 1,
+			"message": "COMPETIDOR DIRETO"
+		},
+		{
+			"tic": 16257,
+			"type": "chat",
+			"pid": 1,
+			"message": "DA ORUAM NET"
+		},
+		{
+			"tic": 16345,
+			"type": "chat",
+			"pid": 1,
+			"message": "RAFABNET VS ORUAM"
+		},
+		{
+			"tic": 31883,
+			"type": "chat",
+			"pid": 0,
+			"message": "EROX"
+		},
+		{
+			"tic": 31901,
+			"type": "chat",
+			"pid": 1,
+			"message": "GG"
+		},
+		{
+			"tic": 31922,
+			"type": "chat",
+			"pid": 0,
+			"message": "HDUKE ROX"
+		},
+		{
+			"tic": 31959,
+			"type": "chat",
+			"pid": 0,
+			"message": ":D"
+		},
+		{
+			"tic": 32060,
+			"type": "macro",
+			"pid": 3,
+			"message": "CHEETAH: Essa fase nao!! Vou qu}"
+		},
+		{
+			"tic": 32158,
+			"type": "macro",
+			"pid": 3,
+			"message": "LARD: www.hduke.com.br"
+		}
+	],
+	"Obituaries": []
+}

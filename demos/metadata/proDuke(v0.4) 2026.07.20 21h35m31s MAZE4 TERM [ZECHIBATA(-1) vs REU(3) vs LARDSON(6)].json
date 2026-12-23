@@ -1,0 +1,244 @@
+{
+	"Id": "5fc65856f6ceb7e198f1896dfc9643a3baa40de56cb7c16466abaad28c3da51e",
+	"Name": "proDuke(v0.4) 2026.07.20 21h35m31s MAZE4 TERM [ZECHIBATA(-1) vs REU(3) vs LARDSON(6)].dmo",
+	"Inputs": 13701,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 3,
+	"Mode": 9,
+	"Map": "MAZE4",
+	"MapCRC": 183702118,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 6292476,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 4,
+			"Spectator": 0,
+			"Score": -1,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 3,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARDSON",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 6,
+			"Winner": false
+		}
+	],
+	"Tics": 4567,
+	"StartDateTime": "2026-07-20 21:35:31",
+	"EndDateTime": "2026-07-20 21:38:26",
+	"Duration": "00:02:55",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 1323,
+			"type": "chat",
+			"pid": 1,
+			"message": "Q XIT KKKK"
+		},
+		{
+			"tic": 1429,
+			"type": "chat",
+			"pid": 2,
+			"message": "TERM ENCOLHIDO?"
+		},
+		{
+			"tic": 1432,
+			"type": "chat",
+			"pid": 1,
+			"message": "VC FUGINDO EPQUENO RAPIDO"
+		},
+		{
+			"tic": 1570,
+			"type": "chat",
+			"pid": 1,
+			"message": "SIM"
+		},
+		{
+			"tic": 1652,
+			"type": "chat",
+			"pid": 2,
+			"message": "N DEVERIA VOLTAR?"
+		},
+		{
+			"tic": 1673,
+			"type": "chat",
+			"pid": 1,
+			"message": "NUNCA FIZ PRA DESENCOLHER"
+		},
+		{
+			"tic": 1807,
+			"type": "chat",
+			"pid": 2,
+			"message": "AAA OK"
+		},
+		{
+			"tic": 3993,
+			"type": "chat",
+			"pid": 2,
+			"message": "DEVERIA TER TIRTADO"
+		},
+		{
+			"tic": 4033,
+			"type": "chat",
+			"pid": 2,
+			"message": "OUTLINES"
+		},
+		{
+			"tic": 4282,
+			"type": "chat",
+			"pid": 2,
+			"message": "VO TIRAR"
+		},
+		{
+			"tic": 4449,
+			"type": "chat",
+			"pid": 1,
+			"message": "EU ACH OQ TA MLEHOR COM KKK"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 229,
+			"pid": 1,
+			"kid": 1,
+			"type": 5,
+			"frozen": 0,
+			"sect": 10,
+			"x": -2826,
+			"y": -4955,
+			"z": -132
+		},
+		{
+			"tic": 946,
+			"pid": 1,
+			"kid": 2,
+			"type": 9,
+			"frozen": 0,
+			"sect": 2,
+			"x": 8161,
+			"y": 2725,
+			"z": 6743
+		},
+		{
+			"tic": 1262,
+			"pid": 1,
+			"kid": 1,
+			"type": 5,
+			"frozen": 0,
+			"sect": 2,
+			"x": 12000,
+			"y": -944,
+			"z": 6956
+		},
+		{
+			"tic": 2429,
+			"pid": 0,
+			"kid": 2,
+			"type": 5,
+			"frozen": 0,
+			"sect": 2,
+			"x": 12190,
+			"y": -1059,
+			"z": 12287
+		},
+		{
+			"tic": 2658,
+			"pid": 1,
+			"kid": 2,
+			"type": 5,
+			"frozen": 0,
+			"sect": 19,
+			"x": 11867,
+			"y": 904,
+			"z": 296
+		},
+		{
+			"tic": 3617,
+			"pid": 1,
+			"kid": 2,
+			"type": 9,
+			"frozen": 0,
+			"sect": 19,
+			"x": 7741,
+			"y": -988,
+			"z": -1115
+		},
+		{
+			"tic": 3755,
+			"pid": 0,
+			"kid": 2,
+			"type": 5,
+			"frozen": 0,
+			"sect": 0,
+			"x": 5039,
+			"y": -4107,
+			"z": -1198
+		},
+		{
+			"tic": 3872,
+			"pid": 1,
+			"kid": 2,
+			"type": 9,
+			"frozen": 0,
+			"sect": 10,
+			"x": -4194,
+			"y": -1020,
+			"z": 5100
+		},
+		{
+			"tic": 4059,
+			"pid": 0,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 2,
+			"x": 13403,
+			"y": 3672,
+			"z": 6666
+		},
+		{
+			"tic": 4305,
+			"pid": 2,
+			"kid": 1,
+			"type": 1,
+			"frozen": 1,
+			"sect": 19,
+			"x": 8283,
+			"y": -1861,
+			"z": -1280
+		}
+	]
+}

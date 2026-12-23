@@ -1,0 +1,76 @@
+{
+	"Id": "1760af816c151267e161b40d932e877cbbcb262f107a42c41db74f1e4275a5ec",
+	"Name": "proDuke(v0.3.1) 2026.04.25 23h18m32s tdmctf_hollywood TDM [BLUE{PaDeR(0)LARD(0)} vs RED{ZECHIBATA(0)reu(0)}].dmo",
+	"Inputs": 384,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 2,
+	"Map": "TDMCTF_HOLLYWOOD",
+	"MapCRC": 3996642091,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 201884668,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 96,
+	"StartDateTime": "2026-04-25 23:18:32",
+	"EndDateTime": "2026-04-25 23:18:35",
+	"Duration": "00:00:03",
+	"Finished": false,
+	"Chat": [],
+	"Obituaries": []
+}

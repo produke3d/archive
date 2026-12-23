@@ -1,0 +1,253 @@
+{
+	"Id": "e50746fb4835b8635edbc82982970a7a4bf4df8e642d31cd3771d08e1ad195ff",
+	"Name": "proDuke(v0.4) 2026.10.17 13h57m54s IOD2 DM [^_UNDER_^(1) vs ZECHIBATA(2)].dmo",
+	"Inputs": 11994,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "IOD2",
+	"MapCRC": 2973208575,
+	"ScoreLimit": 15,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 32,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 0,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "^|UNDER|^",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		}
+	],
+	"Tics": 5997,
+	"StartDateTime": "2026-10-17 13:57:54",
+	"EndDateTime": "2026-10-17 14:01:44",
+	"Duration": "00:03:50",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 41,
+			"type": "chat",
+			"pid": 1,
+			"message": "BOA"
+		},
+		{
+			"tic": 308,
+			"type": "chat",
+			"pid": 1,
+			"message": "TESTE NUKEMNET LARD VERSION OK"
+		},
+		{
+			"tic": 2095,
+			"type": "rts",
+			"pid": 1,
+			"message": "padero_4.rts:0xf406a988:-1"
+		},
+		{
+			"tic": 2844,
+			"type": "chat",
+			"pid": 1,
+			"message": "TA SEM ARMA REAPARECER KK"
+		},
+		{
+			"tic": 3053,
+			"type": "chat",
+			"pid": 0,
+			"message": "HUM"
+		},
+		{
+			"tic": 3129,
+			"type": "chat",
+			"pid": 1,
+			"message": "EH SO IR NOS PRESETS"
+		},
+		{
+			"tic": 3246,
+			"type": "chat",
+			"pid": 1,
+			"message": "NEW GAME - NETFLASGS"
+		},
+		{
+			"tic": 3364,
+			"type": "chat",
+			"pid": 1,
+			"message": "TEM O PRESET CLASSIC"
+		},
+		{
+			"tic": 3585,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAS TEM Q SAIR"
+		},
+		{
+			"tic": 3747,
+			"type": "chat",
+			"pid": 0,
+			"message": "OU DA PRA FAZER AQUI"
+		},
+		{
+			"tic": 4096,
+			"type": "chat",
+			"pid": 1,
+			"message": "DA PRA"
+		},
+		{
+			"tic": 4145,
+			"type": "chat",
+			"pid": 1,
+			"message": "FAZER AQUI"
+		},
+		{
+			"tic": 4189,
+			"type": "chat",
+			"pid": 1,
+			"message": "NO NEW GAME"
+		},
+		{
+			"tic": 4445,
+			"type": "chat",
+			"pid": 1,
+			"message": "POE NETPLAY OPTIOS"
+		},
+		{
+			"tic": 4513,
+			"type": "chat",
+			"pid": 1,
+			"message": "DAI PRESET"
+		},
+		{
+			"tic": 4573,
+			"type": "chat",
+			"pid": 1,
+			"message": "DAI MUDA"
+		},
+		{
+			"tic": 4614,
+			"type": "chat",
+			"pid": 1,
+			"message": "DE CLASSIC"
+		},
+		{
+			"tic": 4666,
+			"type": "chat",
+			"pid": 1,
+			"message": "PRA OUTRA COISA"
+		},
+		{
+			"tic": 4714,
+			"type": "chat",
+			"pid": 1,
+			"message": "DAI VOLTA PRA"
+		},
+		{
+			"tic": 4751,
+			"type": "chat",
+			"pid": 1,
+			"message": "CLASSIC"
+		},
+		{
+			"tic": 4850,
+			"type": "chat",
+			"pid": 1,
+			"message": "ELE RESETA PARA O"
+		},
+		{
+			"tic": 4884,
+			"type": "chat",
+			"pid": 1,
+			"message": "PADRAO"
+		},
+		{
+			"tic": 4951,
+			"type": "chat",
+			"pid": 1,
+			"message": "QUE EH RESPAWN"
+		},
+		{
+			"tic": 5360,
+			"type": "chat",
+			"pid": 1,
+			"message": "EU TB POSSO DAR NEW GAME"
+		},
+		{
+			"tic": 5391,
+			"type": "chat",
+			"pid": 1,
+			"message": "POR AQUI"
+		},
+		{
+			"tic": 5451,
+			"type": "chat",
+			"pid": 1,
+			"message": "SE QUISER"
+		},
+		{
+			"tic": 5644,
+			"type": "chat",
+			"pid": 0,
+			"message": "POEM AIO"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 912,
+			"pid": 0,
+			"kid": 1,
+			"type": 5,
+			"frozen": 0,
+			"sect": 32,
+			"x": -324,
+			"y": -8118,
+			"z": -9289
+		},
+		{
+			"tic": 1400,
+			"pid": 1,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 16,
+			"x": 10741,
+			"y": -4237,
+			"z": -32988
+		},
+		{
+			"tic": 2019,
+			"pid": 0,
+			"kid": 1,
+			"type": 2,
+			"frozen": 0,
+			"sect": 0,
+			"x": 485,
+			"y": -7003,
+			"z": -20604
+		}
+	]
+}

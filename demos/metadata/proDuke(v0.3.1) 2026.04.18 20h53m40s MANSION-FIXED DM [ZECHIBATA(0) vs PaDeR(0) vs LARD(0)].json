@@ -1,0 +1,79 @@
+{
+	"Id": "064f2fb6c8645ac028b12ba5aac9c5675e32283e7113445190890fe52fe1e8cf",
+	"Name": "proDuke(v0.3.1) 2026.04.18 20h53m40s MANSION-FIXED DM [ZECHIBATA(0) vs PaDeR(0) vs LARD(0)].dmo",
+	"Inputs": 1152,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 50172,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 384,
+	"StartDateTime": "2026-04-18 20:53:40",
+	"EndDateTime": "2026-04-18 20:53:54",
+	"Duration": "00:00:14",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 128,
+			"type": "chat",
+			"pid": 0,
+			"message": "AGORA TOU MAIS ESQUENTED"
+		},
+		{
+			"tic": 132,
+			"type": "chat",
+			"pid": 2,
+			"message": "VA,O RED"
+		}
+	],
+	"Obituaries": []
+}

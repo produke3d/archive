@@ -1,0 +1,76 @@
+{
+	"Id": "378b42df861408c781a777cbe9c85b34ae3454731e2dad11468c57bef676dba4",
+	"Name": "proDuke(v0.4) 2026.07.17 23h54m07s E1L1 DM [LARDSON(0) vs ANNIHILAT0R(0) vs ZECHIBATA(0) vs REU(0)].dmo",
+	"Inputs": 976,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 3,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARDSON",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ANNIHILAT0R",
+			"Type": 0,
+			"Team": 0,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 244,
+	"StartDateTime": "2026-07-17 23:54:07",
+	"EndDateTime": "2026-07-17 23:54:16",
+	"Duration": "00:00:09",
+	"Finished": false,
+	"Chat": [],
+	"Obituaries": []
+}

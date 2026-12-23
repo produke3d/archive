@@ -1,0 +1,277 @@
+{
+	"Id": "37386aa4d290a203eac39d193b3cf76687a4f19266564bb2a84a1a39b9c622fd",
+	"Name": "proDuke(v0.3.1) 2026.05.31 22h56m55s lab2 DM [reu(12) vs LARD(2) vs ZeChibata(6)].dmo",
+	"Inputs": 52879,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "LAB2",
+	"MapCRC": 2791760129,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 12,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 6,
+			"Winner": false
+		}
+	],
+	"Tics": 17697,
+	"StartDateTime": "2026-05-31 22:56:55",
+	"EndDateTime": "2026-05-31 23:08:15",
+	"Duration": "00:11:20",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 2525,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKK MDS"
+		},
+		{
+			"tic": 2732,
+			"type": "chat",
+			"pid": 2,
+			"message": "MIILAGRE KK"
+		},
+		{
+			"tic": 5466,
+			"type": "chat",
+			"pid": 0,
+			"message": "SUX"
+		},
+		{
+			"tic": 10004,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKK"
+		},
+		{
+			"tic": 10062,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 14430,
+			"type": "chat",
+			"pid": 0,
+			"message": "PQP"
+		},
+		{
+			"tic": 14552,
+			"type": "chat",
+			"pid": 2,
+			"message": "SINISTRO"
+		},
+		{
+			"tic": 14555,
+			"type": "chat",
+			"pid": 0,
+			"message": "PADERO QUITOU DO GRUPO"
+		},
+		{
+			"tic": 14651,
+			"type": "chat",
+			"pid": 2,
+			"message": "DO NAD"
+		},
+		{
+			"tic": 14705,
+			"type": "chat",
+			"pid": 1,
+			"message": "MDS"
+		},
+		{
+			"tic": 14709,
+			"type": "chat",
+			"pid": 2,
+			"message": "NAO ENTENDI"
+		},
+		{
+			"tic": 14778,
+			"type": "chat",
+			"pid": 2,
+			"message": "ERA TDM CARALHO"
+		},
+		{
+			"tic": 14814,
+			"type": "chat",
+			"pid": 0,
+			"message": "SOH PQ MINHA MINA ZUOU"
+		},
+		{
+			"tic": 14864,
+			"type": "chat",
+			"pid": 2,
+			"message": "SO PQ ELE PERDIA?"
+		},
+		{
+			"tic": 14894,
+			"type": "chat",
+			"pid": 2,
+			"message": "MEU DEUS"
+		},
+		{
+			"tic": 15185,
+			"type": "chat",
+			"pid": 1,
+			"message": "CARAIO"
+		},
+		{
+			"tic": 15945,
+			"type": "chat",
+			"pid": 2,
+			"message": "FICA FODA INTEGRAR A TURMA ASS"
+		},
+		{
+			"tic": 15999,
+			"type": "chat",
+			"pid": 2,
+			"message": "ASSIM"
+		},
+		{
+			"tic": 16093,
+			"type": "chat",
+			"pid": 0,
+			"message": "POISE MANO"
+		},
+		{
+			"tic": 16311,
+			"type": "chat",
+			"pid": 0,
+			"message": "EU TENHO PACIENCIA DE JO"
+		},
+		{
+			"tic": 16366,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAS EH FODA"
+		},
+		{
+			"tic": 16446,
+			"type": "chat",
+			"pid": 0,
+			"message": "PADER NAO AJUDA"
+		},
+		{
+			"tic": 16495,
+			"type": "chat",
+			"pid": 2,
+			"message": "QUE JOGAVA CAXANGA"
+		},
+		{
+			"tic": 16565,
+			"type": "chat",
+			"pid": 2,
+			"message": "EU TB TENHO PACIENCIA"
+		},
+		{
+			"tic": 16813,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH FODA"
+		},
+		{
+			"tic": 16964,
+			"type": "chat",
+			"pid": 2,
+			"message": "ELE SO TA ESQUENTADO"
+		},
+		{
+			"tic": 17033,
+			"type": "chat",
+			"pid": 2,
+			"message": "CREIO Q LOGO VOLTA"
+		},
+		{
+			"tic": 17133,
+			"type": "chat",
+			"pid": 2,
+			"message": "ATE PQ NUNCA FERIMOS"
+		},
+		{
+			"tic": 17207,
+			"type": "chat",
+			"pid": 2,
+			"message": "ELE COMO HUNTER"
+		},
+		{
+			"tic": 17267,
+			"type": "chat",
+			"pid": 2,
+			"message": "NAO EH NADA GRAVE"
+		},
+		{
+			"tic": 17320,
+			"type": "chat",
+			"pid": 2,
+			"message": "SOMOS TODOS DA "
+		},
+		{
+			"tic": 17331,
+			"type": "chat",
+			"pid": 0,
+			"message": "VO FALA COM ELE"
+		},
+		{
+			"tic": 17362,
+			"type": "chat",
+			"pid": 2,
+			"message": "DIREITA, ETC"
+		},
+		{
+			"tic": 17423,
+			"type": "chat",
+			"pid": 2,
+			"message": "FALE PVF"
+		},
+		{
+			"tic": 17606,
+			"type": "chat",
+			"pid": 1,
+			"message": "MANDEI UM AUDIO PRA ELE AQUI"
+		}
+	],
+	"Obituaries": []
+}

@@ -1,0 +1,129 @@
+{
+	"Id": "23bb10b428cdae0e994ae402403616cb3d8652f726668b1e58395752668c01a4",
+	"Name": "proDuke(v0.4) 2026.09.16 20h29m03s MANSION-FIXED TDM [RED{REU(2)ZECHIBATA(0)}].dmo",
+	"Inputs": 5188,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 2,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 201884668,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "5080",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "NNGAMER",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 1349,
+	"StartDateTime": "2026-09-16 20:29:03",
+	"EndDateTime": "2026-09-16 20:29:54",
+	"Duration": "00:00:51",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 672,
+			"type": "chat",
+			"pid": 3,
+			"message": "ICHE AQUI TREMENDO KKKK"
+		},
+		{
+			"tic": 960,
+			"type": "chat",
+			"pid": 3,
+			"message": "DEPOIS Q BUGO LA"
+		},
+		{
+			"tic": 1146,
+			"type": "chat",
+			"pid": 3,
+			"message": "EU VOU SAI E ENTRA DE NOVO"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 438,
+			"pid": 3,
+			"kid": 1,
+			"type": 5,
+			"frozen": 0,
+			"sect": 234,
+			"x": 3231,
+			"y": -5705,
+			"z": -48512
+		},
+		{
+			"tic": 541,
+			"pid": 1,
+			"kid": 0,
+			"type": 3,
+			"frozen": 0,
+			"sect": 150,
+			"x": 3915,
+			"y": -10233,
+			"z": -41798
+		},
+		{
+			"tic": 863,
+			"pid": 0,
+			"kid": 1,
+			"type": 5,
+			"frozen": 0,
+			"sect": 172,
+			"x": -9381,
+			"y": -8398,
+			"z": -32773
+		}
+	]
+}

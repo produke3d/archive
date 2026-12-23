@@ -1,0 +1,115 @@
+{
+	"Id": "3fa3821a9ba29eb31ed69f8aa900a8f0e1237937b8661d5fef274d0f3cb759dc",
+	"Name": "proDuke(v0.3.1) 2026.06.29 21h41m56s e1l2 DM [REU(1) vs ZeChibata(1) vs LARD(3)].dmo",
+	"Inputs": 7137,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 1,
+	"Skill": 3,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2725301659,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 0,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 3,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 3,
+			"Winner": false
+		}
+	],
+	"Tics": 2379,
+	"StartDateTime": "2026-06-29 21:41:56",
+	"EndDateTime": "2026-06-29 21:43:27",
+	"Duration": "00:01:31",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 65,
+			"type": "chat",
+			"pid": 1,
+			"message": "QUEM PERDE ESCOLHE"
+		},
+		{
+			"tic": 1935,
+			"type": "chat",
+			"pid": 1,
+			"message": "UE PORTA NAO ABRE"
+		},
+		{
+			"tic": 1976,
+			"type": "chat",
+			"pid": 2,
+			"message": "TA SEM OS CARD"
+		},
+		{
+			"tic": 2019,
+			"type": "chat",
+			"pid": 1,
+			"message": "TA SEM CHAVE"
+		},
+		{
+			"tic": 2054,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 2146,
+			"type": "chat",
+			"pid": 0,
+			"message": "CRIADO ERRADO"
+		},
+		{
+			"tic": 2173,
+			"type": "chat",
+			"pid": 2,
+			"message": "XO ARRUMAR"
+		},
+		{
+			"tic": 2188,
+			"type": "chat",
+			"pid": 0,
+			"message": "XO ARRUMA"
+		}
+	],
+	"Obituaries": []
+}

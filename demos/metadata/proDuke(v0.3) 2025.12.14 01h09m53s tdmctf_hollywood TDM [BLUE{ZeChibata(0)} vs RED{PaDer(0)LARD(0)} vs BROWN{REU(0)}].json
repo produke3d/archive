@@ -1,0 +1,107 @@
+{
+	"Id": "259a265326c42656686ffe9d4387fd7f5f0b686f45737fe4787d4e02e0eccf4a",
+	"Name": "proDuke(v0.3) 2025.12.14 01h09m53s tdmctf_hollywood TDM [BLUE{ZeChibata(0)} vs RED{PaDer(0)LARD(0)} vs BROWN{REU(0)}].dmo",
+	"Inputs": 2724,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 2,
+	"Map": "TDMCTF_HOLLYWOOD",
+	"MapCRC": 3141075630,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 201884668,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 4,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 681,
+	"StartDateTime": "2025-12-14 01:09:53",
+	"EndDateTime": "2025-12-14 01:10:19",
+	"Duration": "00:00:26",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 108,
+			"type": "chat",
+			"pid": 0,
+			"message": "ICHE"
+		},
+		{
+			"tic": 127,
+			"type": "chat",
+			"pid": 1,
+			"message": "UE"
+		},
+		{
+			"tic": 201,
+			"type": "chat",
+			"pid": 2,
+			"message": "OXE"
+		},
+		{
+			"tic": 446,
+			"type": "chat",
+			"pid": 3,
+			"message": "PUS 1"
+		},
+		{
+			"tic": 681,
+			"type": "chat",
+			"pid": 2,
+			"message": "ESQUISITO"
+		}
+	],
+	"Obituaries": []
+}

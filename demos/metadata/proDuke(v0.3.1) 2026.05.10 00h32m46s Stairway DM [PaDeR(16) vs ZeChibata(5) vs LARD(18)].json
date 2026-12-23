@@ -1,0 +1,469 @@
+{
+	"Id": "02160810b4168cf38d9c15f4241dfefc1353f84a13b8f0907d567264b8ad8d9a",
+	"Name": "proDuke(v0.3.1) 2026.05.10 00h32m46s Stairway DM [PaDeR(16) vs ZeChibata(5) vs LARD(18)].dmo",
+	"Inputs": 77799,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "STAIRWAY",
+	"MapCRC": 1635563449,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 2,
+	"InvFlags": 17,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 16,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 3,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 5,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARDLAYER",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 25933,
+	"StartDateTime": "2026-05-10 00:32:46",
+	"EndDateTime": "2026-05-10 00:49:23",
+	"Duration": "00:16:37",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 5601,
+			"type": "chat",
+			"pid": 0,
+			"message": "PTZ ESQUECO DO JET"
+		},
+		{
+			"tic": 5690,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKKK"
+		},
+		{
+			"tic": 11881,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 11885,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 11889,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 11893,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 11896,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 11900,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 11904,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 11908,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 11914,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 11922,
+			"type": "macro",
+			"pid": 2,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 11926,
+			"type": "macro",
+			"pid": 2,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 11929,
+			"type": "macro",
+			"pid": 2,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 11933,
+			"type": "macro",
+			"pid": 2,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 11937,
+			"type": "macro",
+			"pid": 2,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 11941,
+			"type": "macro",
+			"pid": 2,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 12105,
+			"type": "chat",
+			"pid": 0,
+			"message": "JA ESQUECI 3 VEZES O JET"
+		},
+		{
+			"tic": 20859,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 20863,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 20867,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 20871,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 20875,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 20879,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 20882,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 20886,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 20890,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 20894,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 20897,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 20901,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 20908,
+			"type": "macro",
+			"pid": 2,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 20912,
+			"type": "macro",
+			"pid": 2,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 20916,
+			"type": "macro",
+			"pid": 2,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 20920,
+			"type": "macro",
+			"pid": 2,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 20924,
+			"type": "macro",
+			"pid": 2,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 20927,
+			"type": "macro",
+			"pid": 2,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 20931,
+			"type": "macro",
+			"pid": 2,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 20935,
+			"type": "macro",
+			"pid": 2,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 20939,
+			"type": "macro",
+			"pid": 2,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 20943,
+			"type": "macro",
+			"pid": 2,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 20947,
+			"type": "macro",
+			"pid": 2,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 20951,
+			"type": "macro",
+			"pid": 2,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 21021,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 21025,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 21029,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 21033,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 21037,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 21041,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 21045,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 21049,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 21054,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 21058,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 21061,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 21067,
+			"type": "macro",
+			"pid": 2,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 21071,
+			"type": "macro",
+			"pid": 2,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 21075,
+			"type": "macro",
+			"pid": 2,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 21079,
+			"type": "macro",
+			"pid": 2,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 21084,
+			"type": "macro",
+			"pid": 2,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 21088,
+			"type": "macro",
+			"pid": 2,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 21093,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 21097,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 21101,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 21105,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 21109,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 25933,
+			"type": "chat",
+			"pid": 2,
+			"message": "XI"
+		},
+		{
+			"tic": 25933,
+			"type": "chat",
+			"pid": 2,
+			"message": "PADER CAIU"
+		},
+		{
+			"tic": 25933,
+			"type": "chat",
+			"pid": 1,
+			"message": "FODA"
+		}
+	],
+	"Obituaries": []
+}

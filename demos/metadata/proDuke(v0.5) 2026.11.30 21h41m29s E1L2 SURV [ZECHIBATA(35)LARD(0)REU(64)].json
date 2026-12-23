@@ -1,0 +1,354 @@
+{
+	"Id": "f5ed174f2a71d4dde42bb8394b4ce5dbb6d074f1f18b5c3266224ea29acc6d52",
+	"Name": "proDuke(v0.5) 2026.11.30 21h41m29s E1L2 SURV [ZECHIBATA(35)LARD(0)REU(64)].dmo",
+	"Inputs": 27579,
+	"Version": 152,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 1,
+	"Skill": 4,
+	"Mode": 6,
+	"Map": null,
+	"MapCRC": 2725301659,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 5,
+	"NetFlagsA": 1348471561,
+	"NetFlagsB": 1,
+	"NetFlagsC": 1,
+	"WeapFlags": 1,
+	"InvFlags": 0,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 35,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 3,
+			"Color": 0,
+			"Spectator": 1,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 8,
+			"Spectator": 0,
+			"Score": 64,
+			"Winner": false
+		}
+	],
+	"Tics": 9192,
+	"StartDateTime": "2026-11-30 21:41:29",
+	"EndDateTime": "2026-11-30 21:47:22",
+	"Duration": "00:05:53",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 73,
+			"type": "chat",
+			"pid": 1,
+			"message": "INTERESSANTE"
+		},
+		{
+			"tic": 1060,
+			"type": "rts",
+			"pid": 0,
+			"message": "SilvioSantos_1.rts:0xc468491a:2"
+		},
+		{
+			"tic": 1143,
+			"type": "chat",
+			"pid": 1,
+			"message": "TRANSICAO NO TELEPORTE"
+		},
+		{
+			"tic": 1181,
+			"type": "chat",
+			"pid": 1,
+			"message": "ROOOX"
+		},
+		{
+			"tic": 2854,
+			"type": "chat",
+			"pid": 1,
+			"message": "AH ZE"
+		},
+		{
+			"tic": 3051,
+			"type": "chat",
+			"pid": 1,
+			"message": "EU BOTEI OS RTS NA DO 0.4"
+		},
+		{
+			"tic": 3107,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 3157,
+			"type": "chat",
+			"pid": 1,
+			"message": "MT BURRO"
+		},
+		{
+			"tic": 3204,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 3274,
+			"type": "chat",
+			"pid": 0,
+			"message": "DA PRA POR AGORA"
+		},
+		{
+			"tic": 3323,
+			"type": "chat",
+			"pid": 0,
+			"message": "ON THE FLY?"
+		},
+		{
+			"tic": 3359,
+			"type": "chat",
+			"pid": 0,
+			"message": "E RELER?"
+		},
+		{
+			"tic": 3452,
+			"type": "chat",
+			"pid": 2,
+			"message": "ACHO Q NAO"
+		},
+		{
+			"tic": 3598,
+			"type": "chat",
+			"pid": 0,
+			"message": "OS MAPAS ACHO Q DA"
+		},
+		{
+			"tic": 3617,
+			"type": "chat",
+			"pid": 1,
+			"message": "ACHO Q QND PASSAR DE MAPA"
+		},
+		{
+			"tic": 3624,
+			"type": "chat",
+			"pid": 2,
+			"message": "NAO LEMBRO"
+		},
+		{
+			"tic": 3710,
+			"type": "chat",
+			"pid": 1,
+			"message": "XO TENTAR"
+		},
+		{
+			"tic": 3844,
+			"type": "chat",
+			"pid": 2,
+			"message": "DEMO EU LEMBRO"
+		},
+		{
+			"tic": 3896,
+			"type": "chat",
+			"pid": 2,
+			"message": "Q PUS A FUNCAO"
+		},
+		{
+			"tic": 3938,
+			"type": "chat",
+			"pid": 2,
+			"message": "DE APERTAR"
+		},
+		{
+			"tic": 3965,
+			"type": "chat",
+			"pid": 2,
+			"message": "F5"
+		},
+		{
+			"tic": 4024,
+			"type": "chat",
+			"pid": 2,
+			"message": "LA NA LISTAGEM"
+		},
+		{
+			"tic": 4122,
+			"type": "chat",
+			"pid": 2,
+			"message": "MAS N LEMBRO"
+		},
+		{
+			"tic": 4187,
+			"type": "chat",
+			"pid": 2,
+			"message": "SE FOI ALGO GLOBAL "
+		},
+		{
+			"tic": 5366,
+			"type": "rts",
+			"pid": 0,
+			"message": "SilvioSantos_1.rts:0xc468491a:3"
+		},
+		{
+			"tic": 5880,
+			"type": "rts",
+			"pid": 0,
+			"message": "SilvioSantos_1.rts:0xc468491a:-1"
+		},
+		{
+			"tic": 5974,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKK"
+		},
+		{
+			"tic": 6902,
+			"type": "chat",
+			"pid": 2,
+			"message": "EITA KRAI"
+		},
+		{
+			"tic": 6981,
+			"type": "rts",
+			"pid": 0,
+			"message": "SilvioSantos_1.rts:0xc468491a:4"
+		},
+		{
+			"tic": 7077,
+			"type": "chat",
+			"pid": 2,
+			"message": "AARECEU NA FRENTE BEM NA HR KK"
+		},
+		{
+			"tic": 7190,
+			"type": "rts",
+			"pid": 0,
+			"message": "SilvioSantos_1.rts:0xc468491a:5"
+		},
+		{
+			"tic": 7447,
+			"type": "chat",
+			"pid": 1,
+			"message": "NAO TIREI"
+		},
+		{
+			"tic": 7490,
+			"type": "chat",
+			"pid": 1,
+			"message": "O FF"
+		},
+		{
+			"tic": 7533,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 7767,
+			"type": "chat",
+			"pid": 1,
+			"message": "HMMMMMMMM"
+		},
+		{
+			"tic": 7794,
+			"type": "chat",
+			"pid": 1,
+			"message": "REUS"
+		},
+		{
+			"tic": 7831,
+			"type": "chat",
+			"pid": 1,
+			"message": "DUVIDA"
+		},
+		{
+			"tic": 7942,
+			"type": "chat",
+			"pid": 2,
+			"message": "HM"
+		},
+		{
+			"tic": 7943,
+			"type": "chat",
+			"pid": 1,
+			"message": "NETFLAGS MUDAM"
+		},
+		{
+			"tic": 8058,
+			"type": "chat",
+			"pid": 1,
+			"message": "COM EP CONTINUITY?"
+		},
+		{
+			"tic": 8179,
+			"type": "chat",
+			"pid": 2,
+			"message": "COMO ASSIM"
+		},
+		{
+			"tic": 8208,
+			"type": "chat",
+			"pid": 1,
+			"message": "AH NAO"
+		},
+		{
+			"tic": 8245,
+			"type": "chat",
+			"pid": 1,
+			"message": "ESQUECE"
+		},
+		{
+			"tic": 8309,
+			"type": "chat",
+			"pid": 1,
+			"message": "VIAJEI VIAJEI"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 5824,
+			"pid": 0,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 246,
+			"x": -6693,
+			"y": 29607,
+			"z": -25873
+		},
+		{
+			"tic": 6817,
+			"pid": 0,
+			"kid": 2,
+			"type": 3,
+			"frozen": 0,
+			"sect": 105,
+			"x": -11025,
+			"y": 31377,
+			"z": -42068
+		}
+	]
+}

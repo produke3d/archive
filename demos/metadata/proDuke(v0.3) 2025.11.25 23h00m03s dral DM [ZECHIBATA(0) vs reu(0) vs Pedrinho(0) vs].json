@@ -1,0 +1,79 @@
+{
+	"Id": "4d2bfb94ee41e17c631a9e825639bbad75f5520108b162e6ae4c70ca89f1c3c0",
+	"Name": "proDuke(v0.3) 2025.11.25 23h00m03s dral DM [ZECHIBATA(0) vs reu(0) vs Pedrinho(0) vs].dmo",
+	"Inputs": 1905,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "DRAL",
+	"MapCRC": 3469524822,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 7857148,
+	"NetFlagsB": 1,
+	"NetFlagsC": 1055,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 3,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 2,
+			"Color": 14,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "Pedrinho",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 635,
+	"StartDateTime": "2025-11-25 23:00:03",
+	"EndDateTime": "2025-11-25 23:00:27",
+	"Duration": "00:00:24",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 258,
+			"type": "chat",
+			"pid": 2,
+			"message": "BOTA START SHRINK"
+		},
+		{
+			"tic": 366,
+			"type": "chat",
+			"pid": 1,
+			"message": "AHH CLARO"
+		}
+	],
+	"Obituaries": []
+}

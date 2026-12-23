@@ -1,0 +1,315 @@
+{
+	"Id": "5f8732da6df77104fae40f8b254f07983c98c01fc23eed43c5df6aeaaa38be2b",
+	"Name": "proDuke(v0.3.1) 2026.06.21 15h59m53s e1l1 TDM [BROWN{DUKEPLAYER_(0)}].dmo",
+	"Inputs": 9160,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 2,
+	"Mode": 2,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 0,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "DUKEPLAYER_",
+			"Type": 0,
+			"Team": 4,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "Annihilat0r_",
+			"Type": 0,
+			"Team": 0,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 4616,
+	"StartDateTime": "2026-06-21 15:59:53",
+	"EndDateTime": "2026-06-21 16:02:50",
+	"Duration": "00:02:57",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 245,
+			"type": "chat",
+			"pid": 1,
+			"message": "E AI"
+		},
+		{
+			"tic": 805,
+			"type": "chat",
+			"pid": 1,
+			"message": "MANO"
+		},
+		{
+			"tic": 903,
+			"type": "chat",
+			"pid": 1,
+			"message": "HAHA"
+		},
+		{
+			"tic": 1006,
+			"type": "chat",
+			"pid": 1,
+			"message": "DEVE TA FILMANDO"
+		},
+		{
+			"tic": 1051,
+			"type": "chat",
+			"pid": 1,
+			"message": "XD"
+		},
+		{
+			"tic": 1171,
+			"type": "chat",
+			"pid": 1,
+			"message": "OI TO GLOBO"
+		},
+		{
+			"tic": 1199,
+			"type": "chat",
+			"pid": 0,
+			"message": "FILMANDO"
+		},
+		{
+			"tic": 1233,
+			"type": "chat",
+			"pid": 0,
+			"message": "DEU CERTO"
+		},
+		{
+			"tic": 1237,
+			"type": "chat",
+			"pid": 0,
+			"message": ""
+		},
+		{
+			"tic": 1237,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKK"
+		},
+		{
+			"tic": 1391,
+			"type": "chat",
+			"pid": 0,
+			"message": "SO Q NAO PODE TER -TEAM 0"
+		},
+		{
+			"tic": 1457,
+			"type": "chat",
+			"pid": 0,
+			"message": "SE FOR BANCO ,O CARA"
+		},
+		{
+			"tic": 1491,
+			"type": "chat",
+			"pid": 0,
+			"message": "NAO TEM TIME"
+		},
+		{
+			"tic": 1532,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKK"
+		},
+		{
+			"tic": 2028,
+			"type": "chat",
+			"pid": 0,
+			"message": "TA SHOW"
+		},
+		{
+			"tic": 2070,
+			"type": "chat",
+			"pid": 1,
+			"message": "MAS TEAM 0"
+		},
+		{
+			"tic": 2158,
+			"type": "chat",
+			"pid": 1,
+			"message": "SERIA OQ"
+		},
+		{
+			"tic": 2231,
+			"type": "chat",
+			"pid": 0,
+			"message": "NAO EXISTE"
+		},
+		{
+			"tic": 2280,
+			"type": "chat",
+			"pid": 1,
+			"message": "ESSE PARAMETRO"
+		},
+		{
+			"tic": 2339,
+			"type": "chat",
+			"pid": 0,
+			"message": " O BRANCO EH PARA DIZER"
+		},
+		{
+			"tic": 2429,
+			"type": "chat",
+			"pid": 0,
+			"message": "Q O CARA NAO POS O"
+		},
+		{
+			"tic": 2478,
+			"type": "chat",
+			"pid": 0,
+			"message": "-TEAM"
+		},
+		{
+			"tic": 2554,
+			"type": "chat",
+			"pid": 0,
+			"message": "ELE TA ORFAO"
+		},
+		{
+			"tic": 2806,
+			"type": "rts",
+			"pid": 0,
+			"message": "chaves_gargalhada_0.rts:-1"
+		},
+		{
+			"tic": 2942,
+			"type": "chat",
+			"pid": 0,
+			"message": "TA LISEX"
+		},
+		{
+			"tic": 2946,
+			"type": "chat",
+			"pid": 1,
+			"message": "UHUMMM"
+		},
+		{
+			"tic": 3230,
+			"type": "chat",
+			"pid": 0,
+			"message": "PORRA DE [::]"
+		},
+		{
+			"tic": 3280,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKKK"
+		},
+		{
+			"tic": 3484,
+			"type": "chat",
+			"pid": 1,
+			"message": "TIPO"
+		},
+		{
+			"tic": 3675,
+			"type": "chat",
+			"pid": 1,
+			"message": "PODE MODIFICAR O QUE VOCE"
+		},
+		{
+			"tic": 3796,
+			"type": "chat",
+			"pid": 1,
+			"message": "VOCE ACHA NECESSARIO"
+		},
+		{
+			"tic": 3820,
+			"type": "chat",
+			"pid": 0,
+			"message": "TUDO BEM"
+		},
+		{
+			"tic": 3866,
+			"type": "chat",
+			"pid": 1,
+			"message": "ACREDITO"
+		},
+		{
+			"tic": 3886,
+			"type": "chat",
+			"pid": 0,
+			"message": "VOU AJUSTANDO"
+		},
+		{
+			"tic": 3980,
+			"type": "chat",
+			"pid": 1,
+			"message": "SIM"
+		},
+		{
+			"tic": 3999,
+			"type": "chat",
+			"pid": 0,
+			"message": "QQ COISA, TIPO AQUELES WARNING"
+		},
+		{
+			"tic": 4091,
+			"type": "chat",
+			"pid": 0,
+			"message": "VC ME AJUDA AOS POUCOS ALI"
+		},
+		{
+			"tic": 4129,
+			"type": "chat",
+			"pid": 0,
+			"message": "COM A IA"
+		},
+		{
+			"tic": 4357,
+			"type": "chat",
+			"pid": 0,
+			"message": "PQ ADMITO Q FOQUEI MTO NA MATR"
+		},
+		{
+			"tic": 4415,
+			"type": "chat",
+			"pid": 0,
+			"message": "MATRIX FUNCIONAR"
+		},
+		{
+			"tic": 4474,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAS NAO ME ATIVE "
+		},
+		{
+			"tic": 4478,
+			"type": "chat",
+			"pid": 1,
+			"message": "VAMOS PARA O CHAT"
+		},
+		{
+			"tic": 4569,
+			"type": "chat",
+			"pid": 0,
+			"message": "AOS WARNINGS"
+		}
+	],
+	"Obituaries": []
+}

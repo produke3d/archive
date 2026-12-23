@@ -1,0 +1,877 @@
+{
+	"Id": "48163a476006221f77bb1f7c1c79ac5423189b9c77a641f6d00a228b5367aa96",
+	"Name": "proDuke(v0.3) 2026.01.01 22h26m15s mansion-fixed DM [LARD(-2) vs PaDer(20) vs ZECHIBATA(7)].dmo",
+	"Inputs": 63171,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": -2,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 7,
+			"Winner": false
+		}
+	],
+	"Tics": 21057,
+	"StartDateTime": "2026-01-01 22:26:15",
+	"EndDateTime": "2026-01-01 22:39:44",
+	"Duration": "00:13:29",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 1094,
+			"type": "chat",
+			"pid": 1,
+			"message": "MIRA SOLTA FODA AS VEZES"
+		},
+		{
+			"tic": 6453,
+			"type": "chat",
+			"pid": 1,
+			"message": "10 JA Q COISA"
+		},
+		{
+			"tic": 6882,
+			"type": "chat",
+			"pid": 2,
+			"message": "PEGA O LARD MARRENTINHO"
+		},
+		{
+			"tic": 7975,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHÍ "
+		},
+		{
+			"tic": 8397,
+			"type": "chat",
+			"pid": 1,
+			"message": "PORRRA"
+		},
+		{
+			"tic": 8530,
+			"type": "chat",
+			"pid": 2,
+			"message": "CAGUED"
+		},
+		{
+			"tic": 8574,
+			"type": "chat",
+			"pid": 1,
+			"message": "MORRI DUAS SEGUIDA"
+		},
+		{
+			"tic": 9012,
+			"type": "chat",
+			"pid": 1,
+			"message": "ODEIO QD MORRO E NASCE  E MORR"
+		},
+		{
+			"tic": 9158,
+			"type": "chat",
+			"pid": 1,
+			"message": "NO MESMO TIRO QUASE"
+		},
+		{
+			"tic": 15314,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH×;"
+		},
+		{
+			"tic": 15319,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH¹J"
+		},
+		{
+			"tic": 19129,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 19131,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 19133,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 19134,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 19136,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 19139,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 19141,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 19144,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 19145,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 19148,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 19150,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 19151,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 19153,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 19155,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 19156,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 19159,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 19161,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 19163,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 19165,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 19168,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 19170,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 19171,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 19174,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 19177,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 19177,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 19181,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 19182,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 19184,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 19187,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 19190,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 19192,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 19194,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 19196,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 19199,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 19201,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 19204,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 19204,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 19208,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 19211,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 19212,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 19213,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 19216,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 19218,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 19221,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 19223,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 19226,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 19228,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKK"
+		},
+		{
+			"tic": 19229,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 19230,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 19234,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 19236,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 19238,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 19240,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 19243,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 19246,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 19248,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 19250,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 19252,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 19256,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 19261,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 19261,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 19265,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 19266,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 19268,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 19270,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 19272,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 19276,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 19278,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 19280,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 19281,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 19286,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 19287,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 19291,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 19292,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 19294,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 19296,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 19299,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 19301,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 19302,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 19304,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 19306,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 19308,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 19312,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 19314,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 19317,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 19319,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 19322,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 19324,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 19327,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 19329,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 19331,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 19333,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 19337,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 19338,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 19341,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 19343,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 19344,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKKKKKKKK"
+		},
+		{
+			"tic": 19347,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 19348,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 19353,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 19357,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 19358,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 19363,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 19364,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 19366,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 19368,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 19370,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 19375,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 19377,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 19379,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 19381,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 19416,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKKKK"
+		},
+		{
+			"tic": 19571,
+			"type": "chat",
+			"pid": 0,
+			"message": "TA FELIZ AGORA PADER?"
+		},
+		{
+			"tic": 19592,
+			"type": "chat",
+			"pid": 1,
+			"message": "ESSA FOI PRA CAI"
+		},
+		{
+			"tic": 19773,
+			"type": "chat",
+			"pid": 1,
+			"message": "MUIIIUTTTOOO"
+		},
+		{
+			"tic": 19833,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 19855,
+			"type": "chat",
+			"pid": 0,
+			"message": "OK"
+		},
+		{
+			"tic": 19945,
+			"type": "chat",
+			"pid": 2,
+			"message": "PADER TA JOGANDO COM TUDO"
+		},
+		{
+			"tic": 20049,
+			"type": "chat",
+			"pid": 2,
+			"message": "JA TAVA COM A MARRETA"
+		},
+		{
+			"tic": 20104,
+			"type": "chat",
+			"pid": 2,
+			"message": "PARA DESTRUIR TUDO"
+		},
+		{
+			"tic": 20234,
+			"type": "chat",
+			"pid": 0,
+			"message": "ASSISTAM A DEMO"
+		},
+		{
+			"tic": 20428,
+			"type": "chat",
+			"pid": 1,
+			"message": "VAMOS QUAL AGORA"
+		},
+		{
+			"tic": 20627,
+			"type": "chat",
+			"pid": 2,
+			"message": "HOTEL HELL?"
+		},
+		{
+			"tic": 20997,
+			"type": "chat",
+			"pid": 1,
+			"message": "FOMOS ARRECEM"
+		}
+	],
+	"Obituaries": []
+}

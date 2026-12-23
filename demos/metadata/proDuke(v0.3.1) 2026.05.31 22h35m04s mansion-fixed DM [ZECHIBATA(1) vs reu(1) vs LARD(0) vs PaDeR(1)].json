@@ -1,0 +1,377 @@
+{
+	"Id": "2944129b8ca205b932a034f0fbccfb781e1f3980f0d86a1e4478be5992ba2073",
+	"Name": "proDuke(v0.3.1) 2026.05.31 22h35m04s mansion-fixed DM [ZECHIBATA(1) vs reu(1) vs LARD(0) vs PaDeR(1)].dmo",
+	"Inputs": 19393,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 3,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		}
+	],
+	"Tics": 4937,
+	"StartDateTime": "2026-05-31 22:35:04",
+	"EndDateTime": "2026-05-31 22:38:13",
+	"Duration": "00:03:09",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 48,
+			"type": "chat",
+			"pid": 0,
+			"message": "AE"
+		},
+		{
+			"tic": 110,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: Tiles pra que?"
+		},
+		{
+			"tic": 992,
+			"type": "chat",
+			"pid": 1,
+			"message": "Q"
+		},
+		{
+			"tic": 1085,
+			"type": "chat",
+			"pid": 2,
+			"message": "GOOOOOOO"
+		},
+		{
+			"tic": 1138,
+			"type": "chat",
+			"pid": 3,
+			"message": "PERA SO V FONE AQUYI"
+		},
+		{
+			"tic": 1200,
+			"type": "chat",
+			"pid": 0,
+			"message": "OK"
+		},
+		{
+			"tic": 1390,
+			"type": "chat",
+			"pid": 2,
+			"message": "FICA MORTO HOMI"
+		},
+		{
+			"tic": 1512,
+			"type": "chat",
+			"pid": 2,
+			"message": "DEIXA NOIS DA TIRO"
+		},
+		{
+			"tic": 1574,
+			"type": "chat",
+			"pid": 0,
+			"message": "FONE DE OUVIDO CHINES"
+		},
+		{
+			"tic": 1727,
+			"type": "chat",
+			"pid": 0,
+			"message": "HEADSET"
+		},
+		{
+			"tic": 1852,
+			"type": "chat",
+			"pid": 0,
+			"message": "FONAO DE OUVIDO GIGANTE PRETO"
+		},
+		{
+			"tic": 2016,
+			"type": "chat",
+			"pid": 2,
+			"message": "HEADSET COM 2 PAO"
+		},
+		{
+			"tic": 2093,
+			"type": "chat",
+			"pid": 2,
+			"message": "DUAS BROA"
+		},
+		{
+			"tic": 2114,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKKKK"
+		},
+		{
+			"tic": 2139,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKK"
+		},
+		{
+			"tic": 2270,
+			"type": "chat",
+			"pid": 3,
+			"message": "BA FONE PARO DE FUNCIUONAR"
+		},
+		{
+			"tic": 2338,
+			"type": "chat",
+			"pid": 1,
+			"message": "DOIS CETINHO DOS OUVIDO HOME"
+		},
+		{
+			"tic": 2360,
+			"type": "chat",
+			"pid": 0,
+			"message": "VOU FAZER ESSA MONTAGEM"
+		},
+		{
+			"tic": 2456,
+			"type": "chat",
+			"pid": 2,
+			"message": "ESPUMA EH DE MASSA DE BROA"
+		},
+		{
+			"tic": 2473,
+			"type": "chat",
+			"pid": 1,
+			"message": "EITA PADER"
+		},
+		{
+			"tic": 2596,
+			"type": "chat",
+			"pid": 1,
+			"message": "TUDO TEU ESTRAGA KKKKKKKK"
+		},
+		{
+			"tic": 2720,
+			"type": "chat",
+			"pid": 0,
+			"message": "ELE FOI NO GALINHEIRO"
+		},
+		{
+			"tic": 2758,
+			"type": "chat",
+			"pid": 3,
+			"message": "TO SEM SOM"
+		},
+		{
+			"tic": 2806,
+			"type": "chat",
+			"pid": 0,
+			"message": "TA NA CAIXA"
+		},
+		{
+			"tic": 2840,
+			"type": "chat",
+			"pid": 2,
+			"message": "PADER USA SOH SUCATA"
+		},
+		{
+			"tic": 2846,
+			"type": "chat",
+			"pid": 0,
+			"message": "EITA"
+		},
+		{
+			"tic": 3155,
+			"type": "chat",
+			"pid": 2,
+			"message": "ACHOU PC ENTERRADO NO MATO"
+		},
+		{
+			"tic": 3179,
+			"type": "chat",
+			"pid": 1,
+			"message": "PADER TA QUASE RAFAB MODE"
+		},
+		{
+			"tic": 3424,
+			"type": "chat",
+			"pid": 1,
+			"message": "GO GO"
+		},
+		{
+			"tic": 3439,
+			"type": "chat",
+			"pid": 3,
+			"message": "SEM SOM"
+		},
+		{
+			"tic": 3514,
+			"type": "chat",
+			"pid": 3,
+			"message": "Q MERDA"
+		},
+		{
+			"tic": 3519,
+			"type": "chat",
+			"pid": 1,
+			"message": "SIM"
+		},
+		{
+			"tic": 3553,
+			"type": "chat",
+			"pid": 0,
+			"message": "CALMA"
+		},
+		{
+			"tic": 3650,
+			"type": "chat",
+			"pid": 0,
+			"message": "CLICA NO SOM"
+		},
+		{
+			"tic": 3684,
+			"type": "chat",
+			"pid": 0,
+			"message": "DO WINDOWS"
+		},
+		{
+			"tic": 3733,
+			"type": "chat",
+			"pid": 0,
+			"message": "PERTO DO RELOGIO"
+		},
+		{
+			"tic": 3772,
+			"type": "chat",
+			"pid": 0,
+			"message": "BOTAO DIREITO"
+		},
+		{
+			"tic": 3856,
+			"type": "chat",
+			"pid": 1,
+			"message": "USA NAS CAIXA MSM"
+		},
+		{
+			"tic": 4219,
+			"type": "chat",
+			"pid": 2,
+			"message": "VAI DE CAIXA"
+		},
+		{
+			"tic": 4265,
+			"type": "chat",
+			"pid": 0,
+			"message": "CLICA EM ABRIR CONFIGURACOES"
+		},
+		{
+			"tic": 4308,
+			"type": "chat",
+			"pid": 0,
+			"message": "DE SOM"
+		},
+		{
+			"tic": 4348,
+			"type": "chat",
+			"pid": 3,
+			"message": "VOU REENICIAAR"
+		},
+		{
+			"tic": 4406,
+			"type": "chat",
+			"pid": 0,
+			"message": "VE SE TA NA CAIXA CORRETA"
+		},
+		{
+			"tic": 4447,
+			"type": "chat",
+			"pid": 1,
+			"message": "TA LOKO HOME"
+		},
+		{
+			"tic": 4451,
+			"type": "chat",
+			"pid": 3,
+			"message": "PERA"
+		},
+		{
+			"tic": 4504,
+			"type": "chat",
+			"pid": 0,
+			"message": "OK"
+		},
+		{
+			"tic": 4680,
+			"type": "chat",
+			"pid": 1,
+			"message": "VAMO FFA"
+		},
+		{
+			"tic": 4719,
+			"type": "chat",
+			"pid": 1,
+			"message": "NOS 3"
+		},
+		{
+			"tic": 4743,
+			"type": "chat",
+			"pid": 1,
+			"message": "GO GO"
+		},
+		{
+			"tic": 4754,
+			"type": "chat",
+			"pid": 0,
+			"message": "OK"
+		}
+	],
+	"Obituaries": []
+}

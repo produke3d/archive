@@ -1,0 +1,101 @@
+{
+	"Id": "b3376e5c036ba4b30f3a7f5cd35e2332a2d6f15653575b0eed8eafc1b845e26e",
+	"Name": "proDuke(v0.3.1) 2026.06.10 23h10m31s e4l2 DM [ZE_CHIBATA(-1) vs Annihilat0r_LARD(0) vs LARD(0) vs reu(0)].dmo",
+	"Inputs": 1944,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 3,
+	"Level": 1,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2286715019,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": -1,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "Annihilat0r_",
+			"Type": 0,
+			"Team": 0,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 486,
+	"StartDateTime": "2026-06-10 23:10:31",
+	"EndDateTime": "2026-06-10 23:10:49",
+	"Duration": "00:00:18",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 78,
+			"type": "chat",
+			"pid": 0,
+			"message": "OK POE AI"
+		},
+		{
+			"tic": 213,
+			"type": "chat",
+			"pid": 2,
+			"message": "BORA NUM MAPA MAIS"
+		},
+		{
+			"tic": 262,
+			"type": "chat",
+			"pid": 2,
+			"message": "ZOEIRA"
+		},
+		{
+			"tic": 419,
+			"type": "chat",
+			"pid": 3,
+			"message": "KKKKK"
+		}
+	],
+	"Obituaries": []
+}

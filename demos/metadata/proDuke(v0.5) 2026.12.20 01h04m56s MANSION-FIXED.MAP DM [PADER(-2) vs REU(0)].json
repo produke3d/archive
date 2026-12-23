@@ -1,0 +1,398 @@
+{
+	"Id": "7aae1e640532ab8b752afd2e2f3ece5c3bde7971ee1a03f0436b9eadd3d6c243",
+	"Name": "proDuke(v0.5) 2026.12.20 01h04m56s MANSION-FIXED.MAP DM [PADER(-2) vs REU(0)].dmo",
+	"Inputs": 9818,
+	"Version": 152,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 1,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 1280121156,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 33788,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PADER",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": -2,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 9,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 4925,
+	"StartDateTime": "2026-12-20 01:04:56",
+	"EndDateTime": "2026-12-20 01:08:05",
+	"Duration": "00:03:09",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 150,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKKKK"
+		},
+		{
+			"tic": 394,
+			"type": "chat",
+			"pid": 1,
+			"message": "VC MANDOU"
+		},
+		{
+			"tic": 436,
+			"type": "chat",
+			"pid": 0,
+			"message": "TD DESBLOQUEED"
+		},
+		{
+			"tic": 470,
+			"type": "chat",
+			"pid": 1,
+			"message": "O BLOCKSPECS TBM?"
+		},
+		{
+			"tic": 541,
+			"type": "chat",
+			"pid": 1,
+			"message": "PQ AQUI DIZ Q AGORA"
+		},
+		{
+			"tic": 573,
+			"type": "chat",
+			"pid": 0,
+			"message": "NAO"
+		},
+		{
+			"tic": 607,
+			"type": "chat",
+			"pid": 1,
+			"message": "O BLOCKSPECS Q TA"
+		},
+		{
+			"tic": 638,
+			"type": "chat",
+			"pid": 1,
+			"message": "UE"
+		},
+		{
+			"tic": 677,
+			"type": "chat",
+			"pid": 1,
+			"message": "Q DOIDEIRA"
+		},
+		{
+			"tic": 778,
+			"type": "chat",
+			"pid": 1,
+			"message": "TE MADNAR FOTO"
+		},
+		{
+			"tic": 1257,
+			"type": "chat",
+			"pid": 0,
+			"message": "EU CONSIGO VIRAR SPEC"
+		},
+		{
+			"tic": 1452,
+			"type": "chat",
+			"pid": 1,
+			"message": "EU NAO"
+		},
+		{
+			"tic": 1552,
+			"type": "chat",
+			"pid": 1,
+			"message": "TA FUNCIONANDO"
+		},
+		{
+			"tic": 1628,
+			"type": "chat",
+			"pid": 1,
+			"message": "ELE SOH TA MANDANDO ERRADO"
+		},
+		{
+			"tic": 1721,
+			"type": "chat",
+			"pid": 1,
+			"message": "QUE CARALHO"
+		},
+		{
+			"tic": 1880,
+			"type": "chat",
+			"pid": 1,
+			"message": "VE LA NO WATS"
+		},
+		{
+			"tic": 2008,
+			"type": "chat",
+			"pid": 1,
+			"message": "TEM O ICONEZINHO"
+		},
+		{
+			"tic": 2037,
+			"type": "chat",
+			"pid": 1,
+			"message": "NO CANTO"
+		},
+		{
+			"tic": 2209,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH"
+		},
+		{
+			"tic": 2273,
+			"type": "chat",
+			"pid": 0,
+			"message": "TA CERTO"
+		},
+		{
+			"tic": 2453,
+			"type": "chat",
+			"pid": 0,
+			"message": "SOH N FOI PRO MASTER"
+		},
+		{
+			"tic": 2581,
+			"type": "chat",
+			"pid": 1,
+			"message": "TA"
+		},
+		{
+			"tic": 2603,
+			"type": "chat",
+			"pid": 1,
+			"message": "MAS"
+		},
+		{
+			"tic": 2685,
+			"type": "chat",
+			"pid": 1,
+			"message": "VC LKIGOU AS DUAS?"
+		},
+		{
+			"tic": 2759,
+			"type": "chat",
+			"pid": 1,
+			"message": "SOH ME CONFIRMA ISSO"
+		},
+		{
+			"tic": 2933,
+			"type": "chat",
+			"pid": 0,
+			"message": "LOCKSPEC N"
+		},
+		{
+			"tic": 3000,
+			"type": "chat",
+			"pid": 1,
+			"message": "EH"
+		},
+		{
+			"tic": 3029,
+			"type": "chat",
+			"pid": 1,
+			"message": "Q MERDA"
+		},
+		{
+			"tic": 3037,
+			"type": "chat",
+			"pid": 0,
+			"message": "SOH LOCKOPTIONS E PLAUERS"
+		},
+		{
+			"tic": 3081,
+			"type": "chat",
+			"pid": 1,
+			"message": "ENTAO TA DOIDO"
+		},
+		{
+			"tic": 3383,
+			"type": "chat",
+			"pid": 1,
+			"message": "LOCKOPTIONS NEM FOI AQ TBM"
+		},
+		{
+			"tic": 3480,
+			"type": "chat",
+			"pid": 1,
+			"message": "POSSO MUDAR O MAPA DE BOA"
+		},
+		{
+			"tic": 3634,
+			"type": "chat",
+			"pid": 1,
+			"message": "BOM"
+		},
+		{
+			"tic": 3674,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH"
+		},
+		{
+			"tic": 3678,
+			"type": "chat",
+			"pid": 1,
+			"message": "VOU DEBUGAR"
+		},
+		{
+			"tic": 3733,
+			"type": "chat",
+			"pid": 0,
+			"message": "OK"
+		},
+		{
+			"tic": 3783,
+			"type": "chat",
+			"pid": 1,
+			"message": "SE QUISER CALL FALA"
+		},
+		{
+			"tic": 3868,
+			"type": "chat",
+			"pid": 1,
+			"message": "VC POD MUTAR AI"
+		},
+		{
+			"tic": 3909,
+			"type": "chat",
+			"pid": 1,
+			"message": "SEI LA KKK"
+		},
+		{
+			"tic": 3933,
+			"type": "chat",
+			"pid": 0,
+			"message": "VOU TER Q DEITAR"
+		},
+		{
+			"tic": 4011,
+			"type": "chat",
+			"pid": 1,
+			"message": "AH DE BOA"
+		},
+		{
+			"tic": 4123,
+			"type": "chat",
+			"pid": 0,
+			"message": "ELA VAI FICAR PUTA JA"
+		},
+		{
+			"tic": 4158,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKK"
+		},
+		{
+			"tic": 4187,
+			"type": "chat",
+			"pid": 1,
+			"message": "ENFIM TEM ESSE BUG AI"
+		},
+		{
+			"tic": 4253,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKK"
+		},
+		{
+			"tic": 4281,
+			"type": "chat",
+			"pid": 1,
+			"message": "EH KRA"
+		},
+		{
+			"tic": 4313,
+			"type": "chat",
+			"pid": 1,
+			"message": "CAPOTA LA"
+		},
+		{
+			"tic": 4428,
+			"type": "chat",
+			"pid": 1,
+			"message": "DORME DE CONXINHA"
+		},
+		{
+			"tic": 4532,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKKKK"
+		},
+		{
+			"tic": 4592,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 4812,
+			"type": "chat",
+			"pid": 0,
+			"message": "VO LA"
+		},
+		{
+			"tic": 4816,
+			"type": "chat",
+			"pid": 1,
+			"message": "GG"
+		},
+		{
+			"tic": 4841,
+			"type": "chat",
+			"pid": 0,
+			"message": "FLWW"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 1023,
+			"pid": 0,
+			"kid": 0,
+			"type": 32,
+			"frozen": 0,
+			"sect": 245,
+			"x": 10223,
+			"y": -9673,
+			"z": -39826
+		},
+		{
+			"tic": 1744,
+			"pid": 0,
+			"kid": 0,
+			"type": 32,
+			"frozen": 0,
+			"sect": 188,
+			"x": -7536,
+			"y": 21457,
+			"z": 5411
+		}
+	]
+}

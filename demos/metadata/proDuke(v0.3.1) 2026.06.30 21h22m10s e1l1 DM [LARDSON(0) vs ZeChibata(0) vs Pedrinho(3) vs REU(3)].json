@@ -1,0 +1,155 @@
+{
+	"Id": "4e768208356180f45882a86b9423d85a7a4e16d608f103d6284772ad9a808007",
+	"Name": "proDuke(v0.3.1) 2026.06.30 21h22m10s e1l1 DM [LARDSON(0) vs ZeChibata(0) vs Pedrinho(3) vs REU(3)].dmo",
+	"Inputs": 11412,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 3,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARDSON",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 3,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "Pedrinho",
+			"Type": 0,
+			"Team": 4,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 3,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 3,
+			"Winner": false
+		}
+	],
+	"Tics": 2988,
+	"StartDateTime": "2026-06-30 21:22:10",
+	"EndDateTime": "2026-06-30 21:24:04",
+	"Duration": "00:01:54",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 1550,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH\u0014\u0006"
+		},
+		{
+			"tic": 1556,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH\u0018\u0006"
+		},
+		{
+			"tic": 1560,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH\u001e\u0006"
+		},
+		{
+			"tic": 1566,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH\"\u0006"
+		},
+		{
+			"tic": 1570,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH'\u0006"
+		},
+		{
+			"tic": 1575,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH+\u0006"
+		},
+		{
+			"tic": 1579,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHu\u0006"
+		},
+		{
+			"tic": 1653,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH|\u0006"
+		},
+		{
+			"tic": 1660,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHÊ\t"
+		},
+		{
+			"tic": 2506,
+			"type": "chat",
+			"pid": 1,
+			"message": "CALMA"
+		},
+		{
+			"tic": 2680,
+			"type": "chat",
+			"pid": 3,
+			"message": "PO"
+		},
+		{
+			"tic": 2765,
+			"type": "chat",
+			"pid": 0,
+			"message": "OQ FOI"
+		},
+		{
+			"tic": 2956,
+			"type": "chat",
+			"pid": 3,
+			"message": "ZE QUITROU"
+		}
+	],
+	"Obituaries": []
+}

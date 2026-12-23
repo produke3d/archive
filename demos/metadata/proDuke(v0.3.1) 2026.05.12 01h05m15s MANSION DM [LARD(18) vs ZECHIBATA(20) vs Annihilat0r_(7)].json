@@ -1,0 +1,355 @@
+{
+	"Id": "ffc90da1b9ea5fc41e63f3527876881ce0b280cba80790ce5f2a6f1afd66e9d0",
+	"Name": "proDuke(v0.3.1) 2026.05.12 01h05m15s MANSION DM [LARD(18) vs ZECHIBATA(20) vs Annihilat0r_(7)].dmo",
+	"Inputs": 92130,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MANSION",
+	"MapCRC": 731151533,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 18,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 3,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 2,
+			"Name": "Annihilat0r_",
+			"Type": 0,
+			"Team": 0,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 7,
+			"Winner": false
+		}
+	],
+	"Tics": 30710,
+	"StartDateTime": "2026-05-12 01:05:15",
+	"EndDateTime": "2026-05-12 01:24:56",
+	"Duration": "00:19:41",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 78,
+			"type": "chat",
+			"pid": 1,
+			"message": "VMOS UMA AQUI"
+		},
+		{
+			"tic": 135,
+			"type": "chat",
+			"pid": 1,
+			"message": "VERSAO 1"
+		},
+		{
+			"tic": 3889,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKKKK"
+		},
+		{
+			"tic": 4331,
+			"type": "chat",
+			"pid": 0,
+			"message": "CARA TA MT LISO"
+		},
+		{
+			"tic": 4462,
+			"type": "chat",
+			"pid": 1,
+			"message": "SIM"
+		},
+		{
+			"tic": 4561,
+			"type": "chat",
+			"pid": 1,
+			"message": "O PING Q ANNI POS ALI"
+		},
+		{
+			"tic": 4610,
+			"type": "chat",
+			"pid": 1,
+			"message": "NAO TA CORRETO"
+		},
+		{
+			"tic": 5012,
+			"type": "chat",
+			"pid": 2,
+			"message": "VOU ARRUMAR O PING :D"
+		},
+		{
+			"tic": 5089,
+			"type": "chat",
+			"pid": 2,
+			"message": "DEPOIS"
+		},
+		{
+			"tic": 5269,
+			"type": "chat",
+			"pid": 2,
+			"message": "MAS ERA PRA FUNFAR"
+		},
+		{
+			"tic": 5575,
+			"type": "chat",
+			"pid": 1,
+			"message": "PQ NAO TA 90MS NEM A PAU"
+		},
+		{
+			"tic": 5955,
+			"type": "chat",
+			"pid": 0,
+			"message": "90MS EH PING COM GRINGO"
+		},
+		{
+			"tic": 9909,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUNTER: Tiles pra que?"
+		},
+		{
+			"tic": 10566,
+			"type": "chat",
+			"pid": 0,
+			"message": "CARA TA MT MT LISO"
+		},
+		{
+			"tic": 10683,
+			"type": "chat",
+			"pid": 0,
+			"message": "PARECE ATE Q TO COM MAIS FPS"
+		},
+		{
+			"tic": 10726,
+			"type": "chat",
+			"pid": 0,
+			"message": "NOSSA"
+		},
+		{
+			"tic": 11084,
+			"type": "chat",
+			"pid": 2,
+			"message": "TEM O XAROPE"
+		},
+		{
+			"tic": 11140,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 11180,
+			"type": "chat",
+			"pid": 1,
+			"message": "SIM"
+		},
+		{
+			"tic": 11213,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKKKKKKK"
+		},
+		{
+			"tic": 11236,
+			"type": "chat",
+			"pid": 1,
+			"message": "DE GLICOSE"
+		},
+		{
+			"tic": 11281,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKKKKKKKKKK"
+		},
+		{
+			"tic": 11449,
+			"type": "chat",
+			"pid": 1,
+			"message": "GLICOSAMINOGLICANAS"
+		},
+		{
+			"tic": 13282,
+			"type": "chat",
+			"pid": 1,
+			"message": "REU A[PREDEU A VOAR"
+		},
+		{
+			"tic": 13353,
+			"type": "chat",
+			"pid": 1,
+			"message": "ASSIM COM O REU"
+		},
+		{
+			"tic": 13393,
+			"type": "chat",
+			"pid": 1,
+			"message": "LARD"
+		},
+		{
+			"tic": 13779,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH O PODER DO XAROPE"
+		},
+		{
+			"tic": 17054,
+			"type": "chat",
+			"pid": 0,
+			"message": "PAREM DE ESTRAGAR"
+		},
+		{
+			"tic": 17140,
+			"type": "chat",
+			"pid": 0,
+			"message": "MINHA OBRA DE ARTE"
+		},
+		{
+			"tic": 17262,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKK"
+		},
+		{
+			"tic": 21747,
+			"type": "chat",
+			"pid": 0,
+			"message": "DUVIDO ME ACHAREM"
+		},
+		{
+			"tic": 22421,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKK"
+		},
+		{
+			"tic": 24657,
+			"type": "chat",
+			"pid": 0,
+			"message": "OS 2 PASSAREM POR MIM"
+		},
+		{
+			"tic": 24716,
+			"type": "chat",
+			"pid": 0,
+			"message": "E N ME VIRAM"
+		},
+		{
+			"tic": 24856,
+			"type": "chat",
+			"pid": 1,
+			"message": "TA NA AGUA DOS TUBAROES"
+		},
+		{
+			"tic": 25003,
+			"type": "chat",
+			"pid": 0,
+			"message": "NAO"
+		},
+		{
+			"tic": 25610,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKKKKKK"
+		},
+		{
+			"tic": 25696,
+			"type": "chat",
+			"pid": 0,
+			"message": "ANNI QUASE"
+		},
+		{
+			"tic": 27688,
+			"type": "chat",
+			"pid": 1,
+			"message": "LARD TA PRESO"
+		},
+		{
+			"tic": 27792,
+			"type": "chat",
+			"pid": 0,
+			"message": "TO NAO"
+		},
+		{
+			"tic": 28072,
+			"type": "chat",
+			"pid": 0,
+			"message": "AEEEE"
+		},
+		{
+			"tic": 28152,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKKKK"
+		},
+		{
+			"tic": 28292,
+			"type": "chat",
+			"pid": 0,
+			"message": "ACHOOOO"
+		},
+		{
+			"tic": 28304,
+			"type": "chat",
+			"pid": 1,
+			"message": "TAVA ATRAS DA PORTA"
+		},
+		{
+			"tic": 28364,
+			"type": "chat",
+			"pid": 1,
+			"message": "O SAFADO"
+		},
+		{
+			"tic": 28406,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKK"
+		},
+		{
+			"tic": 28543,
+			"type": "chat",
+			"pid": 0,
+			"message": "TAVA EM CIMA DO ARMARIO"
+		},
+		{
+			"tic": 30632,
+			"type": "chat",
+			"pid": 2,
+			"message": "HAHAHA"
+		}
+	],
+	"Obituaries": []
+}

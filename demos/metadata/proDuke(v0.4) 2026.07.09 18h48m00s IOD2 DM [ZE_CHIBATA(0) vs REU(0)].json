@@ -1,0 +1,99 @@
+{
+	"Id": "e566057ee05a8bb05b1b91fe0400afe404a99e93458aa54ab65c57ed9431a4a8",
+	"Name": "proDuke(v0.4) 2026.07.09 18h48m00s IOD2 DM [ZE_CHIBATA(0) vs REU(0)].dmo",
+	"Inputs": 1868,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 3,
+	"Mode": 0,
+	"Map": "IOD2",
+	"MapCRC": 2973208575,
+	"ScoreLimit": 10,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 934,
+	"StartDateTime": "2026-07-09 18:48:00",
+	"EndDateTime": "2026-07-09 18:48:35",
+	"Duration": "00:00:35",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 213,
+			"type": "chat",
+			"pid": 1,
+			"message": "A PARADA SOH MOSTRA"
+		},
+		{
+			"tic": 259,
+			"type": "chat",
+			"pid": 0,
+			"message": "PODIA SER VERMELHO"
+		},
+		{
+			"tic": 268,
+			"type": "chat",
+			"pid": 1,
+			"message": "POR UM TEMAPO"
+		},
+		{
+			"tic": 308,
+			"type": "chat",
+			"pid": 1,
+			"message": "TEMPAO"
+		},
+		{
+			"tic": 421,
+			"type": "chat",
+			"pid": 1,
+			"message": "QUANDO TEM VAARIOS PLAYERS"
+		},
+		{
+			"tic": 550,
+			"type": "chat",
+			"pid": 1,
+			"message": "ATE SYNCAR E TAL"
+		},
+		{
+			"tic": 700,
+			"type": "chat",
+			"pid": 1,
+			"message": "EM 2 EH INSTANTANEO"
+		}
+	],
+	"Obituaries": []
+}

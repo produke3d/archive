@@ -1,0 +1,95 @@
+{
+	"Id": "d88018e3d568c2b1ad6610bccb471928103581880349032381a8affcfb6488ae",
+	"Name": "proDuke(v0.3.1) 2026.06.08 21h42m25s e3l4 TDM [BLUE{reu(1)ZECHIBATA(3)} vs RED{LARD(0)PaDeR(2)}].dmo",
+	"Inputs": 3288,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 2,
+	"Level": 3,
+	"Skill": 2,
+	"Mode": 2,
+	"Map": null,
+	"MapCRC": 84795113,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 50172,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 3,
+			"Winner": false
+		}
+	],
+	"Tics": 822,
+	"StartDateTime": "2026-06-08 21:42:25",
+	"EndDateTime": "2026-06-08 21:42:56",
+	"Duration": "00:00:31",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 100,
+			"type": "chat",
+			"pid": 3,
+			"message": "RAPIDO E FACIOL"
+		},
+		{
+			"tic": 314,
+			"type": "chat",
+			"pid": 0,
+			"message": "BOTEI LA COMUM"
+		},
+		{
+			"tic": 521,
+			"type": "chat",
+			"pid": 0,
+			"message": "XO POR A DUPLICADA"
+		}
+	],
+	"Obituaries": []
+}

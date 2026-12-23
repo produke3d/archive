@@ -1,0 +1,138 @@
+{
+	"Id": "d1145e05c68611c1b51037db8ac8a263f05e154c48d45a0ce3ba492b97b5fc6f",
+	"Name": "proDuke(v0.4) 2026.09.25 22h38m48s E1L2 TDM [BLUE{LARD(0)ZECHIBATA(0)}].dmo",
+	"Inputs": 14283,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 1,
+	"Skill": 2,
+	"Mode": 2,
+	"Map": null,
+	"MapCRC": 2725301659,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 208200700,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 4,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 7063,
+	"StartDateTime": "2026-09-25 22:38:48",
+	"EndDateTime": "2026-09-25 22:43:19",
+	"Duration": "00:04:31",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 297,
+			"type": "chat",
+			"pid": 2,
+			"message": "ESQUENTING MORE, 30%"
+		},
+		{
+			"tic": 3258,
+			"type": "chat",
+			"pid": 1,
+			"message": "SUSHI"
+		},
+		{
+			"tic": 3300,
+			"type": "chat",
+			"pid": 1,
+			"message": "CHEGOU"
+		},
+		{
+			"tic": 3370,
+			"type": "chat",
+			"pid": 1,
+			"message": "XA EU COPMER"
+		},
+		{
+			"tic": 3422,
+			"type": "chat",
+			"pid": 1,
+			"message": "DAI VOLTAMOS"
+		},
+		{
+			"tic": 3473,
+			"type": "chat",
+			"pid": 0,
+			"message": "TA"
+		},
+		{
+			"tic": 3513,
+			"type": "chat",
+			"pid": 0,
+			"message": "RANGAIS"
+		},
+		{
+			"tic": 3537,
+			"type": "chat",
+			"pid": 2,
+			"message": "OK"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 1166,
+			"pid": 2,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 262,
+			"x": -5756,
+			"y": 28283,
+			"z": -25306
+		},
+		{
+			"tic": 2766,
+			"pid": 2,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 103,
+			"x": -4756,
+			"y": 36261,
+			"z": -17569
+		}
+	]
+}

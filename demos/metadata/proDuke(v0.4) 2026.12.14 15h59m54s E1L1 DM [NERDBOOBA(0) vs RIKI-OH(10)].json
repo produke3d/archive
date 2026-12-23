@@ -1,0 +1,242 @@
+{
+	"Id": "cd608ad1ca15415893d100fab4c6895a91991f552eebd92c7c38845e9b03e440",
+	"Name": "proDuke(v0.4) 2026.12.14 15h59m54s E1L1 DM [NERDBOOBA(0) vs RIKI-OH(10)].dmo",
+	"Inputs": 58192,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 3,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 33788,
+	"NetFlagsB": 0,
+	"NetFlagsC": 130944,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "NERDBOOBA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "RIKI-OH",
+			"Type": 0,
+			"Team": 1,
+			"Color": 16,
+			"Spectator": 0,
+			"Score": 10,
+			"Winner": false
+		}
+	],
+	"Tics": 29116,
+	"StartDateTime": "2026-12-14 18:59:54",
+	"EndDateTime": "2026-12-14 19:18:33",
+	"Duration": "00:18:39",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 28508,
+			"type": "chat",
+			"pid": 1,
+			"message": "GG?"
+		},
+		{
+			"tic": 28592,
+			"type": "chat",
+			"pid": 0,
+			"message": "GG"
+		},
+		{
+			"tic": 28903,
+			"type": "chat",
+			"pid": 0,
+			"message": "NEXT?"
+		},
+		{
+			"tic": 28918,
+			"type": "chat",
+			"pid": 1,
+			"message": "WANNA BLOOD NOW?"
+		},
+		{
+			"tic": 28993,
+			"type": "chat",
+			"pid": 0,
+			"message": "SURE"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 2216,
+			"pid": 0,
+			"kid": 1,
+			"type": 3,
+			"frozen": 0,
+			"sect": 256,
+			"x": 9388,
+			"y": 41551,
+			"z": -34816
+		},
+		{
+			"tic": 3146,
+			"pid": 0,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 315,
+			"x": 17973,
+			"y": 45175,
+			"z": -1185
+		},
+		{
+			"tic": 4493,
+			"pid": 1,
+			"kid": 0,
+			"type": 3,
+			"frozen": 0,
+			"sect": 302,
+			"x": 23864,
+			"y": 53192,
+			"z": -9324
+		},
+		{
+			"tic": 13880,
+			"pid": 0,
+			"kid": 1,
+			"type": 3,
+			"frozen": 0,
+			"sect": 201,
+			"x": 14171,
+			"y": 50855,
+			"z": -69930
+		},
+		{
+			"tic": 17942,
+			"pid": 0,
+			"kid": 1,
+			"type": 3,
+			"frozen": 0,
+			"sect": 255,
+			"x": 10369,
+			"y": 50090,
+			"z": -512
+		},
+		{
+			"tic": 20211,
+			"pid": 0,
+			"kid": 1,
+			"type": 3,
+			"frozen": 0,
+			"sect": 241,
+			"x": 18088,
+			"y": 43104,
+			"z": -44032
+		},
+		{
+			"tic": 20773,
+			"pid": 0,
+			"kid": 1,
+			"type": 3,
+			"frozen": 0,
+			"sect": 292,
+			"x": 17769,
+			"y": 53616,
+			"z": -31232
+		},
+		{
+			"tic": 22130,
+			"pid": 0,
+			"kid": 1,
+			"type": 3,
+			"frozen": 0,
+			"sect": 151,
+			"x": 18682,
+			"y": 61622,
+			"z": -54520
+		},
+		{
+			"tic": 24422,
+			"pid": 0,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 260,
+			"x": 17861,
+			"y": 46637,
+			"z": -1185
+		},
+		{
+			"tic": 24731,
+			"pid": 0,
+			"kid": 1,
+			"type": 3,
+			"frozen": 0,
+			"sect": 297,
+			"x": 20122,
+			"y": 45228,
+			"z": -1095
+		},
+		{
+			"tic": 26227,
+			"pid": 1,
+			"kid": 0,
+			"type": 3,
+			"frozen": 0,
+			"sect": 207,
+			"x": 10240,
+			"y": 52101,
+			"z": -402
+		},
+		{
+			"tic": 26459,
+			"pid": 0,
+			"kid": 1,
+			"type": 2,
+			"frozen": 0,
+			"sect": 55,
+			"x": 18070,
+			"y": 49331,
+			"z": -3073
+		},
+		{
+			"tic": 27821,
+			"pid": 0,
+			"kid": 1,
+			"type": 3,
+			"frozen": 0,
+			"sect": 207,
+			"x": 8711,
+			"y": 51346,
+			"z": -203
+		},
+		{
+			"tic": 28413,
+			"pid": 0,
+			"kid": 1,
+			"type": 3,
+			"frozen": 0,
+			"sect": 255,
+			"x": 3164,
+			"y": 43090,
+			"z": -25582
+		}
+	]
+}

@@ -1,0 +1,117 @@
+{
+	"Id": "bf02be11691be886084a730087c2750bb0935530bd7ba40ea1393bb1eb4d37c4",
+	"Name": "proDuke(v0.3) 2025.12.21 01h50m33s 1OSIRIS32 TDM [BLUE{DRAL(0)Storm(0)LARD(0)} vs RED{ZECHIBATA(0)reu(0)}].dmo",
+	"Inputs": 2865,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 2,
+	"Map": "1OSIRIS32",
+	"MapCRC": 1002530821,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 201884668,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 2047,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "DRAL",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "Storm",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 4,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 573,
+	"StartDateTime": "2025-12-21 01:50:33",
+	"EndDateTime": "2025-12-21 01:50:55",
+	"Duration": "00:00:22",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 299,
+			"type": "chat",
+			"pid": 0,
+			"message": "OS STORM LEVARAM OS MAPAS"
+		},
+		{
+			"tic": 343,
+			"type": "chat",
+			"pid": 0,
+			"message": "DO STORM"
+		},
+		{
+			"tic": 460,
+			"type": "chat",
+			"pid": 4,
+			"message": "MEUS NOTE TAO SEM NENHUM"
+		},
+		{
+			"tic": 488,
+			"type": "chat",
+			"pid": 4,
+			"message": "MAPA"
+		},
+		{
+			"tic": 536,
+			"type": "chat",
+			"pid": 4,
+			"message": "SOH MANSION"
+		}
+	],
+	"Obituaries": []
+}

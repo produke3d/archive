@@ -1,0 +1,461 @@
+{
+	"Id": "0fcd3ee806bbe4ca6e16d38fbcf9ed866be7dbd410c7a0abc15b592adaaaf19e",
+	"Name": "proDuke(v0.3.1) 2026.06.17 23h06m09s mansion-fixed DM [Jiraya(14) vs LARD(16) vs Xitah(20) vs ZECHIBATA(19)].dmo",
+	"Inputs": 97388,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 49660,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "Jiraya",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 14,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 16,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "Xitah",
+			"Type": 0,
+			"Team": 2,
+			"Color": 3,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 3,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 19,
+			"Winner": false
+		}
+	],
+	"Tics": 24387,
+	"StartDateTime": "2026-06-17 23:06:09",
+	"EndDateTime": "2026-06-17 23:21:46",
+	"Duration": "00:15:37",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 149,
+			"type": "chat",
+			"pid": 1,
+			"message": "N VA CAUSAR LAG LEO"
+		},
+		{
+			"tic": 311,
+			"type": "chat",
+			"pid": 1,
+			"message": "SE N XITA VAI TER UM"
+		},
+		{
+			"tic": 380,
+			"type": "chat",
+			"pid": 1,
+			"message": "PIRIPAQUE"
+		},
+		{
+			"tic": 1891,
+			"type": "chat",
+			"pid": 1,
+			"message": "TDM DPS DESSA"
+		},
+		{
+			"tic": 1996,
+			"type": "chat",
+			"pid": 3,
+			"message": "SIM"
+		},
+		{
+			"tic": 2061,
+			"type": "chat",
+			"pid": 3,
+			"message": "FFA SO PARA ESQUENTARE"
+		},
+		{
+			"tic": 4987,
+			"type": "chat",
+			"pid": 0,
+			"message": "BACANA A BARRA DE 02"
+		},
+		{
+			"tic": 5272,
+			"type": "chat",
+			"pid": 1,
+			"message": "REU ROUBOU DO SW"
+		},
+		{
+			"tic": 6793,
+			"type": "chat",
+			"pid": 3,
+			"message": "TA LISO"
+		},
+		{
+			"tic": 7016,
+			"type": "chat",
+			"pid": 1,
+			"message": "TA LAG HAGEN?"
+		},
+		{
+			"tic": 7422,
+			"type": "chat",
+			"pid": 2,
+			"message": "POR ENQUANTO NEMTANTO"
+		},
+		{
+			"tic": 7827,
+			"type": "chat",
+			"pid": 3,
+			"message": "PEGUEI KKK"
+		},
+		{
+			"tic": 7884,
+			"type": "chat",
+			"pid": 3,
+			"message": "FODA"
+		},
+		{
+			"tic": 7886,
+			"type": "chat",
+			"pid": 1,
+			"message": "NEM TANTO?"
+		},
+		{
+			"tic": 8071,
+			"type": "chat",
+			"pid": 1,
+			"message": "ENTAO VC ACHA QUE TA COM LAG?"
+		},
+		{
+			"tic": 8381,
+			"type": "chat",
+			"pid": 3,
+			"message": "IC2 TEM XAROPE"
+		},
+		{
+			"tic": 8433,
+			"type": "chat",
+			"pid": 3,
+			"message": "Q FICA 4MS"
+		},
+		{
+			"tic": 8478,
+			"type": "chat",
+			"pid": 3,
+			"message": "KK"
+		},
+		{
+			"tic": 8840,
+			"type": "chat",
+			"pid": 1,
+			"message": "OS ESTANDO NO RIO PODEM TER"
+		},
+		{
+			"tic": 8897,
+			"type": "chat",
+			"pid": 1,
+			"message": "4MS MESMO"
+		},
+		{
+			"tic": 9042,
+			"type": "chat",
+			"pid": 1,
+			"message": "MAS 11MS TBM JA EH"
+		},
+		{
+			"tic": 9123,
+			"type": "chat",
+			"pid": 1,
+			"message": "PERFEITO"
+		},
+		{
+			"tic": 9151,
+			"type": "chat",
+			"pid": 3,
+			"message": "COM A EMSMA PROVEDORA"
+		},
+		{
+			"tic": 9191,
+			"type": "chat",
+			"pid": 3,
+			"message": "IA SER LAN"
+		},
+		{
+			"tic": 9266,
+			"type": "chat",
+			"pid": 1,
+			"message": "EH"
+		},
+		{
+			"tic": 9547,
+			"type": "chat",
+			"pid": 1,
+			"message": "MAS XITA E PADER POR EXEMPLO"
+		},
+		{
+			"tic": 9604,
+			"type": "chat",
+			"pid": 1,
+			"message": "VAI SER SEMPRE"
+		},
+		{
+			"tic": 9723,
+			"type": "chat",
+			"pid": 1,
+			"message": "20MS NO MINIMO"
+		},
+		{
+			"tic": 9759,
+			"type": "chat",
+			"pid": 3,
+			"message": "SIM"
+		},
+		{
+			"tic": 10026,
+			"type": "chat",
+			"pid": 3,
+			"message": "MAS CHEETAH JOGAVA"
+		},
+		{
+			"tic": 10096,
+			"type": "chat",
+			"pid": 3,
+			"message": "COM PING 150"
+		},
+		{
+			"tic": 10125,
+			"type": "chat",
+			"pid": 3,
+			"message": "COM GRINGO"
+		},
+		{
+			"tic": 10247,
+			"type": "chat",
+			"pid": 1,
+			"message": "POOISEEEEEEE"
+		},
+		{
+			"tic": 10529,
+			"type": "chat",
+			"pid": 1,
+			"message": "ZILLAS DA ALEMANHA"
+		},
+		{
+			"tic": 10592,
+			"type": "chat",
+			"pid": 1,
+			"message": "BOB DO CANADA"
+		},
+		{
+			"tic": 10673,
+			"type": "chat",
+			"pid": 3,
+			"message": "AI DESAPRENDEU"
+		},
+		{
+			"tic": 10692,
+			"type": "chat",
+			"pid": 1,
+			"message": "TAVA LA HAGEN FELIZ DA VIDA"
+		},
+		{
+			"tic": 10710,
+			"type": "chat",
+			"pid": 2,
+			"message": "JOGAAAAVAAAA"
+		},
+		{
+			"tic": 10798,
+			"type": "chat",
+			"pid": 2,
+			"message": "E"
+		},
+		{
+			"tic": 11021,
+			"type": "chat",
+			"pid": 3,
+			"message": "VIX"
+		},
+		{
+			"tic": 11096,
+			"type": "macro",
+			"pid": 3,
+			"message": "HUNTER: Tiles pra que?"
+		},
+		{
+			"tic": 11244,
+			"type": "macro",
+			"pid": 1,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 12635,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKKKKKKK"
+		},
+		{
+			"tic": 12636,
+			"type": "chat",
+			"pid": 0,
+			"message": "KK"
+		},
+		{
+			"tic": 12682,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKKKKK"
+		},
+		{
+			"tic": 19226,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 19314,
+			"type": "chat",
+			"pid": 1,
+			"message": "RPG BOIANDO DO ZE"
+		},
+		{
+			"tic": 19468,
+			"type": "macro",
+			"pid": 3,
+			"message": "HAHHAHAAHAHAAHAHAHAHAHHAHAAAH!!\\L"
+		},
+		{
+			"tic": 19548,
+			"type": "macro",
+			"pid": 3,
+			"message": "ANNIHILATOR: I've found an UFO!«L"
+		},
+		{
+			"tic": 19627,
+			"type": "macro",
+			"pid": 3,
+			"message": "LARD: Se nao tiver TRIPs euNaoV=N"
+		},
+		{
+			"tic": 20029,
+			"type": "macro",
+			"pid": 1,
+			"message": "TILERO_MAN: QUERO TILES"
+		},
+		{
+			"tic": 21329,
+			"type": "chat",
+			"pid": 3,
+			"message": "REU"
+		},
+		{
+			"tic": 21712,
+			"type": "chat",
+			"pid": 1,
+			"message": "PING DO REU EH 40"
+		},
+		{
+			"tic": 21740,
+			"type": "chat",
+			"pid": 0,
+			"message": "ARG"
+		},
+		{
+			"tic": 21852,
+			"type": "chat",
+			"pid": 1,
+			"message": "XITA VAI TER PIRIPAQUE"
+		},
+		{
+			"tic": 23259,
+			"type": "chat",
+			"pid": 0,
+			"message": "EHHE"
+		},
+		{
+			"tic": 23427,
+			"type": "chat",
+			"pid": 1,
+			"message": "PEGA O MOSQUITO"
+		},
+		{
+			"tic": 24141,
+			"type": "chat",
+			"pid": 0,
+			"message": "SUX"
+		},
+		{
+			"tic": 24195,
+			"type": "chat",
+			"pid": 1,
+			"message": "PEGAR REU"
+		},
+		{
+			"tic": 24200,
+			"type": "chat",
+			"pid": 3,
+			"message": "QIUASE 2- A 2-"
+		},
+		{
+			"tic": 24252,
+			"type": "chat",
+			"pid": 3,
+			"message": "20 A 20"
+		},
+		{
+			"tic": 24279,
+			"type": "chat",
+			"pid": 3,
+			"message": "QUASE"
+		},
+		{
+			"tic": 24304,
+			"type": "chat",
+			"pid": 3,
+			"message": "KKK"
+		},
+		{
+			"tic": 24319,
+			"type": "chat",
+			"pid": 3,
+			"message": "OK"
+		}
+	],
+	"Obituaries": []
+}

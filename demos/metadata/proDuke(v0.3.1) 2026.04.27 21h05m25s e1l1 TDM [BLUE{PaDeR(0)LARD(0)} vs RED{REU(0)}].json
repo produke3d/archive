@@ -1,0 +1,73 @@
+{
+	"Id": "bb92b2b4e8eadc084b01f169f07b80215abefb453cd0b9da1768b83e4374ec68",
+	"Name": "proDuke(v0.3.1) 2026.04.27 21h05m25s e1l1 TDM [BLUE{PaDeR(0)LARD(0)} vs RED{REU(0)}].dmo",
+	"Inputs": 1215,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 2,
+	"Mode": 2,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PaDeR_MaN",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 405,
+	"StartDateTime": "2026-04-27 21:05:25",
+	"EndDateTime": "2026-04-27 21:05:40",
+	"Duration": "00:00:15",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 190,
+			"type": "chat",
+			"pid": 1,
+			"message": "PERA"
+		}
+	],
+	"Obituaries": []
+}

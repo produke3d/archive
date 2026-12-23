@@ -1,0 +1,66 @@
+{
+	"Id": "60b9dd17ab78240c3ca9ab8ecf843127a7de777496bcbfb16a14c42cd4e6936b",
+	"Name": "proDuke(v0.4) 2026.10.25 14h38m23s DOOMED DM [ZECHIBATA(0) vs LARD(0) vs PADER 3.0(0)].dmo",
+	"Inputs": 432,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "DOOMED",
+	"MapCRC": 2809473876,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 58236,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 3,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "PADER 3.0",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 144,
+	"StartDateTime": "2026-10-25 14:38:23",
+	"EndDateTime": "2026-10-25 14:38:28",
+	"Duration": "00:00:05",
+	"Finished": false,
+	"Chat": [],
+	"Obituaries": []
+}

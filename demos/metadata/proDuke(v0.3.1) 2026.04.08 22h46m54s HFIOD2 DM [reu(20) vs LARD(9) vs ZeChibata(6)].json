@@ -1,0 +1,295 @@
+{
+	"Id": "634b4e057c0ae406ca652754af50658d4405de665eba26ff2ddfef4fb72d4492",
+	"Name": "proDuke(v0.3.1) 2026.04.08 22h46m54s HFIOD2 DM [reu(20) vs LARD(9) vs ZeChibata(6)].dmo",
+	"Inputs": 35226,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "HFIOD2",
+	"MapCRC": 3450001864,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 50172,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 9,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 6,
+			"Winner": false
+		}
+	],
+	"Tics": 11742,
+	"StartDateTime": "2026-04-08 22:46:54",
+	"EndDateTime": "2026-04-08 22:54:25",
+	"Duration": "00:07:31",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 8180,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKK"
+		},
+		{
+			"tic": 8211,
+			"type": "chat",
+			"pid": 1,
+			"message": "GGS"
+		},
+		{
+			"tic": 8291,
+			"type": "chat",
+			"pid": 0,
+			"message": "PERA"
+		},
+		{
+			"tic": 8405,
+			"type": "chat",
+			"pid": 0,
+			"message": "PERCEBERAM AS DIFERENCAS"
+		},
+		{
+			"tic": 8432,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKK"
+		},
+		{
+			"tic": 8495,
+			"type": "chat",
+			"pid": 0,
+			"message": "SOH COISAS VISUAIS"
+		},
+		{
+			"tic": 8742,
+			"type": "chat",
+			"pid": 0,
+			"message": "A GRADE AQ"
+		},
+		{
+			"tic": 8766,
+			"type": "chat",
+			"pid": 2,
+			"message": "SIM TA SLIM"
+		},
+		{
+			"tic": 9078,
+			"type": "chat",
+			"pid": 0,
+			"message": "E A ESCADARIA"
+		},
+		{
+			"tic": 9105,
+			"type": "chat",
+			"pid": 2,
+			"message": "PISCINA MAIS FUNDA?"
+		},
+		{
+			"tic": 9150,
+			"type": "chat",
+			"pid": 0,
+			"message": "TA UM POUCO MELHOR"
+		},
+		{
+			"tic": 9436,
+			"type": "chat",
+			"pid": 1,
+			"message": "QUAL ESCADARIA"
+		},
+		{
+			"tic": 9463,
+			"type": "chat",
+			"pid": 2,
+			"message": "SIM COM DECALS"
+		},
+		{
+			"tic": 9473,
+			"type": "chat",
+			"pid": 0,
+			"message": "ESSA AQ"
+		},
+		{
+			"tic": 9517,
+			"type": "chat",
+			"pid": 2,
+			"message": "DETALHES"
+		},
+		{
+			"tic": 9598,
+			"type": "chat",
+			"pid": 2,
+			"message": "GUARDA CORPO"
+		},
+		{
+			"tic": 9970,
+			"type": "chat",
+			"pid": 1,
+			"message": "PAREDINHA?"
+		},
+		{
+			"tic": 9981,
+			"type": "chat",
+			"pid": 2,
+			"message": "TRILHOS"
+		},
+		{
+			"tic": 10031,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH"
+		},
+		{
+			"tic": 10047,
+			"type": "chat",
+			"pid": 2,
+			"message": "E O VENTILADOR ALI"
+		},
+		{
+			"tic": 10360,
+			"type": "chat",
+			"pid": 0,
+			"message": "BASICAMENTE EH ISSO"
+		},
+		{
+			"tic": 10407,
+			"type": "chat",
+			"pid": 0,
+			"message": "E A GRADE DE CIMA"
+		},
+		{
+			"tic": 10519,
+			"type": "chat",
+			"pid": 0,
+			"message": "DA PISCINA MAIOR"
+		},
+		{
+			"tic": 10519,
+			"type": "chat",
+			"pid": 2,
+			"message": "VENTILADOR INQUEBRAVEL"
+		},
+		{
+			"tic": 10541,
+			"type": "chat",
+			"pid": 2,
+			"message": "MAS OK"
+		},
+		{
+			"tic": 10914,
+			"type": "chat",
+			"pid": 2,
+			"message": "MAIS UMA?"
+		},
+		{
+			"tic": 10953,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 10994,
+			"type": "chat",
+			"pid": 2,
+			"message": "NA HOLLY"
+		},
+		{
+			"tic": 11076,
+			"type": "chat",
+			"pid": 0,
+			"message": "TO POR VCS"
+		},
+		{
+			"tic": 11108,
+			"type": "chat",
+			"pid": 2,
+			"message": "PODIAMOS IR 2X1"
+		},
+		{
+			"tic": 11167,
+			"type": "chat",
+			"pid": 2,
+			"message": "EU E DRAL X REU"
+		},
+		{
+			"tic": 11233,
+			"type": "chat",
+			"pid": 2,
+			"message": "TTA MERRENTINHO"
+		},
+		{
+			"tic": 11265,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKK BLZ"
+		},
+		{
+			"tic": 11335,
+			"type": "chat",
+			"pid": 1,
+			"message": "2X1 ELE VAI GANHAR"
+		},
+		{
+			"tic": 11366,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKK"
+		},
+		{
+			"tic": 11388,
+			"type": "chat",
+			"pid": 2,
+			"message": "DRAL POE TEAM 1"
+		},
+		{
+			"tic": 11495,
+			"type": "chat",
+			"pid": 0,
+			"message": "JA PUS MEU TEAM"
+		},
+		{
+			"tic": 11623,
+			"type": "chat",
+			"pid": 0,
+			"message": "VCS TEAM 1"
+		}
+	],
+	"Obituaries": []
+}

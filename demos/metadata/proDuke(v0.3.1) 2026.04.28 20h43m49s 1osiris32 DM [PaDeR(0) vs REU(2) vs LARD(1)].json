@@ -1,0 +1,157 @@
+{
+	"Id": "4d649d847fc367dae3a8142361b03798c055b121587dc7da260640c46afd61da",
+	"Name": "proDuke(v0.3.1) 2026.04.28 20h43m49s 1osiris32 DM [PaDeR(0) vs REU(2) vs LARD(1)].dmo",
+	"Inputs": 9750,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "1OSIRIS32",
+	"MapCRC": 1002530821,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 4,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		}
+	],
+	"Tics": 3250,
+	"StartDateTime": "2026-04-28 20:43:49",
+	"EndDateTime": "2026-04-28 20:45:54",
+	"Duration": "00:02:05",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 199,
+			"type": "chat",
+			"pid": 1,
+			"message": "S"
+		},
+		{
+			"tic": 318,
+			"type": "chat",
+			"pid": 0,
+			"message": "GO"
+		},
+		{
+			"tic": 763,
+			"type": "chat",
+			"pid": 0,
+			"message": "ICHE "
+		},
+		{
+			"tic": 845,
+			"type": "chat",
+			"pid": 1,
+			"message": "Q FOI"
+		},
+		{
+			"tic": 870,
+			"type": "chat",
+			"pid": 0,
+			"message": "PERA "
+		},
+		{
+			"tic": 960,
+			"type": "chat",
+			"pid": 0,
+			"message": "LAG"
+		},
+		{
+			"tic": 1018,
+			"type": "chat",
+			"pid": 0,
+			"message": "MUITO "
+		},
+		{
+			"tic": 1198,
+			"type": "chat",
+			"pid": 2,
+			"message": "AQUI TA LISO"
+		},
+		{
+			"tic": 1280,
+			"type": "chat",
+			"pid": 0,
+			"message": "DEIXA EU VER NA CASA COMO TA "
+		},
+		{
+			"tic": 1434,
+			"type": "chat",
+			"pid": 0,
+			"message": "PESSOAL NA NET"
+		},
+		{
+			"tic": 1551,
+			"type": "chat",
+			"pid": 0,
+			"message": "A REENICIA "
+		},
+		{
+			"tic": 1592,
+			"type": "chat",
+			"pid": 0,
+			"message": "PERA"
+		},
+		{
+			"tic": 2055,
+			"type": "chat",
+			"pid": 2,
+			"message": ""
+		},
+		{
+			"tic": 2167,
+			"type": "chat",
+			"pid": 2,
+			"message": "FECHEI COISA AQUI"
+		},
+		{
+			"tic": 2233,
+			"type": "chat",
+			"pid": 2,
+			"message": "VAMO VE SE MELHORA"
+		}
+	],
+	"Obituaries": []
+}

@@ -1,0 +1,533 @@
+{
+	"Id": "8e99aa19858c80c9e414437df8922a1b62c6748bed03e7e531e9534f7dcfb8b4",
+	"Name": "proDuke(v0.3.1) 2026.06.27 15h58m39s e1l1 TDM [BLUE{UnDeR(10)ZE_CHIBATA(0)LARD(10)} vs RED{REU(16)}].dmo",
+	"Inputs": 257827,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 3,
+	"Mode": 2,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 6292476,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "UnDeR",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 10,
+			"Winner": true
+		},
+		{
+			"Id": 1,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": true
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 10,
+			"Winner": true
+		},
+		{
+			"Id": 3,
+			"Name": "REUHILAT0R",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 64670,
+	"StartDateTime": "2026-06-27 15:58:39",
+	"EndDateTime": "2026-06-27 16:40:06",
+	"Duration": "00:41:27",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 147,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUNTER: Tiles pra que?"
+		},
+		{
+			"tic": 7522,
+			"type": "chat",
+			"pid": 3,
+			"message": "CARALHO"
+		},
+		{
+			"tic": 7585,
+			"type": "chat",
+			"pid": 3,
+			"message": "TODA HORA UM"
+		},
+		{
+			"tic": 7602,
+			"type": "macro",
+			"pid": 0,
+			"message": "Ha ha ha...Wasted!"
+		},
+		{
+			"tic": 7626,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKK"
+		},
+		{
+			"tic": 7805,
+			"type": "chat",
+			"pid": 1,
+			"message": "TA DESB"
+		},
+		{
+			"tic": 7918,
+			"type": "chat",
+			"pid": 2,
+			"message": "ACHO Q FICA MT HARD ASSIM"
+		},
+		{
+			"tic": 7955,
+			"type": "chat",
+			"pid": 1,
+			"message": "ALANCED"
+		},
+		{
+			"tic": 9610,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 9727,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUNTER: Tiles pra que?"
+		},
+		{
+			"tic": 16191,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 16197,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 16241,
+			"type": "macro",
+			"pid": 1,
+			"message": "HAHHAHAAHAHAAHAHAHAHAHHAHAAAH!!Û?"
+		},
+		{
+			"tic": 16347,
+			"type": "macro",
+			"pid": 1,
+			"message": "RB: So vou se for EPISODIO 4!"
+		},
+		{
+			"tic": 17817,
+			"type": "chat",
+			"pid": 3,
+			"message": "PQP"
+		},
+		{
+			"tic": 19128,
+			"type": "macro",
+			"pid": 0,
+			"message": "Ha ha ha...Wasted!"
+		},
+		{
+			"tic": 19144,
+			"type": "chat",
+			"pid": 3,
+			"message": "3 JUNTO"
+		},
+		{
+			"tic": 19198,
+			"type": "chat",
+			"pid": 3,
+			"message": "KKKK FODA"
+		},
+		{
+			"tic": 19405,
+			"type": "chat",
+			"pid": 2,
+			"message": "FICA MT HARD ASSIM KK"
+		},
+		{
+			"tic": 19512,
+			"type": "chat",
+			"pid": 2,
+			"message": "N TEM ITEM"
+		},
+		{
+			"tic": 19900,
+			"type": "chat",
+			"pid": 1,
+			"message": "EH SO PRA TER O OSTNHO"
+		},
+		{
+			"tic": 19958,
+			"type": "chat",
+			"pid": 1,
+			"message": "DPS VAMOS FASE"
+		},
+		{
+			"tic": 19985,
+			"type": "chat",
+			"pid": 1,
+			"message": "MAIOR"
+		},
+		{
+			"tic": 20035,
+			"type": "chat",
+			"pid": 1,
+			"message": "OU OUTROS TIMES"
+		},
+		{
+			"tic": 20852,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAL;"
+		},
+		{
+			"tic": 20975,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 39547,
+			"type": "chat",
+			"pid": 0,
+			"message": "MA;L"
+		},
+		{
+			"tic": 39789,
+			"type": "chat",
+			"pid": 3,
+			"message": "PQP"
+		},
+		{
+			"tic": 48659,
+			"type": "chat",
+			"pid": 1,
+			"message": "REU COM BRAVURA DO "
+		},
+		{
+			"tic": 48707,
+			"type": "chat",
+			"pid": 1,
+			"message": "SOLDADO RYAN"
+		},
+		{
+			"tic": 51179,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 51186,
+			"type": "chat",
+			"pid": 3,
+			"message": "\\KKKKK"
+		},
+		{
+			"tic": 56502,
+			"type": "macro",
+			"pid": 0,
+			"message": "Ha ha ha...Wasted!"
+		},
+		{
+			"tic": 56506,
+			"type": "macro",
+			"pid": 0,
+			"message": "Ha ha ha...Wasted!"
+		},
+		{
+			"tic": 56510,
+			"type": "macro",
+			"pid": 0,
+			"message": "Ha ha ha...Wasted!"
+		},
+		{
+			"tic": 59677,
+			"type": "macro",
+			"pid": 0,
+			"message": "Ha ha ha...Wasted!"
+		},
+		{
+			"tic": 59681,
+			"type": "macro",
+			"pid": 0,
+			"message": "Ha ha ha...Wasted!"
+		},
+		{
+			"tic": 59685,
+			"type": "macro",
+			"pid": 0,
+			"message": "Ha ha ha...Wasted!"
+		},
+		{
+			"tic": 59689,
+			"type": "macro",
+			"pid": 0,
+			"message": "Ha ha ha...Wasted!"
+		},
+		{
+			"tic": 63690,
+			"type": "macro",
+			"pid": 0,
+			"message": "Ha ha ha...Wasted!"
+		},
+		{
+			"tic": 63694,
+			"type": "macro",
+			"pid": 0,
+			"message": "Ha ha ha...Wasted!"
+		},
+		{
+			"tic": 63698,
+			"type": "macro",
+			"pid": 0,
+			"message": "Ha ha ha...Wasted!"
+		},
+		{
+			"tic": 63702,
+			"type": "macro",
+			"pid": 0,
+			"message": "Ha ha ha...Wasted!"
+		},
+		{
+			"tic": 63706,
+			"type": "macro",
+			"pid": 0,
+			"message": "Ha ha ha...Wasted!"
+		},
+		{
+			"tic": 63709,
+			"type": "macro",
+			"pid": 0,
+			"message": "Ha ha ha...Wasted!"
+		},
+		{
+			"tic": 63714,
+			"type": "macro",
+			"pid": 0,
+			"message": "Ha ha ha...Wasted!"
+		},
+		{
+			"tic": 63718,
+			"type": "macro",
+			"pid": 0,
+			"message": "Ha ha ha...Wasted!"
+		},
+		{
+			"tic": 63722,
+			"type": "macro",
+			"pid": 0,
+			"message": "Ha ha ha...Wasted!"
+		},
+		{
+			"tic": 63726,
+			"type": "macro",
+			"pid": 0,
+			"message": "Ha ha ha...Wasted!"
+		},
+		{
+			"tic": 63730,
+			"type": "macro",
+			"pid": 0,
+			"message": "Ha ha ha...Wasted!"
+		},
+		{
+			"tic": 63734,
+			"type": "macro",
+			"pid": 0,
+			"message": "Ha ha ha...Wasted!"
+		},
+		{
+			"tic": 63738,
+			"type": "macro",
+			"pid": 0,
+			"message": "Ha ha ha...Wasted!"
+		},
+		{
+			"tic": 63742,
+			"type": "macro",
+			"pid": 0,
+			"message": "Ha ha ha...Wasted!"
+		},
+		{
+			"tic": 63746,
+			"type": "macro",
+			"pid": 0,
+			"message": "Ha ha ha...Wasted!"
+		},
+		{
+			"tic": 63750,
+			"type": "macro",
+			"pid": 0,
+			"message": "Ha ha ha...Wasted!"
+		},
+		{
+			"tic": 63762,
+			"type": "chat",
+			"pid": 1,
+			"message": "UFA"
+		},
+		{
+			"tic": 63779,
+			"type": "chat",
+			"pid": 3,
+			"message": "BEM NA HROA APERTEI WINDOWS"
+		},
+		{
+			"tic": 63784,
+			"type": "chat",
+			"pid": 2,
+			"message": "NOSSA"
+		},
+		{
+			"tic": 63815,
+			"type": "chat",
+			"pid": 2,
+			"message": "GG"
+		},
+		{
+			"tic": 63821,
+			"type": "chat",
+			"pid": 3,
+			"message": "ALI NA RUIA"
+		},
+		{
+			"tic": 63823,
+			"type": "chat",
+			"pid": 1,
+			"message": "TENHO Q DESANSAR"
+		},
+		{
+			"tic": 63845,
+			"type": "chat",
+			"pid": 3,
+			"message": "PQP"
+		},
+		{
+			"tic": 63863,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKKKK"
+		},
+		{
+			"tic": 63884,
+			"type": "chat",
+			"pid": 1,
+			"message": "GG"
+		},
+		{
+			"tic": 64003,
+			"type": "chat",
+			"pid": 3,
+			"message": "TECLA MALDITA"
+		},
+		{
+			"tic": 64032,
+			"type": "chat",
+			"pid": 3,
+			"message": "MAS GG"
+		},
+		{
+			"tic": 64068,
+			"type": "chat",
+			"pid": 3,
+			"message": "KKKK"
+		},
+		{
+			"tic": 64087,
+			"type": "chat",
+			"pid": 3,
+			"message": "FODA"
+		},
+		{
+			"tic": 64169,
+			"type": "chat",
+			"pid": 0,
+			"message": "AHHAHA "
+		},
+		{
+			"tic": 64182,
+			"type": "chat",
+			"pid": 3,
+			"message": "PENSEI Q IA DAR"
+		},
+		{
+			"tic": 64253,
+			"type": "chat",
+			"pid": 0,
+			"message": "DFEU SUADOR"
+		},
+		{
+			"tic": 64285,
+			"type": "chat",
+			"pid": 2,
+			"message": "QUASE DEU]"
+		},
+		{
+			"tic": 64451,
+			"type": "chat",
+			"pid": 2,
+			"message": "GO WHATS"
+		},
+		{
+			"tic": 64482,
+			"type": "chat",
+			"pid": 2,
+			"message": "CANSED"
+		},
+		{
+			"tic": 64524,
+			"type": "chat",
+			"pid": 3,
+			"message": "GO"
+		},
+		{
+			"tic": 64662,
+			"type": "chat",
+			"pid": 0,
+			"message": "BORA"
+		}
+	],
+	"Obituaries": []
+}

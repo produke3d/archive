@@ -1,0 +1,163 @@
+{
+	"Id": "f18860b56882e26430b9124bdaa8dfca1ef7ff5fbcfc533bfc786cd2840cef4d",
+	"Name": "proDuke(v0.3) 2025.12.26 21h48m30s 1osiris32 DM [LARD(18) vs PaDer(20) vs ZECHIBATA(14)].dmo",
+	"Inputs": 44658,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "1OSIRIS32",
+	"MapCRC": 1002530821,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 18,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 14,
+			"Winner": false
+		}
+	],
+	"Tics": 14886,
+	"StartDateTime": "2025-12-26 21:48:30",
+	"EndDateTime": "2025-12-26 21:58:02",
+	"Duration": "00:09:32",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 14340,
+			"type": "macro",
+			"pid": 1,
+			"message": "SE LASCOUUUUU KKKKKKKK"
+		},
+		{
+			"tic": 14346,
+			"type": "macro",
+			"pid": 1,
+			"message": "SE LASCOUUUUU KKKKKKKK"
+		},
+		{
+			"tic": 14351,
+			"type": "macro",
+			"pid": 1,
+			"message": "SE LASCOUUUUU KKKKKKKK"
+		},
+		{
+			"tic": 14355,
+			"type": "macro",
+			"pid": 1,
+			"message": "SE LASCOUUUUU KKKKKKKK"
+		},
+		{
+			"tic": 14357,
+			"type": "chat",
+			"pid": 0,
+			"message": "ESSE ZE"
+		},
+		{
+			"tic": 14360,
+			"type": "macro",
+			"pid": 1,
+			"message": "SE LASCOUUUUU KKKKKKKK"
+		},
+		{
+			"tic": 14380,
+			"type": "macro",
+			"pid": 1,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 14385,
+			"type": "macro",
+			"pid": 1,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 14389,
+			"type": "macro",
+			"pid": 1,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 14426,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH MT SAFADO"
+		},
+		{
+			"tic": 14474,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 14562,
+			"type": "chat",
+			"pid": 0,
+			"message": "SO ANDANDO PRA TRAS"
+		},
+		{
+			"tic": 14658,
+			"type": "chat",
+			"pid": 0,
+			"message": "TACANDO RPG"
+		},
+		{
+			"tic": 14717,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKKKKKKK"
+		},
+		{
+			"tic": 14825,
+			"type": "chat",
+			"pid": 1,
+			"message": "SIM "
+		},
+		{
+			"tic": 14875,
+			"type": "chat",
+			"pid": 1,
+			"message": "GANHO"
+		}
+	],
+	"Obituaries": []
+}

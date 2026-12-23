@@ -1,0 +1,79 @@
+{
+	"Id": "837798d78a660f15642b2f957574bb2600819a0c33f5c0a5a5668a2b5b2d6c44",
+	"Name": "proDuke(v0.3.1) 2026.04.15 21h57m02s DN64Hollywood DM [REU(1) vs ZeChibata(0) vs LARD(0)].dmo",
+	"Inputs": 13797,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "DN64HOLLYWOOD",
+	"MapCRC": 1435662051,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 50172,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 4,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 4599,
+	"StartDateTime": "2026-04-15 21:57:02",
+	"EndDateTime": "2026-04-15 21:59:58",
+	"Duration": "00:02:56",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 3949,
+			"type": "chat",
+			"pid": 2,
+			"message": "LAG"
+		},
+		{
+			"tic": 4155,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH"
+		}
+	],
+	"Obituaries": []
+}

@@ -1,0 +1,279 @@
+{
+	"Id": "38d301559c28da6cf9f2d5c2f75b47ceb221a702dd282bf589e058b3bdd6b551",
+	"Name": "proDuke(v0.3) 2026.01.02 20h59m28s HHTDM DM [sign me up dZECHIBATA(10) vs ZECHIBATA(5) vs PaDer(13) vs reu(20) vs LARD(6)].dmo",
+	"Inputs": 166870,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "HHTDM",
+	"MapCRC": 430306480,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "sign me up d",
+			"Type": 0,
+			"Team": 1,
+			"Color": 3,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 10,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 13,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 4,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 6,
+			"Winner": false
+		}
+	],
+	"Tics": 33374,
+	"StartDateTime": "2026-01-02 20:59:28",
+	"EndDateTime": "2026-01-02 21:20:51",
+	"Duration": "00:21:23",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 30,
+			"type": "chat",
+			"pid": 1,
+			"message": "BOA"
+		},
+		{
+			"tic": 5057,
+			"type": "chat",
+			"pid": 1,
+			"message": "PAFT USA NICK Q ESCONDE FRAG"
+		},
+		{
+			"tic": 5196,
+			"type": "chat",
+			"pid": 3,
+			"message": "SIM"
+		},
+		{
+			"tic": 5266,
+			"type": "chat",
+			"pid": 3,
+			"message": "VI AGORA O BUG"
+		},
+		{
+			"tic": 13726,
+			"type": "chat",
+			"pid": 3,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 18575,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHH"
+		},
+		{
+			"tic": 18575,
+			"type": "macro",
+			"pid": 2,
+			"message": "HAHAHA VC E FRACO..."
+		},
+		{
+			"tic": 18581,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHH"
+		},
+		{
+			"tic": 18586,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHH"
+		},
+		{
+			"tic": 18591,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH£H"
+		},
+		{
+			"tic": 18595,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH§H"
+		},
+		{
+			"tic": 18599,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH­H"
+		},
+		{
+			"tic": 18605,
+			"type": "macro",
+			"pid": 2,
+			"message": "HAHAHA VC E FRACO..."
+		},
+		{
+			"tic": 18610,
+			"type": "macro",
+			"pid": 2,
+			"message": "HAHAHA VC E FRACO..."
+		},
+		{
+			"tic": 18615,
+			"type": "macro",
+			"pid": 2,
+			"message": "HAHAHA VC E FRACO..."
+		},
+		{
+			"tic": 18619,
+			"type": "macro",
+			"pid": 2,
+			"message": "HAHAHA VC E FRACO..."
+		},
+		{
+			"tic": 18624,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHÆH"
+		},
+		{
+			"tic": 18630,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHËH"
+		},
+		{
+			"tic": 18635,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHÑH"
+		},
+		{
+			"tic": 18641,
+			"type": "macro",
+			"pid": 2,
+			"message": "HAHAHA VC E FRACO..."
+		},
+		{
+			"tic": 18646,
+			"type": "macro",
+			"pid": 2,
+			"message": "HAHAHA VC E FRACO..."
+		},
+		{
+			"tic": 18650,
+			"type": "macro",
+			"pid": 2,
+			"message": "HAHAHA VC E FRACO..."
+		},
+		{
+			"tic": 18659,
+			"type": "macro",
+			"pid": 2,
+			"message": "HAHAHA VC E FRACO..."
+		},
+		{
+			"tic": 18660,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHêH"
+		},
+		{
+			"tic": 18666,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH¼W"
+		},
+		{
+			"tic": 22460,
+			"type": "chat",
+			"pid": 2,
+			"message": "KK"
+		},
+		{
+			"tic": 30521,
+			"type": "chat",
+			"pid": 2,
+			"message": "POIRRA"
+		},
+		{
+			"tic": 32824,
+			"type": "chat",
+			"pid": 3,
+			"message": "GG"
+		},
+		{
+			"tic": 32850,
+			"type": "chat",
+			"pid": 4,
+			"message": "GG"
+		},
+		{
+			"tic": 32942,
+			"type": "chat",
+			"pid": 4,
+			"message": "PROX"
+		},
+		{
+			"tic": 33106,
+			"type": "chat",
+			"pid": 0,
+			"message": "L.A"
+		},
+		{
+			"tic": 33259,
+			"type": "chat",
+			"pid": 1,
+			"message": "PAFT ADORA KKK"
+		}
+	],
+	"Obituaries": []
+}

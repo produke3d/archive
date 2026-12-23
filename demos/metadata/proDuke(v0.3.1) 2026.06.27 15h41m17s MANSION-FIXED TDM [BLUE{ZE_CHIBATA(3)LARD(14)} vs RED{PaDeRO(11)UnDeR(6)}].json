@@ -1,0 +1,839 @@
+{
+	"Id": "bd3c2bf9e48d47334b37126e74f2374ffdac918409f3dfdf7aaaafc2087ac2b0",
+	"Name": "proDuke(v0.3.1) 2026.06.27 15h41m17s MANSION-FIXED TDM [BLUE{ZE_CHIBATA(3)LARD(14)} vs RED{PaDeRO(11)UnDeR(6)}].dmo",
+	"Inputs": 57864,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 3,
+	"Mode": 2,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 3,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PaDeRO",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 11,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "UnDeR",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 6,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 14,
+			"Winner": false
+		}
+	],
+	"Tics": 14466,
+	"StartDateTime": "2026-06-27 15:41:17",
+	"EndDateTime": "2026-06-27 15:50:33",
+	"Duration": "00:09:16",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 140,
+			"type": "chat",
+			"pid": 0,
+			"message": "ESQUENTING 90%"
+		},
+		{
+			"tic": 1251,
+			"type": "chat",
+			"pid": 1,
+			"message": "Q ISASO"
+		},
+		{
+			"tic": 2857,
+			"type": "macro",
+			"pid": 3,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 2861,
+			"type": "macro",
+			"pid": 3,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 2865,
+			"type": "macro",
+			"pid": 3,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 2869,
+			"type": "macro",
+			"pid": 3,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 2874,
+			"type": "macro",
+			"pid": 3,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 2878,
+			"type": "macro",
+			"pid": 3,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 2883,
+			"type": "macro",
+			"pid": 3,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 2887,
+			"type": "macro",
+			"pid": 3,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 2892,
+			"type": "macro",
+			"pid": 3,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 2894,
+			"type": "macro",
+			"pid": 1,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 2896,
+			"type": "macro",
+			"pid": 3,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 2898,
+			"type": "macro",
+			"pid": 1,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 2901,
+			"type": "macro",
+			"pid": 3,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 2902,
+			"type": "macro",
+			"pid": 1,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 2905,
+			"type": "macro",
+			"pid": 3,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 2906,
+			"type": "macro",
+			"pid": 1,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 2910,
+			"type": "macro",
+			"pid": 3,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 2910,
+			"type": "macro",
+			"pid": 1,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 2914,
+			"type": "macro",
+			"pid": 3,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 2915,
+			"type": "macro",
+			"pid": 1,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 2918,
+			"type": "macro",
+			"pid": 1,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 2918,
+			"type": "macro",
+			"pid": 3,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 2922,
+			"type": "macro",
+			"pid": 1,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 2926,
+			"type": "macro",
+			"pid": 1,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 2927,
+			"type": "macro",
+			"pid": 3,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 2931,
+			"type": "macro",
+			"pid": 1,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 2931,
+			"type": "macro",
+			"pid": 3,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 2935,
+			"type": "macro",
+			"pid": 1,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 2936,
+			"type": "macro",
+			"pid": 3,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 2940,
+			"type": "macro",
+			"pid": 1,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 2940,
+			"type": "macro",
+			"pid": 3,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 2944,
+			"type": "macro",
+			"pid": 1,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 2945,
+			"type": "macro",
+			"pid": 3,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 2948,
+			"type": "macro",
+			"pid": 1,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 2949,
+			"type": "macro",
+			"pid": 3,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 2953,
+			"type": "macro",
+			"pid": 1,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 2954,
+			"type": "macro",
+			"pid": 3,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 2957,
+			"type": "macro",
+			"pid": 1,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 2958,
+			"type": "macro",
+			"pid": 3,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 2961,
+			"type": "macro",
+			"pid": 1,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 2963,
+			"type": "macro",
+			"pid": 3,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 2966,
+			"type": "macro",
+			"pid": 1,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 2967,
+			"type": "macro",
+			"pid": 3,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 2971,
+			"type": "macro",
+			"pid": 1,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 2972,
+			"type": "macro",
+			"pid": 3,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 2975,
+			"type": "macro",
+			"pid": 1,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 2976,
+			"type": "macro",
+			"pid": 3,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 2981,
+			"type": "macro",
+			"pid": 3,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 2981,
+			"type": "macro",
+			"pid": 1,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 2985,
+			"type": "macro",
+			"pid": 3,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 2985,
+			"type": "macro",
+			"pid": 1,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 2989,
+			"type": "macro",
+			"pid": 1,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 2989,
+			"type": "macro",
+			"pid": 3,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 2994,
+			"type": "macro",
+			"pid": 1,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 2996,
+			"type": "macro",
+			"pid": 3,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 2999,
+			"type": "macro",
+			"pid": 1,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 3001,
+			"type": "macro",
+			"pid": 3,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 3006,
+			"type": "macro",
+			"pid": 3,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 3019,
+			"type": "macro",
+			"pid": 1,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 3024,
+			"type": "macro",
+			"pid": 1,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 3028,
+			"type": "macro",
+			"pid": 1,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 3032,
+			"type": "macro",
+			"pid": 1,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 3036,
+			"type": "macro",
+			"pid": 1,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 3863,
+			"type": "macro",
+			"pid": 1,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 3867,
+			"type": "macro",
+			"pid": 1,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 3870,
+			"type": "macro",
+			"pid": 1,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 3874,
+			"type": "macro",
+			"pid": 1,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 5018,
+			"type": "macro",
+			"pid": 1,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 5023,
+			"type": "macro",
+			"pid": 1,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 5028,
+			"type": "macro",
+			"pid": 1,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 5031,
+			"type": "macro",
+			"pid": 1,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 5036,
+			"type": "macro",
+			"pid": 1,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 5039,
+			"type": "macro",
+			"pid": 1,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 5847,
+			"type": "macro",
+			"pid": 3,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 5851,
+			"type": "macro",
+			"pid": 3,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 5855,
+			"type": "macro",
+			"pid": 3,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 5859,
+			"type": "macro",
+			"pid": 3,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 5863,
+			"type": "macro",
+			"pid": 3,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 5867,
+			"type": "macro",
+			"pid": 3,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 5872,
+			"type": "macro",
+			"pid": 3,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 5906,
+			"type": "macro",
+			"pid": 3,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 5911,
+			"type": "macro",
+			"pid": 3,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 5915,
+			"type": "macro",
+			"pid": 3,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 5920,
+			"type": "macro",
+			"pid": 3,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 5925,
+			"type": "macro",
+			"pid": 3,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 5931,
+			"type": "macro",
+			"pid": 3,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 7314,
+			"type": "chat",
+			"pid": 3,
+			"message": "LAG"
+		},
+		{
+			"tic": 7527,
+			"type": "chat",
+			"pid": 3,
+			"message": "ESPERAR 10 SEG"
+		},
+		{
+			"tic": 7703,
+			"type": "chat",
+			"pid": 1,
+			"message": "VAMO LA UYNDER ESSA E NOSSA"
+		},
+		{
+			"tic": 7721,
+			"type": "chat",
+			"pid": 2,
+			"message": "TO APRENDENDO ESSA"
+		},
+		{
+			"tic": 7859,
+			"type": "chat",
+			"pid": 3,
+			"message": "3"
+		},
+		{
+			"tic": 7887,
+			"type": "chat",
+			"pid": 3,
+			"message": "2"
+		},
+		{
+			"tic": 7918,
+			"type": "chat",
+			"pid": 3,
+			"message": "1"
+		},
+		{
+			"tic": 9187,
+			"type": "macro",
+			"pid": 3,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 9191,
+			"type": "macro",
+			"pid": 3,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 9324,
+			"type": "chat",
+			"pid": 1,
+			"message": "ME Q CAGAO"
+		},
+		{
+			"tic": 9566,
+			"type": "chat",
+			"pid": 1,
+			"message": "DE NOVO"
+		},
+		{
+			"tic": 9815,
+			"type": "chat",
+			"pid": 1,
+			"message": "DE NOOVO"
+		},
+		{
+			"tic": 10906,
+			"type": "chat",
+			"pid": 3,
+			"message": "KKKKKKKKK"
+		},
+		{
+			"tic": 10910,
+			"type": "chat",
+			"pid": 1,
+			"message": "A PARA LARD"
+		},
+		{
+			"tic": 10981,
+			"type": "chat",
+			"pid": 1,
+			"message": "Q ISSO"
+		},
+		{
+			"tic": 11087,
+			"type": "chat",
+			"pid": 1,
+			"message": "VC NEM, ME VIU"
+		},
+		{
+			"tic": 11119,
+			"type": "chat",
+			"pid": 3,
+			"message": "EU OPUVIVC PEGANDO"
+		},
+		{
+			"tic": 11145,
+			"type": "macro",
+			"pid": 2,
+			"message": "Ha ha ha...Wasted!"
+		},
+		{
+			"tic": 11148,
+			"type": "macro",
+			"pid": 2,
+			"message": "Ha ha ha...Wasted!"
+		},
+		{
+			"tic": 11149,
+			"type": "chat",
+			"pid": 3,
+			"message": "A ARMA"
+		},
+		{
+			"tic": 11167,
+			"type": "chat",
+			"pid": 1,
+			"message": "EU NEM VI VC"
+		},
+		{
+			"tic": 11229,
+			"type": "chat",
+			"pid": 0,
+			"message": "DPS VE A DEMO"
+		},
+		{
+			"tic": 11391,
+			"type": "chat",
+			"pid": 3,
+			"message": "SOH VER A DEMO"
+		},
+		{
+			"tic": 11523,
+			"type": "chat",
+			"pid": 0,
+			"message": "ACHO Q ESSA A GENTE PERDE"
+		},
+		{
+			"tic": 11538,
+			"type": "chat",
+			"pid": 3,
+			"message": "DA PRA OUVIR VC PEGANDO "
+		},
+		{
+			"tic": 11574,
+			"type": "chat",
+			"pid": 2,
+			"message": "BORA"
+		},
+		{
+			"tic": 11577,
+			"type": "chat",
+			"pid": 1,
+			"message": "SO DEPOIS DE PASSA"
+		},
+		{
+			"tic": 11595,
+			"type": "chat",
+			"pid": 0,
+			"message": "OS DOIS TAO COM SANGUE"
+		},
+		{
+			"tic": 11600,
+			"type": "chat",
+			"pid": 3,
+			"message": "A SHRINKER"
+		},
+		{
+			"tic": 11639,
+			"type": "chat",
+			"pid": 0,
+			"message": "NOS OLHOS"
+		},
+		{
+			"tic": 11654,
+			"type": "chat",
+			"pid": 1,
+			"message": "PRA FREJTE"
+		},
+		{
+			"tic": 13757,
+			"type": "chat",
+			"pid": 1,
+			"message": "PORAR"
+		},
+		{
+			"tic": 14305,
+			"type": "chat",
+			"pid": 3,
+			"message": "VC TQ COM AZAR"
+		},
+		{
+			"tic": 14371,
+			"type": "chat",
+			"pid": 3,
+			"message": "D MAIS KKKKKKKK"
+		},
+		{
+			"tic": 14466,
+			"type": "chat",
+			"pid": 0,
+			"message": "EITA"
+		},
+		{
+			"tic": 14466,
+			"type": "chat",
+			"pid": 3,
+			"message": "QUITOU"
+		},
+		{
+			"tic": 14466,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKK"
+		},
+		{
+			"tic": 14466,
+			"type": "chat",
+			"pid": 2,
+			"message": "TRACVOU"
+		},
+		{
+			"tic": 14466,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKK CE NAO SABE"
+		}
+	],
+	"Obituaries": []
+}

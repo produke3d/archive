@@ -1,0 +1,240 @@
+{
+	"Id": "4ae31ae39fa6c5a5cf544ece0744253cc78f665a0a626c93e0c0570eccdacc38",
+	"Name": "proDuke(v0.4) 2026.09.03 20h45m23s MANSION-FIXED DM [REU(0) vs PADER (0) vs LARD(0)].dmo",
+	"Inputs": 13095,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 58364,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 3,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PADER ",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 4365,
+	"StartDateTime": "2026-09-03 20:45:23",
+	"EndDateTime": "2026-09-03 20:48:10",
+	"Duration": "00:02:47",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 594,
+			"type": "rts",
+			"pid": 2,
+			"message": "hauler_2.rts:0x93d0ff5c:-1"
+		},
+		{
+			"tic": 898,
+			"type": "chat",
+			"pid": 1,
+			"message": "O LARD SEM DA PONTO PRO HELL"
+		},
+		{
+			"tic": 1086,
+			"type": "chat",
+			"pid": 0,
+			"message": "CHEGOU IFFOD"
+		},
+		{
+			"tic": 1130,
+			"type": "chat",
+			"pid": 0,
+			"message": "VAO JOGANDO"
+		},
+		{
+			"tic": 1381,
+			"type": "chat",
+			"pid": 2,
+			"message": "SUA CHANCE"
+		},
+		{
+			"tic": 1434,
+			"type": "chat",
+			"pid": 2,
+			"message": "DE MATAR O REU"
+		},
+		{
+			"tic": 1820,
+			"type": "chat",
+			"pid": 1,
+			"message": "VAMOS REENICIAR QD ELE VOLTAR"
+		},
+		{
+			"tic": 1915,
+			"type": "chat",
+			"pid": 2,
+			"message": "OOK"
+		},
+		{
+			"tic": 2340,
+			"type": "chat",
+			"pid": 2,
+			"message": "PADER"
+		},
+		{
+			"tic": 2391,
+			"type": "chat",
+			"pid": 2,
+			"message": "APROVEITA"
+		},
+		{
+			"tic": 2496,
+			"type": "chat",
+			"pid": 2,
+			"message": "ATUALIZA OS RTS"
+		},
+		{
+			"tic": 2683,
+			"type": "rts",
+			"pid": 1,
+			"message": "nhonho_1.rts:0xccd88546:2"
+		},
+		{
+			"tic": 2748,
+			"type": "rts",
+			"pid": 1,
+			"message": "nhonho_1.rts:0xccd88546:-1"
+		},
+		{
+			"tic": 2757,
+			"type": "chat",
+			"pid": 2,
+			"message": "TE MANDO O LINK DPS"
+		},
+		{
+			"tic": 2906,
+			"type": "chat",
+			"pid": 1,
+			"message": "DE NOVO"
+		},
+		{
+			"tic": 3079,
+			"type": "chat",
+			"pid": 2,
+			"message": "ZE FEZ O HAULER_2"
+		},
+		{
+			"tic": 3133,
+			"type": "chat",
+			"pid": 1,
+			"message": "VOU DEIXA ESSE AGORA"
+		},
+		{
+			"tic": 3628,
+			"type": "rts",
+			"pid": 1,
+			"message": "padero_3.rts:0x8b4af2a9:6"
+		},
+		{
+			"tic": 3677,
+			"type": "rts",
+			"pid": 1,
+			"message": "padero_3.rts:0x8b4af2a9:8"
+		},
+		{
+			"tic": 3744,
+			"type": "rts",
+			"pid": 1,
+			"message": "padero_3.rts:0x8b4af2a9:2"
+		},
+		{
+			"tic": 3785,
+			"type": "rts",
+			"pid": 1,
+			"message": "padero_3.rts:0x8b4af2a9:-1"
+		},
+		{
+			"tic": 3943,
+			"type": "rts",
+			"pid": 1,
+			"message": "padero_2.rts:0xa1e4183a:0"
+		},
+		{
+			"tic": 3996,
+			"type": "rts",
+			"pid": 2,
+			"message": "riba_2.rts:0x7b36d024:4"
+		},
+		{
+			"tic": 4231,
+			"type": "chat",
+			"pid": 0,
+			"message": "AE"
+		},
+		{
+			"tic": 4341,
+			"type": "chat",
+			"pid": 0,
+			"message": "DPS EU COMO, GO DUKAR KKK"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 476,
+			"pid": 1,
+			"kid": 1,
+			"type": 6,
+			"frozen": 0,
+			"sect": 207,
+			"x": -3295,
+			"y": 10405,
+			"z": 965
+		},
+		{
+			"tic": 2464,
+			"pid": 2,
+			"kid": 1,
+			"type": 3,
+			"frozen": 0,
+			"sect": 254,
+			"x": 14366,
+			"y": 21519,
+			"z": -55296
+		}
+	]
+}

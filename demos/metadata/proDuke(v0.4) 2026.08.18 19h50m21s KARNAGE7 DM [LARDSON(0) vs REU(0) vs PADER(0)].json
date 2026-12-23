@@ -1,0 +1,79 @@
+{
+	"Id": "7dfd2abeca70b33b5cc841d19eb8b0bfa50706ad8d912343127ec1646176c07e",
+	"Name": "proDuke(v0.4) 2026.08.18 19h50m21s KARNAGE7 DM [LARDSON(0) vs REU(0) vs PADER(0)].dmo",
+	"Inputs": 855,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 3,
+	"Mode": 0,
+	"Map": "KARNAGE7",
+	"MapCRC": 2975596544,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARDSON",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "PADER",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 285,
+	"StartDateTime": "2026-08-18 19:50:21",
+	"EndDateTime": "2026-08-18 19:50:31",
+	"Duration": "00:00:10",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 80,
+			"type": "chat",
+			"pid": 2,
+			"message": "ESSE N"
+		},
+		{
+			"tic": 134,
+			"type": "chat",
+			"pid": 2,
+			"message": ""
+		}
+	],
+	"Obituaries": []
+}

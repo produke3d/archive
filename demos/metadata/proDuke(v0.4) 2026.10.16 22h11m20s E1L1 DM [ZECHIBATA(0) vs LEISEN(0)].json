@@ -1,0 +1,363 @@
+{
+	"Id": "9de005850bea3d2187347b06743ef4eed70a48cb2d866bb218d4389365ddd66d",
+	"Name": "proDuke(v0.4) 2026.10.16 22h11m20s E1L1 DM [ZECHIBATA(0) vs LEISEN(0)].dmo",
+	"Inputs": 14448,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 10,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 3,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LEISEN",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 7223,
+	"StartDateTime": "2026-10-16 22:11:20",
+	"EndDateTime": "2026-10-16 22:15:57",
+	"Duration": "00:04:37",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 211,
+			"type": "chat",
+			"pid": 0,
+			"message": "MASSA"
+		},
+		{
+			"tic": 2205,
+			"type": "chat",
+			"pid": 1,
+			"message": "IMPORTANTE QUE FUNCIONOU "
+		},
+		{
+			"tic": 2293,
+			"type": "chat",
+			"pid": 0,
+			"message": "SIM"
+		},
+		{
+			"tic": 2360,
+			"type": "chat",
+			"pid": 0,
+			"message": "E TEM AS RTS"
+		},
+		{
+			"tic": 2381,
+			"type": "rts",
+			"pid": 0,
+			"message": "padero_4.rts:0xf406a988:-1"
+		},
+		{
+			"tic": 2448,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAS TEM Q BAIXAR"
+		},
+		{
+			"tic": 2494,
+			"type": "chat",
+			"pid": 0,
+			"message": "O PACOTE LA"
+		},
+		{
+			"tic": 2719,
+			"type": "chat",
+			"pid": 0,
+			"message": "E POR NA PASA RTS"
+		},
+		{
+			"tic": 2823,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAS ISSO SO PARA QUEM"
+		},
+		{
+			"tic": 2828,
+			"type": "chat",
+			"pid": 1,
+			"message": "VOU BAIXAR"
+		},
+		{
+			"tic": 2925,
+			"type": "chat",
+			"pid": 0,
+			"message": "QUISER, CLARO"
+		},
+		{
+			"tic": 2960,
+			"type": "chat",
+			"pid": 0,
+			"message": "SOW"
+		},
+		{
+			"tic": 3010,
+			"type": "chat",
+			"pid": 0,
+			"message": "SHOW"
+		},
+		{
+			"tic": 3289,
+			"type": "chat",
+			"pid": 1,
+			"message": "AQUELE DE BANDEIRA"
+		},
+		{
+			"tic": 3672,
+			"type": "chat",
+			"pid": 0,
+			"message": "QUAL O DA BANDEIRA?CTF?"
+		},
+		{
+			"tic": 3945,
+			"type": "chat",
+			"pid": 0,
+			"message": "SAO FASES ESPECIFICAS COM"
+		},
+		{
+			"tic": 3981,
+			"type": "chat",
+			"pid": 1,
+			"message": "DE CAPTURE"
+		},
+		{
+			"tic": 4006,
+			"type": "chat",
+			"pid": 0,
+			"message": "O MODO CTF"
+		},
+		{
+			"tic": 4039,
+			"type": "chat",
+			"pid": 0,
+			"message": "ISSO"
+		},
+		{
+			"tic": 4352,
+			"type": "chat",
+			"pid": 0,
+			"message": "FUNCIONA COM 2X2 OU MAIS "
+		},
+		{
+			"tic": 4402,
+			"type": "chat",
+			"pid": 0,
+			"message": "PLAYERS."
+		},
+		{
+			"tic": 4411,
+			"type": "chat",
+			"pid": 1,
+			"message": "THE FLAG "
+		},
+		{
+			"tic": 4465,
+			"type": "chat",
+			"pid": 0,
+			"message": "1X1 NAO FNCIONA"
+		},
+		{
+			"tic": 4549,
+			"type": "chat",
+			"pid": 0,
+			"message": "CAPTURE THE FRAG"
+		},
+		{
+			"tic": 4648,
+			"type": "chat",
+			"pid": 0,
+			"message": "FUNCIONA, EH UMA OPCAO "
+		},
+		{
+			"tic": 4678,
+			"type": "chat",
+			"pid": 0,
+			"message": "DE JOGO"
+		},
+		{
+			"tic": 4753,
+			"type": "chat",
+			"pid": 0,
+			"message": "PARA 4 OU MAIS PESSOAS"
+		},
+		{
+			"tic": 5200,
+			"type": "chat",
+			"pid": 1,
+			"message": "MAS FICOU LISO "
+		},
+		{
+			"tic": 5271,
+			"type": "chat",
+			"pid": 0,
+			"message": "SIM"
+		},
+		{
+			"tic": 5397,
+			"type": "chat",
+			"pid": 0,
+			"message": "GALERA LA DO GRUPO"
+		},
+		{
+			"tic": 5399,
+			"type": "chat",
+			"pid": 1,
+			"message": "CARA VOU TER QUE SAIR "
+		},
+		{
+			"tic": 5487,
+			"type": "chat",
+			"pid": 0,
+			"message": "COSTUMA TER ESSE PING"
+		},
+		{
+			"tic": 5513,
+			"type": "chat",
+			"pid": 0,
+			"message": "SHOW"
+		},
+		{
+			"tic": 5583,
+			"type": "chat",
+			"pid": 0,
+			"message": "CARA TOU BASANTE"
+		},
+		{
+			"tic": 5679,
+			"type": "chat",
+			"pid": 0,
+			"message": "FELIZ POR VC TER O IPV6"
+		},
+		{
+			"tic": 5775,
+			"type": "chat",
+			"pid": 0,
+			"message": "SINTA-S BEM VINDO"
+		},
+		{
+			"tic": 5839,
+			"type": "chat",
+			"pid": 0,
+			"message": "E SEI QUE TEREI"
+		},
+		{
+			"tic": 5933,
+			"type": "chat",
+			"pid": 0,
+			"message": "TRABALHO CONTIGO KKK"
+		},
+		{
+			"tic": 5986,
+			"type": "chat",
+			"pid": 0,
+			"message": "SEI QUE JOGA BEM"
+		},
+		{
+			"tic": 6014,
+			"type": "chat",
+			"pid": 1,
+			"message": "FOI UMA BATALHA"
+		},
+		{
+			"tic": 6033,
+			"type": "chat",
+			"pid": 0,
+			"message": "VAI CURTIR."
+		},
+		{
+			"tic": 6113,
+			"type": "chat",
+			"pid": 0,
+			"message": "IMAGINO"
+		},
+		{
+			"tic": 6227,
+			"type": "chat",
+			"pid": 0,
+			"message": "ESSE POVO DAS PROVEDORAS"
+		},
+		{
+			"tic": 6263,
+			"type": "chat",
+			"pid": 0,
+			"message": "SAO FODA"
+		},
+		{
+			"tic": 6464,
+			"type": "chat",
+			"pid": 1,
+			"message": "DESVINCULAR DA VERO"
+		},
+		{
+			"tic": 6640,
+			"type": "chat",
+			"pid": 0,
+			"message": "SIM SIM"
+		},
+		{
+			"tic": 6714,
+			"type": "chat",
+			"pid": 0,
+			"message": "SI COMOE H"
+		},
+		{
+			"tic": 6966,
+			"type": "chat",
+			"pid": 0,
+			"message": "VALEU ENTAO, APARECE"
+		},
+		{
+			"tic": 7011,
+			"type": "chat",
+			"pid": 1,
+			"message": "CARA MAS VLW"
+		},
+		{
+			"tic": 7013,
+			"type": "chat",
+			"pid": 0,
+			"message": "ESSE DIAS"
+		},
+		{
+			"tic": 7170,
+			"type": "chat",
+			"pid": 0,
+			"message": "VLW, TUDO DE BOM POR AI"
+		}
+	],
+	"Obituaries": []
+}

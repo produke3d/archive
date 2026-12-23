@@ -1,0 +1,131 @@
+{
+	"Id": "e19567a0cb1b198d6b10d651e8059a7e313da53f5613f2a48afb410e7fcdf917",
+	"Name": "proDuke(v0.4) 2026.10.24 21h54m31s MANSION-FIXED TDM [BLUE{ZECHIBATA(0)LARD(0)} vs RED{PADER 3.0(0)PODA(0)}].dmo",
+	"Inputs": 2610,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 2,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 201884668,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PADER 3.0",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "PODA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 3,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 686,
+	"StartDateTime": "2026-10-24 21:54:31",
+	"EndDateTime": "2026-10-24 21:54:57",
+	"Duration": "00:00:26",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 125,
+			"type": "chat",
+			"pid": 1,
+			"message": "UE"
+		},
+		{
+			"tic": 164,
+			"type": "chat",
+			"pid": 3,
+			"message": "PALHACADA"
+		},
+		{
+			"tic": 208,
+			"type": "chat",
+			"pid": 2,
+			"message": "ENTROU ALGUEM LA"
+		},
+		{
+			"tic": 355,
+			"type": "chat",
+			"pid": 0,
+			"message": "VOU TER Q REENICIAR"
+		},
+		{
+			"tic": 362,
+			"type": "chat",
+			"pid": 1,
+			"message": "NNGAMER1"
+		},
+		{
+			"tic": 404,
+			"type": "chat",
+			"pid": 1,
+			"message": "ELE JA SAIU"
+		},
+		{
+			"tic": 414,
+			"type": "chat",
+			"pid": 0,
+			"message": "PC"
+		},
+		{
+			"tic": 480,
+			"type": "chat",
+			"pid": 0,
+			"message": "[ERA"
+		},
+		{
+			"tic": 501,
+			"type": "chat",
+			"pid": 1,
+			"message": "OK"
+		}
+	],
+	"Obituaries": []
+}

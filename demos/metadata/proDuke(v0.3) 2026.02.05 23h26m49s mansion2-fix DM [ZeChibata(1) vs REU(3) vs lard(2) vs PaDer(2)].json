@@ -1,0 +1,107 @@
+{
+	"Id": "716c3cd7c662c45a2904385cfd818d2f626945ff0ee707d0cf8e762bbde320b4",
+	"Name": "proDuke(v0.3) 2026.02.05 23h26m49s mansion2-fix DM [ZeChibata(1) vs REU(3) vs lard(2) vs PaDer(2)].dmo",
+	"Inputs": 11108,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "MANSION2-FIX",
+	"MapCRC": 2858509641,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 17,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 3,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "lard",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		}
+	],
+	"Tics": 2777,
+	"StartDateTime": "2026-02-05 23:26:49",
+	"EndDateTime": "2026-02-05 23:28:35",
+	"Duration": "00:01:46",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 627,
+			"type": "chat",
+			"pid": 2,
+			"message": "LAG"
+		},
+		{
+			"tic": 668,
+			"type": "chat",
+			"pid": 1,
+			"message": "LAGOU"
+		},
+		{
+			"tic": 2434,
+			"type": "chat",
+			"pid": 1,
+			"message": "TA COM EJT START"
+		},
+		{
+			"tic": 2559,
+			"type": "chat",
+			"pid": 2,
+			"message": "AH KRL"
+		},
+		{
+			"tic": 2614,
+			"type": "chat",
+			"pid": 2,
+			"message": "VACILEI"
+		}
+	],
+	"Obituaries": []
+}

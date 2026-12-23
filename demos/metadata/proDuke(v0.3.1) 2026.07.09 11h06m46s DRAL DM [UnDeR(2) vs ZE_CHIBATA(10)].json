@@ -1,0 +1,117 @@
+{
+	"Id": "aa4df4abb7535e584cf45ea2be7580717039999f110378db34e20df63b78fe63",
+	"Name": "proDuke(v0.3.1) 2026.07.09 11h06m46s DRAL DM [UnDeR(2) vs ZE_CHIBATA(10)].dmo",
+	"Inputs": 22978,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 3,
+	"Mode": 0,
+	"Map": "DRAL",
+	"MapCRC": 3469524822,
+	"ScoreLimit": 10,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 1,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "UnDeR",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 10,
+			"Winner": true
+		}
+	],
+	"Tics": 11489,
+	"StartDateTime": "2026-07-09 11:06:46",
+	"EndDateTime": "2026-07-09 11:14:07",
+	"Duration": "00:07:21",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 7993,
+			"type": "chat",
+			"pid": 1,
+			"message": "BOA"
+		},
+		{
+			"tic": 8020,
+			"type": "chat",
+			"pid": 1,
+			"message": "CARA"
+		},
+		{
+			"tic": 8066,
+			"type": "chat",
+			"pid": 1,
+			"message": "VOU PEGAR CAFE"
+		},
+		{
+			"tic": 8128,
+			"type": "chat",
+			"pid": 0,
+			"message": "LEGAL ESSA FASE NUNCA JOGUEI"
+		},
+		{
+			"tic": 8140,
+			"type": "chat",
+			"pid": 1,
+			"message": "SE ESPERAR UNS MIN"
+		},
+		{
+			"tic": 8210,
+			"type": "chat",
+			"pid": 1,
+			"message": "A GENTE JOGA MAIS"
+		},
+		{
+			"tic": 8274,
+			"type": "chat",
+			"pid": 1,
+			"message": "FOI DRAL Q FEZ"
+		},
+		{
+			"tic": 8418,
+			"type": "chat",
+			"pid": 0,
+			"message": "EU ESPERO"
+		},
+		{
+			"tic": 9048,
+			"type": "chat",
+			"pid": 1,
+			"message": "ME FALA UMA FASE AI"
+		},
+		{
+			"tic": 9096,
+			"type": "chat",
+			"pid": 1,
+			"message": "MAS VOU PEGAR CAFE"
+		}
+	],
+	"Obituaries": []
+}

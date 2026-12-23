@@ -1,0 +1,123 @@
+{
+	"Id": "86e541e9be755d51d1fd99c5cc716b1d498a533d8f9810c56a8daf641e4ad5ca",
+	"Name": "proDuke(v0.3.1) 2026.06.25 00h31m48s IOD2 DM [Annihilat0r_ZECHIBATA(1) vs ZECHIBATA(2)].dmo",
+	"Inputs": 2156,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 3,
+	"Mode": 0,
+	"Map": "IOD2",
+	"MapCRC": 2973208575,
+	"ScoreLimit": 10,
+	"TimeLimit": 10,
+	"ExtraLives": 0,
+	"NetFlagsA": 147456,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "Annihilat0r_",
+			"Type": 0,
+			"Team": 0,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		}
+	],
+	"Tics": 1077,
+	"StartDateTime": "2026-06-25 00:31:48",
+	"EndDateTime": "2026-06-25 00:32:29",
+	"Duration": "00:00:41",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 233,
+			"type": "chat",
+			"pid": 0,
+			"message": "DEU"
+		},
+		{
+			"tic": 333,
+			"type": "chat",
+			"pid": 1,
+			"message": "DE CERTO!!!!!"
+		},
+		{
+			"tic": 436,
+			"type": "chat",
+			"pid": 1,
+			"message": "DEIXA EU TE MATAR"
+		},
+		{
+			"tic": 531,
+			"type": "chat",
+			"pid": 0,
+			"message": "OK"
+		},
+		{
+			"tic": 736,
+			"type": "chat",
+			"pid": 0,
+			"message": "SHOWWWW"
+		},
+		{
+			"tic": 797,
+			"type": "chat",
+			"pid": 0,
+			"message": "AEWWWW"
+		},
+		{
+			"tic": 831,
+			"type": "chat",
+			"pid": 1,
+			"message": "YES!!!"
+		},
+		{
+			"tic": 933,
+			"type": "chat",
+			"pid": 0,
+			"message": "DA HORA!!!!"
+		},
+		{
+			"tic": 972,
+			"type": "chat",
+			"pid": 1,
+			"message": "ACHO QUE FOI HEIN!"
+		},
+		{
+			"tic": 1001,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 1046,
+			"type": "chat",
+			"pid": 1,
+			"message": "VOLTA LA"
+		}
+	],
+	"Obituaries": []
+}

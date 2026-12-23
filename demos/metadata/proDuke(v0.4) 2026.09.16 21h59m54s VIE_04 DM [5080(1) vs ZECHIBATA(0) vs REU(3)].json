@@ -1,0 +1,142 @@
+{
+	"Id": "a45020e4cd34095a13cd15e83050032269050b9b163965cbe3561154ac56f32c",
+	"Name": "proDuke(v0.4) 2026.09.16 21h59m54s VIE_04 DM [5080(1) vs ZECHIBATA(0) vs REU(3)].dmo",
+	"Inputs": 5388,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "VIE_04",
+	"MapCRC": 2524982584,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "5080",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 3,
+			"Winner": false
+		}
+	],
+	"Tics": 1796,
+	"StartDateTime": "2026-09-16 21:59:54",
+	"EndDateTime": "2026-09-16 22:01:03",
+	"Duration": "00:01:09",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 1319,
+			"type": "chat",
+			"pid": 0,
+			"message": "VAMO OUTRO?"
+		},
+		{
+			"tic": 1431,
+			"type": "chat",
+			"pid": 0,
+			"message": "ESSE EH MEIO MEH"
+		},
+		{
+			"tic": 1691,
+			"type": "chat",
+			"pid": 1,
+			"message": "POE MAZE4"
+		},
+		{
+			"tic": 1705,
+			"type": "chat",
+			"pid": 2,
+			"message": "SOH TROCAR AI"
+		},
+		{
+			"tic": 1796,
+			"type": "chat",
+			"pid": 0,
+			"message": "GO NN"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 441,
+			"pid": 1,
+			"kid": 0,
+			"type": 3,
+			"frozen": 0,
+			"sect": 47,
+			"x": 7125,
+			"y": 3931,
+			"z": 407
+		},
+		{
+			"tic": 1354,
+			"pid": 1,
+			"kid": 2,
+			"type": 3,
+			"frozen": 0,
+			"sect": 53,
+			"x": -9514,
+			"y": 1317,
+			"z": -63592
+		},
+		{
+			"tic": 1455,
+			"pid": 1,
+			"kid": 2,
+			"type": 40,
+			"frozen": 0,
+			"sect": 80,
+			"x": 1536,
+			"y": -8704,
+			"z": -28928
+		},
+		{
+			"tic": 1606,
+			"pid": 1,
+			"kid": 2,
+			"type": 3,
+			"frozen": 0,
+			"sect": 66,
+			"x": 6235,
+			"y": 6995,
+			"z": -4288
+		}
+	]
+}

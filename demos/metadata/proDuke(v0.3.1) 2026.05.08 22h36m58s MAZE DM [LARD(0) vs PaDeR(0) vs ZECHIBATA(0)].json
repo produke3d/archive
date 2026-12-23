@@ -1,0 +1,66 @@
+{
+	"Id": "600b51a98d9a9f381dfcdb3b46f0efb92060ddfb9d847810b0ed3d884bfc1ede",
+	"Name": "proDuke(v0.3.1) 2026.05.08 22h36m58s MAZE DM [LARD(0) vs PaDeR(0) vs ZECHIBATA(0)].dmo",
+	"Inputs": 210,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MAZE",
+	"MapCRC": 3704144697,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 32,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 3,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 70,
+	"StartDateTime": "2026-05-08 22:36:58",
+	"EndDateTime": "2026-05-08 22:37:00",
+	"Duration": "00:00:02",
+	"Finished": false,
+	"Chat": [],
+	"Obituaries": []
+}

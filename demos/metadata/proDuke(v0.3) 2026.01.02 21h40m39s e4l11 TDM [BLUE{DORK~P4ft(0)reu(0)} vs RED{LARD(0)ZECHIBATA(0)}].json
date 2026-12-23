@@ -1,0 +1,209 @@
+{
+	"Id": "9a86009a11f56e157cce419b19f30bf386c576708b4b945f9cc64fef527a936b",
+	"Name": "proDuke(v0.3) 2026.01.02 21h40m39s e4l11 TDM [BLUE{DORK~P4ft(0)reu(0)} vs RED{LARD(0)ZECHIBATA(0)}].dmo",
+	"Inputs": 8448,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 3,
+	"Level": 10,
+	"Skill": 0,
+	"Mode": 2,
+	"Map": null,
+	"MapCRC": 3848014213,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 201909244,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 2,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "DORK~P4ft",
+			"Type": 0,
+			"Team": 1,
+			"Color": 3,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 2112,
+	"StartDateTime": "2026-01-02 21:40:39",
+	"EndDateTime": "2026-01-02 21:42:00",
+	"Duration": "00:01:21",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 54,
+			"type": "chat",
+			"pid": 1,
+			"message": "PAFT"
+		},
+		{
+			"tic": 112,
+			"type": "chat",
+			"pid": 1,
+			"message": "NO CONSOLE"
+		},
+		{
+			"tic": 119,
+			"type": "chat",
+			"pid": 3,
+			"message": "OTHER TEAMS"
+		},
+		{
+			"tic": 196,
+			"type": "chat",
+			"pid": 1,
+			"message": "PUT  MAP 4 11"
+		},
+		{
+			"tic": 380,
+			"type": "chat",
+			"pid": 1,
+			"message": "MAP  SPISODE LEVEL"
+		},
+		{
+			"tic": 486,
+			"type": "chat",
+			"pid": 1,
+			"message": "FUNCIONA BEM"
+		},
+		{
+			"tic": 544,
+			"type": "chat",
+			"pid": 1,
+			"message": "BIEN"
+		},
+		{
+			"tic": 858,
+			"type": "chat",
+			"pid": 0,
+			"message": "CHANGE TEAMS?"
+		},
+		{
+			"tic": 915,
+			"type": "chat",
+			"pid": 3,
+			"message": "EH"
+		},
+		{
+			"tic": 1024,
+			"type": "chat",
+			"pid": 1,
+			"message": "OK EU E REU"
+		},
+		{
+			"tic": 1142,
+			"type": "chat",
+			"pid": 0,
+			"message": "OK"
+		},
+		{
+			"tic": 1255,
+			"type": "chat",
+			"pid": 2,
+			"message": "ON AREA_"
+		},
+		{
+			"tic": 1289,
+			"type": "chat",
+			"pid": 0,
+			"message": "I GO BLUE"
+		},
+		{
+			"tic": 1297,
+			"type": "chat",
+			"pid": 1,
+			"message": "REU PUT RED"
+		},
+		{
+			"tic": 1364,
+			"type": "chat",
+			"pid": 1,
+			"message": "LARD PUT BLUE"
+		},
+		{
+			"tic": 1584,
+			"type": "chat",
+			"pid": 2,
+			"message": "WHICH TEAM I GO"
+		},
+		{
+			"tic": 1623,
+			"type": "chat",
+			"pid": 0,
+			"message": "DONE"
+		},
+		{
+			"tic": 1748,
+			"type": "chat",
+			"pid": 3,
+			"message": "I GO RED?"
+		},
+		{
+			"tic": 1788,
+			"type": "chat",
+			"pid": 1,
+			"message": "SAME TEAM"
+		},
+		{
+			"tic": 1816,
+			"type": "chat",
+			"pid": 1,
+			"message": "YES"
+		},
+		{
+			"tic": 1958,
+			"type": "chat",
+			"pid": 0,
+			"message": "READY"
+		},
+		{
+			"tic": 1975,
+			"type": "chat",
+			"pid": 3,
+			"message": "DONE"
+		}
+	],
+	"Obituaries": []
+}

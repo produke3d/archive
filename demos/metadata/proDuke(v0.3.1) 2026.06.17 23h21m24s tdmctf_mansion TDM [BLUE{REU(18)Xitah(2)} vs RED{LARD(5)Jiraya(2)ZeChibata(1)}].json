@@ -1,0 +1,219 @@
+{
+	"Id": "f7f0558079882faf006b3c736fa66ca73471f8cd089effb2b535130f5af77b1e",
+	"Name": "proDuke(v0.3.1) 2026.06.17 23h21m24s tdmctf_mansion TDM [BLUE{REU(18)Xitah(2)} vs RED{LARD(5)Jiraya(2)ZeChibata(1)}].dmo",
+	"Inputs": 60090,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 2,
+	"Map": "TDMCTF_MANSION",
+	"MapCRC": 64486710,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 203998204,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 18,
+			"Winner": true
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 5,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "Xitah",
+			"Type": 0,
+			"Team": 1,
+			"Color": 3,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": true
+		},
+		{
+			"Id": 3,
+			"Name": "Jiraya",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		},
+		{
+			"Id": 4,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		}
+	],
+	"Tics": 12018,
+	"StartDateTime": "2026-06-17 23:21:24",
+	"EndDateTime": "2026-06-17 23:29:06",
+	"Duration": "00:07:42",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 33,
+			"type": "chat",
+			"pid": 4,
+			"message": "H SIM"
+		},
+		{
+			"tic": 108,
+			"type": "chat",
+			"pid": 4,
+			"message": "OK"
+		},
+		{
+			"tic": 601,
+			"type": "chat",
+			"pid": 4,
+			"message": "TA LISO TA"
+		},
+		{
+			"tic": 672,
+			"type": "chat",
+			"pid": 4,
+			"message": "MILAGRE"
+		},
+		{
+			"tic": 1139,
+			"type": "macro",
+			"pid": 4,
+			"message": "ZECHIBATA: E tooooome chibata!"
+		},
+		{
+			"tic": 2225,
+			"type": "chat",
+			"pid": 1,
+			"message": "TA LISO LISO"
+		},
+		{
+			"tic": 2338,
+			"type": "chat",
+			"pid": 1,
+			"message": "5 PESSOAS E LISO"
+		},
+		{
+			"tic": 2414,
+			"type": "chat",
+			"pid": 1,
+			"message": "NN ROX"
+		},
+		{
+			"tic": 2549,
+			"type": "chat",
+			"pid": 4,
+			"message": "NAO EH O NN"
+		},
+		{
+			"tic": 2640,
+			"type": "chat",
+			"pid": 4,
+			"message": "ESTAMOS SO ENTRE NOS"
+		},
+		{
+			"tic": 2724,
+			"type": "chat",
+			"pid": 4,
+			"message": "5 DUKE CLIENTS"
+		},
+		{
+			"tic": 3173,
+			"type": "chat",
+			"pid": 1,
+			"message": "MATA OS AZUUUUUL"
+		},
+		{
+			"tic": 3265,
+			"type": "chat",
+			"pid": 1,
+			"message": "PEGA OS SAFADO"
+		},
+		{
+			"tic": 3310,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH TDM PESSOAL"
+		},
+		{
+			"tic": 3492,
+			"type": "macro",
+			"pid": 4,
+			"message": "HAHHAHAAHAHAAHAHAHAHAHHAHAAAH!!\u000e\u000e"
+		},
+		{
+			"tic": 3598,
+			"type": "chat",
+			"pid": 3,
+			"message": "SABEMOS"
+		},
+		{
+			"tic": 3712,
+			"type": "chat",
+			"pid": 3,
+			"message": "MAS TA DIFICIL KKK"
+		},
+		{
+			"tic": 3752,
+			"type": "macro",
+			"pid": 4,
+			"message": "GARGANTEADOR: Po parahh! Deixa ×\u000e"
+		},
+		{
+			"tic": 3799,
+			"type": "macro",
+			"pid": 4,
+			"message": "ZECHIBATA: E tooooome chibata!"
+		},
+		{
+			"tic": 4358,
+			"type": "chat",
+			"pid": 0,
+			"message": "OPS"
+		},
+		{
+			"tic": 7125,
+			"type": "chat",
+			"pid": 3,
+			"message": "ARGR"
+		},
+		{
+			"tic": 11992,
+			"type": "chat",
+			"pid": 1,
+			"message": "OUTRA"
+		}
+	],
+	"Obituaries": []
+}

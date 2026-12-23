@@ -1,0 +1,357 @@
+{
+	"Id": "dfd7ab383deed102bf5c4d5828f783407278f862b82ba72f5cdd1d16a1c9d628",
+	"Name": "proDuke(v0.3.1) 2026.06.21 20h40m07s e1l1 DM [ZE_CHIBATA(0) vs Annihilat0r_(0)].dmo",
+	"Inputs": 24508,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 10,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 4,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "Annihilat0r_",
+			"Type": 0,
+			"Team": 0,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 12254,
+	"StartDateTime": "2026-06-21 20:40:07",
+	"EndDateTime": "2026-06-21 20:47:58",
+	"Duration": "00:07:51",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 244,
+			"type": "chat",
+			"pid": 0,
+			"message": "ELE MOST"
+		},
+		{
+			"tic": 534,
+			"type": "chat",
+			"pid": 1,
+			"message": "O QUE"
+		},
+		{
+			"tic": 688,
+			"type": "chat",
+			"pid": 0,
+			"message": "VOU TE MANDAR"
+		},
+		{
+			"tic": 1903,
+			"type": "chat",
+			"pid": 1,
+			"message": "MOSTRA O Q"
+		},
+		{
+			"tic": 2550,
+			"type": "chat",
+			"pid": 1,
+			"message": "NAO ENTENDI"
+		},
+		{
+			"tic": 2924,
+			"type": "chat",
+			"pid": 1,
+			"message": "NAO TA APARECENDO"
+		},
+		{
+			"tic": 2977,
+			"type": "chat",
+			"pid": 1,
+			"message": "SUAS MSGS"
+		},
+		{
+			"tic": 3095,
+			"type": "chat",
+			"pid": 0,
+			"message": "EITA"
+		},
+		{
+			"tic": 3142,
+			"type": "chat",
+			"pid": 0,
+			"message": "MANDEI NO ZAP"
+		},
+		{
+			"tic": 3317,
+			"type": "chat",
+			"pid": 0,
+			"message": "QUERIA Q VC TIRASSE PRINT"
+		},
+		{
+			"tic": 3442,
+			"type": "chat",
+			"pid": 0,
+			"message": "DO TERMINAO DO PRODUKE"
+		},
+		{
+			"tic": 3768,
+			"type": "chat",
+			"pid": 0,
+			"message": "ALI NO COMECO, PRIMEIRAS LINHA"
+		},
+		{
+			"tic": 4801,
+			"type": "chat",
+			"pid": 0,
+			"message": "CONSEGUIU TIRAR PRINT"
+		},
+		{
+			"tic": 4880,
+			"type": "chat",
+			"pid": 0,
+			"message": " E MANDAR NO ZAP?"
+		},
+		{
+			"tic": 4950,
+			"type": "chat",
+			"pid": 0,
+			"message": "SE NAO CONSEGUIR DEIXA"
+		},
+		{
+			"tic": 4965,
+			"type": "chat",
+			"pid": 1,
+			"message": "SIM"
+		},
+		{
+			"tic": 5046,
+			"type": "chat",
+			"pid": 0,
+			"message": "VOU VER"
+		},
+		{
+			"tic": 5206,
+			"type": "chat",
+			"pid": 1,
+			"message": "PERA AI"
+		},
+		{
+			"tic": 5296,
+			"type": "chat",
+			"pid": 1,
+			"message": "VOCE DIZ O MEU PRINT"
+		},
+		{
+			"tic": 5412,
+			"type": "chat",
+			"pid": 1,
+			"message": "EU NAO TIREI PRINT"
+		},
+		{
+			"tic": 6265,
+			"type": "chat",
+			"pid": 1,
+			"message": "MANO"
+		},
+		{
+			"tic": 6372,
+			"type": "chat",
+			"pid": 1,
+			"message": "TA AI"
+		},
+		{
+			"tic": 6378,
+			"type": "chat",
+			"pid": 0,
+			"message": "CALMA"
+		},
+		{
+			"tic": 6493,
+			"type": "chat",
+			"pid": 0,
+			"message": "QUANDO ENTRAMOS"
+		},
+		{
+			"tic": 6542,
+			"type": "chat",
+			"pid": 0,
+			"message": "NO PRODUKE"
+		},
+		{
+			"tic": 6619,
+			"type": "chat",
+			"pid": 0,
+			"message": "NAO APARECE A TELA"
+		},
+		{
+			"tic": 6713,
+			"type": "chat",
+			"pid": 0,
+			"message": "TERMINAO COM TEXTO AMARELO?"
+		},
+		{
+			"tic": 6755,
+			"type": "chat",
+			"pid": 0,
+			"message": "ENTAO."
+		},
+		{
+			"tic": 6832,
+			"type": "chat",
+			"pid": 0,
+			"message": "NAS PRIMEIRAS LINHAS"
+		},
+		{
+			"tic": 6895,
+			"type": "chat",
+			"pid": 0,
+			"message": "TEM A COMMAND LINE."
+		},
+		{
+			"tic": 6997,
+			"type": "chat",
+			"pid": 1,
+			"message": "QUER Q EU PRINT A LINHA"
+		},
+		{
+			"tic": 6998,
+			"type": "chat",
+			"pid": 0,
+			"message": "TE MANDE NO ZAP"
+		},
+		{
+			"tic": 7086,
+			"type": "chat",
+			"pid": 1,
+			"message": "QUE APARECEU"
+		},
+		{
+			"tic": 7099,
+			"type": "chat",
+			"pid": 0,
+			"message": "AGORA QUERO O SEU"
+		},
+		{
+			"tic": 7201,
+			"type": "chat",
+			"pid": 0,
+			"message": "PARA MANDAR AO REU"
+		},
+		{
+			"tic": 7205,
+			"type": "chat",
+			"pid": 1,
+			"message": "OK"
+		},
+		{
+			"tic": 7254,
+			"type": "chat",
+			"pid": 1,
+			"message": "PERA AI"
+		},
+		{
+			"tic": 7268,
+			"type": "chat",
+			"pid": 0,
+			"message": "E ELE TESTAR COM"
+		},
+		{
+			"tic": 7318,
+			"type": "chat",
+			"pid": 0,
+			"message": "-TEAM 0"
+		},
+		{
+			"tic": 7348,
+			"type": "chat",
+			"pid": 0,
+			"message": "ISSO"
+		},
+		{
+			"tic": 7367,
+			"type": "chat",
+			"pid": 0,
+			"message": "OK"
+		},
+		{
+			"tic": 8942,
+			"type": "chat",
+			"pid": 1,
+			"message": ""
+		},
+		{
+			"tic": 9397,
+			"type": "chat",
+			"pid": 0,
+			"message": "SO SE CONSEGUIR"
+		},
+		{
+			"tic": 9408,
+			"type": "chat",
+			"pid": 1,
+			"message": ""
+		},
+		{
+			"tic": 9641,
+			"type": "chat",
+			"pid": 0,
+			"message": "UE, COMO VC CONSEGUIU"
+		},
+		{
+			"tic": 9694,
+			"type": "chat",
+			"pid": 0,
+			"message": "USAR STEROIDS"
+		},
+		{
+			"tic": 10100,
+			"type": "chat",
+			"pid": 0,
+			"message": "E NOS ESTMAOS AZUIS"
+		},
+		{
+			"tic": 10241,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH QUE NAO ESTAH TDM"
+		},
+		{
+			"tic": 10341,
+			"type": "chat",
+			"pid": 0,
+			"message": "DEVE TER FUNCIONADO"
+		},
+		{
+			"tic": 12087,
+			"type": "chat",
+			"pid": 0,
+			"message": "BORA JOGAR NETAO"
+		}
+	],
+	"Obituaries": []
+}

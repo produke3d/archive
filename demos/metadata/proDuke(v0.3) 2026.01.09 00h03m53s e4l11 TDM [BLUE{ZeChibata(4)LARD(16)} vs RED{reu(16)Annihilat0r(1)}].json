@@ -1,0 +1,239 @@
+{
+	"Id": "adc9aaeffde6d366f3fa8d81c2fffb828a03b2fa923c8b693c4ec6c607bfe6bd",
+	"Name": "proDuke(v0.3) 2026.01.09 00h03m53s e4l11 TDM [BLUE{ZeChibata(4)LARD(16)} vs RED{reu(16)Annihilat0r(1)}].dmo",
+	"Inputs": 95732,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 3,
+	"Level": 10,
+	"Skill": 0,
+	"Mode": 2,
+	"Map": null,
+	"MapCRC": 3848014213,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 201884668,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 4,
+			"Winner": true
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 16,
+			"Winner": true
+		},
+		{
+			"Id": 3,
+			"Name": "Annihilat0r",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		}
+	],
+	"Tics": 23933,
+	"StartDateTime": "2026-01-09 00:03:53",
+	"EndDateTime": "2026-01-09 00:19:13",
+	"Duration": "00:15:20",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 64,
+			"type": "chat",
+			"pid": 0,
+			"message": "E FOI NO TDM"
+		},
+		{
+			"tic": 105,
+			"type": "chat",
+			"pid": 0,
+			"message": "FFA NAO DEU"
+		},
+		{
+			"tic": 185,
+			"type": "chat",
+			"pid": 1,
+			"message": "EH"
+		},
+		{
+			"tic": 383,
+			"type": "chat",
+			"pid": 3,
+			"message": "NAO EH A ARMA"
+		},
+		{
+			"tic": 542,
+			"type": "chat",
+			"pid": 3,
+			"message": "DEPOIS Q EU EXPLODI EU MORRI"
+		},
+		{
+			"tic": 842,
+			"type": "chat",
+			"pid": 1,
+			"message": "TEM ALGUM OUT"
+		},
+		{
+			"tic": 906,
+			"type": "chat",
+			"pid": 1,
+			"message": "Q ACONTECE SOH"
+		},
+		{
+			"tic": 987,
+			"type": "chat",
+			"pid": 1,
+			"message": "NA PRIMEIRA PARTIDA"
+		},
+		{
+			"tic": 1006,
+			"type": "chat",
+			"pid": 3,
+			"message": "EH A ARMA"
+		},
+		{
+			"tic": 1133,
+			"type": "chat",
+			"pid": 3,
+			"message": "PEGA AQUELA ARMA QUE AUMENTA"
+		},
+		{
+			"tic": 1212,
+			"type": "chat",
+			"pid": 3,
+			"message": "NAO LEMBRA O NOME"
+		},
+		{
+			"tic": 1275,
+			"type": "chat",
+			"pid": 1,
+			"message": "NAO EH"
+		},
+		{
+			"tic": 1423,
+			"type": "chat",
+			"pid": 1,
+			"message": "ACONTECE COM VARIAS"
+		},
+		{
+			"tic": 1428,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH QQ ARMA"
+		},
+		{
+			"tic": 6226,
+			"type": "chat",
+			"pid": 3,
+			"message": "AFF"
+		},
+		{
+			"tic": 7874,
+			"type": "chat",
+			"pid": 0,
+			"message": "REU ENDEMONIADO"
+		},
+		{
+			"tic": 13344,
+			"type": "chat",
+			"pid": 2,
+			"message": "CARALHO"
+		},
+		{
+			"tic": 20703,
+			"type": "chat",
+			"pid": 1,
+			"message": "KRL"
+		},
+		{
+			"tic": 23399,
+			"type": "chat",
+			"pid": 2,
+			"message": "GG"
+		},
+		{
+			"tic": 23405,
+			"type": "chat",
+			"pid": 1,
+			"message": "FODA"
+		},
+		{
+			"tic": 23437,
+			"type": "chat",
+			"pid": 1,
+			"message": "GG"
+		},
+		{
+			"tic": 23520,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAS BANALCEOU"
+		},
+		{
+			"tic": 23539,
+			"type": "chat",
+			"pid": 3,
+			"message": "SHOWWW"
+		},
+		{
+			"tic": 23665,
+			"type": "chat",
+			"pid": 3,
+			"message": "PRECISO JOGAR MAIS HAHA"
+		},
+		{
+			"tic": 23706,
+			"type": "chat",
+			"pid": 2,
+			"message": "M,AIS UMA?"
+		},
+		{
+			"tic": 23761,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAIS UMA"
+		},
+		{
+			"tic": 23802,
+			"type": "chat",
+			"pid": 3,
+			"message": "BORA AI"
+		}
+	],
+	"Obituaries": []
+}

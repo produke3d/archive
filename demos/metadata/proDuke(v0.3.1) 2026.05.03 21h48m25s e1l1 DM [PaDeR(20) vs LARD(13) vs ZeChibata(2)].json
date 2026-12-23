@@ -1,0 +1,205 @@
+{
+	"Id": "b410f5af798c45b119fcbdf7e7811415a0de6eb21df9f6075f706f02aff0e820",
+	"Name": "proDuke(v0.3.1) 2026.05.03 21h48m25s e1l1 DM [PaDeR(20) vs LARD(13) vs ZeChibata(2)].dmo",
+	"Inputs": 99942,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 13,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		}
+	],
+	"Tics": 33449,
+	"StartDateTime": "2026-05-03 21:48:25",
+	"EndDateTime": "2026-05-03 22:09:51",
+	"Duration": "00:21:26",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 7755,
+			"type": "chat",
+			"pid": 0,
+			"message": "KK"
+		},
+		{
+			"tic": 15070,
+			"type": "chat",
+			"pid": 2,
+			"message": "TOU QN EM O CHEETAH"
+		},
+		{
+			"tic": 15144,
+			"type": "chat",
+			"pid": 2,
+			"message": "SE EU FICO 2 , 3 DIAS"
+		},
+		{
+			"tic": 15198,
+			"type": "chat",
+			"pid": 2,
+			"message": "SEM JOGAR"
+		},
+		{
+			"tic": 15259,
+			"type": "chat",
+			"pid": 2,
+			"message": "FICO GELADO"
+		},
+		{
+			"tic": 17355,
+			"type": "chat",
+			"pid": 1,
+			"message": "LAG"
+		},
+		{
+			"tic": 17729,
+			"type": "chat",
+			"pid": 1,
+			"message": "ZE RED"
+		},
+		{
+			"tic": 17816,
+			"type": "chat",
+			"pid": 1,
+			"message": "TRISTE"
+		},
+		{
+			"tic": 17897,
+			"type": "chat",
+			"pid": 2,
+			"message": "PODE TER SIDO AQUI"
+		},
+		{
+			"tic": 17981,
+			"type": "chat",
+			"pid": 2,
+			"message": "MAS EH BEM RARO"
+		},
+		{
+			"tic": 18187,
+			"type": "chat",
+			"pid": 2,
+			"message": "PLC DE QQ FORMA"
+		},
+		{
+			"tic": 18269,
+			"type": "chat",
+			"pid": 2,
+			"message": "A CAMINHO"
+		},
+		{
+			"tic": 18387,
+			"type": "chat",
+			"pid": 1,
+			"message": "BOA"
+		},
+		{
+			"tic": 18494,
+			"type": "chat",
+			"pid": 0,
+			"message": ""
+		},
+		{
+			"tic": 18626,
+			"type": "chat",
+			"pid": 2,
+			"message": "BORA TENTAR"
+		},
+		{
+			"tic": 19110,
+			"type": "chat",
+			"pid": 1,
+			"message": "VISH"
+		},
+		{
+			"tic": 20062,
+			"type": "chat",
+			"pid": 2,
+			"message": "ASM EM GERAL"
+		},
+		{
+			"tic": 20153,
+			"type": "chat",
+			"pid": 2,
+			"message": "98% TA LISO"
+		},
+		{
+			"tic": 33030,
+			"type": "chat",
+			"pid": 1,
+			"message": "51"
+		},
+		{
+			"tic": 33031,
+			"type": "chat",
+			"pid": 2,
+			"message": "VOU SAIR"
+		},
+		{
+			"tic": 33051,
+			"type": "chat",
+			"pid": 2,
+			"message": "GG"
+		},
+		{
+			"tic": 33111,
+			"type": "chat",
+			"pid": 0,
+			"message": "BLZ GG"
+		},
+		{
+			"tic": 33134,
+			"type": "chat",
+			"pid": 0,
+			"message": ""
+		}
+	],
+	"Obituaries": []
+}

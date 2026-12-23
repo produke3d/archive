@@ -1,0 +1,505 @@
+{
+	"Id": "740657c29ca5fb8f2ee2ac8bb1fb4af527b757c2c79059da1f8d72d5568c616a",
+	"Name": "proDuke(v0.3.1) 2026.05.10 00h24m01s L.A.STAIRWAY DM [PaDeR(6) vs ZECHIBATA(0) vs DukePlayer(3)].dmo",
+	"Inputs": 22383,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "L.A.STAIRWAY",
+	"MapCRC": 1635563449,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 2,
+	"InvFlags": 17,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 6,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 3,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "DukePlayer",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 3,
+			"Winner": false
+		}
+	],
+	"Tics": 7488,
+	"StartDateTime": "2026-05-10 00:24:01",
+	"EndDateTime": "2026-05-10 00:28:49",
+	"Duration": "00:04:48",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 3502,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3505,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3508,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3512,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3516,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3519,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3523,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3526,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3530,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3534,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3537,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3540,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3544,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3548,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3552,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3555,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3559,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3566,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3570,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3574,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3581,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3589,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3592,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3600,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3604,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3612,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3617,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3620,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3624,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3627,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3632,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3636,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3639,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3644,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3655,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3659,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3663,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3667,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3672,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3676,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3681,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3686,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3690,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3694,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3698,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3702,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3706,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3711,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3715,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3723,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3727,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3731,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3736,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3740,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3744,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3749,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3753,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3757,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3762,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3862,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUNTER: Tiles pra que?"
+		},
+		{
+			"tic": 4981,
+			"type": "chat",
+			"pid": 0,
+			"message": "ACABO JET "
+		},
+		{
+			"tic": 5053,
+			"type": "chat",
+			"pid": 0,
+			"message": "N VI"
+		},
+		{
+			"tic": 5178,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 5440,
+			"type": "chat",
+			"pid": 2,
+			"message": "EU TBM CAI"
+		},
+		{
+			"tic": 6582,
+			"type": "chat",
+			"pid": 2,
+			"message": "AI"
+		},
+		{
+			"tic": 6620,
+			"type": "chat",
+			"pid": 2,
+			"message": "SE LIGA"
+		},
+		{
+			"tic": 6782,
+			"type": "chat",
+			"pid": 2,
+			"message": "VAMO JOGAR AQUI SEM TILES?"
+		},
+		{
+			"tic": 6880,
+			"type": "chat",
+			"pid": 2,
+			"message": "PRA EU POSTAR O VIDEO"
+		},
+		{
+			"tic": 6975,
+			"type": "chat",
+			"pid": 2,
+			"message": "NO DISCORD E ETC"
+		},
+		{
+			"tic": 7093,
+			"type": "chat",
+			"pid": 2,
+			"message": "FAZER PROPAGANDA DO PRODUKE"
+		},
+		{
+			"tic": 7137,
+			"type": "chat",
+			"pid": 2,
+			"message": "POD SER?"
+		},
+		{
+			"tic": 7287,
+			"type": "chat",
+			"pid": 0,
+			"message": "ASSIM JA DEMORA"
+		},
+		{
+			"tic": 7295,
+			"type": "chat",
+			"pid": 1,
+			"message": "POR MIM TUDO BEM"
+		}
+	],
+	"Obituaries": []
+}

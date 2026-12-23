@@ -1,0 +1,175 @@
+{
+	"Id": "f6c95849486605447a07c1014e66217e5157b1601a61379ad46f41c744ef7fef",
+	"Name": "proDuke(v0.3) 2026.01.15 22h28m11s mansion-fixed DM [PaDer(5) vs REU(20) vs LARD(5)].dmo",
+	"Inputs": 45105,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 5,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 5,
+			"Winner": false
+		}
+	],
+	"Tics": 15035,
+	"StartDateTime": "2026-01-15 22:28:11",
+	"EndDateTime": "2026-01-15 22:37:49",
+	"Duration": "00:09:38",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 556,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH¶\u0006"
+		},
+		{
+			"tic": 1718,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKJKKKKK"
+		},
+		{
+			"tic": 2054,
+			"type": "chat",
+			"pid": 0,
+			"message": "ESCOLHA"
+		},
+		{
+			"tic": 2841,
+			"type": "chat",
+			"pid": 1,
+			"message": "BNOA"
+		},
+		{
+			"tic": 2875,
+			"type": "chat",
+			"pid": 1,
+			"message": "BOA"
+		},
+		{
+			"tic": 7610,
+			"type": "chat",
+			"pid": 0,
+			"message": "PORRA"
+		},
+		{
+			"tic": 9635,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 9644,
+			"type": "chat",
+			"pid": 0,
+			"message": "PORRA "
+		},
+		{
+			"tic": 9788,
+			"type": "chat",
+			"pid": 0,
+			"message": "FUI ATRAS DO BANCO"
+		},
+		{
+			"tic": 9839,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKK"
+		},
+		{
+			"tic": 10887,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH*"
+		},
+		{
+			"tic": 10893,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH*"
+		},
+		{
+			"tic": 10898,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH\b5"
+		},
+		{
+			"tic": 13576,
+			"type": "chat",
+			"pid": 1,
+			"message": "CARAI"
+		},
+		{
+			"tic": 13621,
+			"type": "chat",
+			"pid": 1,
+			"message": "ESSA EU APELEI"
+		},
+		{
+			"tic": 13963,
+			"type": "chat",
+			"pid": 0,
+			"message": "SAIU MUITO BEM NO COMECA "
+		},
+		{
+			"tic": 13970,
+			"type": "chat",
+			"pid": 2,
+			"message": "NEXT"
+		},
+		{
+			"tic": 13994,
+			"type": "chat",
+			"pid": 0,
+			"message": ""
+		}
+	],
+	"Obituaries": []
+}

@@ -1,0 +1,343 @@
+{
+	"Id": "a8bde216727bd3fb5ea7bb03ab5723a1831544a5852bf41107689cd060223b0e",
+	"Name": "proDuke(v0.3) 2025.12.16 21h48m12s e1l2 DM [LARD(9) vs ZeChibata(17) vs PaDer(6)].dmo",
+	"Inputs": 133446,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 1,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2725301659,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 9,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 17,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 6,
+			"Winner": false
+		}
+	],
+	"Tics": 44482,
+	"StartDateTime": "2025-12-16 21:48:12",
+	"EndDateTime": "2025-12-16 22:16:42",
+	"Duration": "00:28:30",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 11037,
+			"type": "chat",
+			"pid": 2,
+			"message": "PORRA ZE"
+		},
+		{
+			"tic": 11122,
+			"type": "chat",
+			"pid": 1,
+			"message": "UFA"
+		},
+		{
+			"tic": 13530,
+			"type": "chat",
+			"pid": 2,
+			"message": "A ZE VAI CAGA"
+		},
+		{
+			"tic": 13613,
+			"type": "chat",
+			"pid": 1,
+			"message": "KK"
+		},
+		{
+			"tic": 13724,
+			"type": "chat",
+			"pid": 2,
+			"message": "ENTENDI PORQ GOSTA DESSE MAPA"
+		},
+		{
+			"tic": 13971,
+			"type": "chat",
+			"pid": 2,
+			"message": "VC ESCAPA E ENGANA FACIL"
+		},
+		{
+			"tic": 14118,
+			"type": "chat",
+			"pid": 1,
+			"message": "EH Q NEM VC NA HOLLY UE"
+		},
+		{
+			"tic": 14735,
+			"type": "chat",
+			"pid": 2,
+			"message": "N E MESMA COISA"
+		},
+		{
+			"tic": 14901,
+			"type": "chat",
+			"pid": 2,
+			"message": ""
+		},
+		{
+			"tic": 15423,
+			"type": "chat",
+			"pid": 2,
+			"message": "AQUI VC DRIBLA FOGE E MATA NA "
+		},
+		{
+			"tic": 15539,
+			"type": "chat",
+			"pid": 2,
+			"message": "NA PIPE"
+		},
+		{
+			"tic": 15667,
+			"type": "chat",
+			"pid": 1,
+			"message": "SIM MAS VC PODE TB"
+		},
+		{
+			"tic": 16122,
+			"type": "chat",
+			"pid": 2,
+			"message": "N POSSO ISSO [E TALENTO SEU"
+		},
+		{
+			"tic": 24401,
+			"type": "chat",
+			"pid": 0,
+			"message": "TESTE"
+		},
+		{
+			"tic": 24431,
+			"type": "chat",
+			"pid": 2,
+			"message": "ICHE"
+		},
+		{
+			"tic": 24614,
+			"type": "chat",
+			"pid": 1,
+			"message": "TESTE"
+		},
+		{
+			"tic": 24667,
+			"type": "chat",
+			"pid": 0,
+			"message": "LAGGED"
+		},
+		{
+			"tic": 25321,
+			"type": "chat",
+			"pid": 0,
+			"message": "GOL"
+		},
+		{
+			"tic": 34008,
+			"type": "chat",
+			"pid": 2,
+			"message": ""
+		},
+		{
+			"tic": 34120,
+			"type": "chat",
+			"pid": 2,
+			"message": ""
+		},
+		{
+			"tic": 36875,
+			"type": "chat",
+			"pid": 2,
+			"message": ""
+		},
+		{
+			"tic": 37249,
+			"type": "chat",
+			"pid": 2,
+			"message": "CARA TO RUIM HJ MESMO ERRANDO "
+		},
+		{
+			"tic": 37409,
+			"type": "chat",
+			"pid": 2,
+			"message": "ERRANDO TIRO SIMPLES"
+		},
+		{
+			"tic": 40173,
+			"type": "chat",
+			"pid": 0,
+			"message": "LAG"
+		},
+		{
+			"tic": 40439,
+			"type": "chat",
+			"pid": 1,
+			"message": "TESTE"
+		},
+		{
+			"tic": 41067,
+			"type": "chat",
+			"pid": 0,
+			"message": "PQP"
+		},
+		{
+			"tic": 41121,
+			"type": "chat",
+			"pid": 0,
+			"message": "LAG"
+		},
+		{
+			"tic": 41573,
+			"type": "chat",
+			"pid": 0,
+			"message": "TESTE"
+		},
+		{
+			"tic": 41737,
+			"type": "chat",
+			"pid": 0,
+			"message": "TAO AI?"
+		},
+		{
+			"tic": 41855,
+			"type": "chat",
+			"pid": 2,
+			"message": "S"
+		},
+		{
+			"tic": 41867,
+			"type": "chat",
+			"pid": 0,
+			"message": "ZE?"
+		},
+		{
+			"tic": 41999,
+			"type": "chat",
+			"pid": 1,
+			"message": "SIM"
+		},
+		{
+			"tic": 42101,
+			"type": "chat",
+			"pid": 1,
+			"message": "PLC OK 2MS"
+		},
+		{
+			"tic": 42401,
+			"type": "chat",
+			"pid": 0,
+			"message": "VC TA RED AQUI"
+		},
+		{
+			"tic": 42661,
+			"type": "chat",
+			"pid": 0,
+			"message": "BOM GOL"
+		},
+		{
+			"tic": 43216,
+			"type": "chat",
+			"pid": 0,
+			"message": "PQP"
+		},
+		{
+			"tic": 43239,
+			"type": "chat",
+			"pid": 2,
+			"message": "ICHEW"
+		},
+		{
+			"tic": 43497,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAS Q MERDA"
+		},
+		{
+			"tic": 43695,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAS ESSE OUT FOI DE LAG MESMO"
+		},
+		{
+			"tic": 43989,
+			"type": "chat",
+			"pid": 0,
+			"message": "ZE GANHOU"
+		},
+		{
+			"tic": 44000,
+			"type": "chat",
+			"pid": 1,
+			"message": "ACHO Q AINDA TA SINCADO"
+		},
+		{
+			"tic": 44053,
+			"type": "chat",
+			"pid": 1,
+			"message": "OK"
+		},
+		{
+			"tic": 44070,
+			"type": "chat",
+			"pid": 0,
+			"message": "PROX?"
+		},
+		{
+			"tic": 44168,
+			"type": "chat",
+			"pid": 1,
+			"message": "OSIRIS?"
+		},
+		{
+			"tic": 44303,
+			"type": "chat",
+			"pid": 0,
+			"message": "BOTA AI"
+		},
+		{
+			"tic": 44470,
+			"type": "chat",
+			"pid": 2,
+			"message": ""
+		}
+	],
+	"Obituaries": []
+}

@@ -1,0 +1,193 @@
+{
+	"Id": "d9a433d81068980226d274fc957f3f0493a61b803d417fc05d0af95845f6677d",
+	"Name": "proDuke(v0.4) 2026.10.10 15h09m15s MANSION-FIXED DM [ZECHIBATA(1) vs LARD(2) vs PADER 3.0(4)].dmo",
+	"Inputs": 9705,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 58364,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "PADER 3.0",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 4,
+			"Winner": false
+		}
+	],
+	"Tics": 3295,
+	"StartDateTime": "2026-10-10 15:09:15",
+	"EndDateTime": "2026-10-10 15:11:21",
+	"Duration": "00:02:06",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 59,
+			"type": "chat",
+			"pid": 1,
+			"message": "VAMO INDO"
+		},
+		{
+			"tic": 75,
+			"type": "chat",
+			"pid": 0,
+			"message": "CARA, PING BEM BAIXO"
+		},
+		{
+			"tic": 111,
+			"type": "chat",
+			"pid": 0,
+			"message": "JOGO LISO"
+		},
+		{
+			"tic": 134,
+			"type": "chat",
+			"pid": 1,
+			"message": "ESPERANDO UNDER"
+		},
+		{
+			"tic": 278,
+			"type": "rts",
+			"pid": 0,
+			"message": "valbaizon_4.rts:0xb97bbdad:-1"
+		},
+		{
+			"tic": 640,
+			"type": "rts",
+			"pid": 0,
+			"message": "riba_2.rts:0x7b36d024:-1"
+		},
+		{
+			"tic": 2913,
+			"type": "chat",
+			"pid": 2,
+			"message": "ELE TA LA"
+		},
+		{
+			"tic": 3229,
+			"type": "chat",
+			"pid": 0,
+			"message": "SEM IPV6 AINDA"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 488,
+			"pid": 1,
+			"kid": 2,
+			"type": 3,
+			"frozen": 0,
+			"sect": 226,
+			"x": 6955,
+			"y": 12580,
+			"z": -17542
+		},
+		{
+			"tic": 2162,
+			"pid": 2,
+			"kid": 1,
+			"type": 9,
+			"frozen": 0,
+			"sect": 234,
+			"x": 9173,
+			"y": -5574,
+			"z": -29971
+		},
+		{
+			"tic": 2323,
+			"pid": 1,
+			"kid": 0,
+			"type": 3,
+			"frozen": 0,
+			"sect": 254,
+			"x": 17056,
+			"y": 22275,
+			"z": -15232
+		},
+		{
+			"tic": 2506,
+			"pid": 0,
+			"kid": 2,
+			"type": 2,
+			"frozen": 0,
+			"sect": 234,
+			"x": 2277,
+			"y": -5459,
+			"z": -35219
+		},
+		{
+			"tic": 2602,
+			"pid": 2,
+			"kid": 1,
+			"type": 7,
+			"frozen": 0,
+			"sect": 7,
+			"x": -3763,
+			"y": -3503,
+			"z": -23553
+		},
+		{
+			"tic": 2608,
+			"pid": 1,
+			"kid": 2,
+			"type": 13,
+			"frozen": 0,
+			"sect": 6,
+			"x": -4222,
+			"y": -3513,
+			"z": -29868
+		},
+		{
+			"tic": 2755,
+			"pid": 1,
+			"kid": 2,
+			"type": 3,
+			"frozen": 0,
+			"sect": 187,
+			"x": -1045,
+			"y": 23963,
+			"z": 5071
+		}
+	]
+}

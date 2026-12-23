@@ -1,0 +1,119 @@
+{
+	"Id": "7fbd307408397e8f0cf364832c39e35e73dc6f0fb82746cf273b5e06bac3c65c",
+	"Name": "proDuke(v0.3.1) 2026.05.05 21h47m53s MANSION-FIXED DM [reu(0) vs PaDeR(0) vs ZECHIBATA(0) vs LARD(0)].dmo",
+	"Inputs": 1473,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 4,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 538,
+	"StartDateTime": "2026-05-05 21:47:53",
+	"EndDateTime": "2026-05-05 21:48:13",
+	"Duration": "00:00:20",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 66,
+			"type": "chat",
+			"pid": 0,
+			"message": "VM OUTRO MAP"
+		},
+		{
+			"tic": 93,
+			"type": "chat",
+			"pid": 2,
+			"message": "VOU JOGAR 20X ESSA BOSTA"
+		},
+		{
+			"tic": 148,
+			"type": "chat",
+			"pid": 2,
+			"message": "OK PODE SER"
+		},
+		{
+			"tic": 325,
+			"type": "chat",
+			"pid": 2,
+			"message": "TOU PUTO PQ TOU PATO HOJE"
+		},
+		{
+			"tic": 372,
+			"type": "chat",
+			"pid": 1,
+			"message": "ULTIMA ESSA"
+		},
+		{
+			"tic": 407,
+			"type": "chat",
+			"pid": 1,
+			"message": ""
+		},
+		{
+			"tic": 452,
+			"type": "chat",
+			"pid": 2,
+			"message": "E TOU PUTO PELO HUNTER"
+		}
+	],
+	"Obituaries": []
+}

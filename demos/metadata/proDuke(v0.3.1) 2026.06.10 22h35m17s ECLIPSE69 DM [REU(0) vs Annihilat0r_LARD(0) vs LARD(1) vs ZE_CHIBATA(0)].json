@@ -1,0 +1,143 @@
+{
+	"Id": "ce0d2f3a9abc9ab5c6d5f98372565f8d64fce145a9921c92c80bb6bdc24ba9da",
+	"Name": "proDuke(v0.3.1) 2026.06.10 22h35m17s ECLIPSE69 DM [REU(0) vs Annihilat0r_LARD(0) vs LARD(1) vs ZE_CHIBATA(0)].dmo",
+	"Inputs": 8188,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "ECLIPSE69",
+	"MapCRC": 1485604142,
+	"ScoreLimit": 0,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "Annihilat0r_",
+			"Type": 0,
+			"Team": 0,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 2047,
+	"StartDateTime": "2026-06-10 22:35:17",
+	"EndDateTime": "2026-06-10 22:36:35",
+	"Duration": "00:01:18",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 157,
+			"type": "chat",
+			"pid": 3,
+			"message": "O PROPRIO DONO"
+		},
+		{
+			"tic": 180,
+			"type": "chat",
+			"pid": 0,
+			"message": "EITA O DONO NAO TEM O MAP"
+		},
+		{
+			"tic": 202,
+			"type": "chat",
+			"pid": 3,
+			"message": "NAO TEM O MAPA"
+		},
+		{
+			"tic": 295,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 302,
+			"type": "chat",
+			"pid": 3,
+			"message": "DA ALT TAB E POE LA"
+		},
+		{
+			"tic": 332,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 894,
+			"type": "chat",
+			"pid": 3,
+			"message": "COLOCOU LA?"
+		},
+		{
+			"tic": 1001,
+			"type": "chat",
+			"pid": 3,
+			"message": "DAI RESTARTO"
+		},
+		{
+			"tic": 1147,
+			"type": "chat",
+			"pid": 0,
+			"message": "N ESQUECE DO LIMIT"
+		},
+		{
+			"tic": 1764,
+			"type": "chat",
+			"pid": 0,
+			"message": "ANNI ACHO Q NEM TA LENDO KKKK"
+		},
+		{
+			"tic": 1951,
+			"type": "chat",
+			"pid": 3,
+			"message": "ANNI"
+		}
+	],
+	"Obituaries": []
+}

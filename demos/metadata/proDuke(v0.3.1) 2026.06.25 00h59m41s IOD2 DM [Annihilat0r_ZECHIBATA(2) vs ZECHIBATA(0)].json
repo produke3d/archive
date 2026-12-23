@@ -1,0 +1,117 @@
+{
+	"Id": "f0be16d3bc68e272baebb6a70ad54423e2c2d9c34c7a08def77925ac68e8e451",
+	"Name": "proDuke(v0.3.1) 2026.06.25 00h59m41s IOD2 DM [Annihilat0r_ZECHIBATA(2) vs ZECHIBATA(0)].dmo",
+	"Inputs": 2576,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 3,
+	"Mode": 0,
+	"Map": "IOD2",
+	"MapCRC": 2973208575,
+	"ScoreLimit": 10,
+	"TimeLimit": 10,
+	"ExtraLives": 0,
+	"NetFlagsA": 131072,
+	"NetFlagsB": 56,
+	"NetFlagsC": 1,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "Annihilat0r_",
+			"Type": 0,
+			"Team": 0,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		}
+	],
+	"Tics": 1288,
+	"StartDateTime": "2026-06-25 00:59:41",
+	"EndDateTime": "2026-06-25 01:00:30",
+	"Duration": "00:00:49",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 181,
+			"type": "chat",
+			"pid": 1,
+			"message": "TESTAR FORCE RESPAWN"
+		},
+		{
+			"tic": 280,
+			"type": "chat",
+			"pid": 1,
+			"message": "O REBALANCE DEU CERTO"
+		},
+		{
+			"tic": 347,
+			"type": "chat",
+			"pid": 1,
+			"message": "TA VENDO O ICONE"
+		},
+		{
+			"tic": 418,
+			"type": "chat",
+			"pid": 1,
+			"message": "NUCLEAR A DIREITA?"
+		},
+		{
+			"tic": 515,
+			"type": "chat",
+			"pid": 1,
+			"message": "ISSO EH O NETFLAGB"
+		},
+		{
+			"tic": 552,
+			"type": "chat",
+			"pid": 0,
+			"message": "SIM"
+		},
+		{
+			"tic": 985,
+			"type": "chat",
+			"pid": 1,
+			"message": "SHOW"
+		},
+		{
+			"tic": 1043,
+			"type": "chat",
+			"pid": 1,
+			"message": "SO FALTA TERMINATOR"
+		},
+		{
+			"tic": 1077,
+			"type": "chat",
+			"pid": 1,
+			"message": "VOU POR"
+		},
+		{
+			"tic": 1082,
+			"type": "chat",
+			"pid": 0,
+			"message": "FUNCIONOU"
+		}
+	],
+	"Obituaries": []
+}

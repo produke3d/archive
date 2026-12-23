@@ -1,0 +1,181 @@
+{
+	"Id": "baf823bc2b4ad97350b110fd33b8c12eebf55ce36145077f6530c96757c06f61",
+	"Name": "proDuke(v0.3.1) 2026.05.08 22h51m26s L.A.Stairway DM [LARD(9) vs PaDeR(8) vs ZECHIBATA(5)].dmo",
+	"Inputs": 33609,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "L.A.STAIRWAY",
+	"MapCRC": 1635563449,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 32,
+	"WeapFlags": 2,
+	"InvFlags": 17,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 9,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 8,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 3,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 5,
+			"Winner": false
+		}
+	],
+	"Tics": 11227,
+	"StartDateTime": "2026-05-08 22:51:26",
+	"EndDateTime": "2026-05-08 22:58:37",
+	"Duration": "00:07:11",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 219,
+			"type": "chat",
+			"pid": 2,
+			"message": "FICO BOM COM JET JOGO DIFERENT"
+		},
+		{
+			"tic": 1332,
+			"type": "chat",
+			"pid": 1,
+			"message": "NOSSA"
+		},
+		{
+			"tic": 1415,
+			"type": "chat",
+			"pid": 3,
+			"message": "BOA PRA TREINAR"
+		},
+		{
+			"tic": 1438,
+			"type": "chat",
+			"pid": 1,
+			"message": "FICOU MT DAHORA ASSIM"
+		},
+		{
+			"tic": 1562,
+			"type": "chat",
+			"pid": 1,
+			"message": "JET + 12"
+		},
+		{
+			"tic": 1593,
+			"type": "chat",
+			"pid": 2,
+			"message": "FICOU"
+		},
+		{
+			"tic": 1625,
+			"type": "chat",
+			"pid": 1,
+			"message": "NESSE MAPA"
+		},
+		{
+			"tic": 1657,
+			"type": "chat",
+			"pid": 1,
+			"message": "NOSSA"
+		},
+		{
+			"tic": 1796,
+			"type": "chat",
+			"pid": 1,
+			"message": "EU JA TINHA ESQUECIDO ESSE MAP"
+		},
+		{
+			"tic": 1916,
+			"type": "chat",
+			"pid": 1,
+			"message": "QUE DAHORA"
+		},
+		{
+			"tic": 3706,
+			"type": "chat",
+			"pid": 2,
+			"message": "DA HJORA"
+		},
+		{
+			"tic": 7592,
+			"type": "chat",
+			"pid": 1,
+			"message": "JA CAIRAM NO ABISMO?"
+		},
+		{
+			"tic": 9030,
+			"type": "chat",
+			"pid": 2,
+			"message": "CARA QUASE Q N VOLTEI"
+		},
+		{
+			"tic": 9153,
+			"type": "chat",
+			"pid": 2,
+			"message": "JET TAVA ACABANDO"
+		},
+		{
+			"tic": 9403,
+			"type": "chat",
+			"pid": 1,
+			"message": "EH A TERRA PLANA"
+		},
+		{
+			"tic": 10305,
+			"type": "chat",
+			"pid": 1,
+			"message": "TEM Q VER ESSE MAPA SEM TILES"
+		},
+		{
+			"tic": 10362,
+			"type": "chat",
+			"pid": 1,
+			"message": "E CLARIDADE"
+		},
+		{
+			"tic": 10435,
+			"type": "chat",
+			"pid": 1,
+			"message": "TEM SOMBREAMENTO"
+		},
+		{
+			"tic": 11008,
+			"type": "chat",
+			"pid": 2,
+			"message": "ENTAO POE PRA GENTE VE"
+		}
+	],
+	"Obituaries": []
+}

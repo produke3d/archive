@@ -1,0 +1,97 @@
+{
+	"Id": "bbed22ee6b4b1d7cee1082ee1d026b1d52ffad61a1be5d4359516e400e2c591d",
+	"Name": "proDuke(v0.3.1) 2026.06.20 15h56m38s iod2 TDM [BLUE{PaDeR_(20)} vs RED{UnDeR(7)ZE_CHIBATA(6)}].dmo",
+	"Inputs": 17397,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 2,
+	"Map": "IOD2",
+	"MapCRC": 2973208575,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PaDeR_",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 1,
+			"Name": "UnDeR",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 7,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 6,
+			"Winner": false
+		}
+	],
+	"Tics": 5799,
+	"StartDateTime": "2026-06-20 15:56:38",
+	"EndDateTime": "2026-06-20 16:00:21",
+	"Duration": "00:03:43",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 49,
+			"type": "chat",
+			"pid": 2,
+			"message": "AEEEEEE"
+		},
+		{
+			"tic": 148,
+			"type": "chat",
+			"pid": 2,
+			"message": "UNDER"
+		},
+		{
+			"tic": 198,
+			"type": "chat",
+			"pid": 2,
+			"message": "MATA O AZUL TA"
+		},
+		{
+			"tic": 229,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 434,
+			"type": "chat",
+			"pid": 2,
+			"message": "AZUL MARRENTINHO"
+		}
+	],
+	"Obituaries": []
+}

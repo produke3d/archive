@@ -1,0 +1,177 @@
+{
+	"Id": "4cea19b1922b7d9df4e7fbda4b5839699195238c4c01b64559582b9fd16edaec",
+	"Name": "proDuke(v0.4) 2026.11.09 21h51m13s MANSION-FIXED DM [LEISEN(0) vs REU(0) vs CANOG(0) vs ZECHIBATA(0) vs PADER 3.1(1)].dmo",
+	"Inputs": 7511,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LEISEN",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "CANOG",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 4,
+			"Name": "PADER 3.1",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		}
+	],
+	"Tics": 1505,
+	"StartDateTime": "2026-11-09 21:51:13",
+	"EndDateTime": "2026-11-09 21:52:10",
+	"Duration": "00:00:57",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 78,
+			"type": "chat",
+			"pid": 3,
+			"message": "TCHECAR ESTABILIDADE"
+		},
+		{
+			"tic": 487,
+			"type": "chat",
+			"pid": 1,
+			"message": "CARACA"
+		},
+		{
+			"tic": 644,
+			"type": "chat",
+			"pid": 2,
+			"message": "LAGAO"
+		},
+		{
+			"tic": 712,
+			"type": "chat",
+			"pid": 1,
+			"message": "TOPTAL"
+		},
+		{
+			"tic": 766,
+			"type": "chat",
+			"pid": 1,
+			"message": "LAG TOTAL"
+		},
+		{
+			"tic": 909,
+			"type": "chat",
+			"pid": 4,
+			"message": "E ZE"
+		},
+		{
+			"tic": 947,
+			"type": "chat",
+			"pid": 1,
+			"message": "TA BOM NAO ZE"
+		},
+		{
+			"tic": 1007,
+			"type": "chat",
+			"pid": 4,
+			"message": "TA LAGANDO"
+		},
+		{
+			"tic": 1154,
+			"type": "chat",
+			"pid": 3,
+			"message": "EU DIMINUI O CABO 5M"
+		},
+		{
+			"tic": 1270,
+			"type": "chat",
+			"pid": 3,
+			"message": "ENTAO NAO TA MIRANDO"
+		},
+		{
+			"tic": 1312,
+			"type": "chat",
+			"pid": 3,
+			"message": "O MIMO"
+		},
+		{
+			"tic": 1409,
+			"type": "chat",
+			"pid": 3,
+			"message": "VOU CORRIGIR, JOGUEM AI"
+		},
+		{
+			"tic": 1505,
+			"type": "chat",
+			"pid": 1,
+			"message": "VOU CRIAR"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 576,
+			"pid": 3,
+			"kid": 4,
+			"type": 5,
+			"frozen": 0,
+			"sect": 149,
+			"x": 6565,
+			"y": -10197,
+			"z": -34818
+		}
+	]
+}

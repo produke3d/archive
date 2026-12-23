@@ -1,0 +1,119 @@
+{
+	"Id": "5bafbcaab8564e48f4f8d802c4b56da3988b0da1c0bda0592dd5eb848bedfc30",
+	"Name": "proDuke(v0.3) 2026.01.17 22h16m10s mansion-fixed DM [ZeChibata(7) vs LARD(15) vs reu(20) vs PaDer(12)].dmo",
+	"Inputs": 68516,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 2,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 7,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 15,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 3,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 12,
+			"Winner": false
+		}
+	],
+	"Tics": 17129,
+	"StartDateTime": "2026-01-17 22:16:10",
+	"EndDateTime": "2026-01-17 22:27:08",
+	"Duration": "00:10:58",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 7207,
+			"type": "chat",
+			"pid": 2,
+			"message": "TA FODA KKKKK"
+		},
+		{
+			"tic": 7260,
+			"type": "chat",
+			"pid": 3,
+			"message": "ESSE LARD SAFADO "
+		},
+		{
+			"tic": 7380,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 7610,
+			"type": "chat",
+			"pid": 3,
+			"message": "SABE ENERGIA  DA GENTE"
+		},
+		{
+			"tic": 7637,
+			"type": "chat",
+			"pid": 0,
+			"message": "REU SE SENTINDO COMO EU"
+		},
+		{
+			"tic": 7689,
+			"type": "chat",
+			"pid": 0,
+			"message": "NA PRIMEIRA PARTIDA"
+		},
+		{
+			"tic": 7772,
+			"type": "chat",
+			"pid": 3,
+			"message": "APARECE EM CIMA DA CABECA"
+		}
+	],
+	"Obituaries": []
+}

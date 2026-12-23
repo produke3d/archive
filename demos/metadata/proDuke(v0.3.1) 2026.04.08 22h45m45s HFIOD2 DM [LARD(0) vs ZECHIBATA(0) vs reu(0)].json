@@ -1,0 +1,139 @@
+{
+	"Id": "7c5224612974bfb22dc35a42fe12305684972e0c1f6f63789df9db58aa31c8e8",
+	"Name": "proDuke(v0.3.1) 2026.04.08 22h45m45s HFIOD2 DM [LARD(0) vs ZECHIBATA(0) vs reu(0)].dmo",
+	"Inputs": 2935,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "HFIOD2",
+	"MapCRC": 3450001864,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 50172,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 1011,
+	"StartDateTime": "2026-04-08 22:45:45",
+	"EndDateTime": "2026-04-08 22:46:23",
+	"Duration": "00:00:38",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 150,
+			"type": "chat",
+			"pid": 2,
+			"message": "DRAL"
+		},
+		{
+			"tic": 206,
+			"type": "chat",
+			"pid": 2,
+			"message": "CE NAO"
+		},
+		{
+			"tic": 319,
+			"type": "chat",
+			"pid": 2,
+			"message": "POS OS MAPAS DA PASTA MAPS"
+		},
+		{
+			"tic": 336,
+			"type": "chat",
+			"pid": 1,
+			"message": "DA ALT TAB E POE"
+		},
+		{
+			"tic": 354,
+			"type": "chat",
+			"pid": 2,
+			"message": "?"
+		},
+		{
+			"tic": 498,
+			"type": "chat",
+			"pid": 0,
+			"message": "BOTEI"
+		},
+		{
+			"tic": 584,
+			"type": "chat",
+			"pid": 0,
+			"message": "ACHO SOH Q N PEGUEI"
+		},
+		{
+			"tic": 641,
+			"type": "chat",
+			"pid": 2,
+			"message": "HFIOD2 TAVA LA"
+		},
+		{
+			"tic": 662,
+			"type": "chat",
+			"pid": 1,
+			"message": "EH A VERSAO FINAL"
+		},
+		{
+			"tic": 665,
+			"type": "chat",
+			"pid": 0,
+			"message": "DO ULTIMO ZIP"
+		},
+		{
+			"tic": 793,
+			"type": "chat",
+			"pid": 1,
+			"message": "DCHIOD2.MAP"
+		},
+		{
+			"tic": 849,
+			"type": "chat",
+			"pid": 1,
+			"message": "SEM O RC"
+		}
+	],
+	"Obituaries": []
+}

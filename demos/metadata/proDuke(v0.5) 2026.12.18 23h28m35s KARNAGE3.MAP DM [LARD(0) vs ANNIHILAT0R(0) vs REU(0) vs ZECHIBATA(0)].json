@@ -1,0 +1,95 @@
+{
+	"Id": "5339a112a367129ac270589b934b2b85a38586c39cba0a5196e670f498624875",
+	"Name": "proDuke(v0.5) 2026.12.18 23h28m35s KARNAGE3.MAP DM [LARD(0) vs ANNIHILAT0R(0) vs REU(0) vs ZECHIBATA(0)].dmo",
+	"Inputs": 627,
+	"Version": 152,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 1,
+	"Mode": 0,
+	"Map": "KARNAGE3",
+	"MapCRC": 1073303602,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 558076,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ANNIHILAT0R",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 1,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 3,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 162,
+	"StartDateTime": "2026-12-18 23:28:35",
+	"EndDateTime": "2026-12-18 23:28:41",
+	"Duration": "00:00:06",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 75,
+			"type": "chat",
+			"pid": 3,
+			"message": "EGUA"
+		},
+		{
+			"tic": 78,
+			"type": "chat",
+			"pid": 0,
+			"message": "GO NN"
+		},
+		{
+			"tic": 104,
+			"type": "chat",
+			"pid": 3,
+			"message": "KKKK"
+		}
+	],
+	"Obituaries": []
+}

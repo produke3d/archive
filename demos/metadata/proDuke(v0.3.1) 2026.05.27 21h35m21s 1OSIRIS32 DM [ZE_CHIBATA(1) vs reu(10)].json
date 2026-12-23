@@ -1,0 +1,81 @@
+{
+	"Id": "5f0614a55c93fe02851cfd1bfecf0c7a295bcd60549b7aecd64d64aa8a910702",
+	"Name": "proDuke(v0.3.1) 2026.05.27 21h35m21s 1OSIRIS32 DM [ZE_CHIBATA(1) vs reu(10)].dmo",
+	"Inputs": 6630,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 4,
+	"Mode": 0,
+	"Map": "1OSIRIS32",
+	"MapCRC": 1002530821,
+	"ScoreLimit": 10,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 3,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 10,
+			"Winner": true
+		}
+	],
+	"Tics": 3315,
+	"StartDateTime": "2026-05-27 21:35:21",
+	"EndDateTime": "2026-05-27 21:37:28",
+	"Duration": "00:02:07",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 2972,
+			"type": "chat",
+			"pid": 0,
+			"message": "DE 20 KK"
+		},
+		{
+			"tic": 3053,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKK"
+		},
+		{
+			"tic": 3105,
+			"type": "chat",
+			"pid": 1,
+			"message": "VACILEI"
+		},
+		{
+			"tic": 3147,
+			"type": "chat",
+			"pid": 0,
+			"message": "DAI GG"
+		}
+	],
+	"Obituaries": []
+}

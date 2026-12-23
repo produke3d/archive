@@ -1,0 +1,107 @@
+{
+	"Id": "45c2abb58cff47a2a247a4e2bc3cfa7c3252b731b564d11a1fd89ca923d762d7",
+	"Name": "proDuke(v0.3) 2026.02.19 21h14m40s SSL2 DM [lard(14) vs PaDeRo_MaN(13) vs reu(20) vs ZECHIBATA(8)].dmo",
+	"Inputs": 20384,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "SSL2",
+	"MapCRC": 3380941664,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 50172,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "lard",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 14,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PaDeRo_MaN",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 13,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 5096,
+	"StartDateTime": "2026-02-19 21:14:40",
+	"EndDateTime": "2026-02-19 21:17:56",
+	"Duration": "00:03:16",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 4745,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKK"
+		},
+		{
+			"tic": 4807,
+			"type": "chat",
+			"pid": 3,
+			"message": "SOU MTO FRACO AINDA"
+		},
+		{
+			"tic": 4825,
+			"type": "chat",
+			"pid": 1,
+			"message": "CARA ESSE MAPA E MUITO "
+		},
+		{
+			"tic": 4888,
+			"type": "chat",
+			"pid": 3,
+			"message": "VAI DEMORAR"
+		},
+		{
+			"tic": 4895,
+			"type": "chat",
+			"pid": 1,
+			"message": "DOIDERA"
+		}
+	],
+	"Obituaries": []
+}

@@ -1,0 +1,131 @@
+{
+	"Id": "63242c431f2f3e3f93789b8a02039ad53f06793a680ac0cd46e5ad89df1dd100",
+	"Name": "proDuke(v0.3.1) 2026.04.08 20h33m22s MANSION-FIXED DM [Riki-Oh(1) vs LARD(5) vs vvvv(6) vs ZECHIBATA(5)].dmo",
+	"Inputs": 30796,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "Riki-Oh",
+			"Type": 0,
+			"Team": 1,
+			"Color": 16,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 5,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "vvvv",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 6,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 5,
+			"Winner": false
+		}
+	],
+	"Tics": 7699,
+	"StartDateTime": "2026-04-08 20:33:22",
+	"EndDateTime": "2026-04-08 20:38:18",
+	"Duration": "00:04:56",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 57,
+			"type": "chat",
+			"pid": 3,
+			"message": "ALRIGHT"
+		},
+		{
+			"tic": 675,
+			"type": "chat",
+			"pid": 2,
+			"message": "INSTA_"
+		},
+		{
+			"tic": 722,
+			"type": "chat",
+			"pid": 2,
+			"message": "WTF"
+		},
+		{
+			"tic": 1014,
+			"type": "rts",
+			"pid": 3,
+			"message": "rts\\bolsonaro.rts:-1"
+		},
+		{
+			"tic": 7247,
+			"type": "chat",
+			"pid": 3,
+			"message": "LAG"
+		},
+		{
+			"tic": 7321,
+			"type": "chat",
+			"pid": 1,
+			"message": "LAG"
+		},
+		{
+			"tic": 7413,
+			"type": "chat",
+			"pid": 2,
+			"message": "ZEW"
+		},
+		{
+			"tic": 7614,
+			"type": "chat",
+			"pid": 3,
+			"message": "NOT HERE"
+		},
+		{
+			"tic": 7680,
+			"type": "chat",
+			"pid": 3,
+			"message": "2MS HERE"
+		}
+	],
+	"Obituaries": []
+}

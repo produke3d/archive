@@ -1,0 +1,181 @@
+{
+	"Id": "caf1c926fd4e5a8a54bcd85806fb8c8a6cd8faa3381495953d1c7f6264acae3b",
+	"Name": "proDuke(v0.3.1) 2026.07.06 22h46m44s DRAL DM [ZE_CHIBATA(5) vs reu(17) vs LAAARDE(20)].dmo",
+	"Inputs": 45815,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 3,
+	"Mode": 0,
+	"Map": "DRAL",
+	"MapCRC": 3469524822,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 1,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 5,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LAAARDE",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		}
+	],
+	"Tics": 15369,
+	"StartDateTime": "2026-07-06 22:46:44",
+	"EndDateTime": "2026-07-06 22:56:35",
+	"Duration": "00:09:51",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 1031,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKKKK"
+		},
+		{
+			"tic": 2290,
+			"type": "chat",
+			"pid": 0,
+			"message": "EU GOSTO DESSA FASE"
+		},
+		{
+			"tic": 2375,
+			"type": "chat",
+			"pid": 0,
+			"message": "FODA-SE QUEM NAO GOSTA"
+		},
+		{
+			"tic": 2400,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKK"
+		},
+		{
+			"tic": 2745,
+			"type": "chat",
+			"pid": 2,
+			"message": "NO CASO EU"
+		},
+		{
+			"tic": 2796,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKKKK"
+		},
+		{
+			"tic": 2867,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 3156,
+			"type": "chat",
+			"pid": 2,
+			"message": "ZOEIRA"
+		},
+		{
+			"tic": 3357,
+			"type": "chat",
+			"pid": 2,
+			"message": "DRAL MAP EH SUCESSO DE VENDAS"
+		},
+		{
+			"tic": 3438,
+			"type": "chat",
+			"pid": 0,
+			"message": "FAZ ANOS Q NAO JOGAMOS"
+		},
+		{
+			"tic": 3459,
+			"type": "chat",
+			"pid": 0,
+			"message": "SIM"
+		},
+		{
+			"tic": 4211,
+			"type": "chat",
+			"pid": 2,
+			"message": "NOSSA"
+		},
+		{
+			"tic": 4324,
+			"type": "chat",
+			"pid": 2,
+			"message": "O SETORZINHO ME SALVOU"
+		},
+		{
+			"tic": 14990,
+			"type": "chat",
+			"pid": 1,
+			"message": "AHHHHH"
+		},
+		{
+			"tic": 15051,
+			"type": "chat",
+			"pid": 0,
+			"message": "ACHO Q PARAREI"
+		},
+		{
+			"tic": 15087,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKK GG"
+		},
+		{
+			"tic": 15109,
+			"type": "chat",
+			"pid": 0,
+			"message": "CANSED"
+		},
+		{
+			"tic": 15136,
+			"type": "chat",
+			"pid": 0,
+			"message": "GG"
+		},
+		{
+			"tic": 15206,
+			"type": "chat",
+			"pid": 2,
+			"message": "OK"
+		}
+	],
+	"Obituaries": []
+}

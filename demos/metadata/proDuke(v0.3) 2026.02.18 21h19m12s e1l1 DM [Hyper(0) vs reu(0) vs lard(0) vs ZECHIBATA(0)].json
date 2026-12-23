@@ -1,0 +1,107 @@
+{
+	"Id": "6f01b5a05ffbc91b1e83bb2d227e133355fbb4aaf06da54914710fb73c8ab8f7",
+	"Name": "proDuke(v0.3) 2026.02.18 21h19m12s e1l1 DM [Hyper(0) vs reu(0) vs lard(0) vs ZECHIBATA(0)].dmo",
+	"Inputs": 1432,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 58364,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "Hyper",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "lard",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 358,
+	"StartDateTime": "2026-02-18 21:19:12",
+	"EndDateTime": "2026-02-18 21:19:25",
+	"Duration": "00:00:13",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 52,
+			"type": "chat",
+			"pid": 3,
+			"message": "A TELA PRETA"
+		},
+		{
+			"tic": 87,
+			"type": "chat",
+			"pid": 2,
+			"message": "TROCANDO"
+		},
+		{
+			"tic": 103,
+			"type": "chat",
+			"pid": 3,
+			"message": "OCORRE MESMO"
+		},
+		{
+			"tic": 238,
+			"type": "chat",
+			"pid": 2,
+			"message": "EH BUG"
+		},
+		{
+			"tic": 314,
+			"type": "chat",
+			"pid": 2,
+			"message": "CIENTES"
+		}
+	],
+	"Obituaries": []
+}

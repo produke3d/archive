@@ -1,0 +1,141 @@
+{
+	"Id": "3e3e32df0c4a340844b2f8802c9b43c89b9577b38c9d7744113f51c581244159",
+	"Name": "proDuke(v0.3) 2025.12.21 01h48m12s mansion2-fix TDM [BLUE{DRAL(0)Storm(0)LARD(0)} vs RED{ZECHIBATA(-2)reu(1)}].dmo",
+	"Inputs": 12465,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 2,
+	"Map": "MANSION2-FIX",
+	"MapCRC": 2858509641,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 201884668,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 2047,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "DRAL",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "Storm",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 4,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 2493,
+	"StartDateTime": "2025-12-21 01:48:12",
+	"EndDateTime": "2025-12-21 01:49:47",
+	"Duration": "00:01:35",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 1572,
+			"type": "chat",
+			"pid": 0,
+			"message": "SERAH QUE NAO FOI"
+		},
+		{
+			"tic": 1678,
+			"type": "chat",
+			"pid": 0,
+			"message": "UM OUT FORTUITO MESMO?"
+		},
+		{
+			"tic": 1760,
+			"type": "chat",
+			"pid": 4,
+			"message": "TALVEZ"
+		},
+		{
+			"tic": 2087,
+			"type": "chat",
+			"pid": 4,
+			"message": "BOM"
+		},
+		{
+			"tic": 2142,
+			"type": "chat",
+			"pid": 4,
+			"message": "TO SEM IDEIAS"
+		},
+		{
+			"tic": 2183,
+			"type": "chat",
+			"pid": 4,
+			"message": "KKKK"
+		},
+		{
+			"tic": 2385,
+			"type": "chat",
+			"pid": 1,
+			"message": "EH"
+		},
+		{
+			"tic": 2418,
+			"type": "chat",
+			"pid": 0,
+			"message": "BORA VER NA IDO2"
+		},
+		{
+			"tic": 2425,
+			"type": "chat",
+			"pid": 1,
+			"message": "EU TBM"
+		}
+	],
+	"Obituaries": []
+}

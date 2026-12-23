@@ -1,0 +1,157 @@
+{
+	"Id": "1f40d5da626622d2f2f201d76f5bd276711135669dd71570fb9a843c65d4616f",
+	"Name": "proDuke(v0.3.1) 2026.04.20 21h54m44s e2l10 DM [PaDeR(0) vs ZECHIBATA(0) vs LARD(0)].dmo",
+	"Inputs": 4019,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 1,
+	"Level": 9,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 729414130,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 1420,
+	"StartDateTime": "2026-04-20 21:54:44",
+	"EndDateTime": "2026-04-20 21:55:38",
+	"Duration": "00:00:54",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 272,
+			"type": "chat",
+			"pid": 1,
+			"message": "EH UMA BONUS REG"
+		},
+		{
+			"tic": 341,
+			"type": "chat",
+			"pid": 1,
+			"message": "NAO SEI SE PADER OCNHECE"
+		},
+		{
+			"tic": 429,
+			"type": "chat",
+			"pid": 0,
+			"message": "ESSE MAPA E LEGAL NE E"
+		},
+		{
+			"tic": 521,
+			"type": "chat",
+			"pid": 0,
+			"message": "COMO NOME"
+		},
+		{
+			"tic": 529,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 619,
+			"type": "chat",
+			"pid": 2,
+			"message": "SPIN CYCLE"
+		},
+		{
+			"tic": 642,
+			"type": "chat",
+			"pid": 1,
+			"message": "LARD SABE Q PADER NAO GOSTA"
+		},
+		{
+			"tic": 735,
+			"type": "chat",
+			"pid": 1,
+			"message": "PADER CONHECE?"
+		},
+		{
+			"tic": 839,
+			"type": "chat",
+			"pid": 0,
+			"message": "NOSSA"
+		},
+		{
+			"tic": 943,
+			"type": "chat",
+			"pid": 2,
+			"message": "EH ESPECIAL DO EP 2"
+		},
+		{
+			"tic": 1028,
+			"type": "chat",
+			"pid": 0,
+			"message": "EU JOGAVA MUITO ESSE"
+		},
+		{
+			"tic": 1068,
+			"type": "chat",
+			"pid": 2,
+			"message": "SECRET"
+		},
+		{
+			"tic": 1101,
+			"type": "chat",
+			"pid": 0,
+			"message": "EM LAN"
+		},
+		{
+			"tic": 1183,
+			"type": "chat",
+			"pid": 1,
+			"message": "CARALHO MASSA"
+		},
+		{
+			"tic": 1219,
+			"type": "chat",
+			"pid": 1,
+			"message": "REU ENTROU"
+		}
+	],
+	"Obituaries": []
+}

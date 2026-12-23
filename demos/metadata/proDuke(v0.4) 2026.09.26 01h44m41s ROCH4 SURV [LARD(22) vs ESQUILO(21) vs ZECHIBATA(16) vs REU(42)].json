@@ -1,0 +1,423 @@
+{
+	"Id": "da1d6fb8185078c54696b6e71abf604dce03e128b21b66f5b7c9fb2b4268c7ef",
+	"Name": "proDuke(v0.4) 2026.09.26 01h44m41s ROCH4 SURV [LARD(22) vs ESQUILO(21) vs ZECHIBATA(16) vs REU(42)].dmo",
+	"Inputs": 55948,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 4,
+	"Mode": 6,
+	"Map": "ROCH4",
+	"MapCRC": 1195036922,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 3,
+	"NetFlagsA": 275778313,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 0,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 22,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ESQUILO",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 21,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 16,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 42,
+			"Winner": false
+		}
+	],
+	"Tics": 13986,
+	"StartDateTime": "2026-09-26 01:44:41",
+	"EndDateTime": "2026-09-26 01:53:38",
+	"Duration": "00:08:57",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 186,
+			"type": "chat",
+			"pid": 0,
+			"message": "ZE"
+		},
+		{
+			"tic": 311,
+			"type": "chat",
+			"pid": 0,
+			"message": "SE DEPENDESSE DE HUNTER"
+		},
+		{
+			"tic": 390,
+			"type": "chat",
+			"pid": 0,
+			"message": "VC NUNCA IRIA CONHECER"
+		},
+		{
+			"tic": 427,
+			"type": "chat",
+			"pid": 0,
+			"message": "ROCH"
+		},
+		{
+			"tic": 495,
+			"type": "chat",
+			"pid": 2,
+			"message": "VDD"
+		},
+		{
+			"tic": 778,
+			"type": "chat",
+			"pid": 0,
+			"message": "ESSE ROCH AQUI"
+		},
+		{
+			"tic": 849,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH DAHORA PRA FFA"
+		},
+		{
+			"tic": 883,
+			"type": "chat",
+			"pid": 0,
+			"message": "TDM"
+		},
+		{
+			"tic": 3077,
+			"type": "chat",
+			"pid": 3,
+			"message": "ALGUEM TEM PIPE"
+		},
+		{
+			"tic": 3111,
+			"type": "chat",
+			"pid": 3,
+			"message": "MANDA AQ"
+		},
+		{
+			"tic": 3381,
+			"type": "chat",
+			"pid": 0,
+			"message": "NGM, TEM"
+		},
+		{
+			"tic": 3673,
+			"type": "chat",
+			"pid": 3,
+			"message": "ACHEI"
+		},
+		{
+			"tic": 3908,
+			"type": "chat",
+			"pid": 3,
+			"message": "CARAIO"
+		},
+		{
+			"tic": 3912,
+			"type": "chat",
+			"pid": 0,
+			"message": "PORRA"
+		},
+		{
+			"tic": 4015,
+			"type": "chat",
+			"pid": 0,
+			"message": "DE EXPLOSAO"
+		},
+		{
+			"tic": 4032,
+			"type": "chat",
+			"pid": 3,
+			"message": "KKKKKKKK"
+		},
+		{
+			"tic": 4071,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKKKKK"
+		},
+		{
+			"tic": 4165,
+			"type": "chat",
+			"pid": 0,
+			"message": "VEIO CERTINHO EM MIM"
+		},
+		{
+			"tic": 4214,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKKK"
+		},
+		{
+			"tic": 4313,
+			"type": "chat",
+			"pid": 0,
+			"message": "VOU FAZER SHORT DISSO"
+		},
+		{
+			"tic": 4520,
+			"type": "chat",
+			"pid": 3,
+			"message": "KKKK"
+		},
+		{
+			"tic": 4582,
+			"type": "chat",
+			"pid": 3,
+			"message": "DA PRAP OR A SESSAO"
+		},
+		{
+			"tic": 4606,
+			"type": "chat",
+			"pid": 3,
+			"message": "COIOP"
+		},
+		{
+			"tic": 4655,
+			"type": "chat",
+			"pid": 3,
+			"message": "INTEIRA"
+		},
+		{
+			"tic": 5935,
+			"type": "chat",
+			"pid": 0,
+			"message": "ZE"
+		},
+		{
+			"tic": 6010,
+			"type": "chat",
+			"pid": 3,
+			"message": "ESSE AQ EH O PROGRAMA"
+		},
+		{
+			"tic": 6011,
+			"type": "chat",
+			"pid": 0,
+			"message": "AQUELA MANSAO"
+		},
+		{
+			"tic": 6094,
+			"type": "chat",
+			"pid": 3,
+			"message": "TIPO SILVIO SANTOS"
+		},
+		{
+			"tic": 6100,
+			"type": "chat",
+			"pid": 0,
+			"message": "DA PRA ENTRAR NELA"
+		},
+		{
+			"tic": 6164,
+			"type": "chat",
+			"pid": 3,
+			"message": "TEM Q ACHAR OS CARDS"
+		},
+		{
+			"tic": 6250,
+			"type": "chat",
+			"pid": 3,
+			"message": "E LEVAR LA PRO INICO"
+		},
+		{
+			"tic": 6261,
+			"type": "chat",
+			"pid": 2,
+			"message": "SIM"
+		},
+		{
+			"tic": 6274,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 6334,
+			"type": "chat",
+			"pid": 3,
+			"message": "PRA GANAHR OS PREMIOS"
+		},
+		{
+			"tic": 6507,
+			"type": "chat",
+			"pid": 0,
+			"message": "RAFA ACHOUI"
+		},
+		{
+			"tic": 6603,
+			"type": "chat",
+			"pid": 2,
+			"message": "ESSE Q TEM MTOS CARDS NE"
+		},
+		{
+			"tic": 6620,
+			"type": "chat",
+			"pid": 0,
+			"message": "BORA LA NO PROGRAMA"
+		},
+		{
+			"tic": 6661,
+			"type": "chat",
+			"pid": 0,
+			"message": "DO SILVIO"
+		},
+		{
+			"tic": 6661,
+			"type": "chat",
+			"pid": 2,
+			"message": "DUPLICADOS E TAL"
+		},
+		{
+			"tic": 6687,
+			"type": "chat",
+			"pid": 3,
+			"message": "EG"
+		},
+		{
+			"tic": 8316,
+			"type": "chat",
+			"pid": 0,
+			"message": "RAFA ACHOU OUTRO"
+		},
+		{
+			"tic": 10204,
+			"type": "chat",
+			"pid": 3,
+			"message": "FALTA OSH 1"
+		},
+		{
+			"tic": 10671,
+			"type": "chat",
+			"pid": 3,
+			"message": "NA CASA"
+		},
+		{
+			"tic": 10700,
+			"type": "chat",
+			"pid": 3,
+			"message": "COM FOGO"
+		},
+		{
+			"tic": 10728,
+			"type": "chat",
+			"pid": 3,
+			"message": "TA LA"
+		},
+		{
+			"tic": 11492,
+			"type": "chat",
+			"pid": 3,
+			"message": "AE"
+		},
+		{
+			"tic": 11589,
+			"type": "chat",
+			"pid": 3,
+			"message": "GO MANSAO"
+		},
+		{
+			"tic": 12783,
+			"type": "chat",
+			"pid": 3,
+			"message": "CARAI"
+		},
+		{
+			"tic": 12901,
+			"type": "chat",
+			"pid": 3,
+			"message": "MATOU O TROOPER PEQUENO"
+		},
+		{
+			"tic": 12938,
+			"type": "chat",
+			"pid": 3,
+			"message": "KJKKKKK"
+		},
+		{
+			"tic": 13137,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 13171,
+			"type": "chat",
+			"pid": 3,
+			"message": "KKKKK"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 3848,
+			"pid": 0,
+			"kid": 0,
+			"type": 92,
+			"frozen": 0,
+			"sect": 379,
+			"x": -22715,
+			"y": -352,
+			"z": -31480
+		},
+		{
+			"tic": 12094,
+			"pid": 0,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 818,
+			"x": -4412,
+			"y": 786,
+			"z": 3214
+		},
+		{
+			"tic": 12566,
+			"pid": 2,
+			"kid": 2,
+			"type": 101,
+			"frozen": 0,
+			"sect": 326,
+			"x": 86,
+			"y": -7477,
+			"z": 2993
+		}
+	]
+}

@@ -1,0 +1,121 @@
+{
+	"Id": "6797d5400ee133b715587e3701d018272ac75787839d7a2ccb3d75281851b6c7",
+	"Name": "proDuke(v0.4) 2026.10.06 20h21m18s MANSION-FIXED TDM [BLUE{PADER 3.0(0)LARD(0)}].dmo",
+	"Inputs": 6711,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 2,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 201884668,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 3,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PADER 3.0",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 2272,
+	"StartDateTime": "2026-10-06 20:21:18",
+	"EndDateTime": "2026-10-06 20:22:45",
+	"Duration": "00:01:27",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 1053,
+			"type": "chat",
+			"pid": 0,
+			"message": "Q"
+		},
+		{
+			"tic": 1277,
+			"type": "chat",
+			"pid": 1,
+			"message": "PIAZADA TO COM AQUELE PROBLEMA"
+		},
+		{
+			"tic": 1418,
+			"type": "chat",
+			"pid": 2,
+			"message": "QUAL"
+		},
+		{
+			"tic": 1485,
+			"type": "chat",
+			"pid": 1,
+			"message": "DE TREME TREME JA NO INICIO"
+		},
+		{
+			"tic": 1579,
+			"type": "chat",
+			"pid": 2,
+			"message": "Q MERDA"
+		},
+		{
+			"tic": 1695,
+			"type": "chat",
+			"pid": 1,
+			"message": "BONECO TREMENDO"
+		},
+		{
+			"tic": 1802,
+			"type": "chat",
+			"pid": 1,
+			"message": "VIBRANDO"
+		},
+		{
+			"tic": 2092,
+			"type": "chat",
+			"pid": 2,
+			"message": "PODEMO REABRIR O JOGO"
+		},
+		{
+			"tic": 2180,
+			"type": "chat",
+			"pid": 1,
+			"message": "HUNTER DISSE Q MEXEU NISSO AIO"
+		}
+	],
+	"Obituaries": []
+}

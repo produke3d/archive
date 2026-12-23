@@ -1,0 +1,79 @@
+{
+	"Id": "dab6bb27c7d472c350e866ae898e2c50134f06f4f308c2c30b33e40ebe0abdb7",
+	"Name": "proDuke(v0.3) 2026.04.04 23h14m43s mansion-fixed DM [LARD(0) vs PaDeRo_MaN(0) vs ZECHIBATA(0)].dmo",
+	"Inputs": 2121,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 508,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 24,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PaDeRo_MaN",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 707,
+	"StartDateTime": "2026-04-04 23:14:43",
+	"EndDateTime": "2026-04-04 23:15:10",
+	"Duration": "00:00:27",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 364,
+			"type": "chat",
+			"pid": 2,
+			"message": "SO UM TIRO JA TA DANDO"
+		},
+		{
+			"tic": 440,
+			"type": "chat",
+			"pid": 2,
+			"message": "QUE LOUURA EH ESSA"
+		}
+	],
+	"Obituaries": []
+}

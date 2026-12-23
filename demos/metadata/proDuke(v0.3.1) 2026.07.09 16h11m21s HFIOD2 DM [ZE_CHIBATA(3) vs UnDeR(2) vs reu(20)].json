@@ -1,0 +1,66 @@
+{
+	"Id": "a3bfc7dd61600230ef13def90bde90a3e88ec5e1f23ad119b08a7bcafe32a1e8",
+	"Name": "proDuke(v0.3.1) 2026.07.09 16h11m21s HFIOD2 DM [ZE_CHIBATA(3) vs UnDeR(2) vs reu(20)].dmo",
+	"Inputs": 12558,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "HFIOD2",
+	"MapCRC": 3450001864,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 3,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "UnDeR",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 4186,
+	"StartDateTime": "2026-07-09 16:11:21",
+	"EndDateTime": "2026-07-09 16:14:02",
+	"Duration": "00:02:41",
+	"Finished": false,
+	"Chat": [],
+	"Obituaries": []
+}

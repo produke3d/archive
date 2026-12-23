@@ -1,0 +1,325 @@
+{
+	"Id": "895340eb8a09609da98109fe7a89c26a254de18ed59050fd0379a007500c73f5",
+	"Name": "proDuke(v0.3) 2026.04.03 01h46m21s bottles_reborn DM [LARD(-6) vs REU(-8) vs Annihilat0r(-3)].dmo",
+	"Inputs": 18411,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "BOTTLES_REBORN",
+	"MapCRC": 3314713507,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 508,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": -6,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": -8,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "Annihilat0r",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": -3,
+			"Winner": false
+		}
+	],
+	"Tics": 6137,
+	"StartDateTime": "2026-04-03 01:46:21",
+	"EndDateTime": "2026-04-03 01:50:17",
+	"Duration": "00:03:56",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 59,
+			"type": "chat",
+			"pid": 2,
+			"message": "TESTE"
+		},
+		{
+			"tic": 62,
+			"type": "chat",
+			"pid": 0,
+			"message": "MANDA AI"
+		},
+		{
+			"tic": 87,
+			"type": "chat",
+			"pid": 1,
+			"message": "TESTE"
+		},
+		{
+			"tic": 232,
+			"type": "chat",
+			"pid": 2,
+			"message": "AGORA TA NORMAL"
+		},
+		{
+			"tic": 326,
+			"type": "chat",
+			"pid": 2,
+			"message": "USA A FREEZE"
+		},
+		{
+			"tic": 545,
+			"type": "chat",
+			"pid": 0,
+			"message": "TES"
+		},
+		{
+			"tic": 576,
+			"type": "chat",
+			"pid": 0,
+			"message": "TE"
+		},
+		{
+			"tic": 649,
+			"type": "chat",
+			"pid": 0,
+			"message": "DFG"
+		},
+		{
+			"tic": 680,
+			"type": "chat",
+			"pid": 0,
+			"message": ""
+		},
+		{
+			"tic": 712,
+			"type": "chat",
+			"pid": 0,
+			"message": "FDFGF"
+		},
+		{
+			"tic": 758,
+			"type": "chat",
+			"pid": 0,
+			"message": "NORMAL"
+		},
+		{
+			"tic": 894,
+			"type": "chat",
+			"pid": 2,
+			"message": "ESTRANHO"
+		},
+		{
+			"tic": 1136,
+			"type": "chat",
+			"pid": 2,
+			"message": "PERA AI"
+		},
+		{
+			"tic": 1385,
+			"type": "chat",
+			"pid": 2,
+			"message": "TEST"
+		},
+		{
+			"tic": 1484,
+			"type": "chat",
+			"pid": 2,
+			"message": "TESTE"
+		},
+		{
+			"tic": 1667,
+			"type": "chat",
+			"pid": 0,
+			"message": "TESTE"
+		},
+		{
+			"tic": 2007,
+			"type": "chat",
+			"pid": 2,
+			"message": "AAA"
+		},
+		{
+			"tic": 2307,
+			"type": "chat",
+			"pid": 2,
+			"message": "123"
+		},
+		{
+			"tic": 2413,
+			"type": "chat",
+			"pid": 0,
+			"message": "TESTE"
+		},
+		{
+			"tic": 2419,
+			"type": "chat",
+			"pid": 2,
+			"message": "EH NAO SEI"
+		},
+		{
+			"tic": 2738,
+			"type": "chat",
+			"pid": 0,
+			"message": "TESTE"
+		},
+		{
+			"tic": 2879,
+			"type": "chat",
+			"pid": 0,
+			"message": "TESTE"
+		},
+		{
+			"tic": 2988,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH SEI LA MANO"
+		},
+		{
+			"tic": 3133,
+			"type": "chat",
+			"pid": 2,
+			"message": "TESTE"
+		},
+		{
+			"tic": 3268,
+			"type": "chat",
+			"pid": 2,
+			"message": "EH"
+		},
+		{
+			"tic": 3350,
+			"type": "chat",
+			"pid": 2,
+			"message": "AGORA TA NORMAL"
+		},
+		{
+			"tic": 4060,
+			"type": "chat",
+			"pid": 0,
+			"message": "VC SOBREVIVEU A QUEDA COM FREE"
+		},
+		{
+			"tic": 4082,
+			"type": "chat",
+			"pid": 0,
+			"message": "ZE"
+		},
+		{
+			"tic": 4113,
+			"type": "chat",
+			"pid": 0,
+			"message": "KK"
+		},
+		{
+			"tic": 4157,
+			"type": "chat",
+			"pid": 1,
+			"message": "EH"
+		},
+		{
+			"tic": 4193,
+			"type": "chat",
+			"pid": 1,
+			"message": "EU TENTEI"
+		},
+		{
+			"tic": 4201,
+			"type": "chat",
+			"pid": 2,
+			"message": "SEI LA"
+		},
+		{
+			"tic": 4354,
+			"type": "chat",
+			"pid": 2,
+			"message": ":P"
+		},
+		{
+			"tic": 4570,
+			"type": "chat",
+			"pid": 1,
+			"message": "TEM Q ATIRA"
+		},
+		{
+			"tic": 4616,
+			"type": "chat",
+			"pid": 1,
+			"message": "CAIDNO"
+		},
+		{
+			"tic": 4676,
+			"type": "chat",
+			"pid": 1,
+			"message": "DAI DA TEMPO KKKK"
+		},
+		{
+			"tic": 4878,
+			"type": "chat",
+			"pid": 2,
+			"message": "MAS TA SHOW"
+		},
+		{
+			"tic": 5035,
+			"type": "chat",
+			"pid": 0,
+			"message": "ROX"
+		},
+		{
+			"tic": 5126,
+			"type": "chat",
+			"pid": 2,
+			"message": "PARABENS MANO"
+		},
+		{
+			"tic": 5221,
+			"type": "chat",
+			"pid": 2,
+			"message": "PORT TA TOP"
+		},
+		{
+			"tic": 5318,
+			"type": "chat",
+			"pid": 1,
+			"message": "NEH"
+		},
+		{
+			"tic": 5374,
+			"type": "chat",
+			"pid": 0,
+			"message": "TE MOSTRAR 1 COISA ANNI"
+		},
+		{
+			"tic": 5434,
+			"type": "chat",
+			"pid": 0,
+			"message": "SE LIGA"
+		}
+	],
+	"Obituaries": []
+}

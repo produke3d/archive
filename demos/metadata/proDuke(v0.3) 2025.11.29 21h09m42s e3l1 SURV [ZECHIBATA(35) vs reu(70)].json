@@ -1,0 +1,189 @@
+{
+	"Id": "680251b2fe24849b7db9154f9869fd283ddb0b1620c0d635813583704c6d2406",
+	"Name": "proDuke(v0.3) 2025.11.29 21h09m42s e3l1 SURV [ZECHIBATA(35) vs reu(70)].dmo",
+	"Inputs": 19406,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 2,
+	"Level": 0,
+	"Skill": 3,
+	"Mode": 6,
+	"Map": null,
+	"MapCRC": 401099626,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 268471049,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 0,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 3,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 35,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 2,
+			"Color": 14,
+			"Spectator": 0,
+			"Score": 70,
+			"Winner": false
+		}
+	],
+	"Tics": 9702,
+	"StartDateTime": "2025-11-29 21:09:42",
+	"EndDateTime": "2025-11-29 21:15:55",
+	"Duration": "00:06:13",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 6342,
+			"type": "chat",
+			"pid": 1,
+			"message": "EITA"
+		},
+		{
+			"tic": 6360,
+			"type": "chat",
+			"pid": 0,
+			"message": "KK ME MATEI"
+		},
+		{
+			"tic": 6884,
+			"type": "chat",
+			"pid": 0,
+			"message": "NIGHVISION"
+		},
+		{
+			"tic": 6911,
+			"type": "chat",
+			"pid": 0,
+			"message": "USA AI"
+		},
+		{
+			"tic": 6995,
+			"type": "chat",
+			"pid": 0,
+			"message": "TOU VENDO"
+		},
+		{
+			"tic": 7144,
+			"type": "chat",
+			"pid": 0,
+			"message": "INIMIGO VERDE OK"
+		},
+		{
+			"tic": 7307,
+			"type": "chat",
+			"pid": 0,
+			"message": "VC CORRGIU ISSO?"
+		},
+		{
+			"tic": 7364,
+			"type": "chat",
+			"pid": 0,
+			"message": "ERA ERRO MESMO?"
+		},
+		{
+			"tic": 7400,
+			"type": "chat",
+			"pid": 1,
+			"message": "POSIE EU VUI LA VER NMO CODG"
+		},
+		{
+			"tic": 7454,
+			"type": "chat",
+			"pid": 1,
+			"message": "MAS N ACHEI ND"
+		},
+		{
+			"tic": 7576,
+			"type": "chat",
+			"pid": 0,
+			"message": "DEVE SER SO DEBAIXO DAGUA"
+		},
+		{
+			"tic": 8157,
+			"type": "chat",
+			"pid": 0,
+			"message": "VAI DEBAIXO DAGUA SE CONSEGUIR"
+		},
+		{
+			"tic": 8314,
+			"type": "chat",
+			"pid": 0,
+			"message": "E USA OCULOS"
+		},
+		{
+			"tic": 8885,
+			"type": "chat",
+			"pid": 0,
+			"message": "TOU VENJDO"
+		},
+		{
+			"tic": 9009,
+			"type": "chat",
+			"pid": 0,
+			"message": "OS MORTOS ESTAO VERDES"
+		},
+		{
+			"tic": 9181,
+			"type": "chat",
+			"pid": 1,
+			"message": "QUE BOM"
+		},
+		{
+			"tic": 9275,
+			"type": "chat",
+			"pid": 1,
+			"message": "SEI LA OQ FOI AQUELA SCREENSHO"
+		},
+		{
+			"tic": 9320,
+			"type": "chat",
+			"pid": 1,
+			"message": "SHOT"
+		},
+		{
+			"tic": 9379,
+			"type": "chat",
+			"pid": 0,
+			"message": "POIS E"
+		},
+		{
+			"tic": 9550,
+			"type": "chat",
+			"pid": 0,
+			"message": "PODE TER SIDO SO NA SCREENSHOT"
+		},
+		{
+			"tic": 9632,
+			"type": "chat",
+			"pid": 0,
+			"message": "OU PISCOU SEI LA"
+		},
+		{
+			"tic": 9663,
+			"type": "chat",
+			"pid": 0,
+			"message": "AEEE"
+		}
+	],
+	"Obituaries": []
+}

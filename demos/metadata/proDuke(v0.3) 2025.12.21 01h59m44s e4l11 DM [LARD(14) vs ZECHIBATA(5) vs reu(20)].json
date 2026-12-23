@@ -1,0 +1,211 @@
+{
+	"Id": "786fb8a0a2628aada4c03ed20f914b5d147918a30a3d2cb967c18fed7d768afe",
+	"Name": "proDuke(v0.3) 2025.12.21 01h59m44s e4l11 DM [LARD(14) vs ZECHIBATA(5) vs reu(20)].dmo",
+	"Inputs": 137973,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 3,
+	"Level": 10,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 3848014213,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 99324,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 14,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 5,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		}
+	],
+	"Tics": 45991,
+	"StartDateTime": "2025-12-21 01:59:44",
+	"EndDateTime": "2025-12-21 02:29:12",
+	"Duration": "00:29:28",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 1540,
+			"type": "chat",
+			"pid": 0,
+			"message": "ESCUTEI ALGUEM"
+		},
+		{
+			"tic": 1601,
+			"type": "chat",
+			"pid": 0,
+			"message": "TOMANDO DANO AI"
+		},
+		{
+			"tic": 1698,
+			"type": "chat",
+			"pid": 0,
+			"message": "QUERIAM ME PEGAR"
+		},
+		{
+			"tic": 1736,
+			"type": "chat",
+			"pid": 0,
+			"message": "NEH"
+		},
+		{
+			"tic": 1986,
+			"type": "macro",
+			"pid": 1,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 2072,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUNTER: Como ousa?"
+		},
+		{
+			"tic": 29890,
+			"type": "chat",
+			"pid": 1,
+			"message": "PERSEGUE"
+		},
+		{
+			"tic": 33784,
+			"type": "chat",
+			"pid": 0,
+			"message": "CARALHO"
+		},
+		{
+			"tic": 36681,
+			"type": "chat",
+			"pid": 1,
+			"message": "KK"
+		},
+		{
+			"tic": 36727,
+			"type": "chat",
+			"pid": 2,
+			"message": "KLKKKK"
+		},
+		{
+			"tic": 36818,
+			"type": "chat",
+			"pid": 2,
+			"message": "SAFADOWOLF"
+		},
+		{
+			"tic": 44590,
+			"type": "chat",
+			"pid": 0,
+			"message": "GG"
+		},
+		{
+			"tic": 44625,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKK"
+		},
+		{
+			"tic": 44654,
+			"type": "chat",
+			"pid": 2,
+			"message": "GG"
+		},
+		{
+			"tic": 44762,
+			"type": "chat",
+			"pid": 0,
+			"message": "SEM OUT"
+		},
+		{
+			"tic": 44818,
+			"type": "chat",
+			"pid": 2,
+			"message": "EH"
+		},
+		{
+			"tic": 44868,
+			"type": "chat",
+			"pid": 2,
+			"message": "VAI ENTENDER"
+		},
+		{
+			"tic": 44916,
+			"type": "chat",
+			"pid": 1,
+			"message": "AGIEMTA MAIS UMA?"
+		},
+		{
+			"tic": 44978,
+			"type": "chat",
+			"pid": 0,
+			"message": "DEVE SER PADER"
+		},
+		{
+			"tic": 45077,
+			"type": "chat",
+			"pid": 2,
+			"message": "QUAL MAP"
+		},
+		{
+			"tic": 45081,
+			"type": "chat",
+			"pid": 0,
+			"message": "POR MIM SIM"
+		},
+		{
+			"tic": 45161,
+			"type": "chat",
+			"pid": 2,
+			"message": "VM UM RPAIDO"
+		},
+		{
+			"tic": 45205,
+			"type": "chat",
+			"pid": 2,
+			"message": "RAPIDO"
+		},
+		{
+			"tic": 45456,
+			"type": "chat",
+			"pid": 1,
+			"message": "HDCIOD"
+		}
+	],
+	"Obituaries": []
+}

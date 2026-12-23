@@ -1,0 +1,63 @@
+{
+	"Id": "8bad2d443f4675b3cf3356653d1ad175a510a246b63aafa40e4976a4e55692aa",
+	"Name": "proDuke(v0.4) 2026.07.13 21h49m20s IOD2 DM [ZECHIBATA(0) vs LAAARDE(0)].dmo",
+	"Inputs": 264,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 3,
+	"Mode": 0,
+	"Map": "IOD2",
+	"MapCRC": 2973208575,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 1,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 3,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LAAARDE",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 189,
+	"StartDateTime": "2026-07-13 21:49:20",
+	"EndDateTime": "2026-07-13 21:49:27",
+	"Duration": "00:00:07",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 58,
+			"type": "rts",
+			"pid": 1,
+			"message": "bolsonaro.rts:0x57ca5e20:-1"
+		}
+	],
+	"Obituaries": []
+}

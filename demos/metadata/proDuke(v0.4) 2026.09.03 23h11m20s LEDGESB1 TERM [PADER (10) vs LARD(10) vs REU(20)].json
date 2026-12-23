@@ -1,0 +1,490 @@
+{
+	"Id": "78cf89f65f1cd1688de8fe5601de4529589b7867a0d04b0d86ba8fbd2a1ef729",
+	"Name": "proDuke(v0.4) 2026.09.03 23h11m20s LEDGESB1 TERM [PADER (10) vs LARD(10) vs REU(20)].dmo",
+	"Inputs": 38985,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 9,
+	"Map": "LEDGESB1",
+	"MapCRC": 3168191348,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 6349820,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 17,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PADER ",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 10,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 10,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 3,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		}
+	],
+	"Tics": 12995,
+	"StartDateTime": "2026-09-03 23:11:20",
+	"EndDateTime": "2026-09-03 23:19:39",
+	"Duration": "00:08:19",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 159,
+			"type": "chat",
+			"pid": 2,
+			"message": "AHH TENDI"
+		},
+		{
+			"tic": 9485,
+			"type": "chat",
+			"pid": 1,
+			"message": "AH N"
+		},
+		{
+			"tic": 9541,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 9574,
+			"type": "chat",
+			"pid": 1,
+			"message": "PERDI 5"
+		},
+		{
+			"tic": 9623,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKKKK"
+		},
+		{
+			"tic": 9668,
+			"type": "chat",
+			"pid": 1,
+			"message": "PQP"
+		},
+		{
+			"tic": 10946,
+			"type": "chat",
+			"pid": 1,
+			"message": "NOSS"
+		},
+		{
+			"tic": 10994,
+			"type": "chat",
+			"pid": 1,
+			"message": "-10"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 105,
+			"pid": 2,
+			"kid": 1,
+			"type": 5,
+			"frozen": 0,
+			"sect": 3,
+			"x": 34767,
+			"y": 25590,
+			"z": 13114
+		},
+		{
+			"tic": 259,
+			"pid": 0,
+			"kid": 1,
+			"type": 5,
+			"frozen": 0,
+			"sect": 4,
+			"x": 44588,
+			"y": 24743,
+			"z": -6899
+		},
+		{
+			"tic": 376,
+			"pid": 0,
+			"kid": 1,
+			"type": 5,
+			"frozen": 0,
+			"sect": 3,
+			"x": 33230,
+			"y": 25590,
+			"z": 10424
+		},
+		{
+			"tic": 890,
+			"pid": 0,
+			"kid": 1,
+			"type": 2,
+			"frozen": 0,
+			"sect": 1,
+			"x": 41793,
+			"y": 41646,
+			"z": -32128
+		},
+		{
+			"tic": 1384,
+			"pid": 0,
+			"kid": 1,
+			"type": 5,
+			"frozen": 0,
+			"sect": 1,
+			"x": 37429,
+			"y": 44741,
+			"z": -9728
+		},
+		{
+			"tic": 1457,
+			"pid": 1,
+			"kid": 2,
+			"type": 3,
+			"frozen": 0,
+			"sect": 1,
+			"x": 39421,
+			"y": 44509,
+			"z": 512
+		},
+		{
+			"tic": 1882,
+			"pid": 1,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 0,
+			"x": 33573,
+			"y": 40830,
+			"z": 3479
+		},
+		{
+			"tic": 1899,
+			"pid": 2,
+			"kid": 0,
+			"type": 9,
+			"frozen": 0,
+			"sect": 0,
+			"x": 36206,
+			"y": 41125,
+			"z": 4095
+		},
+		{
+			"tic": 2536,
+			"pid": 1,
+			"kid": 0,
+			"type": 3,
+			"frozen": 0,
+			"sect": 1,
+			"x": 37154,
+			"y": 27195,
+			"z": 26111
+		},
+		{
+			"tic": 2971,
+			"pid": 0,
+			"kid": 2,
+			"type": 1,
+			"frozen": 1,
+			"sect": 0,
+			"x": 35484,
+			"y": 41125,
+			"z": -1280
+		},
+		{
+			"tic": 3973,
+			"pid": 2,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 0,
+			"x": 37082,
+			"y": 39683,
+			"z": 4094
+		},
+		{
+			"tic": 4244,
+			"pid": 1,
+			"kid": 2,
+			"type": 5,
+			"frozen": 0,
+			"sect": 1,
+			"x": 41821,
+			"y": 33313,
+			"z": -24000
+		},
+		{
+			"tic": 5224,
+			"pid": 0,
+			"kid": 1,
+			"type": 5,
+			"frozen": 0,
+			"sect": 1,
+			"x": 27936,
+			"y": 33353,
+			"z": -17160
+		},
+		{
+			"tic": 5541,
+			"pid": 0,
+			"kid": 1,
+			"type": 5,
+			"frozen": 0,
+			"sect": 1,
+			"x": 34766,
+			"y": 27301,
+			"z": -9728
+		},
+		{
+			"tic": 5831,
+			"pid": 0,
+			"kid": 0,
+			"type": 43,
+			"frozen": 0,
+			"sect": 1,
+			"x": 42584,
+			"y": 37845,
+			"z": 869120
+		},
+		{
+			"tic": 6710,
+			"pid": 2,
+			"kid": 2,
+			"type": 5,
+			"frozen": 0,
+			"sect": 1,
+			"x": 35035,
+			"y": 41811,
+			"z": 548557
+		},
+		{
+			"tic": 7031,
+			"pid": 0,
+			"kid": 1,
+			"type": 5,
+			"frozen": 0,
+			"sect": 1,
+			"x": 28664,
+			"y": 28110,
+			"z": 1549
+		},
+		{
+			"tic": 7454,
+			"pid": 0,
+			"kid": 1,
+			"type": 3,
+			"frozen": 0,
+			"sect": 1,
+			"x": 36940,
+			"y": 26608,
+			"z": -19488
+		},
+		{
+			"tic": 8020,
+			"pid": 1,
+			"kid": 2,
+			"type": 10,
+			"frozen": 1,
+			"sect": 4,
+			"x": 37264,
+			"y": 24741,
+			"z": -1280
+		},
+		{
+			"tic": 8472,
+			"pid": 0,
+			"kid": 2,
+			"type": 3,
+			"frozen": 0,
+			"sect": 1,
+			"x": 41958,
+			"y": 43939,
+			"z": -5376
+		},
+		{
+			"tic": 8756,
+			"pid": 2,
+			"kid": 1,
+			"type": 9,
+			"frozen": 0,
+			"sect": 0,
+			"x": 33627,
+			"y": 34765,
+			"z": 512
+		},
+		{
+			"tic": 9038,
+			"pid": 0,
+			"kid": 1,
+			"type": 5,
+			"frozen": 0,
+			"sect": 1,
+			"x": 42475,
+			"y": 29653,
+			"z": -6880
+		},
+		{
+			"tic": 9431,
+			"pid": 1,
+			"kid": 1,
+			"type": 5,
+			"frozen": 0,
+			"sect": 1,
+			"x": 30614,
+			"y": 42207,
+			"z": 12002
+		},
+		{
+			"tic": 9911,
+			"pid": 0,
+			"kid": 1,
+			"type": 5,
+			"frozen": 0,
+			"sect": 0,
+			"x": 36489,
+			"y": 31579,
+			"z": -652
+		},
+		{
+			"tic": 10355,
+			"pid": 0,
+			"kid": 0,
+			"type": 8,
+			"frozen": 0,
+			"sect": 0,
+			"x": 37083,
+			"y": 32293,
+			"z": 512
+		},
+		{
+			"tic": 10855,
+			"pid": 1,
+			"kid": 1,
+			"type": 5,
+			"frozen": 0,
+			"sect": 0,
+			"x": 34068,
+			"y": 41179,
+			"z": 512
+		},
+		{
+			"tic": 11115,
+			"pid": 0,
+			"kid": 2,
+			"type": 3,
+			"frozen": 0,
+			"sect": 1,
+			"x": 29460,
+			"y": 31270,
+			"z": -21760
+		},
+		{
+			"tic": 11295,
+			"pid": 1,
+			"kid": 2,
+			"type": 3,
+			"frozen": 0,
+			"sect": 1,
+			"x": 34915,
+			"y": 28378,
+			"z": -24791
+		},
+		{
+			"tic": 11566,
+			"pid": 1,
+			"kid": 2,
+			"type": 3,
+			"frozen": 0,
+			"sect": 1,
+			"x": 35211,
+			"y": 29861,
+			"z": 37362
+		},
+		{
+			"tic": 11910,
+			"pid": 1,
+			"kid": 2,
+			"type": 3,
+			"frozen": 0,
+			"sect": 1,
+			"x": 29919,
+			"y": 29873,
+			"z": 29182
+		},
+		{
+			"tic": 12078,
+			"pid": 2,
+			"kid": 2,
+			"type": 43,
+			"frozen": 0,
+			"sect": 1,
+			"x": 28252,
+			"y": 25331,
+			"z": 869120
+		},
+		{
+			"tic": 12454,
+			"pid": 2,
+			"kid": 2,
+			"type": 43,
+			"frozen": 0,
+			"sect": 1,
+			"x": 28369,
+			"y": 26877,
+			"z": 869120
+		},
+		{
+			"tic": 12726,
+			"pid": 2,
+			"kid": 2,
+			"type": 43,
+			"frozen": 0,
+			"sect": 1,
+			"x": 37467,
+			"y": 29488,
+			"z": 869120
+		},
+		{
+			"tic": 12955,
+			"pid": 2,
+			"kid": 2,
+			"type": 43,
+			"frozen": 0,
+			"sect": 1,
+			"x": 42587,
+			"y": 37905,
+			"z": 869120
+		}
+	]
+}

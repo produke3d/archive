@@ -1,0 +1,73 @@
+{
+	"Id": "2ca235d57095209bfce854f30b5def53d8ec97df5ab0014314072d635acc62e6",
+	"Name": "proDuke(v0.3) 2026.02.22 00h50m19s e4l1 DM [outL(-1) vs ZeChibata(0) vs ASSEDIADOR(3)].dmo",
+	"Inputs": 10140,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 3,
+	"Level": 0,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 3002313520,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 6341628,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "outL",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": -1,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ASSEDIADOR",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 3,
+			"Winner": false
+		}
+	],
+	"Tics": 3380,
+	"StartDateTime": "2026-02-22 00:50:19",
+	"EndDateTime": "2026-02-22 00:52:29",
+	"Duration": "00:02:10",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 3204,
+			"type": "chat",
+			"pid": 0,
+			"message": "N LEMBRO DA FASE"
+		}
+	],
+	"Obituaries": []
+}

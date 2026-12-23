@@ -1,0 +1,479 @@
+{
+	"Id": "d9a21a11decb38faf8113c0afd579b900ad03ef4bd0e1b49afcc36057e3f2c0e",
+	"Name": "proDuke(v0.5) 2026.11.02 16h52m58s MANSION-FIXED DM [REU(4) vs LARD(1) vs ZECHIBATA(0) vs PADER 3.0(0)].dmo",
+	"Inputs": 21076,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 508,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 40,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 4,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 3,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 1,
+			"Spectator": 1,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "PADER 3.0",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 5269,
+	"StartDateTime": "2026-11-02 16:52:58",
+	"EndDateTime": "2026-11-02 16:56:20",
+	"Duration": "00:03:22",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 85,
+			"type": "chat",
+			"pid": 2,
+			"message": "Q MASSA"
+		},
+		{
+			"tic": 523,
+			"type": "chat",
+			"pid": 3,
+			"message": "DEVIA FICAR MAIS CLARO "
+		},
+		{
+			"tic": 732,
+			"type": "chat",
+			"pid": 3,
+			"message": "QUYESTAO DE QUEM TA DE SPEC"
+		},
+		{
+			"tic": 882,
+			"type": "chat",
+			"pid": 0,
+			"message": "O NOME"
+		},
+		{
+			"tic": 938,
+			"type": "chat",
+			"pid": 3,
+			"message": "EU NEM PERCEBO"
+		},
+		{
+			"tic": 950,
+			"type": "chat",
+			"pid": 0,
+			"message": "FICA TRASNPARENTE"
+		},
+		{
+			"tic": 1020,
+			"type": "chat",
+			"pid": 3,
+			"message": "SIM "
+		},
+		{
+			"tic": 1258,
+			"type": "chat",
+			"pid": 3,
+			"message": "MAS E MEIO IMPERCEPTIVEL EU "
+		},
+		{
+			"tic": 1295,
+			"type": "chat",
+			"pid": 3,
+			"message": "ACHO"
+		},
+		{
+			"tic": 1366,
+			"type": "chat",
+			"pid": 0,
+			"message": "HM"
+		},
+		{
+			"tic": 1437,
+			"type": "chat",
+			"pid": 0,
+			"message": "ACEITO IDEIAS"
+		},
+		{
+			"tic": 1520,
+			"type": "chat",
+			"pid": 0,
+			"message": "SUGESTOES"
+		},
+		{
+			"tic": 1533,
+			"type": "chat",
+			"pid": 1,
+			"message": "PADER USA SCOREBAR CLASSIC REU"
+		},
+		{
+			"tic": 1693,
+			"type": "chat",
+			"pid": 2,
+			"message": "AQUI MEU TEXTO"
+		},
+		{
+			"tic": 1731,
+			"type": "chat",
+			"pid": 0,
+			"message": "HMMM"
+		},
+		{
+			"tic": 1756,
+			"type": "chat",
+			"pid": 2,
+			"message": "FICA TRANSPARENTE"
+		},
+		{
+			"tic": 1781,
+			"type": "chat",
+			"pid": 3,
+			"message": "______"
+		},
+		{
+			"tic": 1806,
+			"type": "chat",
+			"pid": 2,
+			"message": "ENTAO DA PARA SABER"
+		},
+		{
+			"tic": 1852,
+			"type": "chat",
+			"pid": 2,
+			"message": "Q ESTOU SPEC"
+		},
+		{
+			"tic": 1879,
+			"type": "chat",
+			"pid": 3,
+			"message": "ESSE AI"
+		},
+		{
+			"tic": 1915,
+			"type": "chat",
+			"pid": 0,
+			"message": "SUBLINHADO"
+		},
+		{
+			"tic": 1972,
+			"type": "chat",
+			"pid": 0,
+			"message": "?"
+		},
+		{
+			"tic": 2036,
+			"type": "chat",
+			"pid": 3,
+			"message": "ISOSO"
+		},
+		{
+			"tic": 2184,
+			"type": "chat",
+			"pid": 3,
+			"message": "______"
+		},
+		{
+			"tic": 2283,
+			"type": "chat",
+			"pid": 2,
+			"message": "Q MASSA CARA"
+		},
+		{
+			"tic": 2286,
+			"type": "chat",
+			"pid": 0,
+			"message": "HMMM"
+		},
+		{
+			"tic": 2328,
+			"type": "chat",
+			"pid": 2,
+			"message": "EU CONSIGO ANDAR"
+		},
+		{
+			"tic": 2404,
+			"type": "chat",
+			"pid": 2,
+			"message": "E FUNCIONANDO TELEPORT"
+		},
+		{
+			"tic": 2494,
+			"type": "chat",
+			"pid": 0,
+			"message": "SIM"
+		},
+		{
+			"tic": 2496,
+			"type": "chat",
+			"pid": 2,
+			"message": "NA AGUA CONSEGUI SUBIR"
+		},
+		{
+			"tic": 2558,
+			"type": "chat",
+			"pid": 2,
+			"message": "COMO SE FOSSE PLAYER"
+		},
+		{
+			"tic": 2580,
+			"type": "chat",
+			"pid": 2,
+			"message": "SHOW"
+		},
+		{
+			"tic": 3064,
+			"type": "chat",
+			"pid": 0,
+			"message": "TALVEZ BTOAR UM ICONE"
+		},
+		{
+			"tic": 3111,
+			"type": "chat",
+			"pid": 3,
+			"message": "ALTEROU TECLA MINHAS"
+		},
+		{
+			"tic": 3115,
+			"type": "chat",
+			"pid": 0,
+			"message": "DO LADO"
+		},
+		{
+			"tic": 3171,
+			"type": "chat",
+			"pid": 0,
+			"message": "INDICANDO"
+		},
+		{
+			"tic": 3342,
+			"type": "chat",
+			"pid": 0,
+			"message": "O K MUDOU"
+		},
+		{
+			"tic": 3369,
+			"type": "chat",
+			"pid": 0,
+			"message": "PADER"
+		},
+		{
+			"tic": 3420,
+			"type": "chat",
+			"pid": 0,
+			"message": "PQ MUDOU O NOME"
+		},
+		{
+			"tic": 3451,
+			"type": "chat",
+			"pid": 0,
+			"message": "DA FUNCAO"
+		},
+		{
+			"tic": 3504,
+			"type": "chat",
+			"pid": 3,
+			"message": "F TB"
+		},
+		{
+			"tic": 3536,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAS OSH O K"
+		},
+		{
+			"tic": 3898,
+			"type": "chat",
+			"pid": 3,
+			"message": ""
+		},
+		{
+			"tic": 4321,
+			"type": "chat",
+			"pid": 2,
+			"message": "JA TENTEI FAZER DE TUDO"
+		},
+		{
+			"tic": 4368,
+			"type": "chat",
+			"pid": 2,
+			"message": "E NAO INTERFIRO"
+		},
+		{
+			"tic": 4398,
+			"type": "chat",
+			"pid": 2,
+			"message": "NOS PLAYERS"
+		},
+		{
+			"tic": 4527,
+			"type": "chat",
+			"pid": 0,
+			"message": "PARODIA TBM N CONSIGO"
+		},
+		{
+			"tic": 4603,
+			"type": "chat",
+			"pid": 0,
+			"message": "USAR O MED KKKKKKK"
+		},
+		{
+			"tic": 4616,
+			"type": "chat",
+			"pid": 3,
+			"message": "AUTO AIM NO F"
+		},
+		{
+			"tic": 4623,
+			"type": "chat",
+			"pid": 0,
+			"message": "FODA"
+		},
+		{
+			"tic": 4710,
+			"type": "chat",
+			"pid": 3,
+			"message": "N FUNCIOINA"
+		},
+		{
+			"tic": 4905,
+			"type": "chat",
+			"pid": 0,
+			"message": "UE"
+		},
+		{
+			"tic": 4957,
+			"type": "chat",
+			"pid": 0,
+			"message": "BOM SEI LA"
+		},
+		{
+			"tic": 5056,
+			"type": "chat",
+			"pid": 0,
+			"message": "NISSO AI N MEXI N"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 475,
+			"pid": 1,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 234,
+			"x": -5843,
+			"y": -4548,
+			"z": -37877
+		},
+		{
+			"tic": 538,
+			"pid": 1,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 234,
+			"x": 3815,
+			"y": -5499,
+			"z": -35015
+		},
+		{
+			"tic": 740,
+			"pid": 1,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 96,
+			"x": 4876,
+			"y": -9674,
+			"z": -48906
+		},
+		{
+			"tic": 1229,
+			"pid": 1,
+			"kid": 0,
+			"type": 3,
+			"frozen": 0,
+			"sect": 151,
+			"x": 1745,
+			"y": -10682,
+			"z": -35052
+		},
+		{
+			"tic": 2701,
+			"pid": 0,
+			"kid": 1,
+			"type": 5,
+			"frozen": 0,
+			"sect": 151,
+			"x": 2676,
+			"y": -8793,
+			"z": -42223
+		},
+		{
+			"tic": 3869,
+			"pid": 1,
+			"kid": 1,
+			"type": 5,
+			"frozen": 0,
+			"sect": 245,
+			"x": 9807,
+			"y": -10609,
+			"z": -37600
+		},
+		{
+			"tic": 4999,
+			"pid": 0,
+			"kid": 1,
+			"type": 5,
+			"frozen": 0,
+			"sect": 72,
+			"x": 1103,
+			"y": 3675,
+			"z": -22656
+		}
+	]
+}

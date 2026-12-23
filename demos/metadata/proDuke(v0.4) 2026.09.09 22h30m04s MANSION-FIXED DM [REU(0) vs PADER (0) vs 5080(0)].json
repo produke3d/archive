@@ -1,0 +1,546 @@
+{
+	"Id": "67eee6128af9ed852e8e29d94e80b92d761be8ecf21b19e316095aa89332d401",
+	"Name": "proDuke(v0.4) 2026.09.09 22h30m04s MANSION-FIXED DM [REU(0) vs PADER (0) vs 5080(0)].dmo",
+	"Inputs": 29953,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 58364,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 3,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PADER ",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "5080",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 9985,
+	"StartDateTime": "2026-09-09 22:30:04",
+	"EndDateTime": "2026-09-09 22:36:28",
+	"Duration": "00:06:24",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 132,
+			"type": "chat",
+			"pid": 1,
+			"message": "Q ISSO"
+		},
+		{
+			"tic": 182,
+			"type": "chat",
+			"pid": 0,
+			"message": "LISEX"
+		},
+		{
+			"tic": 247,
+			"type": "chat",
+			"pid": 2,
+			"message": "BORA JOGAR"
+		},
+		{
+			"tic": 294,
+			"type": "chat",
+			"pid": 1,
+			"message": "ETA"
+		},
+		{
+			"tic": 327,
+			"type": "chat",
+			"pid": 2,
+			"message": "REU RESOLVEDE"
+		},
+		{
+			"tic": 519,
+			"type": "chat",
+			"pid": 1,
+			"message": "EU TAVA NO ROFUS "
+		},
+		{
+			"tic": 519,
+			"type": "chat",
+			"pid": 0,
+			"message": "TA LISO"
+		},
+		{
+			"tic": 653,
+			"type": "chat",
+			"pid": 1,
+			"message": "E PAREI AQUI"
+		},
+		{
+			"tic": 732,
+			"type": "chat",
+			"pid": 0,
+			"message": "KLKKKK"
+		},
+		{
+			"tic": 822,
+			"type": "chat",
+			"pid": 0,
+			"message": "POADERS TAVA FAZENDO A ISO"
+		},
+		{
+			"tic": 954,
+			"type": "chat",
+			"pid": 0,
+			"message": "DO WIN7 NO PENDRIVE"
+		},
+		{
+			"tic": 1023,
+			"type": "chat",
+			"pid": 1,
+			"message": "SIM"
+		},
+		{
+			"tic": 1155,
+			"type": "chat",
+			"pid": 1,
+			"message": "WINXP ROX"
+		},
+		{
+			"tic": 1193,
+			"type": "chat",
+			"pid": 2,
+			"message": "BOIRA UMAZINHA PADER"
+		},
+		{
+			"tic": 1355,
+			"type": "chat",
+			"pid": 2,
+			"message": "VO LIGAR TILES"
+		},
+		{
+			"tic": 1430,
+			"type": "chat",
+			"pid": 0,
+			"message": "OI CARAIO"
+		},
+		{
+			"tic": 1492,
+			"type": "chat",
+			"pid": 0,
+			"message": "VAI POR XP?"
+		},
+		{
+			"tic": 1593,
+			"type": "chat",
+			"pid": 0,
+			"message": "OU O 7?"
+		},
+		{
+			"tic": 1655,
+			"type": "chat",
+			"pid": 0,
+			"message": "SE FOR XP"
+		},
+		{
+			"tic": 1702,
+			"type": "chat",
+			"pid": 0,
+			"message": "ADIOS PRODUKE"
+		},
+		{
+			"tic": 1778,
+			"type": "chat",
+			"pid": 0,
+			"message": "VAI FICAR HDUKE ONLY"
+		},
+		{
+			"tic": 1990,
+			"type": "chat",
+			"pid": 1,
+			"message": "VOU DEIXA UM PC SO PRA DUKE ND"
+		},
+		{
+			"tic": 2073,
+			"type": "chat",
+			"pid": 1,
+			"message": "ND MAIS"
+		},
+		{
+			"tic": 2135,
+			"type": "chat",
+			"pid": 0,
+			"message": "TA"
+		},
+		{
+			"tic": 2228,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAS VC DIZ WIN7 NE"
+		},
+		{
+			"tic": 2275,
+			"type": "chat",
+			"pid": 2,
+			"message": "XP N RODA PRODUKE"
+		},
+		{
+			"tic": 2292,
+			"type": "chat",
+			"pid": 0,
+			"message": "NAO WINXP"
+		},
+		{
+			"tic": 2872,
+			"type": "chat",
+			"pid": 1,
+			"message": "DESISTI DELETEI BOOT PRONTO WI"
+		},
+		{
+			"tic": 2951,
+			"type": "chat",
+			"pid": 1,
+			"message": "WIN7"
+		},
+		{
+			"tic": 3141,
+			"type": "chat",
+			"pid": 1,
+			"message": "AGORA TO FAZENDO O XP"
+		},
+		{
+			"tic": 3414,
+			"type": "chat",
+			"pid": 0,
+			"message": "PADER PADER"
+		},
+		{
+			"tic": 3576,
+			"type": "rts",
+			"pid": 2,
+			"message": "valbaizon_2.rts:0xb87610cb:2"
+		},
+		{
+			"tic": 3674,
+			"type": "chat",
+			"pid": 0,
+			"message": "DANDO OUVIDOS A HAMTARO"
+		},
+		{
+			"tic": 3766,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKKKK"
+		},
+		{
+			"tic": 3858,
+			"type": "rts",
+			"pid": 2,
+			"message": "valbaizon_2.rts:0xb87610cb:8"
+		},
+		{
+			"tic": 4118,
+			"type": "chat",
+			"pid": 1,
+			"message": "N CARA "
+		},
+		{
+			"tic": 4161,
+			"type": "rts",
+			"pid": 2,
+			"message": "valbaizon_2.rts:0xb87610cb:4"
+		},
+		{
+			"tic": 4260,
+			"type": "rts",
+			"pid": 0,
+			"message": "lard_1.rts:0x70d73d84:-1"
+		},
+		{
+			"tic": 4440,
+			"type": "chat",
+			"pid": 1,
+			"message": "EU TENHO ESSA CISMA EU QUERO "
+		},
+		{
+			"tic": 4582,
+			"type": "rts",
+			"pid": 2,
+			"message": "valbaizon_2.rts:0xb87610cb:5"
+		},
+		{
+			"tic": 4716,
+			"type": "rts",
+			"pid": 0,
+			"message": "lard_1.rts:0x70d73d84:-1"
+		},
+		{
+			"tic": 4724,
+			"type": "chat",
+			"pid": 1,
+			"message": "EU ACHO Q VAI FICAR ROX PORQ "
+		},
+		{
+			"tic": 4931,
+			"type": "chat",
+			"pid": 2,
+			"message": "XP NAO RODA PRODUKE"
+		},
+		{
+			"tic": 5044,
+			"type": "chat",
+			"pid": 1,
+			"message": "P;ORQ ANTIMAMENTE ERA ROX NO "
+		},
+		{
+			"tic": 5294,
+			"type": "chat",
+			"pid": 1,
+			"message": "NO MEU PENTIUM 233"
+		},
+		{
+			"tic": 5386,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKK "
+		},
+		{
+			"tic": 5606,
+			"type": "chat",
+			"pid": 2,
+			"message": "XP NAO RODA PRODUKE PADER"
+		},
+		{
+			"tic": 5816,
+			"type": "chat",
+			"pid": 1,
+			"message": "TA LOCO"
+		},
+		{
+			"tic": 5924,
+			"type": "chat",
+			"pid": 1,
+			"message": "ESQUECI DISSO"
+		},
+		{
+			"tic": 6041,
+			"type": "chat",
+			"pid": 0,
+			"message": "TAMO FALANDO JA"
+		},
+		{
+			"tic": 6087,
+			"type": "chat",
+			"pid": 0,
+			"message": "500X"
+		},
+		{
+			"tic": 6148,
+			"type": "chat",
+			"pid": 0,
+			"message": "E VC CAGANDO"
+		},
+		{
+			"tic": 6183,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKK"
+		},
+		{
+			"tic": 6205,
+			"type": "chat",
+			"pid": 2,
+			"message": "NN TBM NAO ABRE NO XP"
+		},
+		{
+			"tic": 6261,
+			"type": "chat",
+			"pid": 0,
+			"message": "XP NAO RODA KRA"
+		},
+		{
+			"tic": 6354,
+			"type": "chat",
+			"pid": 1,
+			"message": "E Q EU DISSE Q ESQUECI"
+		},
+		{
+			"tic": 6379,
+			"type": "chat",
+			"pid": 0,
+			"message": "NEM NN ABRE"
+		},
+		{
+			"tic": 6711,
+			"type": "chat",
+			"pid": 2,
+			"message": "TALVEZ COM GCC ABRA"
+		},
+		{
+			"tic": 6865,
+			"type": "chat",
+			"pid": 2,
+			"message": "MAS VAI DEMORAR ISSO AI"
+		},
+		{
+			"tic": 6945,
+			"type": "chat",
+			"pid": 2,
+			"message": "PRODUKE 0.9"
+		},
+		{
+			"tic": 7067,
+			"type": "chat",
+			"pid": 1,
+			"message": "BAH"
+		},
+		{
+			"tic": 7142,
+			"type": "chat",
+			"pid": 1,
+			"message": "Q MERDA"
+		},
+		{
+			"tic": 7465,
+			"type": "chat",
+			"pid": 0,
+			"message": "XP EH JURASSICO"
+		},
+		{
+			"tic": 7503,
+			"type": "chat",
+			"pid": 2,
+			"message": "NEM O NN RODA"
+		},
+		{
+			"tic": 7518,
+			"type": "chat",
+			"pid": 0,
+			"message": "NAO TEM SENTIDO"
+		},
+		{
+			"tic": 7628,
+			"type": "chat",
+			"pid": 2,
+			"message": "VAI FICAR PRESO NO IC2"
+		},
+		{
+			"tic": 8557,
+			"type": "chat",
+			"pid": 1,
+			"message": "E VCS N CONSEGUEM MUDA ISSO"
+		},
+		{
+			"tic": 8567,
+			"type": "chat",
+			"pid": 2,
+			"message": "REU VEM BIBLIOTECA"
+		},
+		{
+			"tic": 8695,
+			"type": "chat",
+			"pid": 0,
+			"message": "NAO"
+		},
+		{
+			"tic": 8710,
+			"type": "chat",
+			"pid": 1,
+			"message": "PRA RODA NO XP"
+		},
+		{
+			"tic": 8809,
+			"type": "chat",
+			"pid": 1,
+			"message": ""
+		},
+		{
+			"tic": 8831,
+			"type": "chat",
+			"pid": 2,
+			"message": "PADER"
+		},
+		{
+			"tic": 8964,
+			"type": "chat",
+			"pid": 2,
+			"message": "NEM O NUKEM NET RODA NO XP"
+		},
+		{
+			"tic": 9724,
+			"type": "chat",
+			"pid": 1,
+			"message": "POEM TILES AI"
+		},
+		{
+			"tic": 9985,
+			"type": "chat",
+			"pid": 0,
+			"message": "TA"
+		},
+		{
+			"tic": 9985,
+			"type": "chat",
+			"pid": 0,
+			"message": "VM COM TILES"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 838,
+			"pid": 1,
+			"kid": 2,
+			"type": 1,
+			"frozen": 0,
+			"sect": 226,
+			"x": 14571,
+			"y": 9524,
+			"z": -1189
+		},
+		{
+			"tic": 9885,
+			"pid": 2,
+			"kid": 2,
+			"type": 5,
+			"frozen": 0,
+			"sect": 226,
+			"x": 14569,
+			"y": 10166,
+			"z": -7329
+		}
+	]
+}

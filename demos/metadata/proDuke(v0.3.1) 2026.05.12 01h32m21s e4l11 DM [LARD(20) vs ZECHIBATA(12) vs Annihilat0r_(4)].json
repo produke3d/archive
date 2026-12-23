@@ -1,0 +1,247 @@
+{
+	"Id": "7484246405d71f1c53ded3aceabce00939fedc3ad0aff6b7e08de1fcaa5d358b",
+	"Name": "proDuke(v0.3.1) 2026.05.12 01h32m21s e4l11 DM [LARD(20) vs ZECHIBATA(12) vs Annihilat0r_(4)].dmo",
+	"Inputs": 85167,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 3,
+	"Level": 10,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 3848014213,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 3,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 12,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "Annihilat0r_",
+			"Type": 0,
+			"Team": 0,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 4,
+			"Winner": false
+		}
+	],
+	"Tics": 28389,
+	"StartDateTime": "2026-05-12 01:32:21",
+	"EndDateTime": "2026-05-12 01:50:32",
+	"Duration": "00:18:11",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 107,
+			"type": "chat",
+			"pid": 1,
+			"message": "ESSA FUI BEM"
+		},
+		{
+			"tic": 168,
+			"type": "chat",
+			"pid": 1,
+			"message": "MILAGRES ACONECEM"
+		},
+		{
+			"tic": 756,
+			"type": "chat",
+			"pid": 0,
+			"message": "QUERIA ME PEGAR NA PIPE"
+		},
+		{
+			"tic": 824,
+			"type": "chat",
+			"pid": 0,
+			"message": "SAFADIIINHO"
+		},
+		{
+			"tic": 885,
+			"type": "chat",
+			"pid": 1,
+			"message": "EU SEMPRE SOU LENTO"
+		},
+		{
+			"tic": 887,
+			"type": "chat",
+			"pid": 0,
+			"message": "DE MAAAAAAAIS"
+		},
+		{
+			"tic": 951,
+			"type": "chat",
+			"pid": 1,
+			"message": " NESSE COMECO AI"
+		},
+		{
+			"tic": 16575,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKKK"
+		},
+		{
+			"tic": 16633,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKKK"
+		},
+		{
+			"tic": 16715,
+			"type": "chat",
+			"pid": 0,
+			"message": "ESCORREGUEI"
+		},
+		{
+			"tic": 16761,
+			"type": "chat",
+			"pid": 0,
+			"message": "NO TELEPORT"
+		},
+		{
+			"tic": 16803,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 16901,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKK"
+		},
+		{
+			"tic": 16964,
+			"type": "chat",
+			"pid": 1,
+			"message": "DE NOVO"
+		},
+		{
+			"tic": 16990,
+			"type": "chat",
+			"pid": 2,
+			"message": "HAHA"
+		},
+		{
+			"tic": 17051,
+			"type": "chat",
+			"pid": 1,
+			"message": "NO POBRE DO ANNIO"
+		},
+		{
+			"tic": 17157,
+			"type": "chat",
+			"pid": 1,
+			"message": "AI JESUSU"
+		},
+		{
+			"tic": 21354,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKKK"
+		},
+		{
+			"tic": 21386,
+			"type": "chat",
+			"pid": 0,
+			"message": "PQP"
+		},
+		{
+			"tic": 21443,
+			"type": "chat",
+			"pid": 0,
+			"message": "BUG DA AGUA"
+		},
+		{
+			"tic": 22064,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKK"
+		},
+		{
+			"tic": 22274,
+			"type": "chat",
+			"pid": 2,
+			"message": "O.O"
+		},
+		{
+			"tic": 26534,
+			"type": "chat",
+			"pid": 1,
+			"message": "PEGA PEGA PEGA"
+		},
+		{
+			"tic": 27125,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKKK"
+		},
+		{
+			"tic": 27962,
+			"type": "chat",
+			"pid": 1,
+			"message": "CANSED"
+		},
+		{
+			"tic": 28070,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAIS UMA"
+		},
+		{
+			"tic": 28158,
+			"type": "chat",
+			"pid": 1,
+			"message": "OK OK"
+		},
+		{
+			"tic": 28221,
+			"type": "chat",
+			"pid": 0,
+			"message": "NUM MAPA ZOEIRA"
+		},
+		{
+			"tic": 28257,
+			"type": "chat",
+			"pid": 2,
+			"message": "OKZ"
+		},
+		{
+			"tic": 28372,
+			"type": "chat",
+			"pid": 2,
+			"message": "COLOCA AI"
+		}
+	],
+	"Obituaries": []
+}

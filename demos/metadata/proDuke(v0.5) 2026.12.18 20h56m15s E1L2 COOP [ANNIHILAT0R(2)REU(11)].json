@@ -1,0 +1,219 @@
+{
+	"Id": "76c0cde6b21d7e06909a474b0d6082b14e47c7f918fe6814f65f5123897e4af3",
+	"Name": "proDuke(v0.5) 2026.12.18 20h56m15s E1L2 COOP [ANNIHILAT0R(2)REU(11)].dmo",
+	"Inputs": 6806,
+	"Version": 152,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 1,
+	"Skill": 3,
+	"Mode": 1,
+	"Map": null,
+	"MapCRC": 4010358864,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 33033,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 0,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ANNIHILAT0R",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 11,
+			"Winner": false
+		}
+	],
+	"Tics": 3402,
+	"StartDateTime": "2026-12-18 20:56:15",
+	"EndDateTime": "2026-12-18 20:58:25",
+	"Duration": "00:02:10",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 668,
+			"type": "chat",
+			"pid": 0,
+			"message": "SHOWWWZAO"
+		},
+		{
+			"tic": 843,
+			"type": "chat",
+			"pid": 0,
+			"message": "QUER TESTAR MAIS ALGUMA"
+		},
+		{
+			"tic": 887,
+			"type": "chat",
+			"pid": 0,
+			"message": "COISA "
+		},
+		{
+			"tic": 1128,
+			"type": "chat",
+			"pid": 1,
+			"message": "EU ACH OQ EH ISSO"
+		},
+		{
+			"tic": 1215,
+			"type": "chat",
+			"pid": 1,
+			"message": "QUERIA VER OQ VC ACHAVA"
+		},
+		{
+			"tic": 1439,
+			"type": "chat",
+			"pid": 0,
+			"message": "TA PERFECT"
+		},
+		{
+			"tic": 2042,
+			"type": "chat",
+			"pid": 1,
+			"message": "ENTOA EH ISSO KKK"
+		},
+		{
+			"tic": 2179,
+			"type": "chat",
+			"pid": 0,
+			"message": "PERFECT"
+		},
+		{
+			"tic": 2182,
+			"type": "chat",
+			"pid": 1,
+			"message": "VOU TENTAR ENTENDER OS BUGS Q "
+		},
+		{
+			"tic": 2243,
+			"type": "chat",
+			"pid": 1,
+			"message": "Q DEU ANTES"
+		},
+		{
+			"tic": 2372,
+			"type": "chat",
+			"pid": 1,
+			"message": "O DO NIGHT EH EASY"
+		},
+		{
+			"tic": 2445,
+			"type": "chat",
+			"pid": 0,
+			"message": "BLZ"
+		},
+		{
+			"tic": 2509,
+			"type": "chat",
+			"pid": 1,
+			"message": "\\E O OUTRO Q VC NAO VIU"
+		},
+		{
+			"tic": 2583,
+			"type": "chat",
+			"pid": 1,
+			"message": "MAS EU JA TENHO UMA IDEIA"
+		},
+		{
+			"tic": 2611,
+			"type": "chat",
+			"pid": 1,
+			"message": "DO Q EH"
+		},
+		{
+			"tic": 2928,
+			"type": "chat",
+			"pid": 1,
+			"message": "VLW ENTOA MANO"
+		},
+		{
+			"tic": 2985,
+			"type": "chat",
+			"pid": 1,
+			"message": "VO LA CODAR KKK"
+		},
+		{
+			"tic": 3009,
+			"type": "chat",
+			"pid": 1,
+			"message": "FIXAR"
+		},
+		{
+			"tic": 3040,
+			"type": "chat",
+			"pid": 1,
+			"message": "SE"
+		},
+		{
+			"tic": 3089,
+			"type": "chat",
+			"pid": 1,
+			"message": "QUSIER JOGAR DPS"
+		},
+		{
+			"tic": 3139,
+			"type": "chat",
+			"pid": 0,
+			"message": "FRMZ"
+		},
+		{
+			"tic": 3206,
+			"type": "chat",
+			"pid": 1,
+			"message": "ACH OQ ROLA JOGO"
+		},
+		{
+			"tic": 3233,
+			"type": "chat",
+			"pid": 0,
+			"message": "FECHOU!!!"
+		},
+		{
+			"tic": 3306,
+			"type": "chat",
+			"pid": 0,
+			"message": "VALEUUUU"
+		},
+		{
+			"tic": 3366,
+			"type": "chat",
+			"pid": 1,
+			"message": "VLWZZ"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 488,
+			"pid": 0,
+			"kid": 0,
+			"type": 32,
+			"frozen": 0,
+			"sect": 239,
+			"x": -9615,
+			"y": 11460,
+			"z": -4682
+		}
+	]
+}

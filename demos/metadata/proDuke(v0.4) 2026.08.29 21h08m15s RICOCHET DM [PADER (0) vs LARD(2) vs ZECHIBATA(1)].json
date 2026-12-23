@@ -1,0 +1,155 @@
+{
+	"Id": "b2489e476d96aff960045c1b71d2e551321b1e02b622ee313afe5250d36fc3e3",
+	"Name": "proDuke(v0.4) 2026.08.29 21h08m15s RICOCHET DM [PADER (0) vs LARD(2) vs ZECHIBATA(1)].dmo",
+	"Inputs": 13413,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "RICOCHET",
+	"MapCRC": 2351049020,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PADER ",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		}
+	],
+	"Tics": 4471,
+	"StartDateTime": "2026-08-29 21:08:15",
+	"EndDateTime": "2026-08-29 21:11:06",
+	"Duration": "00:02:51",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 1790,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAPA SEM RUMO"
+		},
+		{
+			"tic": 1957,
+			"type": "chat",
+			"pid": 1,
+			"message": "FALA UM ENTAO PADER"
+		},
+		{
+			"tic": 2231,
+			"type": "chat",
+			"pid": 0,
+			"message": "DEIXA EU CHUTA UM AQUI"
+		},
+		{
+			"tic": 2264,
+			"type": "chat",
+			"pid": 2,
+			"message": "HOTEL HELL?"
+		},
+		{
+			"tic": 3821,
+			"type": "chat",
+			"pid": 1,
+			"message": "VAI PADER"
+		},
+		{
+			"tic": 3868,
+			"type": "chat",
+			"pid": 1,
+			"message": "CADE"
+		},
+		{
+			"tic": 3941,
+			"type": "chat",
+			"pid": 2,
+			"message": "ELE TA PENSANDO"
+		},
+		{
+			"tic": 3997,
+			"type": "chat",
+			"pid": 2,
+			"message": "ADEDONHA"
+		},
+		{
+			"tic": 4068,
+			"type": "chat",
+			"pid": 0,
+			"message": "N FOIO"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 442,
+			"pid": 0,
+			"kid": 1,
+			"type": 5,
+			"frozen": 0,
+			"sect": 82,
+			"x": 488,
+			"y": -8485,
+			"z": 10111
+		},
+		{
+			"tic": 2091,
+			"pid": 1,
+			"kid": 2,
+			"type": 5,
+			"frozen": 0,
+			"sect": 95,
+			"x": 4286,
+			"y": -3968,
+			"z": -14848
+		},
+		{
+			"tic": 3636,
+			"pid": 2,
+			"kid": 1,
+			"type": 9,
+			"frozen": 0,
+			"sect": 48,
+			"x": -10565,
+			"y": 4955,
+			"z": -15600
+		}
+	]
+}

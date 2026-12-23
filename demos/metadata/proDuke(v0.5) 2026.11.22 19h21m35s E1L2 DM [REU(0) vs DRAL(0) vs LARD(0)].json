@@ -1,0 +1,66 @@
+{
+	"Id": "a788de44532b5f183efb66e8e13c72c93b7e8cc1db8c49c8e90c6aec1f77e3fe",
+	"Name": "proDuke(v0.5) 2026.11.22 19h21m35s E1L2 DM [REU(0) vs DRAL(0) vs LARD(0)].dmo",
+	"Inputs": 2127,
+	"Version": 152,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 1,
+	"Skill": 1,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2725301659,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 58364,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 6,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "DRAL",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 3,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 773,
+	"StartDateTime": "2026-11-22 19:21:35",
+	"EndDateTime": "2026-11-22 19:22:04",
+	"Duration": "00:00:29",
+	"Finished": false,
+	"Chat": [],
+	"Obituaries": []
+}

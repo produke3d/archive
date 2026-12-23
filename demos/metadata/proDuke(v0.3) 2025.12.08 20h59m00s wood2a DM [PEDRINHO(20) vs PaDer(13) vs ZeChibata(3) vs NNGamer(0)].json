@@ -1,0 +1,605 @@
+{
+	"Id": "5ca487ac98e5c88553ab55cf747f35934b86f738a68f1ce6336404fd76e15d0e",
+	"Name": "proDuke(v0.3) 2025.12.08 20h59m00s wood2a DM [PEDRINHO(20) vs PaDer(13) vs ZeChibata(3) vs NNGamer(0)].dmo",
+	"Inputs": 129932,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "WOOD2A",
+	"MapCRC": 1280529911,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PEDRINHO",
+			"Type": 0,
+			"Team": 6,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 1,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 13,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 3,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 3,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "NNGamer",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 32483,
+	"StartDateTime": "2025-12-08 20:59:00",
+	"EndDateTime": "2025-12-08 21:19:49",
+	"Duration": "00:20:49",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 54,
+			"type": "chat",
+			"pid": 2,
+			"message": "FOI"
+		},
+		{
+			"tic": 1185,
+			"type": "chat",
+			"pid": 3,
+			"message": "UE CFG ERRADO.... CONTNUEM"
+		},
+		{
+			"tic": 9052,
+			"type": "chat",
+			"pid": 0,
+			"message": "CUCUCUCUCUC"
+		},
+		{
+			"tic": 10035,
+			"type": "chat",
+			"pid": 0,
+			"message": "CUCUCUCUCUCU"
+		},
+		{
+			"tic": 10053,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 10059,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 10064,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 10069,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 10071,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHY'"
+		},
+		{
+			"tic": 10073,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 10077,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 10081,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 10085,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 10090,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 10094,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 10099,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 10103,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 10107,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 10111,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 10681,
+			"type": "chat",
+			"pid": 1,
+			"message": "SAFADOP"
+		},
+		{
+			"tic": 11349,
+			"type": "chat",
+			"pid": 0,
+			"message": "TA MT GARGANTEADOR"
+		},
+		{
+			"tic": 13497,
+			"type": "chat",
+			"pid": 0,
+			"message": "BAH"
+		},
+		{
+			"tic": 13718,
+			"type": "chat",
+			"pid": 0,
+			"message": "Q MERDA"
+		},
+		{
+			"tic": 13770,
+			"type": "chat",
+			"pid": 2,
+			"message": "A FODA"
+		},
+		{
+			"tic": 14084,
+			"type": "chat",
+			"pid": 0,
+			"message": "TODOS AI?"
+		},
+		{
+			"tic": 14161,
+			"type": "chat",
+			"pid": 2,
+			"message": "SIM"
+		},
+		{
+			"tic": 14183,
+			"type": "chat",
+			"pid": 1,
+			"message": "SIM"
+		},
+		{
+			"tic": 14311,
+			"type": "chat",
+			"pid": 0,
+			"message": "BOM GOL"
+		},
+		{
+			"tic": 14377,
+			"type": "chat",
+			"pid": 2,
+			"message": "RUSIA ATACANDO UCRANIA?"
+		},
+		{
+			"tic": 14749,
+			"type": "chat",
+			"pid": 0,
+			"message": "PQP"
+		},
+		{
+			"tic": 15023,
+			"type": "chat",
+			"pid": 1,
+			"message": "CARALHO"
+		},
+		{
+			"tic": 15217,
+			"type": "chat",
+			"pid": 1,
+			"message": "DEIXA EU V AQUI SE ALGUEM "
+		},
+		{
+			"tic": 15299,
+			"type": "chat",
+			"pid": 1,
+			"message": "TA USANDP"
+		},
+		{
+			"tic": 15775,
+			"type": "chat",
+			"pid": 0,
+			"message": "PADARIA ALTAMENTE REQUISITADA"
+		},
+		{
+			"tic": 16037,
+			"type": "chat",
+			"pid": 0,
+			"message": "MILHARES DE PEDIDOS ONLINE"
+		},
+		{
+			"tic": 16184,
+			"type": "chat",
+			"pid": 2,
+			"message": "GALINHA FRITA"
+		},
+		{
+			"tic": 16349,
+			"type": "chat",
+			"pid": 2,
+			"message": "CHUCRUTE DE SAPO"
+		},
+		{
+			"tic": 16394,
+			"type": "chat",
+			"pid": 0,
+			"message": "40KG DE BAGUETE"
+		},
+		{
+			"tic": 16574,
+			"type": "chat",
+			"pid": 2,
+			"message": "CAPIVARA DE ITAIPU"
+		},
+		{
+			"tic": 16688,
+			"type": "chat",
+			"pid": 0,
+			"message": "VOMITO  DE PADERO"
+		},
+		{
+			"tic": 16928,
+			"type": "chat",
+			"pid": 1,
+			"message": "TEU BOGA"
+		},
+		{
+			"tic": 16958,
+			"type": "chat",
+			"pid": 0,
+			"message": "PIOR QUE EH BOM"
+		},
+		{
+			"tic": 17100,
+			"type": "chat",
+			"pid": 0,
+			"message": "VC VENDE AI PADER?"
+		},
+		{
+			"tic": 17181,
+			"type": "chat",
+			"pid": 1,
+			"message": "AQUI TAO VENDO TV N SEI SE "
+		},
+		{
+			"tic": 17351,
+			"type": "chat",
+			"pid": 1,
+			"message": "ATRAPALHA"
+		},
+		{
+			"tic": 17425,
+			"type": "chat",
+			"pid": 0,
+			"message": "GOL"
+		},
+		{
+			"tic": 17476,
+			"type": "chat",
+			"pid": 2,
+			"message": "4K TALVEZ"
+		},
+		{
+			"tic": 19749,
+			"type": "chat",
+			"pid": 0,
+			"message": "ESSE CFG DO CHEETA EH GRANDE H"
+		},
+		{
+			"tic": 19786,
+			"type": "chat",
+			"pid": 0,
+			"message": "HEIN"
+		},
+		{
+			"tic": 19923,
+			"type": "chat",
+			"pid": 0,
+			"message": "2HORA CONFIGURANDO"
+		},
+		{
+			"tic": 20622,
+			"type": "chat",
+			"pid": 0,
+			"message": "1 DE VIDA"
+		},
+		{
+			"tic": 20790,
+			"type": "chat",
+			"pid": 1,
+			"message": "SEI SEI"
+		},
+		{
+			"tic": 20916,
+			"type": "chat",
+			"pid": 0,
+			"message": "VE NA DM,O"
+		},
+		{
+			"tic": 21079,
+			"type": "chat",
+			"pid": 0,
+			"message": "PADER VC VENDE"
+		},
+		{
+			"tic": 21106,
+			"type": "chat",
+			"pid": 1,
+			"message": "V NA DEMO"
+		},
+		{
+			"tic": 21151,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKK"
+		},
+		{
+			"tic": 21256,
+			"type": "chat",
+			"pid": 0,
+			"message": "VOMITO DE PADERO?"
+		},
+		{
+			"tic": 21387,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH BOM"
+		},
+		{
+			"tic": 21470,
+			"type": "chat",
+			"pid": 0,
+			"message": "DEVERIA VENDER"
+		},
+		{
+			"tic": 23857,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHð_"
+		},
+		{
+			"tic": 24560,
+			"type": "chat",
+			"pid": 0,
+			"message": "KRL"
+		},
+		{
+			"tic": 24703,
+			"type": "chat",
+			"pid": 0,
+			"message": "TEM COISA PRA KRL ESSE MAPA"
+		},
+		{
+			"tic": 24747,
+			"type": "chat",
+			"pid": 0,
+			"message": "EU GOSTEI"
+		},
+		{
+			"tic": 25180,
+			"type": "chat",
+			"pid": 2,
+			"message": "YMAS EH MEIO GRANDE PRA 3"
+		},
+		{
+			"tic": 26135,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH\u001cf"
+		},
+		{
+			"tic": 26140,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHFf"
+		},
+		{
+			"tic": 26182,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAS O JET"
+		},
+		{
+			"tic": 26250,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH ROUBADO"
+		},
+		{
+			"tic": 26390,
+			"type": "chat",
+			"pid": 0,
+			"message": "DA PRA MELHORAR"
+		},
+		{
+			"tic": 26690,
+			"type": "chat",
+			"pid": 1,
+			"message": "N ACHEI JET"
+		},
+		{
+			"tic": 26776,
+			"type": "chat",
+			"pid": 1,
+			"message": "ONDE FICA"
+		},
+		{
+			"tic": 27048,
+			"type": "chat",
+			"pid": 0,
+			"message": "DESCUBRA "
+		},
+		{
+			"tic": 27084,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKK"
+		},
+		{
+			"tic": 27102,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHãi"
+		},
+		{
+			"tic": 27107,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHEj"
+		},
+		{
+			"tic": 27205,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH DIFICL PEGAR"
+		},
+		{
+			"tic": 27448,
+			"type": "chat",
+			"pid": 1,
+			"message": "CUZAO TEM ESSA RESPOSTA"
+		},
+		{
+			"tic": 27633,
+			"type": "chat",
+			"pid": 0,
+			"message": "EU DESCOBRI AGORA"
+		},
+		{
+			"tic": 27740,
+			"type": "chat",
+			"pid": 0,
+			"message": "NUNCA JOGUEI ESSE M,APA"
+		},
+		{
+			"tic": 27765,
+			"type": "chat",
+			"pid": 0,
+			"message": "ANTES"
+		},
+		{
+			"tic": 32395,
+			"type": "chat",
+			"pid": 0,
+			"message": "GG"
+		},
+		{
+			"tic": 32483,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAPA BOM"
+		},
+		{
+			"tic": 32483,
+			"type": "chat",
+			"pid": 1,
+			"message": "CARALHO AGORA Q ACHEI O JET"
+		},
+		{
+			"tic": 32483,
+			"type": "chat",
+			"pid": 1,
+			"message": ""
+		},
+		{
+			"tic": 32483,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 32483,
+			"type": "chat",
+			"pid": 0,
+			"message": "VIU"
+		},
+		{
+			"tic": 32483,
+			"type": "chat",
+			"pid": 0,
+			"message": "Q DOIDERA"
+		},
+		{
+			"tic": 32483,
+			"type": "chat",
+			"pid": 1,
+			"message": ""
+		}
+	],
+	"Obituaries": []
+}

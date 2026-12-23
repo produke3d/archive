@@ -1,0 +1,79 @@
+{
+	"Id": "80ea8f07835936913a1a927c039e00fed8941f4d1bca84fc94e8b55f481d0874",
+	"Name": "proDuke(v0.3.1) 2026.04.19 01h05m25s e3l7 DM [ZECHIBATA(0) vs PaDeR(0) vs LARD(0)].dmo",
+	"Inputs": 1746,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 2,
+	"Level": 6,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 1851396474,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 49660,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 582,
+	"StartDateTime": "2026-04-19 01:05:25",
+	"EndDateTime": "2026-04-19 01:05:47",
+	"Duration": "00:00:22",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 236,
+			"type": "chat",
+			"pid": 1,
+			"message": "N E ESSA"
+		},
+		{
+			"tic": 345,
+			"type": "chat",
+			"pid": 2,
+			"message": "VAMO UMA SOH"
+		}
+	],
+	"Obituaries": []
+}

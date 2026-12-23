@@ -1,0 +1,413 @@
+{
+	"Id": "25d5b68a3eadd9e558433098c1140eb08bdd6e5fae9206b08b6adb8bc2f5422a",
+	"Name": "proDuke(v0.3) 2026.02.05 22h28m36s mansion-fixed DM [lard(13) vs PaDer(10) vs reu(20) vs ZECHIBATA(13)].dmo",
+	"Inputs": 83352,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "lard",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 13,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 10,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 4,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 20838,
+	"StartDateTime": "2026-02-05 22:28:36",
+	"EndDateTime": "2026-02-05 22:41:57",
+	"Duration": "00:13:21",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 167,
+			"type": "rts",
+			"pid": 3,
+			"message": "DUKE.RTS:-1"
+		},
+		{
+			"tic": 1643,
+			"type": "chat",
+			"pid": 1,
+			"message": "ESSE E O JOGO Q COMECA MERDA"
+		},
+		{
+			"tic": 2226,
+			"type": "chat",
+			"pid": 0,
+			"message": "SEM OUT REU"
+		},
+		{
+			"tic": 2322,
+			"type": "chat",
+			"pid": 0,
+			"message": "N DA PRA ENTENDER"
+		},
+		{
+			"tic": 2489,
+			"type": "chat",
+			"pid": 2,
+			"message": "POISE"
+		},
+		{
+			"tic": 2519,
+			"type": "chat",
+			"pid": 3,
+			"message": "TOU SEM O MODO ADMIN"
+		},
+		{
+			"tic": 2534,
+			"type": "chat",
+			"pid": 2,
+			"message": "BUG MALDITO"
+		},
+		{
+			"tic": 7780,
+			"type": "chat",
+			"pid": 1,
+			"message": "SAI DA ZE"
+		},
+		{
+			"tic": 7821,
+			"type": "chat",
+			"pid": 1,
+			"message": ""
+		},
+		{
+			"tic": 7871,
+			"type": "macro",
+			"pid": 3,
+			"message": "HAHHAHAAHAHAAHAHAHAHAHHAHAAAH!!Í\u001e"
+		},
+		{
+			"tic": 7885,
+			"type": "macro",
+			"pid": 3,
+			"message": "HUNTER: Como ousa?"
+		},
+		{
+			"tic": 7965,
+			"type": "macro",
+			"pid": 0,
+			"message": "It hurts to be you."
+		},
+		{
+			"tic": 8139,
+			"type": "macro",
+			"pid": 1,
+			"message": "CARA TEM SORTE MESMO!!!"
+		},
+		{
+			"tic": 8189,
+			"type": "macro",
+			"pid": 1,
+			"message": "CARA TEM SORTE MESMO!!!"
+		},
+		{
+			"tic": 8194,
+			"type": "macro",
+			"pid": 1,
+			"message": "CARA TEM SORTE MESMO!!!"
+		},
+		{
+			"tic": 8272,
+			"type": "macro",
+			"pid": 3,
+			"message": "RB: So vou se for EPISODIO 4!"
+		},
+		{
+			"tic": 8342,
+			"type": "macro",
+			"pid": 1,
+			"message": "CARA TEM SORTE MESMO!!!"
+		},
+		{
+			"tic": 8348,
+			"type": "macro",
+			"pid": 1,
+			"message": "CARA TEM SORTE MESMO!!!"
+		},
+		{
+			"tic": 8353,
+			"type": "macro",
+			"pid": 1,
+			"message": "CARA TEM SORTE MESMO!!!"
+		},
+		{
+			"tic": 8357,
+			"type": "macro",
+			"pid": 1,
+			"message": "CARA TEM SORTE MESMO!!!"
+		},
+		{
+			"tic": 8362,
+			"type": "macro",
+			"pid": 1,
+			"message": "CARA TEM SORTE MESMO!!!"
+		},
+		{
+			"tic": 8367,
+			"type": "macro",
+			"pid": 1,
+			"message": "CARA TEM SORTE MESMO!!!"
+		},
+		{
+			"tic": 8371,
+			"type": "macro",
+			"pid": 1,
+			"message": "CARA TEM SORTE MESMO!!!"
+		},
+		{
+			"tic": 8376,
+			"type": "macro",
+			"pid": 1,
+			"message": "CARA TEM SORTE MESMO!!!"
+		},
+		{
+			"tic": 8381,
+			"type": "macro",
+			"pid": 1,
+			"message": "CARA TEM SORTE MESMO!!!"
+		},
+		{
+			"tic": 8385,
+			"type": "macro",
+			"pid": 1,
+			"message": "CARA TEM SORTE MESMO!!!"
+		},
+		{
+			"tic": 8390,
+			"type": "macro",
+			"pid": 1,
+			"message": "CARA TEM SORTE MESMO!!!"
+		},
+		{
+			"tic": 8396,
+			"type": "macro",
+			"pid": 1,
+			"message": "CARA TEM SORTE MESMO!!!"
+		},
+		{
+			"tic": 8400,
+			"type": "macro",
+			"pid": 1,
+			"message": "CARA TEM SORTE MESMO!!!"
+		},
+		{
+			"tic": 8404,
+			"type": "macro",
+			"pid": 1,
+			"message": "CARA TEM SORTE MESMO!!!"
+		},
+		{
+			"tic": 8409,
+			"type": "macro",
+			"pid": 1,
+			"message": "CARA TEM SORTE MESMO!!!"
+		},
+		{
+			"tic": 8413,
+			"type": "macro",
+			"pid": 1,
+			"message": "CARA TEM SORTE MESMO!!!"
+		},
+		{
+			"tic": 8418,
+			"type": "macro",
+			"pid": 1,
+			"message": "CARA TEM SORTE MESMO!!!"
+		},
+		{
+			"tic": 8423,
+			"type": "macro",
+			"pid": 1,
+			"message": "CARA TEM SORTE MESMO!!!"
+		},
+		{
+			"tic": 8428,
+			"type": "macro",
+			"pid": 1,
+			"message": "CARA TEM SORTE MESMO!!!"
+		},
+		{
+			"tic": 8433,
+			"type": "macro",
+			"pid": 1,
+			"message": "CARA TEM SORTE MESMO!!!"
+		},
+		{
+			"tic": 8438,
+			"type": "macro",
+			"pid": 1,
+			"message": "CARA TEM SORTE MESMO!!!"
+		},
+		{
+			"tic": 8443,
+			"type": "macro",
+			"pid": 1,
+			"message": "CARA TEM SORTE MESMO!!!"
+		},
+		{
+			"tic": 8449,
+			"type": "macro",
+			"pid": 1,
+			"message": "CARA TEM SORTE MESMO!!!"
+		},
+		{
+			"tic": 8454,
+			"type": "macro",
+			"pid": 1,
+			"message": "CARA TEM SORTE MESMO!!!"
+		},
+		{
+			"tic": 8459,
+			"type": "macro",
+			"pid": 1,
+			"message": "CARA TEM SORTE MESMO!!!"
+		},
+		{
+			"tic": 8464,
+			"type": "macro",
+			"pid": 1,
+			"message": "CARA TEM SORTE MESMO!!!"
+		},
+		{
+			"tic": 8469,
+			"type": "macro",
+			"pid": 1,
+			"message": "CARA TEM SORTE MESMO!!!"
+		},
+		{
+			"tic": 8473,
+			"type": "macro",
+			"pid": 1,
+			"message": "CARA TEM SORTE MESMO!!!"
+		},
+		{
+			"tic": 8479,
+			"type": "macro",
+			"pid": 1,
+			"message": "CARA TEM SORTE MESMO!!!"
+		},
+		{
+			"tic": 8489,
+			"type": "macro",
+			"pid": 1,
+			"message": "CARA TEM SORTE MESMO!!!"
+		},
+		{
+			"tic": 8500,
+			"type": "chat",
+			"pid": 3,
+			"message": "CAKNA OADER"
+		},
+		{
+			"tic": 8545,
+			"type": "chat",
+			"pid": 3,
+			"message": "CALMA "
+		},
+		{
+			"tic": 13248,
+			"type": "macro",
+			"pid": 1,
+			"message": "CARA TEM SORTE MESMO!!!"
+		},
+		{
+			"tic": 13253,
+			"type": "macro",
+			"pid": 1,
+			"message": "CARA TEM SORTE MESMO!!!"
+		},
+		{
+			"tic": 13258,
+			"type": "macro",
+			"pid": 1,
+			"message": "CARA TEM SORTE MESMO!!!"
+		},
+		{
+			"tic": 13262,
+			"type": "macro",
+			"pid": 1,
+			"message": "CARA TEM SORTE MESMO!!!"
+		},
+		{
+			"tic": 13267,
+			"type": "macro",
+			"pid": 1,
+			"message": "CARA TEM SORTE MESMO!!!"
+		},
+		{
+			"tic": 20716,
+			"type": "chat",
+			"pid": 0,
+			"message": "GG"
+		},
+		{
+			"tic": 20796,
+			"type": "chat",
+			"pid": 1,
+			"message": "CARA COMECEI MAL"
+		},
+		{
+			"tic": 20815,
+			"type": "chat",
+			"pid": 1,
+			"message": ""
+		}
+	],
+	"Obituaries": []
+}

@@ -1,0 +1,127 @@
+{
+	"Id": "0093ad37407b94fbf7e911f75a909fca34a69af007af958c5a4f31cf138a12ab",
+	"Name": "proDuke(v0.4) 2026.10.17 15h27m01s MANSION-FIXED TDM [BLUE{^_UNDER_^(0)LARD(0)PADER 3.0(0)} vs RED{ZECHIBATA(0)LEISEN(0)REU(0)}].dmo",
+	"Inputs": 1543,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 2,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 201909244,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "^|UNDER|^",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LEISEN",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 4,
+			"Name": "PADER 3.0",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 5,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 275,
+	"StartDateTime": "2026-10-17 15:27:01",
+	"EndDateTime": "2026-10-17 15:27:11",
+	"Duration": "00:00:10",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 81,
+			"type": "chat",
+			"pid": 3,
+			"message": "GO NN"
+		},
+		{
+			"tic": 86,
+			"type": "chat",
+			"pid": 0,
+			"message": "UE"
+		},
+		{
+			"tic": 120,
+			"type": "chat",
+			"pid": 5,
+			"message": "LEISEN SEM MAP"
+		},
+		{
+			"tic": 135,
+			"type": "chat",
+			"pid": 3,
+			"message": "LEISEN TA SEM"
+		},
+		{
+			"tic": 176,
+			"type": "chat",
+			"pid": 1,
+			"message": "LEISEN SEM MAP"
+		}
+	],
+	"Obituaries": []
+}

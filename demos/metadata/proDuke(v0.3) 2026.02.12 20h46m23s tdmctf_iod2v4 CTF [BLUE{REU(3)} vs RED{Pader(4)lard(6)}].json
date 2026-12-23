@@ -1,0 +1,163 @@
+{
+	"Id": "91b055138387d7dcb2618e6f71562015e55001b9b9f59c4bf11ebd0f41ecfb1e",
+	"Name": "proDuke(v0.3) 2026.02.12 20h46m23s tdmctf_iod2v4 CTF [BLUE{REU(3)} vs RED{Pader(4)lard(6)}].dmo",
+	"Inputs": 41500,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 3,
+	"Map": "TDMCTF_IOD2V4",
+	"MapCRC": 1703219653,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 33788,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "Pader",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 4,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "lard",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 6,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 3,
+			"Winner": false
+		}
+	],
+	"Tics": 13858,
+	"StartDateTime": "2026-02-12 20:46:23",
+	"EndDateTime": "2026-02-12 20:55:16",
+	"Duration": "00:08:53",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 90,
+			"type": "chat",
+			"pid": 1,
+			"message": "TANKA AI REU"
+		},
+		{
+			"tic": 313,
+			"type": "chat",
+			"pid": 2,
+			"message": "DAI TEM Q SER ADCTF"
+		},
+		{
+			"tic": 421,
+			"type": "chat",
+			"pid": 2,
+			"message": "SE NAO NUM DA KKKKK"
+		},
+		{
+			"tic": 3353,
+			"type": "chat",
+			"pid": 0,
+			"message": "PEGA EL"
+		},
+		{
+			"tic": 3383,
+			"type": "chat",
+			"pid": 0,
+			"message": "S"
+		},
+		{
+			"tic": 6768,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKK"
+		},
+		{
+			"tic": 6842,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKKKK"
+		},
+		{
+			"tic": 11525,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH4"
+		},
+		{
+			"tic": 13471,
+			"type": "chat",
+			"pid": 2,
+			"message": "10 DEU"
+		},
+		{
+			"tic": 13508,
+			"type": "chat",
+			"pid": 2,
+			"message": "JKKKKKK"
+		},
+		{
+			"tic": 13538,
+			"type": "chat",
+			"pid": 2,
+			"message": "NAO DA"
+		},
+		{
+			"tic": 13554,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKK"
+		},
+		{
+			"tic": 13582,
+			"type": "chat",
+			"pid": 2,
+			"message": "NAO TEM COMO"
+		},
+		{
+			"tic": 13616,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 13684,
+			"type": "chat",
+			"pid": 1,
+			"message": "COMEDIA"
+		},
+		{
+			"tic": 13810,
+			"type": "chat",
+			"pid": 0,
+			"message": "COMEDIA KKK"
+		}
+	],
+	"Obituaries": []
+}

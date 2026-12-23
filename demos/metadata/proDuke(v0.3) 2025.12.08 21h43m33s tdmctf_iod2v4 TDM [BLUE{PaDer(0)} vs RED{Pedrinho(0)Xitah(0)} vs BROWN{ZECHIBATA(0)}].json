@@ -1,0 +1,83 @@
+{
+	"Id": "0ea27cb0d63e77b5a43d93d7fb13f4ea2743a06d5dd2fc5598a2071d7e5c74f3",
+	"Name": "proDuke(v0.3) 2025.12.08 21h43m33s tdmctf_iod2v4 TDM [BLUE{PaDer(0)} vs RED{Pedrinho(0)Xitah(0)} vs BROWN{ZECHIBATA(0)}].dmo",
+	"Inputs": 28,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 2,
+	"Map": "TDMCTF_IOD2V4",
+	"MapCRC": 1703219653,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 50467836,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "Pedrinho",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "Xitah",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 4,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 7,
+	"StartDateTime": "2025-12-08 21:43:33",
+	"EndDateTime": "2025-12-08 21:43:33",
+	"Duration": "00:00:00",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 7,
+			"type": "chat",
+			"pid": 3,
+			"message": "FOI"
+		}
+	],
+	"Obituaries": []
+}

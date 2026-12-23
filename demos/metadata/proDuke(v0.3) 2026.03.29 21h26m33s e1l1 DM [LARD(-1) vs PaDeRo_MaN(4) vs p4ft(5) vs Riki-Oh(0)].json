@@ -1,0 +1,143 @@
+{
+	"Id": "d2e23edf9bc640c557ada7778c1113eb14dbf7f67e07b009473b6a97b5a18c4a",
+	"Name": "proDuke(v0.3) 2026.03.29 21h26m33s e1l1 DM [LARD(-1) vs PaDeRo_MaN(4) vs p4ft(5) vs Riki-Oh(0)].dmo",
+	"Inputs": 29360,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 5,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 33788,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": -1,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PaDeRo_MaN",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 4,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "p4ft",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 5,
+			"Winner": true
+		},
+		{
+			"Id": 3,
+			"Name": "Riki-Oh",
+			"Type": 0,
+			"Team": 1,
+			"Color": 16,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 7340,
+	"StartDateTime": "2026-03-29 21:26:33",
+	"EndDateTime": "2026-03-29 21:31:15",
+	"Duration": "00:04:42",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 3554,
+			"type": "chat",
+			"pid": 3,
+			"message": "LOL IM STUCK"
+		},
+		{
+			"tic": 3728,
+			"type": "chat",
+			"pid": 3,
+			"message": "INSIDE CURTAINS"
+		},
+		{
+			"tic": 4054,
+			"type": "chat",
+			"pid": 3,
+			"message": "THANKS"
+		},
+		{
+			"tic": 6861,
+			"type": "chat",
+			"pid": 0,
+			"message": "OPS"
+		},
+		{
+			"tic": 6896,
+			"type": "chat",
+			"pid": 2,
+			"message": "AEEEE"
+		},
+		{
+			"tic": 6967,
+			"type": "chat",
+			"pid": 0,
+			"message": "FORGOT"
+		},
+		{
+			"tic": 7032,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKK"
+		},
+		{
+			"tic": 7057,
+			"type": "chat",
+			"pid": 0,
+			"message": "LIMIT"
+		},
+		{
+			"tic": 7118,
+			"type": "chat",
+			"pid": 2,
+			"message": "2V2"
+		},
+		{
+			"tic": 7229,
+			"type": "chat",
+			"pid": 2,
+			"message": "ME WITH PADER"
+		},
+		{
+			"tic": 7329,
+			"type": "chat",
+			"pid": 2,
+			"message": "ON IOD2_"
+		}
+	],
+	"Obituaries": []
+}

@@ -1,0 +1,76 @@
+{
+	"Id": "2f6c6812969626a95a4947dcb11fcd148bcebd0a6b907f013916269033d05421",
+	"Name": "proDuke(v0.3.1) 2026.07.07 21h17m49s e1l1 DM [reu(0) vs PaDeRO(0) vs ZECHIBATA(0) vs LAAARDE(0)].dmo",
+	"Inputs": 412,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 3,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 17404,
+	"NetFlagsB": 0,
+	"NetFlagsC": 1,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PaDeRO",
+			"Type": 0,
+			"Team": 4,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 3,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "LAAARDE",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 103,
+	"StartDateTime": "2026-07-07 21:17:49",
+	"EndDateTime": "2026-07-07 21:17:52",
+	"Duration": "00:00:03",
+	"Finished": false,
+	"Chat": [],
+	"Obituaries": []
+}

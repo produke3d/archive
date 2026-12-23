@@ -1,0 +1,73 @@
+{
+	"Id": "9fc2146188047a4217c7da70491e7b821a2fa962575a5cf99361c341c3293d7b",
+	"Name": "proDuke(v0.4) 2026.09.03 23h00m41s E3L10 TERM [PADER (0) vs LARD(0) vs REU(0)].dmo",
+	"Inputs": 1203,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 2,
+	"Level": 9,
+	"Skill": 2,
+	"Mode": 9,
+	"Map": null,
+	"MapCRC": 529006171,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 58364,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PADER ",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 3,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 401,
+	"StartDateTime": "2026-09-03 23:00:41",
+	"EndDateTime": "2026-09-03 23:00:56",
+	"Duration": "00:00:15",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 217,
+			"type": "chat",
+			"pid": 1,
+			"message": "PERA"
+		}
+	],
+	"Obituaries": []
+}

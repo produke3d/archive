@@ -1,0 +1,161 @@
+{
+	"Id": "2be846ec581085c07fbc8c12e54aa3b950753663aea13928de6933622aa154ad",
+	"Name": "proDuke(v0.3) 2026.01.04 22h01m29s mansion2-fix TDM [BLUE{PaDer(12)ZeChibata(8)} vs RED{MADURO(7)rb(1)}].dmo",
+	"Inputs": 52592,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 2,
+	"Map": "MANSION2-FIX",
+	"MapCRC": 2858509641,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 201884668,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 12,
+			"Winner": true
+		},
+		{
+			"Id": 1,
+			"Name": "MADURO",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 7,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 8,
+			"Winner": true
+		},
+		{
+			"Id": 3,
+			"Name": "rb",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		}
+	],
+	"Tics": 13148,
+	"StartDateTime": "2026-01-04 22:01:29",
+	"EndDateTime": "2026-01-04 22:09:54",
+	"Duration": "00:08:25",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 44,
+			"type": "chat",
+			"pid": 1,
+			"message": "OK"
+		},
+		{
+			"tic": 3675,
+			"type": "chat",
+			"pid": 2,
+			"message": "OS 2 AQUI"
+		},
+		{
+			"tic": 12079,
+			"type": "chat",
+			"pid": 0,
+			"message": "AE"
+		},
+		{
+			"tic": 12187,
+			"type": "chat",
+			"pid": 0,
+			"message": "ASSIM Q JOGA"
+		},
+		{
+			"tic": 12375,
+			"type": "chat",
+			"pid": 1,
+			"message": "VOU TE BLOQUEAR"
+		},
+		{
+			"tic": 12451,
+			"type": "chat",
+			"pid": 1,
+			"message": "NO WHATS APP"
+		},
+		{
+			"tic": 12476,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKK"
+		},
+		{
+			"tic": 12484,
+			"type": "chat",
+			"pid": 1,
+			"message": "HEIN"
+		},
+		{
+			"tic": 12581,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKK"
+		},
+		{
+			"tic": 12657,
+			"type": "chat",
+			"pid": 2,
+			"message": "BORA AREA51?"
+		},
+		{
+			"tic": 12730,
+			"type": "chat",
+			"pid": 1,
+			"message": "BORA"
+		},
+		{
+			"tic": 12822,
+			"type": "chat",
+			"pid": 1,
+			"message": "MESO TIME"
+		},
+		{
+			"tic": 12981,
+			"type": "chat",
+			"pid": 2,
+			"message": "OK"
+		},
+		{
+			"tic": 13141,
+			"type": "chat",
+			"pid": 0,
+			"message": "LA N DA JOGO BOM"
+		}
+	],
+	"Obituaries": []
+}

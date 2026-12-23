@@ -1,0 +1,437 @@
+{
+	"Id": "364cfe488f909edf8ee7c912633045ce9dcebc3b27560f98f08220d34523de59",
+	"Name": "proDuke(v0.3) 2025.12.09 20h52m52s mansion2-fix DM [ZECHIBATA(14) vs Pedrinho(13) vs PaDer(8) vs reu(12)].dmo",
+	"Inputs": 82960,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "MANSION2-FIX",
+	"MapCRC": 2858509641,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 254972,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 4,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "Pedrinho",
+			"Type": 0,
+			"Team": 7,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 13,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 5,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 8,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 7,
+			"Color": 14,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 20740,
+	"StartDateTime": "2025-12-09 20:52:52",
+	"EndDateTime": "2025-12-09 21:06:09",
+	"Duration": "00:13:17",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 127,
+			"type": "chat",
+			"pid": 3,
+			"message": "ME MATA DE NOVO"
+		},
+		{
+			"tic": 218,
+			"type": "chat",
+			"pid": 0,
+			"message": "OK"
+		},
+		{
+			"tic": 615,
+			"type": "chat",
+			"pid": 3,
+			"message": "ESTRANHO"
+		},
+		{
+			"tic": 645,
+			"type": "chat",
+			"pid": 2,
+			"message": "VCIOU"
+		},
+		{
+			"tic": 899,
+			"type": "chat",
+			"pid": 2,
+			"message": "VIU "
+		},
+		{
+			"tic": 970,
+			"type": "chat",
+			"pid": 0,
+			"message": "TEM Q VE A DEMO ANTIGA DPS"
+		},
+		{
+			"tic": 984,
+			"type": "chat",
+			"pid": 3,
+			"message": "Q"
+		},
+		{
+			"tic": 1078,
+			"type": "chat",
+			"pid": 2,
+			"message": "TROCA ESSA COR HUNTER"
+		},
+		{
+			"tic": 1229,
+			"type": "chat",
+			"pid": 2,
+			"message": "AZUL E VERMELHO PORRA"
+		},
+		{
+			"tic": 1333,
+			"type": "chat",
+			"pid": 1,
+			"message": "MDS"
+		},
+		{
+			"tic": 1386,
+			"type": "chat",
+			"pid": 0,
+			"message": "NAO DA, EH FFA"
+		},
+		{
+			"tic": 1474,
+			"type": "chat",
+			"pid": 1,
+			"message": "EH A COR PADRAO DO JOGO"
+		},
+		{
+			"tic": 1477,
+			"type": "chat",
+			"pid": 3,
+			"message": "PADER"
+		},
+		{
+			"tic": 1565,
+			"type": "chat",
+			"pid": 3,
+			"message": "VAI LA"
+		},
+		{
+			"tic": 1634,
+			"type": "chat",
+			"pid": 3,
+			"message": "EM GAME OPTIONS"
+		},
+		{
+			"tic": 1752,
+			"type": "chat",
+			"pid": 2,
+			"message": "Q PORRA ACHEI Q ERA TIME KKKK"
+		},
+		{
+			"tic": 1761,
+			"type": "chat",
+			"pid": 0,
+			"message": "DA PRA POR OUTRA COR"
+		},
+		{
+			"tic": 1891,
+			"type": "chat",
+			"pid": 3,
+			"message": "DISABLE PLAYER COLORS"
+		},
+		{
+			"tic": 1923,
+			"type": "chat",
+			"pid": 1,
+			"message": "EH FFA PADER"
+		},
+		{
+			"tic": 1939,
+			"type": "chat",
+			"pid": 0,
+			"message": "FFA PARA ESQUENTARE"
+		},
+		{
+			"tic": 2108,
+			"type": "chat",
+			"pid": 2,
+			"message": "BLZ"
+		},
+		{
+			"tic": 2969,
+			"type": "chat",
+			"pid": 2,
+			"message": "ZE SEMPRE MESMO KJKKKK"
+		},
+		{
+			"tic": 3113,
+			"type": "chat",
+			"pid": 0,
+			"message": "EITA"
+		},
+		{
+			"tic": 3745,
+			"type": "chat",
+			"pid": 1,
+			"message": "PPEGUEM PADEIRO "
+		},
+		{
+			"tic": 3801,
+			"type": "chat",
+			"pid": 1,
+			"message": "GARGANTEADOR"
+		},
+		{
+			"tic": 3877,
+			"type": "chat",
+			"pid": 0,
+			"message": "KK"
+		},
+		{
+			"tic": 4055,
+			"type": "chat",
+			"pid": 3,
+			"message": "PERCEBI UMA COISA"
+		},
+		{
+			"tic": 4174,
+			"type": "chat",
+			"pid": 3,
+			"message": "COMO TA COM"
+		},
+		{
+			"tic": 4258,
+			"type": "chat",
+			"pid": 3,
+			"message": "O NOVO CODIGO"
+		},
+		{
+			"tic": 4328,
+			"type": "chat",
+			"pid": 3,
+			"message": "DO FORCE RESPAWN"
+		},
+		{
+			"tic": 4408,
+			"type": "chat",
+			"pid": 3,
+			"message": "QUANDO RENASCE"
+		},
+		{
+			"tic": 4492,
+			"type": "chat",
+			"pid": 3,
+			"message": "A TELA DA UMA VIRADA"
+		},
+		{
+			"tic": 4539,
+			"type": "chat",
+			"pid": 3,
+			"message": "BNEM DOIDO"
+		},
+		{
+			"tic": 4577,
+			"type": "chat",
+			"pid": 1,
+			"message": "EU VI"
+		},
+		{
+			"tic": 4664,
+			"type": "chat",
+			"pid": 1,
+			"message": "DOIDERA"
+		},
+		{
+			"tic": 4724,
+			"type": "chat",
+			"pid": 3,
+			"message": "VOU TER Q ARRUMAR"
+		},
+		{
+			"tic": 5256,
+			"type": "chat",
+			"pid": 1,
+			"message": "LAGZAO"
+		},
+		{
+			"tic": 5314,
+			"type": "chat",
+			"pid": 3,
+			"message": "EH"
+		},
+		{
+			"tic": 5459,
+			"type": "chat",
+			"pid": 0,
+			"message": "BACKBONE DO ATAQUE"
+		},
+		{
+			"tic": 5519,
+			"type": "chat",
+			"pid": 0,
+			"message": "RUSSIA UCRANIA"
+		},
+		{
+			"tic": 5828,
+			"type": "chat",
+			"pid": 1,
+			"message": "CHUVA FORTE"
+		},
+		{
+			"tic": 5910,
+			"type": "chat",
+			"pid": 1,
+			"message": "CICLONE"
+		},
+		{
+			"tic": 6077,
+			"type": "chat",
+			"pid": 0,
+			"message": "ISSO"
+		},
+		{
+			"tic": 6414,
+			"type": "chat",
+			"pid": 3,
+			"message": "Q BIUZARRO"
+		},
+		{
+			"tic": 6534,
+			"type": "chat",
+			"pid": 3,
+			"message": "EU AJUSTEI"
+		},
+		{
+			"tic": 6593,
+			"type": "chat",
+			"pid": 3,
+			"message": "A FRAGBAR"
+		},
+		{
+			"tic": 6665,
+			"type": "chat",
+			"pid": 3,
+			"message": "PRA NAO FICAR NA FRENTE"
+		},
+		{
+			"tic": 6742,
+			"type": "chat",
+			"pid": 3,
+			"message": "DA PORRA DA CAMETA"
+		},
+		{
+			"tic": 6774,
+			"type": "chat",
+			"pid": 3,
+			"message": "CAMERA"
+		},
+		{
+			"tic": 6847,
+			"type": "chat",
+			"pid": 3,
+			"message": "MAS TA LAI DE VOLTA"
+		},
+		{
+			"tic": 13894,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 13899,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 13902,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 14123,
+			"type": "chat",
+			"pid": 2,
+			"message": "ONDE VC TAVA PORRA"
+		},
+		{
+			"tic": 15997,
+			"type": "chat",
+			"pid": 1,
+			"message": "KRL"
+		},
+		{
+			"tic": 16053,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKKKKK"
+		},
+		{
+			"tic": 20475,
+			"type": "macro",
+			"pid": 2,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 20740,
+			"type": "chat",
+			"pid": 3,
+			"message": ""
+		},
+		{
+			"tic": 20740,
+			"type": "chat",
+			"pid": 0,
+			"message": "LARD SAIU"
+		},
+		{
+			"tic": 20740,
+			"type": "chat",
+			"pid": 3,
+			"message": "TESTE"
+		}
+	],
+	"Obituaries": []
+}

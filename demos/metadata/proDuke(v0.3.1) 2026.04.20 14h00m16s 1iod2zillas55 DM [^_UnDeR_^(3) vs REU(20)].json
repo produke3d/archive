@@ -1,0 +1,81 @@
+{
+	"Id": "2f15ce31b76f602127779fc80a678ae6795ac9c009629e80a6c9585c47ecb0f5",
+	"Name": "proDuke(v0.3.1) 2026.04.20 14h00m16s 1iod2zillas55 DM [^_UnDeR_^(3) vs REU(20)].dmo",
+	"Inputs": 15616,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "1IOD2ZILLAS55",
+	"MapCRC": 3727194603,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "^|UnDeR|^",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 4,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		}
+	],
+	"Tics": 7808,
+	"StartDateTime": "2026-04-20 14:00:16",
+	"EndDateTime": "2026-04-20 14:05:16",
+	"Duration": "00:05:00",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 7505,
+			"type": "chat",
+			"pid": 0,
+			"message": "CAREAMBA Q EXTERMINIO"
+		},
+		{
+			"tic": 7544,
+			"type": "chat",
+			"pid": 0,
+			"message": "HAHA"
+		},
+		{
+			"tic": 7578,
+			"type": "chat",
+			"pid": 2,
+			"message": "HEHE KKKKKKK"
+		},
+		{
+			"tic": 7670,
+			"type": "chat",
+			"pid": 2,
+			"message": "DA P IR PEGANDO VIDA"
+		}
+	],
+	"Obituaries": []
+}

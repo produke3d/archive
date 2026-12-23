@@ -1,0 +1,145 @@
+{
+	"Id": "17b2c3550a27cc43d3c9b87b24cd1423f07247e3c14472f0df0993f875109e81",
+	"Name": "proDuke(v0.3.1) 2026.05.07 21h59m04s e4l11 DM [ZeChibata(2) vs LARD(10) vs reu(20)].dmo",
+	"Inputs": 58672,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 3,
+	"Level": 10,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 3848014213,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 58364,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 10,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 4,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		}
+	],
+	"Tics": 19806,
+	"StartDateTime": "2026-05-07 21:59:04",
+	"EndDateTime": "2026-05-07 22:11:45",
+	"Duration": "00:12:41",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 1002,
+			"type": "chat",
+			"pid": 0,
+			"message": "SO AVISANDO"
+		},
+		{
+			"tic": 1107,
+			"type": "chat",
+			"pid": 0,
+			"message": "TOU NO MODO ZUMBI"
+		},
+		{
+			"tic": 1164,
+			"type": "chat",
+			"pid": 0,
+			"message": "VOU TENTAR JOGAR"
+		},
+		{
+			"tic": 1201,
+			"type": "chat",
+			"pid": 0,
+			"message": "MEU MAXIMO"
+		},
+		{
+			"tic": 1244,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAS COM FOCO "
+		},
+		{
+			"tic": 1289,
+			"type": "chat",
+			"pid": 0,
+			"message": "EM CURTIR"
+		},
+		{
+			"tic": 6170,
+			"type": "chat",
+			"pid": 2,
+			"message": "OPQP"
+		},
+		{
+			"tic": 6615,
+			"type": "chat",
+			"pid": 2,
+			"message": "ME PRENDEU KKKK"
+		},
+		{
+			"tic": 6636,
+			"type": "chat",
+			"pid": 2,
+			"message": "BOA"
+		},
+		{
+			"tic": 6697,
+			"type": "chat",
+			"pid": 0,
+			"message": "CAGEI KK"
+		},
+		{
+			"tic": 19230,
+			"type": "chat",
+			"pid": 0,
+			"message": "OK GG"
+		},
+		{
+			"tic": 19436,
+			"type": "chat",
+			"pid": 1,
+			"message": "BAH"
+		},
+		{
+			"tic": 19504,
+			"type": "chat",
+			"pid": 1,
+			"message": "IA COLOCAR RED"
+		}
+	],
+	"Obituaries": []
+}

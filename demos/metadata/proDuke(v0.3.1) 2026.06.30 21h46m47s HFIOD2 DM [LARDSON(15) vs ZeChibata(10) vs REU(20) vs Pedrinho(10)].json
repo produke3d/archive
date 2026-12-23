@@ -1,0 +1,119 @@
+{
+	"Id": "45911fab64905369655b388f5308d0da1836e74cf58a0a9bfb586cf7d6bbb797",
+	"Name": "proDuke(v0.3.1) 2026.06.30 21h46m47s HFIOD2 DM [LARDSON(15) vs ZeChibata(10) vs REU(20) vs Pedrinho(10)].dmo",
+	"Inputs": 27560,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 3,
+	"Mode": 0,
+	"Map": "HFIOD2",
+	"MapCRC": 3450001864,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARDSON",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 15,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 3,
+			"Spectator": 0,
+			"Score": 10,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 3,
+			"Name": "Pedrinho",
+			"Type": 0,
+			"Team": 4,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 10,
+			"Winner": false
+		}
+	],
+	"Tics": 6890,
+	"StartDateTime": "2026-06-30 21:46:47",
+	"EndDateTime": "2026-06-30 21:51:12",
+	"Duration": "00:04:25",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 2147,
+			"type": "chat",
+			"pid": 1,
+			"message": "2MMS PLC"
+		},
+		{
+			"tic": 2157,
+			"type": "chat",
+			"pid": 0,
+			"message": "ZE RED"
+		},
+		{
+			"tic": 2373,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKKKKKKKKKKK"
+		},
+		{
+			"tic": 2423,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 2526,
+			"type": "chat",
+			"pid": 1,
+			"message": ";LIGARAM FURADEIRA ENTAO"
+		},
+		{
+			"tic": 2609,
+			"type": "chat",
+			"pid": 0,
+			"message": "FURADEIRA LIGUED"
+		},
+		{
+			"tic": 2696,
+			"type": "chat",
+			"pid": 1,
+			"message": "VOU RECAMAR"
+		}
+	],
+	"Obituaries": []
+}

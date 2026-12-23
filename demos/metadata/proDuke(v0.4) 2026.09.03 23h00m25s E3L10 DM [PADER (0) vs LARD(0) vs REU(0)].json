@@ -1,0 +1,79 @@
+{
+	"Id": "d4676fae39c8f8a368164a1332d03d4e40d832cdb770ac6473498b891bb2f5db",
+	"Name": "proDuke(v0.4) 2026.09.03 23h00m25s E3L10 DM [PADER (0) vs LARD(0) vs REU(0)].dmo",
+	"Inputs": 1329,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 2,
+	"Level": 9,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 529006171,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 58364,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PADER ",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 3,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 443,
+	"StartDateTime": "2026-09-03 23:00:25",
+	"EndDateTime": "2026-09-03 23:00:42",
+	"Duration": "00:00:17",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 76,
+			"type": "chat",
+			"pid": 1,
+			"message": "AH N"
+		},
+		{
+			"tic": 240,
+			"type": "chat",
+			"pid": 1,
+			"message": "ISSO AQUI EH PERDA DE TEMPO"
+		}
+	],
+	"Obituaries": []
+}

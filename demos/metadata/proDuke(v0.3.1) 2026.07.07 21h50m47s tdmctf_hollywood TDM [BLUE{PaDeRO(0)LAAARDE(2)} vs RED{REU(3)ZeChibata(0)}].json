@@ -1,0 +1,437 @@
+{
+	"Id": "d619914377e76140d864b9b4bcf6d4200d06bd07d8972ca162cc39f95f0502e0",
+	"Name": "proDuke(v0.3.1) 2026.07.07 21h50m47s tdmctf_hollywood TDM [BLUE{PaDeRO(0)LAAARDE(2)} vs RED{REU(3)ZeChibata(0)}].dmo",
+	"Inputs": 45580,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 3,
+	"Mode": 2,
+	"Map": "TDMCTF_HOLLYWOOD",
+	"MapCRC": 3996642091,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 541692,
+	"NetFlagsB": 0,
+	"NetFlagsC": 1,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 3,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PaDeRO",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 2,
+			"Color": 3,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "LAAARDE",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		}
+	],
+	"Tics": 11395,
+	"StartDateTime": "2026-07-07 21:50:47",
+	"EndDateTime": "2026-07-07 21:58:05",
+	"Duration": "00:07:18",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 60,
+			"type": "chat",
+			"pid": 2,
+			"message": "IMAGINANDO RU"
+		},
+		{
+			"tic": 94,
+			"type": "chat",
+			"pid": 2,
+			"message": "REU"
+		},
+		{
+			"tic": 158,
+			"type": "chat",
+			"pid": 2,
+			"message": "COM AQUELES BOTOES"
+		},
+		{
+			"tic": 236,
+			"type": "chat",
+			"pid": 2,
+			"message": "E LUZES COLORIDAS"
+		},
+		{
+			"tic": 270,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 5180,
+			"type": "chat",
+			"pid": 2,
+			"message": "QUASE"
+		},
+		{
+			"tic": 6028,
+			"type": "chat",
+			"pid": 1,
+			"message": "O PARA Q ESSA PORRA DE "
+		},
+		{
+			"tic": 6210,
+			"type": "chat",
+			"pid": 1,
+			"message": "HOLODUKE "
+		},
+		{
+			"tic": 6347,
+			"type": "chat",
+			"pid": 2,
+			"message": "TA NO JOGO"
+		},
+		{
+			"tic": 6367,
+			"type": "chat",
+			"pid": 1,
+			"message": "TRAVADO NO AR "
+		},
+		{
+			"tic": 6534,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH DO SEU TRIME PADER"
+		},
+		{
+			"tic": 6536,
+			"type": "chat",
+			"pid": 3,
+			"message": "REBALANCED"
+		},
+		{
+			"tic": 6577,
+			"type": "chat",
+			"pid": 1,
+			"message": "ELE CAI"
+		},
+		{
+			"tic": 6717,
+			"type": "chat",
+			"pid": 1,
+			"message": "N FICA VOANDO"
+		},
+		{
+			"tic": 6726,
+			"type": "chat",
+			"pid": 3,
+			"message": "EH CARAIO"
+		},
+		{
+			"tic": 6740,
+			"type": "chat",
+			"pid": 0,
+			"message": "VC EH AZUL HOME"
+		},
+		{
+			"tic": 6955,
+			"type": "chat",
+			"pid": 1,
+			"message": "EU SEI"
+		},
+		{
+			"tic": 6970,
+			"type": "chat",
+			"pid": 3,
+			"message": "MATA OS VERMELHO PADER"
+		},
+		{
+			"tic": 7041,
+			"type": "chat",
+			"pid": 3,
+			"message": "OS PETISTA"
+		},
+		{
+			"tic": 7533,
+			"type": "chat",
+			"pid": 1,
+			"message": "SIM CARA MAS VC POS HOLDUKE AI"
+		},
+		{
+			"tic": 7653,
+			"type": "chat",
+			"pid": 0,
+			"message": "\\PADER"
+		},
+		{
+			"tic": 7719,
+			"type": "chat",
+			"pid": 1,
+			"message": "VOANDO E PARADO KKKK Q PODRE"
+		},
+		{
+			"tic": 7771,
+			"type": "chat",
+			"pid": 0,
+			"message": "TA NO MODO REBALANCEADO"
+		},
+		{
+			"tic": 7826,
+			"type": "chat",
+			"pid": 0,
+			"message": "NESSE MAP"
+		},
+		{
+			"tic": 7865,
+			"type": "chat",
+			"pid": 2,
+			"message": "TIRA O REBALANCED"
+		},
+		{
+			"tic": 7882,
+			"type": "chat",
+			"pid": 0,
+			"message": "O UNICO ITEM"
+		},
+		{
+			"tic": 7911,
+			"type": "chat",
+			"pid": 0,
+			"message": "DIFERENTE"
+		},
+		{
+			"tic": 7966,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH O HOLODUKE"
+		},
+		{
+			"tic": 8040,
+			"type": "chat",
+			"pid": 0,
+			"message": "ESSE MODO"
+		},
+		{
+			"tic": 8103,
+			"type": "chat",
+			"pid": 0,
+			"message": "DEIXA O HOLOODUKE"
+		},
+		{
+			"tic": 8124,
+			"type": "chat",
+			"pid": 0,
+			"message": "BOM"
+		},
+		{
+			"tic": 8192,
+			"type": "chat",
+			"pid": 0,
+			"message": "O ORIGINAL EH RUIM"
+		},
+		{
+			"tic": 8237,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH SOH ISSO"
+		},
+		{
+			"tic": 8261,
+			"type": "chat",
+			"pid": 0,
+			"message": "GO"
+		},
+		{
+			"tic": 8615,
+			"type": "chat",
+			"pid": 1,
+			"message": "NO ORIGINAL ELE CAI N FICA NO "
+		},
+		{
+			"tic": 8666,
+			"type": "chat",
+			"pid": 1,
+			"message": "JET"
+		},
+		{
+			"tic": 8707,
+			"type": "chat",
+			"pid": 0,
+			"message": "SIM"
+		},
+		{
+			"tic": 8724,
+			"type": "chat",
+			"pid": 1,
+			"message": "SO ISSO"
+		},
+		{
+			"tic": 8777,
+			"type": "chat",
+			"pid": 0,
+			"message": "TDS MUNDO SAB"
+		},
+		{
+			"tic": 8797,
+			"type": "chat",
+			"pid": 3,
+			"message": "SIM"
+		},
+		{
+			"tic": 8942,
+			"type": "chat",
+			"pid": 3,
+			"message": "EH EXATAMENTE ISSO"
+		},
+		{
+			"tic": 8962,
+			"type": "chat",
+			"pid": 1,
+			"message": ""
+		},
+		{
+			"tic": 9402,
+			"type": "chat",
+			"pid": 2,
+			"message": "EU ACHEI Q ERA O PLAYER"
+		},
+		{
+			"tic": 9515,
+			"type": "chat",
+			"pid": 2,
+			"message": "ERA HOLODUKE OVOANDO KKKK"
+		},
+		{
+			"tic": 9603,
+			"type": "chat",
+			"pid": 2,
+			"message": "NA PROXIMA NAO ME ENGANA"
+		},
+		{
+			"tic": 10231,
+			"type": "chat",
+			"pid": 0,
+			"message": "BOA"
+		},
+		{
+			"tic": 10262,
+			"type": "chat",
+			"pid": 0,
+			"message": "APRENDEU"
+		},
+		{
+			"tic": 10306,
+			"type": "chat",
+			"pid": 1,
+			"message": "PORRA REU"
+		},
+		{
+			"tic": 10558,
+			"type": "chat",
+			"pid": 1,
+			"message": "FACO MILAGRE E VC ME MATA NA"
+		},
+		{
+			"tic": 10626,
+			"type": "chat",
+			"pid": 1,
+			"message": "SEGUIDA"
+		},
+		{
+			"tic": 10667,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKKKKKKKK"
+		},
+		{
+			"tic": 10772,
+			"type": "chat",
+			"pid": 0,
+			"message": "EU VI VC SUBINDO LA"
+		},
+		{
+			"tic": 10984,
+			"type": "chat",
+			"pid": 1,
+			"message": "E SEM TAB"
+		},
+		{
+			"tic": 11089,
+			"type": "chat",
+			"pid": 0,
+			"message": "SERIO"
+		},
+		{
+			"tic": 11160,
+			"type": "chat",
+			"pid": 1,
+			"message": "SIOM"
+		},
+		{
+			"tic": 11162,
+			"type": "chat",
+			"pid": 0,
+			"message": "EU N COSNIGO KKKK"
+		},
+		{
+			"tic": 11395,
+			"type": "chat",
+			"pid": 2,
+			"message": "UE"
+		},
+		{
+			"tic": 11395,
+			"type": "chat",
+			"pid": 0,
+			"message": "TRAVED"
+		},
+		{
+			"tic": 11395,
+			"type": "chat",
+			"pid": 3,
+			"message": "PADER QUIT"
+		},
+		{
+			"tic": 11395,
+			"type": "rts",
+			"pid": 0,
+			"message": "bolsonaro_0.rts:2"
+		}
+	],
+	"Obituaries": []
+}

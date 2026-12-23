@@ -1,0 +1,85 @@
+{
+	"Id": "fa4e87fd76b18a8dceb23e099fca4a76057496dda37228d73e7f561b53014a13",
+	"Name": "proDuke(v0.3) 2026.02.05 22h54m45s tdmctf_hollywood TDM [BLUE{ZECHIBATA(0)}].dmo",
+	"Inputs": 1322,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 2,
+	"Map": "TDMCTF_HOLLYWOOD",
+	"MapCRC": 3141075630,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 201884668,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "lard",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 3,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 497,
+	"StartDateTime": "2026-02-05 22:54:45",
+	"EndDateTime": "2026-02-05 22:55:04",
+	"Duration": "00:00:19",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 126,
+			"type": "chat",
+			"pid": 2,
+			"message": "HM NAO FOI AGR"
+		},
+		{
+			"tic": 129,
+			"type": "chat",
+			"pid": 0,
+			"message": "SEM OUT"
+		},
+		{
+			"tic": 348,
+			"type": "chat",
+			"pid": 0,
+			"message": "COLOCA TEAM 1 REU"
+		}
+	],
+	"Obituaries": []
+}

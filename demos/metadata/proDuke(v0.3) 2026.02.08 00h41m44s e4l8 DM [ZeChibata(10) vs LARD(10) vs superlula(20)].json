@@ -1,0 +1,259 @@
+{
+	"Id": "74ae65f81a3a28274a8f1e96017a3960fd693dbd4c74d877126e2936bb762934",
+	"Name": "proDuke(v0.3) 2026.02.08 00h41m44s e4l8 DM [ZeChibata(10) vs LARD(10) vs superlula(20)].dmo",
+	"Inputs": 72396,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 3,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 3021250992,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 10,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 10,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "superlula",
+			"Type": 0,
+			"Team": 1,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		}
+	],
+	"Tics": 24132,
+	"StartDateTime": "2026-02-08 00:41:44",
+	"EndDateTime": "2026-02-08 00:57:12",
+	"Duration": "00:15:28",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 3726,
+			"type": "chat",
+			"pid": 2,
+			"message": "?"
+		},
+		{
+			"tic": 3726,
+			"type": "chat",
+			"pid": 1,
+			"message": "EITA"
+		},
+		{
+			"tic": 3803,
+			"type": "chat",
+			"pid": 1,
+			"message": "ALOY"
+		},
+		{
+			"tic": 3821,
+			"type": "chat",
+			"pid": 1,
+			"message": "ALOU"
+		},
+		{
+			"tic": 3950,
+			"type": "chat",
+			"pid": 0,
+			"message": "EITA"
+		},
+		{
+			"tic": 3970,
+			"type": "chat",
+			"pid": 2,
+			"message": "OI"
+		},
+		{
+			"tic": 4105,
+			"type": "chat",
+			"pid": 2,
+			"message": "MEGA LAG"
+		},
+		{
+			"tic": 4478,
+			"type": "chat",
+			"pid": 1,
+			"message": "AS BOLAS"
+		},
+		{
+			"tic": 4566,
+			"type": "chat",
+			"pid": 1,
+			"message": "ESTAO VERMELHAS"
+		},
+		{
+			"tic": 4695,
+			"type": "chat",
+			"pid": 2,
+			"message": "AQUI TA VERDE"
+		},
+		{
+			"tic": 4758,
+			"type": "chat",
+			"pid": 1,
+			"message": "VOLTOU"
+		},
+		{
+			"tic": 4807,
+			"type": "chat",
+			"pid": 0,
+			"message": "AQYU VERDE"
+		},
+		{
+			"tic": 4983,
+			"type": "chat",
+			"pid": 1,
+			"message": "GO"
+		},
+		{
+			"tic": 5101,
+			"type": "chat",
+			"pid": 0,
+			"message": "SOCARA AS BOLAS"
+		},
+		{
+			"tic": 5154,
+			"type": "chat",
+			"pid": 0,
+			"message": "AGORA TA VERDE"
+		},
+		{
+			"tic": 11916,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 11989,
+			"type": "macro",
+			"pid": 0,
+			"message": "CHEETAH: Essa fase nao!! Vou qu@Z"
+		},
+		{
+			"tic": 23104,
+			"type": "chat",
+			"pid": 2,
+			"message": "ROX"
+		},
+		{
+			"tic": 23230,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH MTO TENSO PARA MIM"
+		},
+		{
+			"tic": 23255,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAS OK"
+		},
+		{
+			"tic": 23295,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAIS UMA"
+		},
+		{
+			"tic": 23335,
+			"type": "chat",
+			"pid": 2,
+			"message": "MAS EH FFA"
+		},
+		{
+			"tic": 23344,
+			"type": "chat",
+			"pid": 1,
+			"message": "QUAL MAPA"
+		},
+		{
+			"tic": 23553,
+			"type": "chat",
+			"pid": 0,
+			"message": "SIM DIGO DO NIVEL"
+		},
+		{
+			"tic": 23600,
+			"type": "chat",
+			"pid": 2,
+			"message": "FFA NAO EH TRANQUILEX?"
+		},
+		{
+			"tic": 23646,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAS ATE Q FUI BEM"
+		},
+		{
+			"tic": 23696,
+			"type": "chat",
+			"pid": 1,
+			"message": "HJ POSSO ATEH TARDE"
+		},
+		{
+			"tic": 23741,
+			"type": "chat",
+			"pid": 0,
+			"message": "SIM EH"
+		},
+		{
+			"tic": 23872,
+			"type": "chat",
+			"pid": 0,
+			"message": "VAMOS MAIS, POREM"
+		},
+		{
+			"tic": 23926,
+			"type": "chat",
+			"pid": 0,
+			"message": "FASES MELHORES"
+		},
+		{
+			"tic": 24003,
+			"type": "chat",
+			"pid": 2,
+			"message": "PO PARAH PO PARAH ( BY PADER)"
+		},
+		{
+			"tic": 24008,
+			"type": "chat",
+			"pid": 0,
+			"message": "OSIRIS, RED...."
+		}
+	],
+	"Obituaries": []
+}

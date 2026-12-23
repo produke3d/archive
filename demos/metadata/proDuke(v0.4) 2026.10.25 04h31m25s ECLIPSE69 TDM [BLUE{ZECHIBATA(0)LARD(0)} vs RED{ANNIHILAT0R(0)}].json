@@ -1,0 +1,85 @@
+{
+	"Id": "b3012c6989ca1be5fb6a97bb28324af10561a90856ccab0135c4b65d803d1694",
+	"Name": "proDuke(v0.4) 2026.10.25 04h31m25s ECLIPSE69 TDM [BLUE{ZECHIBATA(0)LARD(0)} vs RED{ANNIHILAT0R(0)}].dmo",
+	"Inputs": 1806,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 2,
+	"Map": "ECLIPSE69",
+	"MapCRC": 1485604142,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ANNIHILAT0R",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 3,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 602,
+	"StartDateTime": "2026-10-25 04:31:25",
+	"EndDateTime": "2026-10-25 04:31:48",
+	"Duration": "00:00:23",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 152,
+			"type": "chat",
+			"pid": 2,
+			"message": "ZE VAI RED"
+		},
+		{
+			"tic": 197,
+			"type": "chat",
+			"pid": 2,
+			"message": "VOU BLUE"
+		},
+		{
+			"tic": 400,
+			"type": "chat",
+			"pid": 0,
+			"message": "FEITO"
+		}
+	],
+	"Obituaries": []
+}

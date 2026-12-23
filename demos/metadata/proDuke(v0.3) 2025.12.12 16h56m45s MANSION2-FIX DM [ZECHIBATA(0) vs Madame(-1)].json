@@ -1,0 +1,69 @@
+{
+	"Id": "5b45494a19d85864edbcbea430f3feaa9aaba146b45a844fab9c3bb7891f2911",
+	"Name": "proDuke(v0.3) 2025.12.12 16h56m45s MANSION2-FIX DM [ZECHIBATA(0) vs Madame(-1)].dmo",
+	"Inputs": 571,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "MANSION2-FIX",
+	"MapCRC": 2858509641,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 517116,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "Madame",
+			"Type": 0,
+			"Team": 4,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": -1,
+			"Winner": false
+		}
+	],
+	"Tics": 338,
+	"StartDateTime": "2025-12-12 16:56:45",
+	"EndDateTime": "2025-12-12 16:56:58",
+	"Duration": "00:00:13",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 112,
+			"type": "chat",
+			"pid": 0,
+			"message": "MATA O OUTRO"
+		},
+		{
+			"tic": 184,
+			"type": "chat",
+			"pid": 0,
+			"message": "AO INVES DE SI MESMO"
+		}
+	],
+	"Obituaries": []
+}

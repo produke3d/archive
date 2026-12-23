@@ -1,0 +1,83 @@
+{
+	"Id": "afa41c28506e4558f04bc8990aedc49a07b4a39e2b4a957aea9a146b6d635aea",
+	"Name": "proDuke(v0.3) 2026.01.02 22h55m25s MANSION2-FIX DM [PaDer(20) vs ZeChibata(5) vs reu(16) vs LARD(12)].dmo",
+	"Inputs": 46604,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "MANSION2-FIX",
+	"MapCRC": 2858509641,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 4228092,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 1,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 2,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 2,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 5,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 16,
+			"Winner": false
+		},
+		{
+			"Id": 4,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 12,
+			"Winner": false
+		}
+	],
+	"Tics": 11651,
+	"StartDateTime": "2026-01-02 22:55:25",
+	"EndDateTime": "2026-01-02 23:02:53",
+	"Duration": "00:07:28",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 11606,
+			"type": "chat",
+			"pid": 3,
+			"message": "FODA"
+		}
+	],
+	"Obituaries": []
+}

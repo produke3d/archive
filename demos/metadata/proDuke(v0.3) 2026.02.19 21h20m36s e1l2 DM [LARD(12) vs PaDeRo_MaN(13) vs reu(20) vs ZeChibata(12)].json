@@ -1,0 +1,407 @@
+{
+	"Id": "7fd1b7a39d19343b91d2c03ef47b5e07a602a076cf2ac0699a7a064f15f56121",
+	"Name": "proDuke(v0.3) 2026.02.19 21h20m36s e1l2 DM [LARD(12) vs PaDeRo_MaN(13) vs reu(20) vs ZeChibata(12)].dmo",
+	"Inputs": 127656,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 1,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2725301659,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 50172,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 12,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PaDeRo_MaN",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 13,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 3,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 12,
+			"Winner": false
+		}
+	],
+	"Tics": 31914,
+	"StartDateTime": "2026-02-19 21:20:36",
+	"EndDateTime": "2026-02-19 21:41:03",
+	"Duration": "00:20:27",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 1096,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKCARALHO"
+		},
+		{
+			"tic": 1147,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKKKKK"
+		},
+		{
+			"tic": 2043,
+			"type": "chat",
+			"pid": 0,
+			"message": "TALOCO"
+		},
+		{
+			"tic": 2094,
+			"type": "chat",
+			"pid": 0,
+			"message": "PISTOL N DA"
+		},
+		{
+			"tic": 2128,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKK"
+		},
+		{
+			"tic": 5941,
+			"type": "chat",
+			"pid": 1,
+			"message": "CUCUCU"
+		},
+		{
+			"tic": 6014,
+			"type": "macro",
+			"pid": 0,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 6943,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH\u001f\u001b"
+		},
+		{
+			"tic": 6943,
+			"type": "macro",
+			"pid": 1,
+			"message": "HAHAHA VC E FRACO..."
+		},
+		{
+			"tic": 6948,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH$\u001b"
+		},
+		{
+			"tic": 6948,
+			"type": "macro",
+			"pid": 1,
+			"message": "HAHAHA VC E FRACO..."
+		},
+		{
+			"tic": 7024,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKKKKK"
+		},
+		{
+			"tic": 7499,
+			"type": "chat",
+			"pid": 1,
+			"message": "EU QUIS"
+		},
+		{
+			"tic": 8937,
+			"type": "chat",
+			"pid": 2,
+			"message": "CARAI"
+		},
+		{
+			"tic": 13244,
+			"type": "macro",
+			"pid": 0,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 13249,
+			"type": "macro",
+			"pid": 0,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 13253,
+			"type": "macro",
+			"pid": 0,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 13257,
+			"type": "macro",
+			"pid": 0,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 13459,
+			"type": "chat",
+			"pid": 1,
+			"message": "16 LIFE"
+		},
+		{
+			"tic": 13644,
+			"type": "chat",
+			"pid": 3,
+			"message": "KK "
+		},
+		{
+			"tic": 14222,
+			"type": "chat",
+			"pid": 3,
+			"message": "TA MTO RAPIDO"
+		},
+		{
+			"tic": 14392,
+			"type": "macro",
+			"pid": 0,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 14397,
+			"type": "macro",
+			"pid": 0,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 14401,
+			"type": "macro",
+			"pid": 0,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 14405,
+			"type": "macro",
+			"pid": 0,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 15168,
+			"type": "chat",
+			"pid": 0,
+			"message": "EITA"
+		},
+		{
+			"tic": 15233,
+			"type": "chat",
+			"pid": 0,
+			"message": "BUG DETECTED"
+		},
+		{
+			"tic": 15340,
+			"type": "chat",
+			"pid": 2,
+			"message": "OQ"
+		},
+		{
+			"tic": 15371,
+			"type": "chat",
+			"pid": 0,
+			"message": "SE LIGA"
+		},
+		{
+			"tic": 15480,
+			"type": "chat",
+			"pid": 0,
+			"message": "AQUI"
+		},
+		{
+			"tic": 15516,
+			"type": "chat",
+			"pid": 0,
+			"message": "TA BLOCK"
+		},
+		{
+			"tic": 15749,
+			"type": "chat",
+			"pid": 0,
+			"message": "SE MOVE"
+		},
+		{
+			"tic": 15782,
+			"type": "chat",
+			"pid": 0,
+			"message": "DAQUI"
+		},
+		{
+			"tic": 15809,
+			"type": "chat",
+			"pid": 0,
+			"message": "PRA CA"
+		},
+		{
+			"tic": 15818,
+			"type": "chat",
+			"pid": 2,
+			"message": "DEV SE DO MAPA"
+		},
+		{
+			"tic": 15905,
+			"type": "chat",
+			"pid": 2,
+			"message": "EU VI"
+		},
+		{
+			"tic": 16245,
+			"type": "chat",
+			"pid": 0,
+			"message": "EM GREGO"
+		},
+		{
+			"tic": 16311,
+			"type": "chat",
+			"pid": 0,
+			"message": "ESTREGIIIA"
+		},
+		{
+			"tic": 16487,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAS TA BUIGADO MESMO"
+		},
+		{
+			"tic": 16512,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKK"
+		},
+		{
+			"tic": 17470,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHCD"
+		},
+		{
+			"tic": 17475,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHHD"
+		},
+		{
+			"tic": 17480,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHMD"
+		},
+		{
+			"tic": 17485,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH³D"
+		},
+		{
+			"tic": 17587,
+			"type": "chat",
+			"pid": 1,
+			"message": "\\CUCUCU"
+		},
+		{
+			"tic": 17614,
+			"type": "chat",
+			"pid": 1,
+			"message": ""
+		},
+		{
+			"tic": 19032,
+			"type": "chat",
+			"pid": 1,
+			"message": "ME PERDI"
+		},
+		{
+			"tic": 19081,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKK"
+		},
+		{
+			"tic": 21993,
+			"type": "macro",
+			"pid": 0,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 22504,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKK BOA"
+		},
+		{
+			"tic": 22649,
+			"type": "chat",
+			"pid": 1,
+			"message": "CUICU"
+		},
+		{
+			"tic": 22762,
+			"type": "chat",
+			"pid": 3,
+			"message": "ME TREMI AQUI KK"
+		},
+		{
+			"tic": 24474,
+			"type": "chat",
+			"pid": 2,
+			"message": "PQP"
+		},
+		{
+			"tic": 31456,
+			"type": "chat",
+			"pid": 3,
+			"message": "MKAS RESISTI"
+		},
+		{
+			"tic": 31563,
+			"type": "chat",
+			"pid": 3,
+			"message": "MAIS UMA E VOU DESCANSED"
+		}
+	],
+	"Obituaries": []
+}

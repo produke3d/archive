@@ -1,0 +1,231 @@
+{
+	"Id": "d2412685cd373d2acea756d6692a5f59f0e56ee629edd98444ba091a9820816a",
+	"Name": "proDuke(v0.3.1) 2026.05.27 21h18m36s ROCH4 SURV [ZE_CHIBATA(20) vs reu(14)].dmo",
+	"Inputs": 15388,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 4,
+	"Mode": 6,
+	"Map": "ROCH4",
+	"MapCRC": 1195036922,
+	"ScoreLimit": 0,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 268471049,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 0,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 3,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 7694,
+	"StartDateTime": "2026-05-27 21:18:36",
+	"EndDateTime": "2026-05-27 21:23:31",
+	"Duration": "00:04:55",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 151,
+			"type": "chat",
+			"pid": 1,
+			"message": "SEM VIDAS HEIN"
+		},
+		{
+			"tic": 200,
+			"type": "chat",
+			"pid": 1,
+			"message": "MORREU LASCOU"
+		},
+		{
+			"tic": 668,
+			"type": "chat",
+			"pid": 0,
+			"message": "TA LISO"
+		},
+		{
+			"tic": 740,
+			"type": "chat",
+			"pid": 1,
+			"message": "SIM"
+		},
+		{
+			"tic": 3350,
+			"type": "chat",
+			"pid": 1,
+			"message": "\\PUTA Q PARIU"
+		},
+		{
+			"tic": 3491,
+			"type": "chat",
+			"pid": 1,
+			"message": "NAO SABIA Q IA ME MATAR KKKK"
+		},
+		{
+			"tic": 3538,
+			"type": "chat",
+			"pid": 1,
+			"message": "TAVA LA LONGE"
+		},
+		{
+			"tic": 3538,
+			"type": "chat",
+			"pid": 0,
+			"message": "VIX"
+		},
+		{
+			"tic": 3894,
+			"type": "chat",
+			"pid": 1,
+			"message": "VAI Q EH COM VC"
+		},
+		{
+			"tic": 4000,
+			"type": "chat",
+			"pid": 1,
+			"message": "EU VACILEI KKKKK"
+		},
+		{
+			"tic": 4206,
+			"type": "chat",
+			"pid": 1,
+			"message": "TU TA COM O CARD YELLOW"
+		},
+		{
+			"tic": 4274,
+			"type": "chat",
+			"pid": 0,
+			"message": "OCURANDO CHAVE AAMRELA"
+		},
+		{
+			"tic": 4299,
+			"type": "chat",
+			"pid": 0,
+			"message": "SIM"
+		},
+		{
+			"tic": 4308,
+			"type": "chat",
+			"pid": 1,
+			"message": "DESCE ALI"
+		},
+		{
+			"tic": 4789,
+			"type": "chat",
+			"pid": 1,
+			"message": "TO ASSITINDO KK"
+		},
+		{
+			"tic": 5871,
+			"type": "chat",
+			"pid": 1,
+			"message": "CUIDADO AI KKKK"
+		},
+		{
+			"tic": 6380,
+			"type": "chat",
+			"pid": 1,
+			"message": "TEM UM SECRET AI"
+		},
+		{
+			"tic": 6415,
+			"type": "chat",
+			"pid": 1,
+			"message": "ALA"
+		},
+		{
+			"tic": 6483,
+			"type": "chat",
+			"pid": 1,
+			"message": "BURACO"
+		},
+		{
+			"tic": 6509,
+			"type": "chat",
+			"pid": 1,
+			"message": "PARED"
+		},
+		{
+			"tic": 6546,
+			"type": "chat",
+			"pid": 1,
+			"message": "Q EU ABNRI"
+		},
+		{
+			"tic": 7037,
+			"type": "chat",
+			"pid": 1,
+			"message": "CONSEG LER"
+		},
+		{
+			"tic": 7115,
+			"type": "chat",
+			"pid": 1,
+			"message": "OQ EU FALO?"
+		},
+		{
+			"tic": 7137,
+			"type": "chat",
+			"pid": 0,
+			"message": "SIM"
+		},
+		{
+			"tic": 7220,
+			"type": "chat",
+			"pid": 1,
+			"message": "AI"
+		},
+		{
+			"tic": 7250,
+			"type": "chat",
+			"pid": 1,
+			"message": "AE"
+		},
+		{
+			"tic": 7530,
+			"type": "chat",
+			"pid": 0,
+			"message": "KK"
+		},
+		{
+			"tic": 7585,
+			"type": "chat",
+			"pid": 1,
+			"message": "BOM EHA VIDA KKKKK"
+		},
+		{
+			"tic": 7648,
+			"type": "chat",
+			"pid": 1,
+			"message": "VM, D VOOLTA"
+		}
+	],
+	"Obituaries": []
+}

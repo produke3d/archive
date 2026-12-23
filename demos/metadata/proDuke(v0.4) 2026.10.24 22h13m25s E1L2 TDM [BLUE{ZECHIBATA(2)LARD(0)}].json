@@ -1,0 +1,205 @@
+{
+	"Id": "17a498750f8981733be532a82e90c10473e7ba282a0e8cfe24c873205fc0629c",
+	"Name": "proDuke(v0.4) 2026.10.24 22h13m25s E1L2 TDM [BLUE{ZECHIBATA(2)LARD(0)}].dmo",
+	"Inputs": 13089,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 1,
+	"Skill": 2,
+	"Mode": 2,
+	"Map": null,
+	"MapCRC": 2725301659,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 201884668,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PADER 3.0",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "PODA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 3,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 3625,
+	"StartDateTime": "2026-10-24 22:13:25",
+	"EndDateTime": "2026-10-24 22:15:44",
+	"Duration": "00:02:19",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 223,
+			"type": "chat",
+			"pid": 3,
+			"message": "AGORA PADER QUITA"
+		},
+		{
+			"tic": 305,
+			"type": "rts",
+			"pid": 0,
+			"message": "padero_1.rts:0xdb7852c3:-1"
+		},
+		{
+			"tic": 2356,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH"
+		},
+		{
+			"tic": 2367,
+			"type": "macro",
+			"pid": 1,
+			"message": "HAHAHA VC E FRACO..."
+		},
+		{
+			"tic": 2371,
+			"type": "macro",
+			"pid": 1,
+			"message": "HAHAHA VC E FRACO..."
+		},
+		{
+			"tic": 2524,
+			"type": "chat",
+			"pid": 0,
+			"message": "VIX"
+		},
+		{
+			"tic": 3120,
+			"type": "chat",
+			"pid": 3,
+			"message": "BAH"
+		},
+		{
+			"tic": 3247,
+			"type": "chat",
+			"pid": 0,
+			"message": "ELE TEVE Q SAIR"
+		},
+		{
+			"tic": 3266,
+			"type": "chat",
+			"pid": 1,
+			"message": "Q DEU"
+		},
+		{
+			"tic": 3284,
+			"type": "chat",
+			"pid": 0,
+			"message": "DE TUDO"
+		},
+		{
+			"tic": 3397,
+			"type": "chat",
+			"pid": 0,
+			"message": "ACHO Q FAMILIA"
+		},
+		{
+			"tic": 3521,
+			"type": "chat",
+			"pid": 0,
+			"message": "PQ ELE NAO JOGA ASSIM"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 745,
+			"pid": 2,
+			"kid": 3,
+			"type": 5,
+			"frozen": 0,
+			"sect": 130,
+			"x": 5335,
+			"y": 37771,
+			"z": 33855
+		},
+		{
+			"tic": 763,
+			"pid": 3,
+			"kid": 3,
+			"type": 5,
+			"frozen": 0,
+			"sect": 216,
+			"x": 2179,
+			"y": 39994,
+			"z": 6258
+		},
+		{
+			"tic": 2095,
+			"pid": 2,
+			"kid": 0,
+			"type": 6,
+			"frozen": 0,
+			"sect": 239,
+			"x": -5321,
+			"y": 19000,
+			"z": -435
+		},
+		{
+			"tic": 2302,
+			"pid": 3,
+			"kid": 1,
+			"type": 3,
+			"frozen": 0,
+			"sect": 179,
+			"x": -5417,
+			"y": 34597,
+			"z": -17478
+		},
+		{
+			"tic": 2867,
+			"pid": 1,
+			"kid": 0,
+			"type": 6,
+			"frozen": 0,
+			"sect": 65,
+			"x": -1316,
+			"y": 677,
+			"z": -932
+		}
+	]
+}

@@ -1,0 +1,221 @@
+{
+	"Id": "8016493dbb3692ac3287e9cacbb288c9f22acf61d75ff7d6a914fe6f92dab647",
+	"Name": "proDuke(v0.3) 2026.02.09 22h01m49s e4l2 TDM [BLUE{REU(1)Pader(0)} vs RED{rb(0)lard(0)}].dmo",
+	"Inputs": 8252,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 3,
+	"Level": 1,
+	"Skill": 0,
+	"Mode": 2,
+	"Map": null,
+	"MapCRC": 2286715019,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 201884668,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "rb",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "Pader",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "lard",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 2063,
+	"StartDateTime": "2026-02-09 22:01:49",
+	"EndDateTime": "2026-02-09 22:03:08",
+	"Duration": "00:01:19",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 293,
+			"type": "chat",
+			"pid": 0,
+			"message": "Q"
+		},
+		{
+			"tic": 467,
+			"type": "chat",
+			"pid": 2,
+			"message": "PERA AQUI SO TA BLUE E RED"
+		},
+		{
+			"tic": 525,
+			"type": "chat",
+			"pid": 2,
+			"message": "SEM NOME"
+		},
+		{
+			"tic": 656,
+			"type": "chat",
+			"pid": 0,
+			"message": "SIM PADER"
+		},
+		{
+			"tic": 713,
+			"type": "chat",
+			"pid": 0,
+			"message": "PQ NOVAMENTE"
+		},
+		{
+			"tic": 762,
+			"type": "chat",
+			"pid": 0,
+			"message": "VC SAIU FUSANDO"
+		},
+		{
+			"tic": 774,
+			"type": "chat",
+			"pid": 3,
+			"message": "VC COLOCOU MINIMAL"
+		},
+		{
+			"tic": 840,
+			"type": "chat",
+			"pid": 0,
+			"message": "NAS OPCOES"
+		},
+		{
+			"tic": 888,
+			"type": "chat",
+			"pid": 0,
+			"message": "SEM SABER OQ SAO"
+		},
+		{
+			"tic": 1148,
+			"type": "chat",
+			"pid": 3,
+			"message": "DPS VC ARRUMA ISSO PADER"
+		},
+		{
+			"tic": 1179,
+			"type": "chat",
+			"pid": 3,
+			"message": "PORRA"
+		},
+		{
+			"tic": 1244,
+			"type": "chat",
+			"pid": 0,
+			"message": "... VAI LA EM"
+		},
+		{
+			"tic": 1248,
+			"type": "chat",
+			"pid": 1,
+			"message": "TA CERTO OS TIME PADER"
+		},
+		{
+			"tic": 1332,
+			"type": "chat",
+			"pid": 2,
+			"message": "OK"
+		},
+		{
+			"tic": 1353,
+			"type": "chat",
+			"pid": 3,
+			"message": "N FICA PAUSANDO POR BOBAGEM"
+		},
+		{
+			"tic": 1381,
+			"type": "chat",
+			"pid": 2,
+			"message": ""
+		},
+		{
+			"tic": 1454,
+			"type": "chat",
+			"pid": 0,
+			"message": "TA DPS EPXLICO"
+		},
+		{
+			"tic": 1505,
+			"type": "chat",
+			"pid": 0,
+			"message": "GO"
+		},
+		{
+			"tic": 1664,
+			"type": "chat",
+			"pid": 2,
+			"message": "MAS TAVA ERRADO POOW"
+		},
+		{
+			"tic": 1743,
+			"type": "chat",
+			"pid": 0,
+			"message": "SIM"
+		},
+		{
+			"tic": 1764,
+			"type": "chat",
+			"pid": 2,
+			"message": "N E BOBAGEM"
+		},
+		{
+			"tic": 1807,
+			"type": "chat",
+			"pid": 0,
+			"message": "VC OCNFIGUROU ERRADO"
+		},
+		{
+			"tic": 1820,
+			"type": "chat",
+			"pid": 3,
+			"message": "N TA ERRADO"
+		},
+		{
+			"tic": 1888,
+			"type": "chat",
+			"pid": 2,
+			"message": "VAI "
+		}
+	],
+	"Obituaries": []
+}

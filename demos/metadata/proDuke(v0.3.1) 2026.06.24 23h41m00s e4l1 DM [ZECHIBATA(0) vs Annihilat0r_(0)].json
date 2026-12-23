@@ -1,0 +1,105 @@
+{
+	"Id": "a6e1dc4e8431e732be88c5b5bcdb5f398c4c3da8cf86d2381a237b9acd93a906",
+	"Name": "proDuke(v0.3.1) 2026.06.24 23h41m00s e4l1 DM [ZECHIBATA(0) vs Annihilat0r_(0)].dmo",
+	"Inputs": 2480,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 3,
+	"Level": 0,
+	"Skill": 4,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 3002313520,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "Annihilat0r_",
+			"Type": 0,
+			"Team": 0,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 1240,
+	"StartDateTime": "2026-06-24 23:41:00",
+	"EndDateTime": "2026-06-24 23:41:47",
+	"Duration": "00:00:47",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 141,
+			"type": "chat",
+			"pid": 1,
+			"message": "DEU CERTO"
+		},
+		{
+			"tic": 193,
+			"type": "chat",
+			"pid": 1,
+			"message": "SERA"
+		},
+		{
+			"tic": 276,
+			"type": "chat",
+			"pid": 0,
+			"message": "TA RESOAWB AUTO"
+		},
+		{
+			"tic": 365,
+			"type": "chat",
+			"pid": 0,
+			"message": "SE ALGUEM MATAR ALGUEM"
+		},
+		{
+			"tic": 472,
+			"type": "chat",
+			"pid": 0,
+			"message": "VC NASCE SEM APERTAR"
+		},
+		{
+			"tic": 509,
+			"type": "chat",
+			"pid": 0,
+			"message": "ESPACO"
+		},
+		{
+			"tic": 1131,
+			"type": "chat",
+			"pid": 1,
+			"message": "COLOCA O MAPA IOD"
+		},
+		{
+			"tic": 1207,
+			"type": "chat",
+			"pid": 1,
+			"message": "MAIS FACIL TESTAR"
+		}
+	],
+	"Obituaries": []
+}

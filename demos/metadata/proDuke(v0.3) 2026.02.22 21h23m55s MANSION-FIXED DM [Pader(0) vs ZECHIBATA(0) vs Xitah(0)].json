@@ -1,0 +1,66 @@
+{
+	"Id": "f4325f74b2f5cc4f0bb231b8c7a96ea36aa821a06a88cc553f1e918e3bb12b9b",
+	"Name": "proDuke(v0.3) 2026.02.22 21h23m55s MANSION-FIXED DM [Pader(0) vs ZECHIBATA(0) vs Xitah(0)].dmo",
+	"Inputs": 498,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 32,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 0,
+	"SessionFlags": 24,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "Pader",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "Xitah",
+			"Type": 0,
+			"Team": 1,
+			"Color": 3,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 166,
+	"StartDateTime": "2026-02-22 21:23:55",
+	"EndDateTime": "2026-02-22 21:24:01",
+	"Duration": "00:00:06",
+	"Finished": false,
+	"Chat": [],
+	"Obituaries": []
+}

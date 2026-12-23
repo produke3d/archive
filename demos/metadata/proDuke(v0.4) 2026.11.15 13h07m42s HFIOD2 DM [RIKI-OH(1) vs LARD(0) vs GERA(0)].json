@@ -1,0 +1,109 @@
+{
+	"Id": "3b3622e858c3711e02676aa3a07aff330afa68ee1be8497a0554ba822696d934",
+	"Name": "proDuke(v0.4) 2026.11.15 13h07m42s HFIOD2 DM [RIKI-OH(1) vs LARD(0) vs GERA(0)].dmo",
+	"Inputs": 2769,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 1,
+	"Mode": 0,
+	"Map": "HFIOD2",
+	"MapCRC": 3450001864,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 115708,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "RIKI-OH",
+			"Type": 0,
+			"Team": 1,
+			"Color": 16,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "GERA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 923,
+	"StartDateTime": "2026-11-15 13:07:42",
+	"EndDateTime": "2026-11-15 13:08:17",
+	"Duration": "00:00:35",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 476,
+			"type": "chat",
+			"pid": 1,
+			"message": "DELIGHTFULL LATENCY"
+		},
+		{
+			"tic": 610,
+			"type": "chat",
+			"pid": 0,
+			"message": "DAMN LMAO"
+		},
+		{
+			"tic": 681,
+			"type": "chat",
+			"pid": 0,
+			"message": "INSANE LAG"
+		},
+		{
+			"tic": 820,
+			"type": "chat",
+			"pid": 2,
+			"message": ""
+		},
+		{
+			"tic": 864,
+			"type": "chat",
+			"pid": 0,
+			"message": "IM FLYING"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 323,
+			"pid": 1,
+			"kid": 0,
+			"type": 3,
+			"frozen": 0,
+			"sect": 329,
+			"x": 14669,
+			"y": -11164,
+			"z": -33859
+		}
+	]
+}

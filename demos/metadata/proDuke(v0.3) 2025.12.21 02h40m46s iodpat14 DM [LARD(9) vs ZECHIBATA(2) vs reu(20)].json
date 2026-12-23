@@ -1,0 +1,157 @@
+{
+	"Id": "c418e04898ff2e8d3cbde2c2277091fa8f8f3de013600927381dff1ef162c713",
+	"Name": "proDuke(v0.3) 2025.12.21 02h40m46s iodpat14 DM [LARD(9) vs ZECHIBATA(2) vs reu(20)].dmo",
+	"Inputs": 46069,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "IODPAT14",
+	"MapCRC": 449233672,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 99324,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 9,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		}
+	],
+	"Tics": 15438,
+	"StartDateTime": "2025-12-21 02:40:46",
+	"EndDateTime": "2025-12-21 02:50:39",
+	"Duration": "00:09:53",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 178,
+			"type": "chat",
+			"pid": 0,
+			"message": "PERA"
+		},
+		{
+			"tic": 180,
+			"type": "chat",
+			"pid": 1,
+			"message": "ISSO ACHO"
+		},
+		{
+			"tic": 361,
+			"type": "chat",
+			"pid": 0,
+			"message": "ESSA EH OUTRA VERSAO"
+		},
+		{
+			"tic": 438,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAS EH A MESMA"
+		},
+		{
+			"tic": 568,
+			"type": "chat",
+			"pid": 0,
+			"message": "SO TEM 1 SALA A MAIS"
+		},
+		{
+			"tic": 645,
+			"type": "chat",
+			"pid": 0,
+			"message": "AQUI ZE"
+		},
+		{
+			"tic": 723,
+			"type": "chat",
+			"pid": 0,
+			"message": "PRA SAIR DESSA BOSTA"
+		},
+		{
+			"tic": 1040,
+			"type": "chat",
+			"pid": 1,
+			"message": "TEM UMAS ESCADAS"
+		},
+		{
+			"tic": 1063,
+			"type": "chat",
+			"pid": 1,
+			"message": "SAI"
+		},
+		{
+			"tic": 15024,
+			"type": "chat",
+			"pid": 0,
+			"message": "GG"
+		},
+		{
+			"tic": 15095,
+			"type": "chat",
+			"pid": 2,
+			"message": "GG"
+		},
+		{
+			"tic": 15138,
+			"type": "chat",
+			"pid": 1,
+			"message": "GG"
+		},
+		{
+			"tic": 15176,
+			"type": "chat",
+			"pid": 1,
+			"message": "CANSED"
+		},
+		{
+			"tic": 15261,
+			"type": "chat",
+			"pid": 0,
+			"message": "NICE"
+		},
+		{
+			"tic": 15319,
+			"type": "chat",
+			"pid": 0,
+			"message": "SEM OUTS"
+		}
+	],
+	"Obituaries": []
+}

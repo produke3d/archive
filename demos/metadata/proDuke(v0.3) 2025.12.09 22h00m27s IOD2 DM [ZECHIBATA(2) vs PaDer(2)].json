@@ -1,0 +1,56 @@
+{
+	"Id": "2a570d5d8bae5cfa993c34603410866f6d798e3e8b6671c28d1d937955dcceec",
+	"Name": "proDuke(v0.3) 2025.12.09 22h00m27s IOD2 DM [ZECHIBATA(2) vs PaDer(2)].dmo",
+	"Inputs": 3754,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "IOD2",
+	"MapCRC": 2973208575,
+	"ScoreLimit": 10,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 254972,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 5,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		}
+	],
+	"Tics": 1876,
+	"StartDateTime": "2025-12-09 22:00:27",
+	"EndDateTime": "2025-12-09 22:01:39",
+	"Duration": "00:01:12",
+	"Finished": false,
+	"Chat": [],
+	"Obituaries": []
+}

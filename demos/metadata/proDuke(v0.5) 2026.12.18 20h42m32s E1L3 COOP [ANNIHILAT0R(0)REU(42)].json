@@ -1,0 +1,427 @@
+{
+	"Id": "952a4e28bd3f97b13a7ee0bf4c1a17729d6b655e9f2bd3031d0c1d412ac7731c",
+	"Name": "proDuke(v0.5) 2026.12.18 20h42m32s E1L3 COOP [ANNIHILAT0R(0)REU(42)].dmo",
+	"Inputs": 21068,
+	"Version": 152,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 2,
+	"Skill": 3,
+	"Mode": 1,
+	"Map": null,
+	"MapCRC": 209447399,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 33545,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 0,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ANNIHILAT0R",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 1,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 42,
+			"Winner": false
+		}
+	],
+	"Tics": 10533,
+	"StartDateTime": "2026-12-18 20:42:32",
+	"EndDateTime": "2026-12-18 20:49:17",
+	"Duration": "00:06:45",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 506,
+			"type": "chat",
+			"pid": 0,
+			"message": "TA PERFEITO"
+		},
+		{
+			"tic": 997,
+			"type": "chat",
+			"pid": 1,
+			"message": "OP ROX EH Q"
+		},
+		{
+			"tic": 1037,
+			"type": "chat",
+			"pid": 1,
+			"message": "AS OUTLINES"
+		},
+		{
+			"tic": 1084,
+			"type": "chat",
+			"pid": 1,
+			"message": "Q O DRAL FEZ"
+		},
+		{
+			"tic": 1163,
+			"type": "chat",
+			"pid": 1,
+			"message": "TAO AINDA MAIS DAHORAS"
+		},
+		{
+			"tic": 1193,
+			"type": "chat",
+			"pid": 1,
+			"message": "PQ ANTES"
+		},
+		{
+			"tic": 1300,
+			"type": "chat",
+			"pid": 1,
+			"message": "ERA SOH PRA JOGO EM TIME"
+		},
+		{
+			"tic": 1372,
+			"type": "chat",
+			"pid": 1,
+			"message": "AMS ERA APELATIVO"
+		},
+		{
+			"tic": 1397,
+			"type": "chat",
+			"pid": 1,
+			"message": "DAI DPS"
+		},
+		{
+			"tic": 1453,
+			"type": "chat",
+			"pid": 1,
+			"message": "VIROU ALGO PRA USAR"
+		},
+		{
+			"tic": 1506,
+			"type": "chat",
+			"pid": 1,
+			"message": "COM DEMO PLAYUER"
+		},
+		{
+			"tic": 1538,
+			"type": "chat",
+			"pid": 1,
+			"message": "E AGORA"
+		},
+		{
+			"tic": 1616,
+			"type": "chat",
+			"pid": 1,
+			"message": "EH ALGO ROX PRO SPEC"
+		},
+		{
+			"tic": 1861,
+			"type": "chat",
+			"pid": 0,
+			"message": "KRA SEM PALAVRAS AQUI"
+		},
+		{
+			"tic": 1980,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH MUITO DOIDO VER O PLAYER"
+		},
+		{
+			"tic": 2063,
+			"type": "chat",
+			"pid": 0,
+			"message": "JOGANDO E VOANDO"
+		},
+		{
+			"tic": 2090,
+			"type": "chat",
+			"pid": 1,
+			"message": "SIM "
+		},
+		{
+			"tic": 2173,
+			"type": "chat",
+			"pid": 1,
+			"message": "NO DOOM JA TEM ISSO"
+		},
+		{
+			"tic": 2229,
+			"type": "chat",
+			"pid": 1,
+			"message": "A UNS 20 ANOS"
+		},
+		{
+			"tic": 2295,
+			"type": "chat",
+			"pid": 1,
+			"message": "DUKE ATRSADO TOTAL"
+		},
+		{
+			"tic": 4299,
+			"type": "chat",
+			"pid": 0,
+			"message": "FAZ UM TESTE"
+		},
+		{
+			"tic": 4365,
+			"type": "chat",
+			"pid": 0,
+			"message": "E MORRE"
+		},
+		{
+			"tic": 4501,
+			"type": "chat",
+			"pid": 0,
+			"message": "AQUI NO SQUISH"
+		},
+		{
+			"tic": 4756,
+			"type": "chat",
+			"pid": 1,
+			"message": "ONDE"
+		},
+		{
+			"tic": 4882,
+			"type": "chat",
+			"pid": 0,
+			"message": "NO SQUISH"
+		},
+		{
+			"tic": 5089,
+			"type": "chat",
+			"pid": 1,
+			"message": "ASSIM"
+		},
+		{
+			"tic": 5187,
+			"type": "chat",
+			"pid": 0,
+			"message": "DE BOAS"
+		},
+		{
+			"tic": 7278,
+			"type": "chat",
+			"pid": 0,
+			"message": "UM DUVIDA"
+		},
+		{
+			"tic": 7679,
+			"type": "chat",
+			"pid": 0,
+			"message": "QUANDO ESTA NO MODO GHOST"
+		},
+		{
+			"tic": 7722,
+			"type": "chat",
+			"pid": 0,
+			"message": "VOANDO"
+		},
+		{
+			"tic": 7824,
+			"type": "chat",
+			"pid": 0,
+			"message": "ELE ESCOLHE UM PLAYER"
+		},
+		{
+			"tic": 7910,
+			"type": "chat",
+			"pid": 0,
+			"message": "PRA SER UMA VISAO"
+		},
+		{
+			"tic": 8024,
+			"type": "chat",
+			"pid": 1,
+			"message": "ENTAO"
+		},
+		{
+			"tic": 8081,
+			"type": "chat",
+			"pid": 0,
+			"message": "POR ISSO"
+		},
+		{
+			"tic": 8103,
+			"type": "chat",
+			"pid": 1,
+			"message": "INTERNAMENTE"
+		},
+		{
+			"tic": 8135,
+			"type": "chat",
+			"pid": 1,
+			"message": "ISSO"
+		},
+		{
+			"tic": 8194,
+			"type": "chat",
+			"pid": 1,
+			"message": "INTERMANETE"
+		},
+		{
+			"tic": 8248,
+			"type": "chat",
+			"pid": 1,
+			"message": "EU TENH OQ SEMPRE"
+		},
+		{
+			"tic": 8317,
+			"type": "chat",
+			"pid": 1,
+			"message": "APONTAR PRA ALGUEM"
+		},
+		{
+			"tic": 8404,
+			"type": "chat",
+			"pid": 1,
+			"message": "SE NAO IA SER UMA DESGRACA"
+		},
+		{
+			"tic": 8465,
+			"type": "chat",
+			"pid": 1,
+			"message": "DE IMPLEMENTAR"
+		},
+		{
+			"tic": 8494,
+			"type": "chat",
+			"pid": 0,
+			"message": "SAKEI"
+		},
+		{
+			"tic": 8719,
+			"type": "chat",
+			"pid": 1,
+			"message": "EU FIZ Q"
+		},
+		{
+			"tic": 8772,
+			"type": "chat",
+			"pid": 1,
+			"message": "A MAIORIA DAS COISAS"
+		},
+		{
+			"tic": 8860,
+			"type": "chat",
+			"pid": 1,
+			"message": "NAO AFETARIA SUA VISAO"
+		},
+		{
+			"tic": 8921,
+			"type": "chat",
+			"pid": 1,
+			"message": "SE VC TIVER GHOST"
+		},
+		{
+			"tic": 8969,
+			"type": "chat",
+			"pid": 1,
+			"message": "MAAAS..."
+		},
+		{
+			"tic": 9069,
+			"type": "chat",
+			"pid": 1,
+			"message": "ESQUECI DOS MONSTROS DO NIGHT"
+		},
+		{
+			"tic": 9098,
+			"type": "chat",
+			"pid": 1,
+			"message": "PODE VER"
+		},
+		{
+			"tic": 9169,
+			"type": "chat",
+			"pid": 0,
+			"message": "SAKEI"
+		},
+		{
+			"tic": 9181,
+			"type": "chat",
+			"pid": 1,
+			"message": "Q A PALETA GERAL NAO MUDOU"
+		},
+		{
+			"tic": 9262,
+			"type": "chat",
+			"pid": 1,
+			"message": "SOH OS MONSTROS"
+		},
+		{
+			"tic": 9321,
+			"type": "chat",
+			"pid": 1,
+			"message": "REALMENTE ESQUECI"
+		},
+		{
+			"tic": 9391,
+			"type": "chat",
+			"pid": 1,
+			"message": "MAS EH EASY"
+		},
+		{
+			"tic": 9516,
+			"type": "chat",
+			"pid": 1,
+			"message": "UM IF ZINHO SIMPLES"
+		},
+		{
+			"tic": 9564,
+			"type": "chat",
+			"pid": 0,
+			"message": "KRA FODA D+"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 4520,
+			"pid": 1,
+			"kid": 1,
+			"type": 43,
+			"frozen": 0,
+			"sect": 440,
+			"x": 32165,
+			"y": 42337,
+			"z": 412416
+		},
+		{
+			"tic": 5025,
+			"pid": 1,
+			"kid": 1,
+			"type": 42,
+			"frozen": 0,
+			"sect": -1,
+			"x": 31865,
+			"y": 43687,
+			"z": -12052
+		},
+		{
+			"tic": 5485,
+			"pid": 1,
+			"kid": 1,
+			"type": 42,
+			"frozen": 0,
+			"sect": 330,
+			"x": 26014,
+			"y": 47833,
+			"z": 16383
+		}
+	]
+}

@@ -1,0 +1,83 @@
+{
+	"Id": "059fb0161fa5891576c40fb9a7295df5a8b04c855d0e38262edce592f4f70502",
+	"Name": "proDuke(v0.3.1) 2026.05.05 22h26m50s KARNAGE7 DM [REU(0) vs LARD(0) vs ZeChibata(0) vs PaDeR(0)].dmo",
+	"Inputs": 744,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "KARNAGE7",
+	"MapCRC": 2975596544,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 58364,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 4,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 186,
+	"StartDateTime": "2026-05-05 22:26:50",
+	"EndDateTime": "2026-05-05 22:26:57",
+	"Duration": "00:00:07",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 186,
+			"type": "chat",
+			"pid": 0,
+			"message": "EITA"
+		}
+	],
+	"Obituaries": []
+}

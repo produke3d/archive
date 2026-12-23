@@ -1,0 +1,121 @@
+{
+	"Id": "45c1722bc188d2c13047a24d423b9954309044125724ec63bf6e02ecfef2686c",
+	"Name": "proDuke(v0.3) 2025.12.24 21h13m13s mansion2-fix TDM [BLUE{LARD(6)} vs RED{rb(0)ZECHIBATA(0)}].dmo",
+	"Inputs": 10533,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 2,
+	"Map": "MANSION2-FIX",
+	"MapCRC": 2858509641,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 201884668,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "rb",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 6,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 3511,
+	"StartDateTime": "2025-12-24 21:13:13",
+	"EndDateTime": "2025-12-24 21:15:28",
+	"Duration": "00:02:15",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 968,
+			"type": "chat",
+			"pid": 1,
+			"message": "SEM OUT"
+		},
+		{
+			"tic": 1104,
+			"type": "chat",
+			"pid": 2,
+			"message": "VDD"
+		},
+		{
+			"tic": 1295,
+			"type": "chat",
+			"pid": 2,
+			"message": "CFG DO PADERO?"
+		},
+		{
+			"tic": 1385,
+			"type": "chat",
+			"pid": 1,
+			"message": "CERTEZA"
+		},
+		{
+			"tic": 3163,
+			"type": "chat",
+			"pid": 1,
+			"message": "PUTA MERDA"
+		},
+		{
+			"tic": 3266,
+			"type": "chat",
+			"pid": 2,
+			"message": "EITA"
+		},
+		{
+			"tic": 3327,
+			"type": "chat",
+			"pid": 2,
+			"message": "GUARDA ESSA DEMO"
+		},
+		{
+			"tic": 3433,
+			"type": "chat",
+			"pid": 1,
+			"message": "VAMO REINICIAR RESOLVE"
+		},
+		{
+			"tic": 3465,
+			"type": "chat",
+			"pid": 1,
+			"message": "SIM"
+		}
+	],
+	"Obituaries": []
+}

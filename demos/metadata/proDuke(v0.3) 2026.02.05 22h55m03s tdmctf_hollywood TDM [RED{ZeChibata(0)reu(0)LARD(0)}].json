@@ -1,0 +1,319 @@
+{
+	"Id": "240197b6ee9910f1c1def93d1d049fa14b6aa4d4eaee5053dbeef0d691829cac",
+	"Name": "proDuke(v0.3) 2026.02.05 22h55m03s tdmctf_hollywood TDM [RED{ZeChibata(0)reu(0)LARD(0)}].dmo",
+	"Inputs": 12600,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 2,
+	"Map": "TDMCTF_HOLLYWOOD",
+	"MapCRC": 3141075630,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 201884668,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 4200,
+	"StartDateTime": "2026-02-05 22:55:03",
+	"EndDateTime": "2026-02-05 22:57:44",
+	"Duration": "00:02:41",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 57,
+			"type": "chat",
+			"pid": 2,
+			"message": "EH"
+		},
+		{
+			"tic": 96,
+			"type": "chat",
+			"pid": 2,
+			"message": "SEI LA"
+		},
+		{
+			"tic": 410,
+			"type": "chat",
+			"pid": 1,
+			"message": "APOSTO  Q"
+		},
+		{
+			"tic": 475,
+			"type": "chat",
+			"pid": 1,
+			"message": "QUANDO EU DESCOBRIR"
+		},
+		{
+			"tic": 509,
+			"type": "chat",
+			"pid": 1,
+			"message": "O MOTIVO"
+		},
+		{
+			"tic": 545,
+			"type": "chat",
+			"pid": 1,
+			"message": "VOU PENSAR"
+		},
+		{
+			"tic": 582,
+			"type": "chat",
+			"pid": 1,
+			"message": "PUTZ"
+		},
+		{
+			"tic": 645,
+			"type": "chat",
+			"pid": 1,
+			"message": "NAO ACREDITO"
+		},
+		{
+			"tic": 724,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 793,
+			"type": "chat",
+			"pid": 2,
+			"message": "DEVE SER"
+		},
+		{
+			"tic": 896,
+			"type": "chat",
+			"pid": 2,
+			"message": "1 VARIAVEL COM SUJEIRA"
+		},
+		{
+			"tic": 935,
+			"type": "chat",
+			"pid": 2,
+			"message": "DE MEMORIA"
+		},
+		{
+			"tic": 1008,
+			"type": "chat",
+			"pid": 2,
+			"message": "POR ISSO Q EH TAO"
+		},
+		{
+			"tic": 1050,
+			"type": "chat",
+			"pid": 2,
+			"message": "ALEATORIO"
+		},
+		{
+			"tic": 1125,
+			"type": "chat",
+			"pid": 1,
+			"message": "EHG"
+		},
+		{
+			"tic": 1479,
+			"type": "chat",
+			"pid": 0,
+			"message": "C TEM OS BARRA 0"
+		},
+		{
+			"tic": 1746,
+			"type": "chat",
+			"pid": 0,
+			"message": "/0"
+		},
+		{
+			"tic": 1808,
+			"type": "chat",
+			"pid": 0,
+			"message": "AO CONTRARIO"
+		},
+		{
+			"tic": 1888,
+			"type": "chat",
+			"pid": 0,
+			"message": "A OUTRA BARRA NAO CONSIGO"
+		},
+		{
+			"tic": 1923,
+			"type": "chat",
+			"pid": 0,
+			"message": "DIGITAR"
+		},
+		{
+			"tic": 2012,
+			"type": "chat",
+			"pid": 1,
+			"message": "\\"
+		},
+		{
+			"tic": 2055,
+			"type": "chat",
+			"pid": 2,
+			"message": "\\\\"
+		},
+		{
+			"tic": 2153,
+			"type": "chat",
+			"pid": 0,
+			"message": "UE"
+		},
+		{
+			"tic": 2327,
+			"type": "chat",
+			"pid": 1,
+			"message": "\\/"
+		},
+		{
+			"tic": 2416,
+			"type": "chat",
+			"pid": 0,
+			"message": "\\"
+		},
+		{
+			"tic": 2498,
+			"type": "chat",
+			"pid": 0,
+			"message": "AH EH Q ELE MUDA TECLADO"
+		},
+		{
+			"tic": 2677,
+			"type": "chat",
+			"pid": 0,
+			"message": "A MINHA BARRA \\ EH"
+		},
+		{
+			"tic": 2715,
+			"type": "chat",
+			"pid": 1,
+			"message": "(.)(.)"
+		},
+		{
+			"tic": 2737,
+			"type": "chat",
+			"pid": 0,
+			"message": "DO LADO DO Z"
+		},
+		{
+			"tic": 2779,
+			"type": "chat",
+			"pid": 2,
+			"message": "//\\/\\/\\/\\/\\/\\"
+		},
+		{
+			"tic": 2914,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 3038,
+			"type": "team",
+			"pid": 0,
+			"message": "O.O"
+		},
+		{
+			"tic": 3286,
+			"type": "chat",
+			"pid": 0,
+			"message": "\\-/"
+		},
+		{
+			"tic": 3351,
+			"type": "chat",
+			"pid": 0,
+			"message": "TEM Q SER APIDO"
+		},
+		{
+			"tic": 3401,
+			"type": "chat",
+			"pid": 0,
+			"message": "O.O"
+		},
+		{
+			"tic": 3424,
+			"type": "chat",
+			"pid": 1,
+			"message": "AI"
+		},
+		{
+			"tic": 3506,
+			"type": "chat",
+			"pid": 1,
+			"message": "CONHECEM ESSE WARP"
+		},
+		{
+			"tic": 3542,
+			"type": "chat",
+			"pid": 0,
+			"message": "\\./"
+		},
+		{
+			"tic": 3683,
+			"type": "chat",
+			"pid": 1,
+			"message": "NO PROJETOR"
+		},
+		{
+			"tic": 3745,
+			"type": "chat",
+			"pid": 1,
+			"message": "Q MANDA PRO CORREDOR"
+		},
+		{
+			"tic": 3991,
+			"type": "chat",
+			"pid": 1,
+			"message": "XO POR TEAM 2"
+		},
+		{
+			"tic": 3991,
+			"type": "chat",
+			"pid": 2,
+			"message": "ONDE"
+		}
+	],
+	"Obituaries": []
+}

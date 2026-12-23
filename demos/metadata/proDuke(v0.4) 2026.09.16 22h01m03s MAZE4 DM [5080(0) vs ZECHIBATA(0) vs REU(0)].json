@@ -1,0 +1,73 @@
+{
+	"Id": "214a710b60a8617f0309c5f978aa4acc6a9185df432369a0111b1b1992700ce8",
+	"Name": "proDuke(v0.4) 2026.09.16 22h01m03s MAZE4 DM [5080(0) vs ZECHIBATA(0) vs REU(0)].dmo",
+	"Inputs": 320,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MAZE4",
+	"MapCRC": 183702118,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "5080",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 163,
+	"StartDateTime": "2026-09-16 22:01:03",
+	"EndDateTime": "2026-09-16 22:01:09",
+	"Duration": "00:00:06",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 20,
+			"type": "rts",
+			"pid": 2,
+			"message": "valbaizon_1.rts:0xcf6fc056:2"
+		}
+	],
+	"Obituaries": []
+}

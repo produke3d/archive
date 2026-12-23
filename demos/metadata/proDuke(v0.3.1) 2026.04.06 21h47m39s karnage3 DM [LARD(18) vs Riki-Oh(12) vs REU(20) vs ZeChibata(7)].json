@@ -1,0 +1,89 @@
+{
+	"Id": "dfabc74ee1db366d83ec7ea9cc8b1f677de86aac41fd4126978cd0a2d9b03374",
+	"Name": "proDuke(v0.3.1) 2026.04.06 21h47m39s karnage3 DM [LARD(18) vs Riki-Oh(12) vs REU(20) vs ZeChibata(7)].dmo",
+	"Inputs": 58852,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "KARNAGE3",
+	"MapCRC": 2908490177,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 508,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 18,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "Riki-Oh",
+			"Type": 0,
+			"Team": 1,
+			"Color": 16,
+			"Spectator": 0,
+			"Score": 12,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 3,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 7,
+			"Winner": false
+		}
+	],
+	"Tics": 14713,
+	"StartDateTime": "2026-04-06 21:47:39",
+	"EndDateTime": "2026-04-06 21:57:04",
+	"Duration": "00:09:25",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 14660,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKK"
+		},
+		{
+			"tic": 14690,
+			"type": "chat",
+			"pid": 0,
+			"message": "GG"
+		}
+	],
+	"Obituaries": []
+}

@@ -1,0 +1,125 @@
+{
+	"Id": "00eae5c8edc363638d018237185c5acd3239a9dbc8ae17164a18655e7de46e41",
+	"Name": "proDuke(v0.3) 2026.03.17 21h51m43s tdmctf_osiris TDM [BLUE{PaDeRo_MaN(5)reu(15)} vs RED{LARD(5)Xitah(5)}].dmo",
+	"Inputs": 27723,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 2,
+	"Map": "TDMCTF_OSIRIS",
+	"MapCRC": 3442086552,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 201884668,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PaDeRo_MaN",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 5,
+			"Winner": true
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 5,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 15,
+			"Winner": true
+		},
+		{
+			"Id": 3,
+			"Name": "Xitah",
+			"Type": 0,
+			"Team": 2,
+			"Color": 3,
+			"Spectator": 0,
+			"Score": 5,
+			"Winner": false
+		}
+	],
+	"Tics": 6937,
+	"StartDateTime": "2026-03-17 21:51:43",
+	"EndDateTime": "2026-03-17 21:56:09",
+	"Duration": "00:04:26",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 6177,
+			"type": "chat",
+			"pid": 1,
+			"message": "GG"
+		},
+		{
+			"tic": 6276,
+			"type": "chat",
+			"pid": 1,
+			"message": "NEXT"
+		},
+		{
+			"tic": 6316,
+			"type": "chat",
+			"pid": 2,
+			"message": "ESSE MAP TA OM TBM"
+		},
+		{
+			"tic": 6419,
+			"type": "chat",
+			"pid": 1,
+			"message": "FICOU SIOM"
+		},
+		{
+			"tic": 6428,
+			"type": "chat",
+			"pid": 0,
+			"message": "GOSTEI DA COR"
+		},
+		{
+			"tic": 6489,
+			"type": "chat",
+			"pid": 0,
+			"message": "LETRA"
+		},
+		{
+			"tic": 6592,
+			"type": "chat",
+			"pid": 2,
+			"message": "SIM"
+		},
+		{
+			"tic": 6624,
+			"type": "chat",
+			"pid": 0,
+			"message": "BLUE KKKK"
+		}
+	],
+	"Obituaries": []
+}

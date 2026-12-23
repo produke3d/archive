@@ -1,0 +1,273 @@
+{
+	"Id": "248c24f567b46a589e9ae462acdb1b858fca844bcdc5311c27979316dea04a5d",
+	"Name": "proDuke(v0.4) 2026.12.05 12h58m38s MANSION2-FIX DM [PADER 3.1(-1) vs ZECHIBATA(1) vs REU(7)].dmo",
+	"Inputs": 13080,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 3,
+	"Mode": 0,
+	"Map": "MANSION2-FIX",
+	"MapCRC": 2858509641,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 33788,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PADER 3.1",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": -1,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 8,
+			"Spectator": 0,
+			"Score": 7,
+			"Winner": false
+		}
+	],
+	"Tics": 4360,
+	"StartDateTime": "2026-12-05 12:58:38",
+	"EndDateTime": "2026-12-05 13:01:25",
+	"Duration": "00:02:47",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 823,
+			"type": "chat",
+			"pid": 0,
+			"message": "COMECOU A TREMER"
+		},
+		{
+			"tic": 888,
+			"type": "chat",
+			"pid": 0,
+			"message": "DEMOROU"
+		},
+		{
+			"tic": 1043,
+			"type": "chat",
+			"pid": 2,
+			"message": "AQ EU JOGO DE BOA"
+		},
+		{
+			"tic": 1092,
+			"type": "chat",
+			"pid": 2,
+			"message": "QND TA TREMIDO"
+		},
+		{
+			"tic": 1146,
+			"type": "chat",
+			"pid": 1,
+			"message": "EU TB"
+		},
+		{
+			"tic": 1284,
+			"type": "chat",
+			"pid": 1,
+			"message": "TAVA TREMENDO HA POUCO"
+		},
+		{
+			"tic": 1339,
+			"type": "chat",
+			"pid": 1,
+			"message": "FODA-SE"
+		},
+		{
+			"tic": 1983,
+			"type": "chat",
+			"pid": 1,
+			"message": "REU ENCAPETED"
+		},
+		{
+			"tic": 2284,
+			"type": "chat",
+			"pid": 2,
+			"message": "MAPA MANJADO"
+		},
+		{
+			"tic": 2406,
+			"type": "chat",
+			"pid": 0,
+			"message": "VIXE A DIFICIL"
+		},
+		{
+			"tic": 2566,
+			"type": "chat",
+			"pid": 0,
+			"message": "REU 6 "
+		},
+		{
+			"tic": 2759,
+			"type": "chat",
+			"pid": 0,
+			"message": "MATO 5 XIBATA 1 EU"
+		},
+		{
+			"tic": 4360,
+			"type": "chat",
+			"pid": 1,
+			"message": "LAG"
+		},
+		{
+			"tic": 4360,
+			"type": "chat",
+			"pid": 2,
+			"message": "QUIT"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 233,
+			"pid": 1,
+			"kid": 2,
+			"type": 3,
+			"frozen": 0,
+			"sect": 236,
+			"x": 9587,
+			"y": -4431,
+			"z": -34833
+		},
+		{
+			"tic": 486,
+			"pid": 1,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 152,
+			"x": 2368,
+			"y": -9255,
+			"z": -34889
+		},
+		{
+			"tic": 651,
+			"pid": 0,
+			"kid": 2,
+			"type": 3,
+			"frozen": 0,
+			"sect": 152,
+			"x": 3947,
+			"y": -9336,
+			"z": -51474
+		},
+		{
+			"tic": 1476,
+			"pid": 1,
+			"kid": 2,
+			"type": 5,
+			"frozen": 0,
+			"sect": 236,
+			"x": -3372,
+			"y": -4641,
+			"z": -35069
+		},
+		{
+			"tic": 1585,
+			"pid": 0,
+			"kid": 2,
+			"type": 5,
+			"frozen": 0,
+			"sect": 167,
+			"x": -9049,
+			"y": -2271,
+			"z": -34994
+		},
+		{
+			"tic": 1636,
+			"pid": 1,
+			"kid": 2,
+			"type": 5,
+			"frozen": 0,
+			"sect": 236,
+			"x": -9742,
+			"y": -5970,
+			"z": -30217
+		},
+		{
+			"tic": 1861,
+			"pid": 1,
+			"kid": 2,
+			"type": 5,
+			"frozen": 0,
+			"sect": 236,
+			"x": -8956,
+			"y": -4681,
+			"z": -34997
+		},
+		{
+			"tic": 1941,
+			"pid": 0,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 236,
+			"x": -7195,
+			"y": -4807,
+			"z": -34886
+		},
+		{
+			"tic": 3476,
+			"pid": 0,
+			"kid": 2,
+			"type": 3,
+			"frozen": 0,
+			"sect": 8,
+			"x": -4376,
+			"y": -2870,
+			"z": -28674
+		},
+		{
+			"tic": 3740,
+			"pid": 0,
+			"kid": 1,
+			"type": 7,
+			"frozen": 0,
+			"sect": 236,
+			"x": 7802,
+			"y": -5225,
+			"z": -35072
+		},
+		{
+			"tic": 4078,
+			"pid": 0,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 67,
+			"x": 6491,
+			"y": -3753,
+			"z": -34883
+		}
+	]
+}

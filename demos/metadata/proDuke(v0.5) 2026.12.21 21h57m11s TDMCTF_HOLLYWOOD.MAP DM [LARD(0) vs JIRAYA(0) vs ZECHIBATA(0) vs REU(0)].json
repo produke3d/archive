@@ -1,0 +1,76 @@
+{
+	"Id": "346aa6f00065f921294fb32bb5c055f697881cd6e9e0d9566d17e469eb9bfe47",
+	"Name": "proDuke(v0.5) 2026.12.21 21h57m11s TDMCTF_HOLLYWOOD.MAP DM [LARD(0) vs JIRAYA(0) vs ZECHIBATA(0) vs REU(0)].dmo",
+	"Inputs": 256,
+	"Version": 152,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 1,
+	"Mode": 0,
+	"Map": "TDMCTF_HOLLYWOOD",
+	"MapCRC": 4008489271,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 33788,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "JIRAYA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 9,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 64,
+	"StartDateTime": "2026-12-21 21:57:11",
+	"EndDateTime": "2026-12-21 21:57:13",
+	"Duration": "00:00:02",
+	"Finished": false,
+	"Chat": [],
+	"Obituaries": []
+}

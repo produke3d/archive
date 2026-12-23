@@ -1,0 +1,91 @@
+{
+	"Id": "501d4b61813387fe5b263b2251845f12dfda0503d997ecb9e3604b7eb2f9a117",
+	"Name": "proDuke(v0.3.1) 2026.04.12 00h37m31s MANSION-FIXED DM [reu(1) vs ZECHIBATA(0) vs LARD(0)].dmo",
+	"Inputs": 1180,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 50172,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 4,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 415,
+	"StartDateTime": "2026-04-12 00:37:31",
+	"EndDateTime": "2026-04-12 00:37:46",
+	"Duration": "00:00:15",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 37,
+			"type": "chat",
+			"pid": 2,
+			"message": "PERAI"
+		},
+		{
+			"tic": 122,
+			"type": "chat",
+			"pid": 2,
+			"message": "COMIDA ACABOU DE CHEGAR"
+		},
+		{
+			"tic": 202,
+			"type": "chat",
+			"pid": 2,
+			"message": "PRECISO IR COMER"
+		},
+		{
+			"tic": 301,
+			"type": "chat",
+			"pid": 1,
+			"message": "OK"
+		}
+	],
+	"Obituaries": []
+}

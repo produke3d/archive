@@ -1,0 +1,56 @@
+{
+	"Id": "dab9f9b4e20340e29b84a6fd4927e7f3689776de0754d0f56298a041f6c7c2ec",
+	"Name": "proDuke(v0.3) 2025.11.30 19h07m50s tdmctf_hollywood_1way CTF [RED{REU(0)Pedrinho(0)}].dmo",
+	"Inputs": 1620,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 3,
+	"Map": "TDMCTF_HOLLYWOOD_1WAY",
+	"MapCRC": 3671656755,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 15819772,
+	"NetFlagsB": 1,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 14,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "Pedrinho",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 810,
+	"StartDateTime": "2025-11-30 19:07:50",
+	"EndDateTime": "2025-11-30 19:08:21",
+	"Duration": "00:00:31",
+	"Finished": false,
+	"Chat": [],
+	"Obituaries": []
+}

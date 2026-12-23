@@ -1,0 +1,97 @@
+{
+	"Id": "b517fdf75d0f21c5a98e8a399b7d719ac7c68067dfc40b7a9f70f75c0cb9d436",
+	"Name": "proDuke(v0.3) 2026.04.04 00h12m17s e3l4 DM [P4ft(20) vs Riki-Oh(1) vs LARD(6)].dmo",
+	"Inputs": 55755,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 2,
+	"Level": 3,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 84795113,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 33276,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "P4ft",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 1,
+			"Name": "Riki-Oh",
+			"Type": 0,
+			"Team": 1,
+			"Color": 16,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 6,
+			"Winner": false
+		}
+	],
+	"Tics": 18585,
+	"StartDateTime": "2026-04-04 00:12:17",
+	"EndDateTime": "2026-04-04 00:24:11",
+	"Duration": "00:11:54",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 16655,
+			"type": "chat",
+			"pid": 2,
+			"message": "MACE"
+		},
+		{
+			"tic": 16785,
+			"type": "chat",
+			"pid": 2,
+			"message": "DO YOU KNOW ABOUT WARPS?"
+		},
+		{
+			"tic": 17504,
+			"type": "chat",
+			"pid": 1,
+			"message": "NO"
+		},
+		{
+			"tic": 18542,
+			"type": "chat",
+			"pid": 2,
+			"message": "LET ME SHOW YOU"
+		},
+		{
+			"tic": 18558,
+			"type": "chat",
+			"pid": 1,
+			"message": "I KNOW THAT THEY EXIST,"
+		}
+	],
+	"Obituaries": []
+}

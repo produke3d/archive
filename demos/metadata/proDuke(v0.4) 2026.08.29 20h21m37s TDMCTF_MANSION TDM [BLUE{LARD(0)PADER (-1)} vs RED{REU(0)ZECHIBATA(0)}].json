@@ -1,0 +1,185 @@
+{
+	"Id": "56b145ae0b3874c6c78d80b1c2cb6632d5cdef88eed7aab2630eea5f813f63eb",
+	"Name": "proDuke(v0.4) 2026.08.29 20h21m37s TDMCTF_MANSION TDM [BLUE{LARD(0)PADER (-1)} vs RED{REU(0)ZECHIBATA(0)}].dmo",
+	"Inputs": 7388,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 2,
+	"Map": "TDMCTF_MANSION",
+	"MapCRC": 64486710,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 201909244,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "PADER ",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": -1,
+			"Winner": false
+		}
+	],
+	"Tics": 1847,
+	"StartDateTime": "2026-08-29 20:21:37",
+	"EndDateTime": "2026-08-29 20:22:48",
+	"Duration": "00:01:11",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 421,
+			"type": "macro",
+			"pid": 3,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH"
+		},
+		{
+			"tic": 426,
+			"type": "macro",
+			"pid": 3,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH"
+		},
+		{
+			"tic": 489,
+			"type": "rts",
+			"pid": 1,
+			"message": "riba_2.rts:0x7b36d024:0"
+		},
+		{
+			"tic": 587,
+			"type": "chat",
+			"pid": 3,
+			"message": "SUSTO"
+		},
+		{
+			"tic": 910,
+			"type": "chat",
+			"pid": 2,
+			"message": "TEMO QUE SE AJUDAR PADER"
+		},
+		{
+			"tic": 937,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAP VERSAO OLD"
+		},
+		{
+			"tic": 970,
+			"type": "rts",
+			"pid": 2,
+			"message": "valbaizon_1.rts:0xcf6fc056:3"
+		},
+		{
+			"tic": 1039,
+			"type": "macro",
+			"pid": 1,
+			"message": "HAHHAHAAHAHAAHAHAHAHAHHAHAAAH!!!!"
+		},
+		{
+			"tic": 1054,
+			"type": "chat",
+			"pid": 0,
+			"message": "PENSEI Q TINHA POSTO NO ZIP"
+		},
+		{
+			"tic": 1105,
+			"type": "macro",
+			"pid": 3,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH"
+		},
+		{
+			"tic": 1111,
+			"type": "chat",
+			"pid": 0,
+			"message": "OS UPDATED"
+		},
+		{
+			"tic": 1264,
+			"type": "chat",
+			"pid": 2,
+			"message": "BAH VACILED ENTAO"
+		},
+		{
+			"tic": 1466,
+			"type": "chat",
+			"pid": 3,
+			"message": "SEM RTS DE NOVO"
+		},
+		{
+			"tic": 1484,
+			"type": "chat",
+			"pid": 1,
+			"message": "SOMOS RED, REU KK"
+		},
+		{
+			"tic": 1512,
+			"type": "chat",
+			"pid": 0,
+			"message": "POEM OUTRO"
+		},
+		{
+			"tic": 1609,
+			"type": "chat",
+			"pid": 1,
+			"message": "OK"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 384,
+			"pid": 2,
+			"kid": 3,
+			"type": 5,
+			"frozen": 0,
+			"sect": 477,
+			"x": 6354,
+			"y": 49608,
+			"z": -34884
+		}
+	]
+}

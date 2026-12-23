@@ -1,0 +1,85 @@
+{
+	"Id": "5806ec29e5e45a0a87e6db1645d4377892caa27d11fec1660bffd14d79fb398e",
+	"Name": "proDuke(v0.3.1) 2026.06.29 21h57m48s MAZE3 DM [REU(17) vs ZeChibata(5) vs LARD(20)].dmo",
+	"Inputs": 40719,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 3,
+	"Mode": 0,
+	"Map": "MAZE3",
+	"MapCRC": 183702118,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 17,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 3,
+			"Spectator": 0,
+			"Score": 5,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		}
+	],
+	"Tics": 13573,
+	"StartDateTime": "2026-06-29 21:57:48",
+	"EndDateTime": "2026-06-29 22:06:30",
+	"Duration": "00:08:42",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 13307,
+			"type": "chat",
+			"pid": 0,
+			"message": "GG"
+		},
+		{
+			"tic": 13364,
+			"type": "chat",
+			"pid": 2,
+			"message": "GG"
+		},
+		{
+			"tic": 13406,
+			"type": "chat",
+			"pid": 2,
+			"message": "CADE PADER"
+		}
+	],
+	"Obituaries": []
+}

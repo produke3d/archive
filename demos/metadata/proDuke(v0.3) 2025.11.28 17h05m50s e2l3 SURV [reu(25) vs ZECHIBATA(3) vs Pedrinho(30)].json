@@ -1,0 +1,553 @@
+{
+	"Id": "f6add89e54e2e917ac4f5e49b8b42fe612bb6c551bacf2a5ff79a0f27a5af0ac",
+	"Name": "proDuke(v0.3) 2025.11.28 17h05m50s e2l3 SURV [reu(25) vs ZECHIBATA(3) vs Pedrinho(30)].dmo",
+	"Inputs": 52284,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 1,
+	"Level": 2,
+	"Skill": 3,
+	"Mode": 6,
+	"Map": null,
+	"MapCRC": 2412277853,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 7375625,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 0,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 2,
+			"Color": 14,
+			"Spectator": 0,
+			"Score": 25,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 3,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "Pedrinho",
+			"Type": 0,
+			"Team": 3,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 30,
+			"Winner": false
+		}
+	],
+	"Tics": 17428,
+	"StartDateTime": "2025-11-28 17:05:50",
+	"EndDateTime": "2025-11-28 17:17:00",
+	"Duration": "00:11:10",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 88,
+			"type": "chat",
+			"pid": 0,
+			"message": "TEM Q LIGAR"
+		},
+		{
+			"tic": 213,
+			"type": "chat",
+			"pid": 0,
+			"message": "A SCOREBAR"
+		},
+		{
+			"tic": 253,
+			"type": "chat",
+			"pid": 0,
+			"message": "NOVA"
+		},
+		{
+			"tic": 316,
+			"type": "chat",
+			"pid": 0,
+			"message": "PRA VER OS PONTOS"
+		},
+		{
+			"tic": 460,
+			"type": "chat",
+			"pid": 0,
+			"message": "ALI EM CIMA"
+		},
+		{
+			"tic": 539,
+			"type": "chat",
+			"pid": 0,
+			"message": "SOH MOSTRA EM KILLS"
+		},
+		{
+			"tic": 912,
+			"type": "chat",
+			"pid": 2,
+			"message": "ESSA LAGADA DO RESTART"
+		},
+		{
+			"tic": 994,
+			"type": "chat",
+			"pid": 2,
+			"message": "ACONTECE NO XDUKE?"
+		},
+		{
+			"tic": 1137,
+			"type": "chat",
+			"pid": 1,
+			"message": "OK MODERN"
+		},
+		{
+			"tic": 1315,
+			"type": "chat",
+			"pid": 0,
+			"message": "SEILA"
+		},
+		{
+			"tic": 1609,
+			"type": "chat",
+			"pid": 1,
+			"message": "NAO CONSIGO DAR ZOOM"
+		},
+		{
+			"tic": 1649,
+			"type": "chat",
+			"pid": 1,
+			"message": "- E +"
+		},
+		{
+			"tic": 2018,
+			"type": "chat",
+			"pid": 0,
+			"message": "TEM A TECLA CONFIGURADA?"
+		},
+		{
+			"tic": 2537,
+			"type": "chat",
+			"pid": 1,
+			"message": "SIM"
+		},
+		{
+			"tic": 2558,
+			"type": "chat",
+			"pid": 0,
+			"message": "CARALHO Q PORRA"
+		},
+		{
+			"tic": 2616,
+			"type": "chat",
+			"pid": 1,
+			"message": "SHRINK SCREEN -"
+		},
+		{
+			"tic": 2628,
+			"type": "chat",
+			"pid": 0,
+			"message": "NAO TA FUNFANDO MESMO"
+		},
+		{
+			"tic": 2714,
+			"type": "chat",
+			"pid": 1,
+			"message": "ENLARGE SCREEN +"
+		},
+		{
+			"tic": 2731,
+			"type": "chat",
+			"pid": 0,
+			"message": "Q BIZARRO"
+		},
+		{
+			"tic": 2921,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAS EU PUS NA PORRA DO IF"
+		},
+		{
+			"tic": 3042,
+			"type": "chat",
+			"pid": 0,
+			"message": "PRA SOH OLHAR DIGITRANDO"
+		},
+		{
+			"tic": 3096,
+			"type": "chat",
+			"pid": 0,
+			"message": "CARALGHO Q SUX"
+		},
+		{
+			"tic": 3287,
+			"type": "chat",
+			"pid": 0,
+			"message": "BOM, VOUTER Q REVER ESSE LIXO"
+		},
+		{
+			"tic": 3372,
+			"type": "chat",
+			"pid": 0,
+			"message": "Q BOM Q TESTAMOS KKK"
+		},
+		{
+			"tic": 3502,
+			"type": "chat",
+			"pid": 1,
+			"message": "SIM"
+		},
+		{
+			"tic": 3813,
+			"type": "chat",
+			"pid": 1,
+			"message": "E OUTRA"
+		},
+		{
+			"tic": 3890,
+			"type": "chat",
+			"pid": 1,
+			"message": "NAO APARECE A DIREITA"
+		},
+		{
+			"tic": 3984,
+			"type": "chat",
+			"pid": 1,
+			"message": "REU, LARD, ZECHIBATA"
+		},
+		{
+			"tic": 4233,
+			"type": "chat",
+			"pid": 0,
+			"message": "ONDE"
+		},
+		{
+			"tic": 4906,
+			"type": "chat",
+			"pid": 1,
+			"message": "QUANDO DOU ESC APARECE"
+		},
+		{
+			"tic": 4926,
+			"type": "chat",
+			"pid": 0,
+			"message": "NAO MJOSTRA OQ"
+		},
+		{
+			"tic": 5101,
+			"type": "chat",
+			"pid": 1,
+			"message": "VE ZAP RAPIDO"
+		},
+		{
+			"tic": 5937,
+			"type": "chat",
+			"pid": 2,
+			"message": "O ICONE FICA EM CIMA"
+		},
+		{
+			"tic": 5990,
+			"type": "chat",
+			"pid": 2,
+			"message": "DO OVERHEAD"
+		},
+		{
+			"tic": 6543,
+			"type": "chat",
+			"pid": 0,
+			"message": "UE"
+		},
+		{
+			"tic": 6641,
+			"type": "chat",
+			"pid": 0,
+			"message": "AH"
+		},
+		{
+			"tic": 6712,
+			"type": "chat",
+			"pid": 0,
+			"message": "SUX"
+		},
+		{
+			"tic": 6999,
+			"type": "chat",
+			"pid": 0,
+			"message": "POEM O MINI HUD Q ARRUMA"
+		},
+		{
+			"tic": 7030,
+			"type": "chat",
+			"pid": 0,
+			"message": "CARAIO"
+		},
+		{
+			"tic": 7098,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAIS OUTRO BUG"
+		},
+		{
+			"tic": 7271,
+			"type": "chat",
+			"pid": 1,
+			"message": "OK MINI HUD"
+		},
+		{
+			"tic": 7581,
+			"type": "chat",
+			"pid": 0,
+			"message": "SCOREBAR MODERN BUGA"
+		},
+		{
+			"tic": 7682,
+			"type": "chat",
+			"pid": 0,
+			"message": "COM HUD CLASSICO"
+		},
+		{
+			"tic": 7716,
+			"type": "chat",
+			"pid": 2,
+			"message": "HMMM"
+		},
+		{
+			"tic": 7751,
+			"type": "chat",
+			"pid": 0,
+			"message": "VOU TER Q VER ISSO"
+		},
+		{
+			"tic": 7822,
+			"type": "chat",
+			"pid": 0,
+			"message": "XO ANOTAR AQ"
+		},
+		{
+			"tic": 8058,
+			"type": "chat",
+			"pid": 2,
+			"message": "BUG VISUAL TA DE BOA"
+		},
+		{
+			"tic": 8374,
+			"type": "chat",
+			"pid": 0,
+			"message": "ANOTEI, GO"
+		},
+		{
+			"tic": 8960,
+			"type": "chat",
+			"pid": 1,
+			"message": "ONDE ATIVA MINIHUD"
+		},
+		{
+			"tic": 9149,
+			"type": "chat",
+			"pid": 0,
+			"message": "SOH JOGAR PRO LADO"
+		},
+		{
+			"tic": 9198,
+			"type": "chat",
+			"pid": 0,
+			"message": "NO TAMANHO"
+		},
+		{
+			"tic": 9526,
+			"type": "chat",
+			"pid": 0,
+			"message": "SERIA NO -/+"
+		},
+		{
+			"tic": 9627,
+			"type": "chat",
+			"pid": 0,
+			"message": "SOH Q COMO BUGOU"
+		},
+		{
+			"tic": 9682,
+			"type": "chat",
+			"pid": 0,
+			"message": "VAI PELO MENU"
+		},
+		{
+			"tic": 9976,
+			"type": "chat",
+			"pid": 1,
+			"message": "BOA"
+		},
+		{
+			"tic": 12366,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 12442,
+			"type": "rts",
+			"pid": 0,
+			"message": "DUKE.RTS:7"
+		},
+		{
+			"tic": 12703,
+			"type": "chat",
+			"pid": 0,
+			"message": "EITA"
+		},
+		{
+			"tic": 12959,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 13020,
+			"type": "chat",
+			"pid": 2,
+			"message": "JKKKK"
+		},
+		{
+			"tic": 13113,
+			"type": "chat",
+			"pid": 2,
+			"message": "FUI ABDUSIDO"
+		},
+		{
+			"tic": 15639,
+			"type": "chat",
+			"pid": 2,
+			"message": "PQP"
+		},
+		{
+			"tic": 15703,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 15894,
+			"type": "chat",
+			"pid": 1,
+			"message": "GAME OVER NO K"
+		},
+		{
+			"tic": 15897,
+			"type": "chat",
+			"pid": 0,
+			"message": "QUANDO RENASCER EU VOLTO"
+		},
+		{
+			"tic": 15900,
+			"type": "chat",
+			"pid": 2,
+			"message": "ELE MORREU ANTES"
+		},
+		{
+			"tic": 15934,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKK"
+		},
+		{
+			"tic": 16368,
+			"type": "chat",
+			"pid": 2,
+			"message": "QUEM PEGOU O CARD"
+		},
+		{
+			"tic": 16393,
+			"type": "chat",
+			"pid": 0,
+			"message": "CARALHO"
+		},
+		{
+			"tic": 16424,
+			"type": "chat",
+			"pid": 2,
+			"message": "AMARELO?"
+		},
+		{
+			"tic": 16450,
+			"type": "chat",
+			"pid": 0,
+			"message": "FOI EU"
+		},
+		{
+			"tic": 16490,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 16530,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKKKKK"
+		},
+		{
+			"tic": 16620,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKKKKK"
+		},
+		{
+			"tic": 16732,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH, FODA"
+		},
+		{
+			"tic": 16866,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH ALGO A SE RESOLVER"
+		},
+		{
+			"tic": 17145,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAS AINDA DAVA"
+		},
+		{
+			"tic": 17186,
+			"type": "chat",
+			"pid": 0,
+			"message": "PRA PASSAR"
+		},
+		{
+			"tic": 17189,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKK"
+		},
+		{
+			"tic": 17262,
+			"type": "chat",
+			"pid": 2,
+			"message": "COMO"
+		},
+		{
+			"tic": 17272,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAS VCS N MANJAM OS WARPS"
+		}
+	],
+	"Obituaries": []
+}

@@ -1,0 +1,141 @@
+{
+	"Id": "00bb559650422e9a1a01d409412d5653c2d9bfa09e93761f790af1374e591990",
+	"Name": "proDuke(v0.3.1) 2026.06.21 21h51m36s IOD2 TDM [BROWN{ZE_CHIBATA(0)}].dmo",
+	"Inputs": 5090,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 2,
+	"Map": "IOD2",
+	"MapCRC": 2973208575,
+	"ScoreLimit": 5,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 4,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "Annihilat0r_",
+			"Type": 0,
+			"Team": 0,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 2544,
+	"StartDateTime": "2026-06-21 21:51:36",
+	"EndDateTime": "2026-06-21 21:53:13",
+	"Duration": "00:01:37",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 46,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH"
+		},
+		{
+			"tic": 101,
+			"type": "chat",
+			"pid": 0,
+			"message": "NAO TA MUDANDO NADA"
+		},
+		{
+			"tic": 649,
+			"type": "chat",
+			"pid": 0,
+			"message": "ME ATINJA LOGO KK"
+		},
+		{
+			"tic": 1383,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKK"
+		},
+		{
+			"tic": 1795,
+			"type": "chat",
+			"pid": 1,
+			"message": "TIRA UMA FOTO DO MEU BONECO"
+		},
+		{
+			"tic": 2065,
+			"type": "chat",
+			"pid": 1,
+			"message": "TA DANDO PRA VER"
+		},
+		{
+			"tic": 2092,
+			"type": "chat",
+			"pid": 1,
+			"message": "AI"
+		},
+		{
+			"tic": 2190,
+			"type": "chat",
+			"pid": 0,
+			"message": "SIM"
+		},
+		{
+			"tic": 2253,
+			"type": "chat",
+			"pid": 0,
+			"message": "JA MANDEI PARA REU"
+		},
+		{
+			"tic": 2361,
+			"type": "chat",
+			"pid": 0,
+			"message": "ACHO QUE O TEAM NEM ESTA"
+		},
+		{
+			"tic": 2403,
+			"type": "chat",
+			"pid": 0,
+			"message": "SENDO LIDO"
+		},
+		{
+			"tic": 2403,
+			"type": "chat",
+			"pid": 1,
+			"message": "MANDA PRA MIM"
+		},
+		{
+			"tic": 2435,
+			"type": "chat",
+			"pid": 0,
+			"message": "OU ENVIADO"
+		},
+		{
+			"tic": 2491,
+			"type": "chat",
+			"pid": 0,
+			"message": "OK"
+		}
+	],
+	"Obituaries": []
+}

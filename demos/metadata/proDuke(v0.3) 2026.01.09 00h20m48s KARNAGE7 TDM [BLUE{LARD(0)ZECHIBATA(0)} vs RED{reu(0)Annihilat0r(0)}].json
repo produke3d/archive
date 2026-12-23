@@ -1,0 +1,76 @@
+{
+	"Id": "8241317b354be2c3eeecc28ead5a67a35a25e5966fdb22a830c2b07800138d97",
+	"Name": "proDuke(v0.3) 2026.01.09 00h20m48s KARNAGE7 TDM [BLUE{LARD(0)ZECHIBATA(0)} vs RED{reu(0)Annihilat0r(0)}].dmo",
+	"Inputs": 584,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 2,
+	"Map": "KARNAGE7",
+	"MapCRC": 2975596544,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 201884668,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "Annihilat0r",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 146,
+	"StartDateTime": "2026-01-09 00:20:48",
+	"EndDateTime": "2026-01-09 00:20:53",
+	"Duration": "00:00:05",
+	"Finished": false,
+	"Chat": [],
+	"Obituaries": []
+}

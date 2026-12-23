@@ -1,0 +1,163 @@
+{
+	"Id": "586549ff7aff252df7d3ab58ccf2169895827734b51bb5b025fc2f8ac57a0f92",
+	"Name": "proDuke(v0.3.1) 2026.06.10 21h19m11s MANSION-FIXED DM [ZE_CHIBATA(5) vs PaDeR(18) vs LARD(20)].dmo",
+	"Inputs": 35856,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 0,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 5,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 18,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": false
+		}
+	],
+	"Tics": 11952,
+	"StartDateTime": "2026-06-10 21:19:11",
+	"EndDateTime": "2026-06-10 21:26:50",
+	"Duration": "00:07:39",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 248,
+			"type": "chat",
+			"pid": 0,
+			"message": "FUNCIONAR FUNCIONA"
+		},
+		{
+			"tic": 297,
+			"type": "chat",
+			"pid": 0,
+			"message": "E TA MAIS RAPIDO"
+		},
+		{
+			"tic": 531,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH\u0018\u0002"
+		},
+		{
+			"tic": 536,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH)\u0016"
+		},
+		{
+			"tic": 5673,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHI\u001e"
+		},
+		{
+			"tic": 7753,
+			"type": "macro",
+			"pid": 1,
+			"message": "HAHAHA VC E FRACO..."
+		},
+		{
+			"tic": 7753,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHO\u001e"
+		},
+		{
+			"tic": 7759,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH\b\u001f"
+		},
+		{
+			"tic": 7944,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 7947,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 7951,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 9108,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHÇ)"
+		},
+		{
+			"tic": 10695,
+			"type": "chat",
+			"pid": 1,
+			"message": "PORRA LARD TA LARGO"
+		},
+		{
+			"tic": 10790,
+			"type": "chat",
+			"pid": 1,
+			"message": "DE SORTE"
+		},
+		{
+			"tic": 11854,
+			"type": "chat",
+			"pid": 2,
+			"message": "20"
+		},
+		{
+			"tic": 11939,
+			"type": "chat",
+			"pid": 2,
+			"message": "XO BOTAR"
+		}
+	],
+	"Obituaries": []
+}

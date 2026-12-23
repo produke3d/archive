@@ -1,0 +1,141 @@
+{
+	"Id": "c9d89a7fdfd80d41dcd0056b2a8b653be12cedbfd91c3a7f86629eaa07df8b8a",
+	"Name": "proDuke(v0.3.1) 2026.05.04 21h38m57s e1l1 DM [REU(0) vs Annihilat0r_(0)].dmo",
+	"Inputs": 1782,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 4,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "Annihilat0r_",
+			"Type": 0,
+			"Team": 0,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 890,
+	"StartDateTime": "2026-05-04 21:38:57",
+	"EndDateTime": "2026-05-04 21:39:31",
+	"Duration": "00:00:34",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 42,
+			"type": "chat",
+			"pid": 0,
+			"message": "ALA"
+		},
+		{
+			"tic": 90,
+			"type": "chat",
+			"pid": 0,
+			"message": "20"
+		},
+		{
+			"tic": 129,
+			"type": "chat",
+			"pid": 0,
+			"message": "EMN AMARELO"
+		},
+		{
+			"tic": 169,
+			"type": "chat",
+			"pid": 0,
+			"message": "ALI EM CIMA"
+		},
+		{
+			"tic": 272,
+			"type": "chat",
+			"pid": 1,
+			"message": "SHOW"
+		},
+		{
+			"tic": 311,
+			"type": "chat",
+			"pid": 0,
+			"message": "SE VC LIGOU O CLOCK"
+		},
+		{
+			"tic": 357,
+			"type": "chat",
+			"pid": 0,
+			"message": "VAI MOSTRAR"
+		},
+		{
+			"tic": 372,
+			"type": "chat",
+			"pid": 1,
+			"message": "TA FUNCIONANDO PERFEITO"
+		},
+		{
+			"tic": 435,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH O FRAGLIMIT"
+		},
+		{
+			"tic": 514,
+			"type": "chat",
+			"pid": 0,
+			"message": "SIM"
+		},
+		{
+			"tic": 544,
+			"type": "chat",
+			"pid": 0,
+			"message": "TA SIM"
+		},
+		{
+			"tic": 592,
+			"type": "chat",
+			"pid": 0,
+			"message": "TA ROX"
+		},
+		{
+			"tic": 803,
+			"type": "chat",
+			"pid": 0,
+			"message": "KRA GO LA"
+		},
+		{
+			"tic": 816,
+			"type": "chat",
+			"pid": 1,
+			"message": "SHOWZAO"
+		}
+	],
+	"Obituaries": []
+}

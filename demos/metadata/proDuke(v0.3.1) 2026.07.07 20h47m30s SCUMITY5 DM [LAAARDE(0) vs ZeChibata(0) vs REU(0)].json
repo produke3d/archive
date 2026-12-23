@@ -1,0 +1,97 @@
+{
+	"Id": "ca0fb1e8d79d62b09401a9808da420e1b670f746016d04f186617bd75e49a12b",
+	"Name": "proDuke(v0.3.1) 2026.07.07 20h47m30s SCUMITY5 DM [LAAARDE(0) vs ZeChibata(0) vs REU(0)].dmo",
+	"Inputs": 4239,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 3,
+	"Mode": 0,
+	"Map": "SCUMITY5",
+	"MapCRC": 2807013238,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 17404,
+	"NetFlagsB": 0,
+	"NetFlagsC": 1,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LAAARDE",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 3,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 1413,
+	"StartDateTime": "2026-07-07 20:47:30",
+	"EndDateTime": "2026-07-07 20:48:24",
+	"Duration": "00:00:54",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 841,
+			"type": "chat",
+			"pid": 2,
+			"message": "NOSSA"
+		},
+		{
+			"tic": 922,
+			"type": "chat",
+			"pid": 0,
+			"message": "ESSE EH FRAN MAP TOTAL"
+		},
+		{
+			"tic": 1175,
+			"type": "chat",
+			"pid": 0,
+			"message": "CHEIO DE SECRETS"
+		},
+		{
+			"tic": 1210,
+			"type": "chat",
+			"pid": 1,
+			"message": "ACHO Q ESSA EH GRANDE"
+		},
+		{
+			"tic": 1245,
+			"type": "chat",
+			"pid": 1,
+			"message": "VAMOS OUTRA"
+		}
+	],
+	"Obituaries": []
+}

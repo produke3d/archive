@@ -1,0 +1,429 @@
+{
+	"Id": "8997e96fc5ecc2829420b8eb21ff6a369e49e909558171fc35ec84cd12c2c7b5",
+	"Name": "proDuke(v0.4) 2026.06.26 17h26m01s IOD2 DM [reu(20) vs ZE_CHIBATA(4)].dmo",
+	"Inputs": 17987,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 3,
+	"Mode": 0,
+	"Map": "IOD2",
+	"MapCRC": 2973208575,
+	"ScoreLimit": 20,
+	"TimeLimit": 10,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 0,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 4,
+			"Winner": false
+		}
+	],
+	"Tics": 9480,
+	"StartDateTime": "2026-06-26 17:26:01",
+	"EndDateTime": "2026-06-26 17:32:05",
+	"Duration": "00:06:04",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 41,
+			"type": "rts",
+			"pid": 1,
+			"message": "capitaonascimento_0.rts:0xbd7c1d48:0"
+		},
+		{
+			"tic": 1471,
+			"type": "rts",
+			"pid": 1,
+			"message": "DUKECG.RTS:0x77eff3f4:7"
+		},
+		{
+			"tic": 1560,
+			"type": "rts",
+			"pid": 1,
+			"message": "DUKECG.RTS:0x77eff3f4:6"
+		},
+		{
+			"tic": 1651,
+			"type": "rts",
+			"pid": 0,
+			"message": "LULA.RTS:0x063cf3d7:7"
+		},
+		{
+			"tic": 1852,
+			"type": "rts",
+			"pid": 1,
+			"message": "DUKECG.RTS:0x77eff3f4:-1"
+		},
+		{
+			"tic": 1978,
+			"type": "rts",
+			"pid": 1,
+			"message": "DUKECG.RTS:0x77eff3f4:2"
+		},
+		{
+			"tic": 3012,
+			"type": "rts",
+			"pid": 1,
+			"message": "IVAN_0.RTS:0xa1074107:5"
+		},
+		{
+			"tic": 3265,
+			"type": "rts",
+			"pid": 1,
+			"message": "IVAN_0.RTS:0xa1074107:4"
+		},
+		{
+			"tic": 3637,
+			"type": "rts",
+			"pid": 1,
+			"message": "IVAN_0.RTS:0xa1074107:0"
+		},
+		{
+			"tic": 3843,
+			"type": "chat",
+			"pid": 1,
+			"message": "O MEU RTS TA BAIXO"
+		},
+		{
+			"tic": 3912,
+			"type": "chat",
+			"pid": 0,
+			"message": "SIM"
+		},
+		{
+			"tic": 4018,
+			"type": "chat",
+			"pid": 1,
+			"message": "TAKING NOTE"
+		},
+		{
+			"tic": 4433,
+			"type": "rts",
+			"pid": 1,
+			"message": "LARD_0.RTS:0xa6260330:1"
+		},
+		{
+			"tic": 4658,
+			"type": "rts",
+			"pid": 1,
+			"message": "LARD_0.RTS:0xa6260330:-1"
+		},
+		{
+			"tic": 5348,
+			"type": "rts",
+			"pid": 1,
+			"message": "LARD_0.RTS:0xa6260330:2"
+		},
+		{
+			"tic": 5615,
+			"type": "rts",
+			"pid": 1,
+			"message": "LARD_0.RTS:0xa6260330:6"
+		},
+		{
+			"tic": 5643,
+			"type": "rts",
+			"pid": 0,
+			"message": "padero2_0.rts:0x9ec42768:6"
+		},
+		{
+			"tic": 5817,
+			"type": "macro",
+			"pid": 1,
+			"message": "HAHHAHAAHAHAAHAHAHAHAHHAHAAAH!!!!"
+		},
+		{
+			"tic": 5823,
+			"type": "macro",
+			"pid": 1,
+			"message": "HAHHAHAAHAHAAHAHAHAHAHHAHAAAH!!!!"
+		},
+		{
+			"tic": 5827,
+			"type": "macro",
+			"pid": 1,
+			"message": "HAHHAHAAHAHAAHAHAHAHAHHAHAAAH!!!!"
+		},
+		{
+			"tic": 6029,
+			"type": "rts",
+			"pid": 0,
+			"message": "padero2_0.rts:0x9ec42768:5"
+		},
+		{
+			"tic": 6092,
+			"type": "chat",
+			"pid": 1,
+			"message": "ACH QUE O MAIS ENGRACADO"
+		},
+		{
+			"tic": 6131,
+			"type": "chat",
+			"pid": 1,
+			"message": "EH O PADERO"
+		},
+		{
+			"tic": 6199,
+			"type": "chat",
+			"pid": 1,
+			"message": "E O MADURO"
+		},
+		{
+			"tic": 6211,
+			"type": "chat",
+			"pid": 0,
+			"message": "SIM KKKK"
+		},
+		{
+			"tic": 6325,
+			"type": "rts",
+			"pid": 1,
+			"message": "MADURO_0.RTS:0xb9a8cb29:-1"
+		},
+		{
+			"tic": 6538,
+			"type": "rts",
+			"pid": 1,
+			"message": "MADURO_0.RTS:0xb9a8cb29:1"
+		},
+		{
+			"tic": 6936,
+			"type": "rts",
+			"pid": 1,
+			"message": "MADURO_0.RTS:0xb9a8cb29:2"
+		},
+		{
+			"tic": 7383,
+			"type": "chat",
+			"pid": 1,
+			"message": "BOA"
+		},
+		{
+			"tic": 7445,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKK GGS"
+		},
+		{
+			"tic": 7459,
+			"type": "chat",
+			"pid": 1,
+			"message": "ACHO Q TA TESTED"
+		},
+		{
+			"tic": 7519,
+			"type": "chat",
+			"pid": 0,
+			"message": "SIM"
+		},
+		{
+			"tic": 7543,
+			"type": "chat",
+			"pid": 1,
+			"message": "AUMENTAR VOLUME DO MEU"
+		},
+		{
+			"tic": 7571,
+			"type": "chat",
+			"pid": 0,
+			"message": "FUCNIONING"
+		},
+		{
+			"tic": 7595,
+			"type": "chat",
+			"pid": 1,
+			"message": "E RARAMENTE"
+		},
+		{
+			"tic": 7623,
+			"type": "chat",
+			"pid": 1,
+			"message": "AO MUDAR"
+		},
+		{
+			"tic": 7676,
+			"type": "chat",
+			"pid": 1,
+			"message": "ELE TRAVA 2MS"
+		},
+		{
+			"tic": 7702,
+			"type": "chat",
+			"pid": 1,
+			"message": "SEI LA"
+		},
+		{
+			"tic": 7737,
+			"type": "chat",
+			"pid": 1,
+			"message": "PRA LER ALGO"
+		},
+		{
+			"tic": 7836,
+			"type": "chat",
+			"pid": 0,
+			"message": "HM SEI LA"
+		},
+		{
+			"tic": 7883,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAS DAI EH A VIDA"
+		},
+		{
+			"tic": 7977,
+			"type": "chat",
+			"pid": 1,
+			"message": "MAS TA DA HORA"
+		},
+		{
+			"tic": 8014,
+			"type": "chat",
+			"pid": 1,
+			"message": "99%"
+		},
+		{
+			"tic": 8030,
+			"type": "chat",
+			"pid": 0,
+			"message": "SIM"
+		},
+		{
+			"tic": 8295,
+			"type": "chat",
+			"pid": 1,
+			"message": "PARABENS!!!!!"
+		},
+		{
+			"tic": 8391,
+			"type": "chat",
+			"pid": 0,
+			"message": "HEHE VLW"
+		},
+		{
+			"tic": 8465,
+			"type": "chat",
+			"pid": 1,
+			"message": "O DO PADERO TA SHOW"
+		},
+		{
+			"tic": 8479,
+			"type": "chat",
+			"pid": 1,
+			"message": "GG"
+		},
+		{
+			"tic": 8500,
+			"type": "chat",
+			"pid": 0,
+			"message": "SABIA Q VC IA CURTIR"
+		},
+		{
+			"tic": 8593,
+			"type": "rts",
+			"pid": 0,
+			"message": "padero2_0.rts:0x9ec42768:3"
+		},
+		{
+			"tic": 8671,
+			"type": "rts",
+			"pid": 0,
+			"message": "padero2_0.rts:0x9ec42768:-1"
+		},
+		{
+			"tic": 8737,
+			"type": "rts",
+			"pid": 0,
+			"message": "padero2_0.rts:0x9ec42768:0"
+		},
+		{
+			"tic": 8795,
+			"type": "rts",
+			"pid": 0,
+			"message": "padero2_0.rts:0x9ec42768:1"
+		},
+		{
+			"tic": 8846,
+			"type": "rts",
+			"pid": 0,
+			"message": "padero2_0.rts:0x9ec42768:2"
+		},
+		{
+			"tic": 8907,
+			"type": "rts",
+			"pid": 0,
+			"message": "padero2_0.rts:0x9ec42768:3"
+		},
+		{
+			"tic": 8978,
+			"type": "rts",
+			"pid": 0,
+			"message": "padero2_0.rts:0x9ec42768:4"
+		},
+		{
+			"tic": 9022,
+			"type": "rts",
+			"pid": 0,
+			"message": "padero2_0.rts:0x9ec42768:5"
+		},
+		{
+			"tic": 9089,
+			"type": "rts",
+			"pid": 0,
+			"message": "padero2_0.rts:0x9ec42768:6"
+		},
+		{
+			"tic": 9190,
+			"type": "chat",
+			"pid": 0,
+			"message": "ESSA EH A MELHOR"
+		},
+		{
+			"tic": 9284,
+			"type": "chat",
+			"pid": 0,
+			"message": "A NAO PODE ABANDONAR KKK"
+		},
+		{
+			"tic": 9309,
+			"type": "rts",
+			"pid": 0,
+			"message": "padero2_0.rts:0x9ec42768:7"
+		},
+		{
+			"tic": 9391,
+			"type": "rts",
+			"pid": 0,
+			"message": "padero2_0.rts:0x9ec42768:8"
+		}
+	],
+	"Obituaries": []
+}

@@ -1,0 +1,289 @@
+{
+	"Id": "0c15b62b1e015b05cde4065b6779f9f54caaeed6d791c9e160849b19fac5f9ad",
+	"Name": "proDuke(v0.3.1) 2026.04.28 22h58m58s e3l4 DM [PaDeR(3) vs REU(20) vs LARD(-2)].dmo",
+	"Inputs": 46938,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 2,
+	"Level": 3,
+	"Skill": 3,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 84795113,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 508,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 3,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 4,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": -2,
+			"Winner": false
+		}
+	],
+	"Tics": 15646,
+	"StartDateTime": "2026-04-28 22:58:58",
+	"EndDateTime": "2026-04-28 23:08:59",
+	"Duration": "00:10:01",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 5940,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKKKKK"
+		},
+		{
+			"tic": 5980,
+			"type": "chat",
+			"pid": 1,
+			"message": "KLKKKKK"
+		},
+		{
+			"tic": 6227,
+			"type": "chat",
+			"pid": 0,
+			"message": "CARA AGORA Q PERCEBI"
+		},
+		{
+			"tic": 6271,
+			"type": "chat",
+			"pid": 2,
+			"message": "ERREI O PAULO KKK"
+		},
+		{
+			"tic": 6395,
+			"type": "chat",
+			"pid": 2,
+			"message": "PULO"
+		},
+		{
+			"tic": 6489,
+			"type": "chat",
+			"pid": 0,
+			"message": "TROCA DE ARMA POR ISSO Q TO"
+		},
+		{
+			"tic": 6595,
+			"type": "chat",
+			"pid": 0,
+			"message": "ME MATANDO"
+		},
+		{
+			"tic": 6751,
+			"type": "chat",
+			"pid": 1,
+			"message": "EITA"
+		},
+		{
+			"tic": 6854,
+			"type": "chat",
+			"pid": 0,
+			"message": "TROQUEI CFG ONTEM"
+		},
+		{
+			"tic": 6871,
+			"type": "chat",
+			"pid": 2,
+			"message": "VC PEGOU CFG DO HDUKE"
+		},
+		{
+			"tic": 7000,
+			"type": "chat",
+			"pid": 2,
+			"message": "CAGHOU TUDO AI"
+		},
+		{
+			"tic": 7010,
+			"type": "chat",
+			"pid": 0,
+			"message": "AQUELA N TINHA MUDADO"
+		},
+		{
+			"tic": 7302,
+			"type": "chat",
+			"pid": 0,
+			"message": "QUAL E A OPCAO MESMO"
+		},
+		{
+			"tic": 7379,
+			"type": "chat",
+			"pid": 2,
+			"message": "VC JOGA COM TROCA AUTO?"
+		},
+		{
+			"tic": 7429,
+			"type": "chat",
+			"pid": 1,
+			"message": "PLAEYR OPTIONS"
+		},
+		{
+			"tic": 7649,
+			"type": "chat",
+			"pid": 1,
+			"message": "OPTIONS > PLAEYR OPTIONS"
+		},
+		{
+			"tic": 7841,
+			"type": "chat",
+			"pid": 1,
+			"message": "WEAPON SWITCH"
+		},
+		{
+			"tic": 7929,
+			"type": "chat",
+			"pid": 1,
+			"message": "EU DEIXO OFF AQUI"
+		},
+		{
+			"tic": 8112,
+			"type": "chat",
+			"pid": 2,
+			"message": "WEAPON PREF > WEAPON SWITCH"
+		},
+		{
+			"tic": 8138,
+			"type": "chat",
+			"pid": 2,
+			"message": "OFF"
+		},
+		{
+			"tic": 8219,
+			"type": "chat",
+			"pid": 2,
+			"message": "EU USO OFF"
+		},
+		{
+			"tic": 8585,
+			"type": "chat",
+			"pid": 2,
+			"message": "AH EH FORA"
+		},
+		{
+			"tic": 8640,
+			"type": "chat",
+			"pid": 2,
+			"message": "N EH DENTRO"
+		},
+		{
+			"tic": 8694,
+			"type": "chat",
+			"pid": 1,
+			"message": "EH"
+		},
+		{
+			"tic": 8711,
+			"type": "chat",
+			"pid": 2,
+			"message": "VDD MUDOU"
+		},
+		{
+			"tic": 8760,
+			"type": "chat",
+			"pid": 1,
+			"message": "S"
+		},
+		{
+			"tic": 8967,
+			"type": "chat",
+			"pid": 1,
+			"message": "VAI LOGO PADER"
+		},
+		{
+			"tic": 9062,
+			"type": "chat",
+			"pid": 1,
+			"message": "EH 2 SEG P MUDA ISSO"
+		},
+		{
+			"tic": 9072,
+			"type": "chat",
+			"pid": 0,
+			"message": "AGORA SIM EU VI Q TAVA ERRADO"
+		},
+		{
+			"tic": 9153,
+			"type": "chat",
+			"pid": 1,
+			"message": "GO GO GO"
+		},
+		{
+			"tic": 10544,
+			"type": "chat",
+			"pid": 0,
+			"message": "OUTRA COISA Q TENHO Q MUDA"
+		},
+		{
+			"tic": 10695,
+			"type": "chat",
+			"pid": 0,
+			"message": "E O MEDKIT"
+		},
+		{
+			"tic": 11043,
+			"type": "chat",
+			"pid": 0,
+			"message": "Q N USA ESTANTANEO"
+		},
+		{
+			"tic": 12074,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKKKKKKKKK"
+		},
+		{
+			"tic": 13877,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 15506,
+			"type": "chat",
+			"pid": 2,
+			"message": "VAMO SHOP OU MASS"
+		},
+		{
+			"tic": 15544,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKK"
+		}
+	],
+	"Obituaries": []
+}

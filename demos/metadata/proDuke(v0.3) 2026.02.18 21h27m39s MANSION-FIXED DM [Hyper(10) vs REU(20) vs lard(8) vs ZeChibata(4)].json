@@ -1,0 +1,203 @@
+{
+	"Id": "2a668b7f6f93cc1677b2547a06a84f40ede07e05802d3bd97daae33ff866cdf7",
+	"Name": "proDuke(v0.3) 2026.02.18 21h27m39s MANSION-FIXED DM [Hyper(10) vs REU(20) vs lard(8) vs ZeChibata(4)].dmo",
+	"Inputs": 63232,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 58364,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "Hyper",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 10,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 2,
+			"Name": "lard",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 8,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 4,
+			"Winner": false
+		}
+	],
+	"Tics": 15808,
+	"StartDateTime": "2026-02-18 21:27:39",
+	"EndDateTime": "2026-02-18 21:37:47",
+	"Duration": "00:10:08",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 3697,
+			"type": "macro",
+			"pid": 3,
+			"message": "HUNTER: Como ousa?"
+		},
+		{
+			"tic": 3966,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 4040,
+			"type": "macro",
+			"pid": 3,
+			"message": "CHEETAH: Essa fase nao!! Vou quù\u000f"
+		},
+		{
+			"tic": 4089,
+			"type": "macro",
+			"pid": 3,
+			"message": "LARD: www.hduke.com.br"
+		},
+		{
+			"tic": 7154,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHø\u001b"
+		},
+		{
+			"tic": 7160,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHý\u001b"
+		},
+		{
+			"tic": 7165,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHÊ\u001d"
+		},
+		{
+			"tic": 7626,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 7643,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 7648,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 7652,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 7657,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 7661,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 7665,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 7670,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 7675,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 7679,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 12691,
+			"type": "chat",
+			"pid": 0,
+			"message": "P[UTA MERDA EU N SEI MATA "
+		},
+		{
+			"tic": 12751,
+			"type": "chat",
+			"pid": 0,
+			"message": "NO AR"
+		},
+		{
+			"tic": 12821,
+			"type": "chat",
+			"pid": 0,
+			"message": "Q M,ERDA"
+		},
+		{
+			"tic": 15715,
+			"type": "chat",
+			"pid": 3,
+			"message": "REU ENDEMONIADO"
+		}
+	],
+	"Obituaries": []
+}

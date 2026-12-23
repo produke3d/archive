@@ -1,0 +1,103 @@
+{
+	"Id": "a445eb0bf5df67fba22e5265ca2313816fda763f9022f150242288c4f33c6187",
+	"Name": "proDuke(v0.4) 2026.12.19 14h13m57s 1SSL2 TDM [BLUE{LARD(0)} vs RED{^_UNDER_^(0)ZECHIBATA(0)}].dmo",
+	"Inputs": 1224,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 1,
+	"Mode": 2,
+	"Map": "1SSL2",
+	"MapCRC": 3704144697,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 558076,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "^|UNDER|^",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 407,
+	"StartDateTime": "2026-12-19 14:13:57",
+	"EndDateTime": "2026-12-19 14:14:12",
+	"Duration": "00:00:15",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 69,
+			"type": "chat",
+			"pid": 1,
+			"message": "PARA ZE"
+		},
+		{
+			"tic": 74,
+			"type": "chat",
+			"pid": 0,
+			"message": "UE"
+		},
+		{
+			"tic": 177,
+			"type": "chat",
+			"pid": 2,
+			"message": "ELE NAO TEM MAAP"
+		},
+		{
+			"tic": 199,
+			"type": "chat",
+			"pid": 1,
+			"message": "MEUS MAPA TA ERRADO"
+		},
+		{
+			"tic": 234,
+			"type": "chat",
+			"pid": 1,
+			"message": "A PASTA"
+		},
+		{
+			"tic": 338,
+			"type": "chat",
+			"pid": 1,
+			"message": "TEM Q IR PELO NN"
+		}
+	],
+	"Obituaries": []
+}

@@ -1,0 +1,111 @@
+{
+	"Id": "bb7c2284de32c5d9a1c1b09afdd801153138aa99d8b227a2a4a65783f9ba905a",
+	"Name": "proDuke(v0.3.1) 2026.06.25 01h37m14s IOD2 DM [ZECHIBATA(3) vs Annihilat0r_(1)].dmo",
+	"Inputs": 7506,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 3,
+	"Mode": 0,
+	"Map": "IOD2",
+	"MapCRC": 2973208575,
+	"ScoreLimit": 10,
+	"TimeLimit": 10,
+	"ExtraLives": 0,
+	"NetFlagsA": 131072,
+	"NetFlagsB": 56,
+	"NetFlagsC": 1,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 3,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "Annihilat0r_",
+			"Type": 0,
+			"Team": 0,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		}
+	],
+	"Tics": 3753,
+	"StartDateTime": "2026-06-25 01:37:14",
+	"EndDateTime": "2026-06-25 01:39:38",
+	"Duration": "00:02:24",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 2873,
+			"type": "chat",
+			"pid": 1,
+			"message": "CARA"
+		},
+		{
+			"tic": 2954,
+			"type": "chat",
+			"pid": 1,
+			"message": "CADE OS ITENS"
+		},
+		{
+			"tic": 3008,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKKKK"
+		},
+		{
+			"tic": 3038,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKK"
+		},
+		{
+			"tic": 3115,
+			"type": "chat",
+			"pid": 0,
+			"message": "NETFLAGS"
+		},
+		{
+			"tic": 3166,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKKKKK"
+		},
+		{
+			"tic": 3234,
+			"type": "chat",
+			"pid": 0,
+			"message": "TINHA Q LIGAR MAIS"
+		},
+		{
+			"tic": 3280,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAS EU PONHO"
+		},
+		{
+			"tic": 3301,
+			"type": "chat",
+			"pid": 0,
+			"message": "PERA"
+		}
+	],
+	"Obituaries": []
+}

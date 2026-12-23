@@ -1,0 +1,377 @@
+{
+	"Id": "6fb2fc3e70b1974d8816a74dfbdf7f51e00d854c8e4c6b82ca7b98a42312916c",
+	"Name": "proDuke(v0.3) 2025.12.20 22h36m30s e4l11 TDM [BLUE{ZeChibata(2)REU(13)}].dmo",
+	"Inputs": 84344,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 3,
+	"Level": 10,
+	"Skill": 0,
+	"Mode": 2,
+	"Map": null,
+	"MapCRC": 3848014213,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 201884668,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 13,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 23811,
+	"StartDateTime": "2025-12-20 22:36:30",
+	"EndDateTime": "2025-12-20 22:51:45",
+	"Duration": "00:15:15",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 75,
+			"type": "chat",
+			"pid": 0,
+			"message": "BOA"
+		},
+		{
+			"tic": 1350,
+			"type": "chat",
+			"pid": 0,
+			"message": "EU SABIA"
+		},
+		{
+			"tic": 1461,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKKKKKK"
+		},
+		{
+			"tic": 3751,
+			"type": "chat",
+			"pid": 1,
+			"message": "E DELICIA PEGAR O ARMOR"
+		},
+		{
+			"tic": 3816,
+			"type": "chat",
+			"pid": 1,
+			"message": "SEM MEDO DE CRASH"
+		},
+		{
+			"tic": 4014,
+			"type": "chat",
+			"pid": 2,
+			"message": "VDD"
+		},
+		{
+			"tic": 4472,
+			"type": "chat",
+			"pid": 1,
+			"message": "SAFADO"
+		},
+		{
+			"tic": 4593,
+			"type": "chat",
+			"pid": 1,
+			"message": "SAFADIIIIIIIIINHO"
+		},
+		{
+			"tic": 4650,
+			"type": "chat",
+			"pid": 0,
+			"message": "CINGUED"
+		},
+		{
+			"tic": 4727,
+			"type": "chat",
+			"pid": 0,
+			"message": "CINGUED"
+		},
+		{
+			"tic": 4823,
+			"type": "chat",
+			"pid": 0,
+			"message": "VINGUED"
+		},
+		{
+			"tic": 5238,
+			"type": "chat",
+			"pid": 3,
+			"message": "NUNCA APRENDI USA ESSA ARMA"
+		},
+		{
+			"tic": 5460,
+			"type": "chat",
+			"pid": 1,
+			"message": "TA NA HORA"
+		},
+		{
+			"tic": 5556,
+			"type": "chat",
+			"pid": 2,
+			"message": "USE OCMO SE FOSSE PISTOL;"
+		},
+		{
+			"tic": 5580,
+			"type": "chat",
+			"pid": 1,
+			"message": "O JOGO EH DE 1996"
+		},
+		{
+			"tic": 5598,
+			"type": "chat",
+			"pid": 3,
+			"message": "NEM QUERO"
+		},
+		{
+			"tic": 5649,
+			"type": "chat",
+			"pid": 2,
+			"message": "E CHAINGUN"
+		},
+		{
+			"tic": 5679,
+			"type": "chat",
+			"pid": 3,
+			"message": "E SUX DEMAIS"
+		},
+		{
+			"tic": 5708,
+			"type": "chat",
+			"pid": 2,
+			"message": "MISTURA DAS 2"
+		},
+		{
+			"tic": 7812,
+			"type": "macro",
+			"pid": 3,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH\u001e"
+		},
+		{
+			"tic": 7822,
+			"type": "chat",
+			"pid": 2,
+			"message": "AFF"
+		},
+		{
+			"tic": 7824,
+			"type": "macro",
+			"pid": 3,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH\u001e"
+		},
+		{
+			"tic": 7829,
+			"type": "macro",
+			"pid": 3,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH\u001e"
+		},
+		{
+			"tic": 7835,
+			"type": "macro",
+			"pid": 3,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH%!"
+		},
+		{
+			"tic": 8485,
+			"type": "chat",
+			"pid": 3,
+			"message": "PORRA LARD SAI DA MOIITA"
+		},
+		{
+			"tic": 11030,
+			"type": "chat",
+			"pid": 2,
+			"message": "GURIZADA"
+		},
+		{
+			"tic": 11276,
+			"type": "chat",
+			"pid": 2,
+			"message": "DAQ A POCO VO DESCER ALI ABRIR"
+		},
+		{
+			"tic": 11326,
+			"type": "chat",
+			"pid": 2,
+			"message": "PRA MINHA MINA"
+		},
+		{
+			"tic": 11392,
+			"type": "chat",
+			"pid": 1,
+			"message": "OK"
+		},
+		{
+			"tic": 13641,
+			"type": "chat",
+			"pid": 3,
+			"message": "MAPA PODRE"
+		},
+		{
+			"tic": 16698,
+			"type": "chat",
+			"pid": 2,
+			"message": "TESTE"
+		},
+		{
+			"tic": 16724,
+			"type": "chat",
+			"pid": 1,
+			"message": "LAG"
+		},
+		{
+			"tic": 16987,
+			"type": "chat",
+			"pid": 0,
+			"message": "TESTE"
+		},
+		{
+			"tic": 17958,
+			"type": "chat",
+			"pid": 1,
+			"message": "EH CAGOU"
+		},
+		{
+			"tic": 17979,
+			"type": "chat",
+			"pid": 2,
+			"message": "KRAI KKK"
+		},
+		{
+			"tic": 18076,
+			"type": "chat",
+			"pid": 0,
+			"message": "EITA"
+		},
+		{
+			"tic": 18186,
+			"type": "chat",
+			"pid": 0,
+			"message": "ESPERAR ESTABLILIZAR"
+		},
+		{
+			"tic": 18382,
+			"type": "chat",
+			"pid": 2,
+			"message": "PAUSED BY DAHORAA"
+		},
+		{
+			"tic": 18430,
+			"type": "chat",
+			"pid": 1,
+			"message": "TA AI PADER?"
+		},
+		{
+			"tic": 18656,
+			"type": "chat",
+			"pid": 3,
+			"message": "N"
+		},
+		{
+			"tic": 18741,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKKKK"
+		},
+		{
+			"tic": 18816,
+			"type": "chat",
+			"pid": 0,
+			"message": "SO A ALMA"
+		},
+		{
+			"tic": 18905,
+			"type": "chat",
+			"pid": 2,
+			"message": "VO DSCER LA"
+		},
+		{
+			"tic": 18958,
+			"type": "chat",
+			"pid": 2,
+			"message": "ABNRIR P ELA"
+		},
+		{
+			"tic": 19018,
+			"type": "chat",
+			"pid": 0,
+			"message": "OK"
+		},
+		{
+			"tic": 19687,
+			"type": "chat",
+			"pid": 1,
+			"message": "BOM"
+		},
+		{
+			"tic": 19779,
+			"type": "chat",
+			"pid": 1,
+			"message": "VOU TOMAR BANHO"
+		},
+		{
+			"tic": 19849,
+			"type": "chat",
+			"pid": 1,
+			"message": "DPS JOGAMOS"
+		},
+		{
+			"tic": 19907,
+			"type": "chat",
+			"pid": 0,
+			"message": "OK "
+		},
+		{
+			"tic": 19958,
+			"type": "chat",
+			"pid": 0,
+			"message": "GG"
+		}
+	],
+	"Obituaries": []
+}

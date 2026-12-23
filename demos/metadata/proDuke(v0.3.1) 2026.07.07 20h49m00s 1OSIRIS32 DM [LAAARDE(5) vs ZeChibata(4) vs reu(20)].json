@@ -1,0 +1,66 @@
+{
+	"Id": "32bba93b7bd9d653521966c0218fe6204289974a8504975e32f3c76d3adf96b4",
+	"Name": "proDuke(v0.3.1) 2026.07.07 20h49m00s 1OSIRIS32 DM [LAAARDE(5) vs ZeChibata(4) vs reu(20)].dmo",
+	"Inputs": 19926,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 3,
+	"Mode": 0,
+	"Map": "1OSIRIS32",
+	"MapCRC": 1002530821,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 17404,
+	"NetFlagsB": 0,
+	"NetFlagsC": 1,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LAAARDE",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 5,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 3,
+			"Spectator": 0,
+			"Score": 4,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		}
+	],
+	"Tics": 6642,
+	"StartDateTime": "2026-07-07 20:49:00",
+	"EndDateTime": "2026-07-07 20:53:15",
+	"Duration": "00:04:15",
+	"Finished": true,
+	"Chat": [],
+	"Obituaries": []
+}

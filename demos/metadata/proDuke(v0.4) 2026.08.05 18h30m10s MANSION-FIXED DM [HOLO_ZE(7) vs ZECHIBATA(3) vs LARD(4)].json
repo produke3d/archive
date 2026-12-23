@@ -1,0 +1,290 @@
+{
+	"Id": "5095864e5b58495b0f377d22061fcd872436876c75e2084bdfd3e527fc6f8d65",
+	"Name": "proDuke(v0.4) 2026.08.05 18h30m10s MANSION-FIXED DM [HOLO_ZE(7) vs ZECHIBATA(3) vs LARD(4)].dmo",
+	"Inputs": 21072,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "HOLO_ZE",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 7,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 3,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 4,
+			"Winner": false
+		}
+	],
+	"Tics": 7024,
+	"StartDateTime": "2026-08-05 18:30:10",
+	"EndDateTime": "2026-08-05 18:34:40",
+	"Duration": "00:04:30",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 2505,
+			"type": "rts",
+			"pid": 1,
+			"message": "padero2_1.rts:0xa1e4183a:1"
+		},
+		{
+			"tic": 3050,
+			"type": "rts",
+			"pid": 1,
+			"message": "padero2_1.rts:0xa1e4183a:7"
+		},
+		{
+			"tic": 7024,
+			"type": "chat",
+			"pid": 2,
+			"message": "TRAVED"
+		},
+		{
+			"tic": 7024,
+			"type": "chat",
+			"pid": 0,
+			"message": "EITA"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 1274,
+			"pid": 2,
+			"kid": 1,
+			"type": 5,
+			"frozen": 0,
+			"sect": 234,
+			"x": 9920,
+			"y": -5196,
+			"z": -34883
+		},
+		{
+			"tic": 1865,
+			"pid": 0,
+			"kid": 1,
+			"type": 5,
+			"frozen": 0,
+			"sect": 80,
+			"x": 2364,
+			"y": -6406,
+			"z": -38164
+		},
+		{
+			"tic": 2274,
+			"pid": 2,
+			"kid": 1,
+			"type": 5,
+			"frozen": 0,
+			"sect": 234,
+			"x": 3870,
+			"y": -4845,
+			"z": -34886
+		},
+		{
+			"tic": 2310,
+			"pid": 1,
+			"kid": 1,
+			"type": 5,
+			"frozen": 0,
+			"sect": 234,
+			"x": 9947,
+			"y": -5965,
+			"z": -35073
+		},
+		{
+			"tic": 2418,
+			"pid": 2,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 152,
+			"x": 987,
+			"y": -10261,
+			"z": -35483
+		},
+		{
+			"tic": 3017,
+			"pid": 0,
+			"kid": 1,
+			"type": 7,
+			"frozen": 0,
+			"sect": 76,
+			"x": -14593,
+			"y": 952,
+			"z": -1280
+		},
+		{
+			"tic": 3273,
+			"pid": 0,
+			"kid": 2,
+			"type": 5,
+			"frozen": 0,
+			"sect": 84,
+			"x": -7493,
+			"y": -6838,
+			"z": -32396
+		},
+		{
+			"tic": 4092,
+			"pid": 1,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 165,
+			"x": -7845,
+			"y": -1068,
+			"z": -34998
+		},
+		{
+			"tic": 4333,
+			"pid": 1,
+			"kid": 2,
+			"type": 3,
+			"frozen": 0,
+			"sect": 133,
+			"x": -14780,
+			"y": -3328,
+			"z": -1206
+		},
+		{
+			"tic": 4384,
+			"pid": 1,
+			"kid": 2,
+			"type": 9,
+			"frozen": 0,
+			"sect": 116,
+			"x": 18805,
+			"y": 4785,
+			"z": 12864
+		},
+		{
+			"tic": 4487,
+			"pid": 1,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 76,
+			"x": -14502,
+			"y": 3138,
+			"z": -1205
+		},
+		{
+			"tic": 5194,
+			"pid": 1,
+			"kid": 2,
+			"type": 7,
+			"frozen": 0,
+			"sect": 245,
+			"x": 8993,
+			"y": -9749,
+			"z": -35072
+		},
+		{
+			"tic": 5729,
+			"pid": 1,
+			"kid": 0,
+			"type": 3,
+			"frozen": 0,
+			"sect": 76,
+			"x": -6626,
+			"y": 3656,
+			"z": -879
+		},
+		{
+			"tic": 5906,
+			"pid": 1,
+			"kid": 0,
+			"type": 3,
+			"frozen": 0,
+			"sect": 76,
+			"x": -18843,
+			"y": 6664,
+			"z": -1216
+		},
+		{
+			"tic": 6406,
+			"pid": 2,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 133,
+			"x": -18270,
+			"y": -2936,
+			"z": -7672
+		},
+		{
+			"tic": 6487,
+			"pid": 2,
+			"kid": 2,
+			"type": 9,
+			"frozen": 0,
+			"sect": 84,
+			"x": -7947,
+			"y": -9329,
+			"z": -50909
+		},
+		{
+			"tic": 6824,
+			"pid": 0,
+			"kid": 2,
+			"type": 7,
+			"frozen": 0,
+			"sect": 151,
+			"x": 2418,
+			"y": -7045,
+			"z": -35072
+		},
+		{
+			"tic": 6992,
+			"pid": 2,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 151,
+			"x": 2503,
+			"y": -7421,
+			"z": -35230
+		}
+	]
+}

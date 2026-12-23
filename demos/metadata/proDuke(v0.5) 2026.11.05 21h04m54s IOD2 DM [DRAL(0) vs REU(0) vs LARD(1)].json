@@ -1,0 +1,199 @@
+{
+	"Id": "413d55130c33bc39b6e4d228f1f8da66a083c2daa2e81545a5307de91079d258",
+	"Name": "proDuke(v0.5) 2026.11.05 21h04m54s IOD2 DM [DRAL(0) vs REU(0) vs LARD(1)].dmo",
+	"Inputs": 5048,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "IOD2",
+	"MapCRC": 2973208575,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 115580,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 641,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "DRAL",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 3,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		}
+	],
+	"Tics": 1714,
+	"StartDateTime": "2026-11-05 21:04:54",
+	"EndDateTime": "2026-11-05 21:05:59",
+	"Duration": "00:01:05",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 154,
+			"type": "chat",
+			"pid": 1,
+			"message": "ROX"
+		},
+		{
+			"tic": 192,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 242,
+			"type": "chat",
+			"pid": 2,
+			"message": "DAHORA"
+		},
+		{
+			"tic": 264,
+			"type": "chat",
+			"pid": 1,
+			"message": "FUFNATING"
+		},
+		{
+			"tic": 279,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKK"
+		},
+		{
+			"tic": 494,
+			"type": "chat",
+			"pid": 1,
+			"message": "DOR DE CABECA"
+		},
+		{
+			"tic": 572,
+			"type": "chat",
+			"pid": 1,
+			"message": "P FAZE ESSA PORRA"
+		},
+		{
+			"tic": 599,
+			"type": "chat",
+			"pid": 1,
+			"message": "FUNFA"
+		},
+		{
+			"tic": 632,
+			"type": "chat",
+			"pid": 1,
+			"message": "TA LOKO"
+		},
+		{
+			"tic": 762,
+			"type": "chat",
+			"pid": 2,
+			"message": "MAS FOI"
+		},
+		{
+			"tic": 825,
+			"type": "chat",
+			"pid": 1,
+			"message": "EH"
+		},
+		{
+			"tic": 864,
+			"type": "chat",
+			"pid": 1,
+			"message": "ROX"
+		},
+		{
+			"tic": 980,
+			"type": "chat",
+			"pid": 1,
+			"message": "SOH FALTA TESTAR AS DEMOS"
+		},
+		{
+			"tic": 1026,
+			"type": "chat",
+			"pid": 1,
+			"message": "SE RESPEITA"
+		},
+		{
+			"tic": 1153,
+			"type": "chat",
+			"pid": 1,
+			"message": "RESTO TA WORKING"
+		},
+		{
+			"tic": 1410,
+			"type": "chat",
+			"pid": 1,
+			"message": "AH SIM"
+		},
+		{
+			"tic": 1436,
+			"type": "chat",
+			"pid": 1,
+			"message": "QUITA"
+		},
+		{
+			"tic": 1441,
+			"type": "chat",
+			"pid": 2,
+			"message": "MANDA A VERSAO JA"
+		},
+		{
+			"tic": 1564,
+			"type": "chat",
+			"pid": 1,
+			"message": "QUITA COM UM"
+		},
+		{
+			"tic": 1632,
+			"type": "chat",
+			"pid": 1,
+			"message": "VM TESTAR EM 2"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 163,
+			"pid": 0,
+			"kid": 2,
+			"type": 2,
+			"frozen": 0,
+			"sect": 0,
+			"x": 1029,
+			"y": -4596,
+			"z": -9224
+		}
+	]
+}

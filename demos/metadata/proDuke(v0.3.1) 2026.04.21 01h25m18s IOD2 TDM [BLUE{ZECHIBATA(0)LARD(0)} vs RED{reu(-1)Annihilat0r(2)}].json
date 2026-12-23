@@ -1,0 +1,107 @@
+{
+	"Id": "23a7551372948c32f7a91c3dbe90e6eb7a599b2d5ca51e24f57e7aa156289efb",
+	"Name": "proDuke(v0.3.1) 2026.04.21 01h25m18s IOD2 TDM [BLUE{ZECHIBATA(0)LARD(0)} vs RED{reu(-1)Annihilat0r(2)}].dmo",
+	"Inputs": 4496,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 2,
+	"Map": "IOD2",
+	"MapCRC": 2973208575,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 204006396,
+	"NetFlagsB": 0,
+	"NetFlagsC": 1,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "Annihilat0r",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 1124,
+	"StartDateTime": "2026-04-21 01:25:18",
+	"EndDateTime": "2026-04-21 01:26:01",
+	"Duration": "00:00:43",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 206,
+			"type": "chat",
+			"pid": 3,
+			"message": "COLOCA A MAIOR"
+		},
+		{
+			"tic": 356,
+			"type": "chat",
+			"pid": 0,
+			"message": "QUAL"
+		},
+		{
+			"tic": 468,
+			"type": "chat",
+			"pid": 3,
+			"message": "GRIP FIX"
+		},
+		{
+			"tic": 479,
+			"type": "chat",
+			"pid": 1,
+			"message": "ESSA TA BOA"
+		},
+		{
+			"tic": 910,
+			"type": "chat",
+			"pid": 2,
+			"message": "ALGUEM NAO TEM"
+		}
+	],
+	"Obituaries": []
+}

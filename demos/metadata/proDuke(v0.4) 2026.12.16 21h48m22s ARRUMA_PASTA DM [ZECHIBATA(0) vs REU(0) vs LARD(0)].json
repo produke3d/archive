@@ -1,0 +1,73 @@
+{
+	"Id": "401da6dd1e109c8cf11d498f753943e69e2d84dec1110dd05963fb9e7eb801af",
+	"Name": "proDuke(v0.4) 2026.12.16 21h48m22s ARRUMA_PASTA DM [ZECHIBATA(0) vs REU(0) vs LARD(0)].dmo",
+	"Inputs": 450,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 1,
+	"Mode": 0,
+	"Map": "ARRUMA_PASTA",
+	"MapCRC": 3704144697,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 33788,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 3,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 8,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 16,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 150,
+	"StartDateTime": "2026-12-16 21:48:22",
+	"EndDateTime": "2026-12-16 21:48:27",
+	"Duration": "00:00:05",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 71,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKK"
+		}
+	],
+	"Obituaries": []
+}

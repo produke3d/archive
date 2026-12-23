@@ -1,0 +1,167 @@
+{
+	"Id": "a917a37bd666ddd75d2d51a175a8791d07be1c6cde821c23917975c1af168dd0",
+	"Name": "proDuke(v0.3) 2026.04.03 01h08m27s damage TDM [BLUE{reu(19)} vs RED{Annihilat0r(1)LARD(11)ZECHIBATA(3)}].dmo",
+	"Inputs": 33000,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 2,
+	"Map": "DAMAGE",
+	"MapCRC": 103052369,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 201359868,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "Annihilat0r",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": true
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 11,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 3,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 19,
+			"Winner": true
+		}
+	],
+	"Tics": 8250,
+	"StartDateTime": "2026-04-03 01:08:27",
+	"EndDateTime": "2026-04-03 01:13:44",
+	"Duration": "00:05:17",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 6819,
+			"type": "chat",
+			"pid": 2,
+			"message": "TEM Q SER 3 X REU"
+		},
+		{
+			"tic": 6848,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKK"
+		},
+		{
+			"tic": 6905,
+			"type": "chat",
+			"pid": 3,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 6948,
+			"type": "chat",
+			"pid": 3,
+			"message": "BORA"
+		},
+		{
+			"tic": 7106,
+			"type": "chat",
+			"pid": 0,
+			"message": "HAHAHA"
+		},
+		{
+			"tic": 7107,
+			"type": "chat",
+			"pid": 3,
+			"message": "ANNI"
+		},
+		{
+			"tic": 7164,
+			"type": "chat",
+			"pid": 3,
+			"message": "DIGITA NO CONSOLE"
+		},
+		{
+			"tic": 7191,
+			"type": "chat",
+			"pid": 2,
+			"message": "SABE MUDAR O TIME, ANNI?"
+		},
+		{
+			"tic": 7198,
+			"type": "chat",
+			"pid": 3,
+			"message": "TEAM 2"
+		},
+		{
+			"tic": 7312,
+			"type": "chat",
+			"pid": 0,
+			"message": "OK"
+		},
+		{
+			"tic": 7534,
+			"type": "chat",
+			"pid": 2,
+			"message": "AI POE OUTR FASE SEI LA"
+		},
+		{
+			"tic": 7630,
+			"type": "chat",
+			"pid": 2,
+			"message": "OSIRIS "
+		},
+		{
+			"tic": 7815,
+			"type": "chat",
+			"pid": 2,
+			"message": "OU DRAL"
+		},
+		{
+			"tic": 7892,
+			"type": "chat",
+			"pid": 2,
+			"message": "NUNCA MAIS JOGAMOS DRAL"
+		},
+		{
+			"tic": 8123,
+			"type": "chat",
+			"pid": 0,
+			"message": "COLOCA AI"
+		}
+	],
+	"Obituaries": []
+}

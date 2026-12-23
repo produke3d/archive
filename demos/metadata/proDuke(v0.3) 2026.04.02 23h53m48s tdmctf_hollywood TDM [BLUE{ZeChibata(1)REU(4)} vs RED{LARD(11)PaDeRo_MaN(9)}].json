@@ -1,0 +1,221 @@
+{
+	"Id": "cb7b74c400092b8e816b5c4ea46ed7cb90a1484004c355faad69b2947fe5794a",
+	"Name": "proDuke(v0.3) 2026.04.02 23h53m48s tdmctf_hollywood TDM [BLUE{ZeChibata(1)REU(4)} vs RED{LARD(11)PaDeRo_MaN(9)}].dmo",
+	"Inputs": 92831,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 2,
+	"Map": "TDMCTF_HOLLYWOOD",
+	"MapCRC": 3996642091,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 201884670,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 11,
+			"Winner": true
+		},
+		{
+			"Id": 2,
+			"Name": "PaDeRo_MaN",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 9,
+			"Winner": true
+		},
+		{
+			"Id": 3,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 4,
+			"Winner": false
+		}
+	],
+	"Tics": 23297,
+	"StartDateTime": "2026-04-02 23:53:48",
+	"EndDateTime": "2026-04-03 00:08:44",
+	"Duration": "00:14:56",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 45,
+			"type": "chat",
+			"pid": 3,
+			"message": "AGORA ISM"
+		},
+		{
+			"tic": 79,
+			"type": "chat",
+			"pid": 3,
+			"message": "SIM"
+		},
+		{
+			"tic": 6235,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAL"
+		},
+		{
+			"tic": 11457,
+			"type": "chat",
+			"pid": 2,
+			"message": "SAFADO"
+		},
+		{
+			"tic": 11997,
+			"type": "chat",
+			"pid": 3,
+			"message": "AZAR"
+		},
+		{
+			"tic": 16633,
+			"type": "chat",
+			"pid": 2,
+			"message": "HAULKER"
+		},
+		{
+			"tic": 16799,
+			"type": "chat",
+			"pid": 3,
+			"message": "2X1"
+		},
+		{
+			"tic": 17133,
+			"type": "chat",
+			"pid": 1,
+			"message": "ZE SAIU?"
+		},
+		{
+			"tic": 17214,
+			"type": "chat",
+			"pid": 0,
+			"message": "NAO"
+		},
+		{
+			"tic": 17232,
+			"type": "chat",
+			"pid": 3,
+			"message": "NAO"
+		},
+		{
+			"tic": 17259,
+			"type": "chat",
+			"pid": 3,
+			"message": "CAMPING"
+		},
+		{
+			"tic": 17419,
+			"type": "chat",
+			"pid": 1,
+			"message": "BOM SABER"
+		},
+		{
+			"tic": 17469,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKKKKK"
+		},
+		{
+			"tic": 20483,
+			"type": "chat",
+			"pid": 3,
+			"message": "EH 2X1 TA FODA"
+		},
+		{
+			"tic": 20709,
+			"type": "chat",
+			"pid": 2,
+			"message": "VAMO ZE4"
+		},
+		{
+			"tic": 20715,
+			"type": "chat",
+			"pid": 1,
+			"message": "COMECOU TREMEDERA AQUI"
+		},
+		{
+			"tic": 20850,
+			"type": "chat",
+			"pid": 1,
+			"message": "ENTAO TA 2 X 1 E MEIO"
+		},
+		{
+			"tic": 22655,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHX"
+		},
+		{
+			"tic": 22661,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHªX"
+		},
+		{
+			"tic": 22698,
+			"type": "chat",
+			"pid": 3,
+			"message": "SORTUDO"
+		},
+		{
+			"tic": 22988,
+			"type": "chat",
+			"pid": 3,
+			"message": "GG"
+		},
+		{
+			"tic": 23012,
+			"type": "chat",
+			"pid": 0,
+			"message": "CANSED MASTER"
+		},
+		{
+			"tic": 23035,
+			"type": "chat",
+			"pid": 0,
+			"message": "GG"
+		},
+		{
+			"tic": 23114,
+			"type": "chat",
+			"pid": 1,
+			"message": "GG"
+		}
+	],
+	"Obituaries": []
+}

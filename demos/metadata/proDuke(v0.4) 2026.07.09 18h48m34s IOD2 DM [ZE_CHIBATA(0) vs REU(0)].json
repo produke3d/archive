@@ -1,0 +1,87 @@
+{
+	"Id": "44f6aa3767e9e5de7f27c211d9a3a253d3f2457f8b9af03d5b7cdf9449ee3427",
+	"Name": "proDuke(v0.4) 2026.07.09 18h48m34s IOD2 DM [ZE_CHIBATA(0) vs REU(0)].dmo",
+	"Inputs": 1148,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 3,
+	"Mode": 0,
+	"Map": "IOD2",
+	"MapCRC": 2973208575,
+	"ScoreLimit": 10,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 574,
+	"StartDateTime": "2026-07-09 18:48:34",
+	"EndDateTime": "2026-07-09 18:48:56",
+	"Duration": "00:00:22",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 242,
+			"type": "chat",
+			"pid": 0,
+			"message": "AH SIM"
+		},
+		{
+			"tic": 367,
+			"type": "chat",
+			"pid": 0,
+			"message": "COM MAIS PLAYERS VAI DAR"
+		},
+		{
+			"tic": 395,
+			"type": "chat",
+			"pid": 0,
+			"message": "PARA LER"
+		},
+		{
+			"tic": 505,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAS O BOM EH TER NO CONSOLE"
+		},
+		{
+			"tic": 548,
+			"type": "chat",
+			"pid": 0,
+			"message": "TENHO Q IR"
+		}
+	],
+	"Obituaries": []
+}

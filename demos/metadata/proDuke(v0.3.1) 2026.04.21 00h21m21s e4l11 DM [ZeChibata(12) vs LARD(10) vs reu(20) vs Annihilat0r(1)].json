@@ -1,0 +1,275 @@
+{
+	"Id": "2f32140f07fe5d0d0e966772e0c1f8e09baecaff564518f94b5010b560ceca3a",
+	"Name": "proDuke(v0.3.1) 2026.04.21 00h21m21s e4l11 DM [ZeChibata(12) vs LARD(10) vs reu(20) vs Annihilat0r(1)].dmo",
+	"Inputs": 121672,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 3,
+	"Level": 10,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 3848014213,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 12,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 10,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 3,
+			"Name": "Annihilat0r",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		}
+	],
+	"Tics": 30418,
+	"StartDateTime": "2026-04-21 00:21:21",
+	"EndDateTime": "2026-04-21 00:40:50",
+	"Duration": "00:19:29",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 2907,
+			"type": "chat",
+			"pid": 0,
+			"message": "KK"
+		},
+		{
+			"tic": 3027,
+			"type": "chat",
+			"pid": 2,
+			"message": "QUASE"
+		},
+		{
+			"tic": 3101,
+			"type": "chat",
+			"pid": 0,
+			"message": "ERA SO ESMAGAR"
+		},
+		{
+			"tic": 3189,
+			"type": "chat",
+			"pid": 0,
+			"message": "EU FIQUEI ATIRANDO"
+		},
+		{
+			"tic": 6680,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: Tiles pra que?"
+		},
+		{
+			"tic": 10142,
+			"type": "chat",
+			"pid": 1,
+			"message": "COMIDA CHEGOU"
+		},
+		{
+			"tic": 10230,
+			"type": "chat",
+			"pid": 1,
+			"message": "VOU FICAR PARADO MAN"
+		},
+		{
+			"tic": 11611,
+			"type": "chat",
+			"pid": 0,
+			"message": "XI REU SEQUENCIANDO"
+		},
+		{
+			"tic": 13236,
+			"type": "chat",
+			"pid": 0,
+			"message": "CONEXAO LISA"
+		},
+		{
+			"tic": 13424,
+			"type": "chat",
+			"pid": 1,
+			"message": "SAFADO KKKKK"
+		},
+		{
+			"tic": 13502,
+			"type": "chat",
+			"pid": 0,
+			"message": "TAVA LENTO COM PADERO"
+		},
+		{
+			"tic": 13558,
+			"type": "chat",
+			"pid": 0,
+			"message": "POR CAUSA DE ROTA"
+		},
+		{
+			"tic": 13730,
+			"type": "chat",
+			"pid": 2,
+			"message": "PODIA SER O HORARIO TBM"
+		},
+		{
+			"tic": 17144,
+			"type": "chat",
+			"pid": 1,
+			"message": "NOSSA KKKKK"
+		},
+		{
+			"tic": 17297,
+			"type": "chat",
+			"pid": 2,
+			"message": "ODNE KJKKK"
+		},
+		{
+			"tic": 17379,
+			"type": "chat",
+			"pid": 1,
+			"message": "JANELA"
+		},
+		{
+			"tic": 17982,
+			"type": "chat",
+			"pid": 3,
+			"message": "KKKK"
+		},
+		{
+			"tic": 17987,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKKKKKK"
+		},
+		{
+			"tic": 18010,
+			"type": "chat",
+			"pid": 2,
+			"message": "Q ROX"
+		},
+		{
+			"tic": 19568,
+			"type": "chat",
+			"pid": 2,
+			"message": "SUX"
+		},
+		{
+			"tic": 19656,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 20983,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKK ROXXX"
+		},
+		{
+			"tic": 21115,
+			"type": "chat",
+			"pid": 1,
+			"message": "TETO?"
+		},
+		{
+			"tic": 21159,
+			"type": "chat",
+			"pid": 2,
+			"message": "SIM"
+		},
+		{
+			"tic": 21234,
+			"type": "chat",
+			"pid": 1,
+			"message": "SAFADO KKKKK"
+		},
+		{
+			"tic": 22867,
+			"type": "chat",
+			"pid": 2,
+			"message": "DESCOBERTA ROX"
+		},
+		{
+			"tic": 23029,
+			"type": "chat",
+			"pid": 1,
+			"message": "ESSA EH"
+		},
+		{
+			"tic": 27563,
+			"type": "chat",
+			"pid": 1,
+			"message": "A N ACREDITO"
+		},
+		{
+			"tic": 27634,
+			"type": "chat",
+			"pid": 1,
+			"message": "BURRO D MAIS"
+		},
+		{
+			"tic": 27678,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 27800,
+			"type": "macro",
+			"pid": 0,
+			"message": "ANNIHILATOR: I've found an UFO!þu"
+		},
+		{
+			"tic": 30206,
+			"type": "chat",
+			"pid": 3,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 30272,
+			"type": "chat",
+			"pid": 1,
+			"message": "GG"
+		}
+	],
+	"Obituaries": []
+}

@@ -1,0 +1,109 @@
+{
+	"Id": "d76f8d26cd2ed00878dbc2791b6bf6e7a352edae3e523df7919c5b146f392d86",
+	"Name": "proDuke(v0.3.1) 2026.04.12 00h28m37s MANSION-FIXED DM [reu(20) vs ZeChibata(7) vs LARD(11)].dmo",
+	"Inputs": 47580,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 50172,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 4,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 1,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 7,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 11,
+			"Winner": false
+		}
+	],
+	"Tics": 15860,
+	"StartDateTime": "2026-04-12 00:28:37",
+	"EndDateTime": "2026-04-12 00:38:47",
+	"Duration": "00:10:10",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 11988,
+			"type": "chat",
+			"pid": 0,
+			"message": "ESSE ZE KKKKKK"
+		},
+		{
+			"tic": 12062,
+			"type": "chat",
+			"pid": 0,
+			"message": "SAFADO PACAQS"
+		},
+		{
+			"tic": 12152,
+			"type": "chat",
+			"pid": 1,
+			"message": "EIXA EU SER FELIZ"
+		},
+		{
+			"tic": 12210,
+			"type": "chat",
+			"pid": 1,
+			"message": "UMA VEZ NA VIDA"
+		},
+		{
+			"tic": 12227,
+			"type": "macro",
+			"pid": 1,
+			"message": "HAHHAHAAHAHAAHAHAHAHAHHAHAAAH!!É6"
+		},
+		{
+			"tic": 14025,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKKKK"
+		},
+		{
+			"tic": 14109,
+			"type": "chat",
+			"pid": 2,
+			"message": "Q SUSTO DO KR"
+		}
+	],
+	"Obituaries": []
+}

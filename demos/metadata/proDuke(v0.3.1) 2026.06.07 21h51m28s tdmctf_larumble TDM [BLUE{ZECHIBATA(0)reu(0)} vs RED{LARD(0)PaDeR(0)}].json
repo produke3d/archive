@@ -1,0 +1,76 @@
+{
+	"Id": "4fe3227a97e417772e3df301c8412145215d771bae0a802b33a2e36f79777d05",
+	"Name": "proDuke(v0.3.1) 2026.06.07 21h51m28s tdmctf_larumble TDM [BLUE{ZECHIBATA(0)reu(0)} vs RED{LARD(0)PaDeR(0)}].dmo",
+	"Inputs": 404,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 2,
+	"Map": "TDMCTF_LARUMBLE",
+	"MapCRC": 2484557209,
+	"ScoreLimit": 5,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 210273276,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 101,
+	"StartDateTime": "2026-06-07 21:51:28",
+	"EndDateTime": "2026-06-07 21:51:31",
+	"Duration": "00:00:03",
+	"Finished": false,
+	"Chat": [],
+	"Obituaries": []
+}

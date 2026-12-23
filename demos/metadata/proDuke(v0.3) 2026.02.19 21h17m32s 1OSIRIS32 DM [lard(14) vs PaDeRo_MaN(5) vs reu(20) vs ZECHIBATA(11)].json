@@ -1,0 +1,119 @@
+{
+	"Id": "8b0a66a12fb19f6cd984024656c098aaa6f75b3e823f3965d5643a02fba259a3",
+	"Name": "proDuke(v0.3) 2026.02.19 21h17m32s 1OSIRIS32 DM [lard(14) vs PaDeRo_MaN(5) vs reu(20) vs ZECHIBATA(11)].dmo",
+	"Inputs": 22112,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "1OSIRIS32",
+	"MapCRC": 1002530821,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 50172,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "lard",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 14,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PaDeRo_MaN",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 5,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 3,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 11,
+			"Winner": false
+		}
+	],
+	"Tics": 5528,
+	"StartDateTime": "2026-02-19 21:17:32",
+	"EndDateTime": "2026-02-19 21:21:04",
+	"Duration": "00:03:32",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 36,
+			"type": "chat",
+			"pid": 1,
+			"message": ""
+		},
+		{
+			"tic": 1165,
+			"type": "chat",
+			"pid": 1,
+			"message": "VIU E4SSE AQAUI EU FICAO"
+		},
+		{
+			"tic": 1249,
+			"type": "chat",
+			"pid": 1,
+			"message": "TREMENDO TELA"
+		},
+		{
+			"tic": 2585,
+			"type": "chat",
+			"pid": 3,
+			"message": "HOJE TA LISO"
+		},
+		{
+			"tic": 2695,
+			"type": "chat",
+			"pid": 3,
+			"message": "E TOU COM O MESMO WIFI MIMO"
+		},
+		{
+			"tic": 2763,
+			"type": "chat",
+			"pid": 3,
+			"message": "NAQUELE DIA FOI ROTA"
+		},
+		{
+			"tic": 5338,
+			"type": "chat",
+			"pid": 1,
+			"message": "CARA "
+		}
+	],
+	"Obituaries": []
+}

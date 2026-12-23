@@ -1,0 +1,133 @@
+{
+	"Id": "edb87a3fc870f1ff98254f7808c775921b32769f92465ac127386db800c998b3",
+	"Name": "proDuke(v0.3) 2025.12.09 21h54m49s KARNAGE7 DM [ZECHIBATA(4) vs PaDer(10) vs Pedrinho(8)].dmo",
+	"Inputs": 30019,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "KARNAGE7",
+	"MapCRC": 2975596544,
+	"ScoreLimit": 10,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 254972,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 5,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 4,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 10,
+			"Winner": true
+		},
+		{
+			"Id": 2,
+			"Name": "Pedrinho",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 8,
+			"Winner": false
+		}
+	],
+	"Tics": 10074,
+	"StartDateTime": "2025-12-09 21:54:49",
+	"EndDateTime": "2025-12-09 22:01:16",
+	"Duration": "00:06:27",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 8778,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHº#"
+		},
+		{
+			"tic": 9146,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH¿#"
+		},
+		{
+			"tic": 9151,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHÄ#"
+		},
+		{
+			"tic": 9156,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHÉ#"
+		},
+		{
+			"tic": 9161,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHê$"
+		},
+		{
+			"tic": 9450,
+			"type": "chat",
+			"pid": 2,
+			"message": "PROX"
+		},
+		{
+			"tic": 9472,
+			"type": "chat",
+			"pid": 0,
+			"message": "CANSEI BASTANTE"
+		},
+		{
+			"tic": 9590,
+			"type": "chat",
+			"pid": 2,
+			"message": "OIK"
+		},
+		{
+			"tic": 9851,
+			"type": "chat",
+			"pid": 1,
+			"message": "IOID "
+		},
+		{
+			"tic": 9938,
+			"type": "chat",
+			"pid": 1,
+			"message": "SAIDERA"
+		},
+		{
+			"tic": 9964,
+			"type": "chat",
+			"pid": 1,
+			"message": ""
+		}
+	],
+	"Obituaries": []
+}

@@ -1,0 +1,103 @@
+{
+	"Id": "299d4c796002b247b5fa7ad291bdf776c092a8378df8b20e7e2c647ad5ba6468",
+	"Name": "proDuke(v0.3.1) 2026.07.09 15h56m52s 1osiris32 DM [ZE_CHIBATA(9) vs UnDeR(14) vs reu(20)].dmo",
+	"Inputs": 24438,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "1OSIRIS32",
+	"MapCRC": 1002530821,
+	"ScoreLimit": 0,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 9,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "UnDeR",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 14,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 8146,
+	"StartDateTime": "2026-07-09 15:56:52",
+	"EndDateTime": "2026-07-09 16:02:05",
+	"Duration": "00:05:13",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 467,
+			"type": "chat",
+			"pid": 0,
+			"message": "VOU POR O AUDIO NO GRUPO DPS"
+		},
+		{
+			"tic": 524,
+			"type": "chat",
+			"pid": 0,
+			"message": "YOU SLACKER"
+		},
+		{
+			"tic": 614,
+			"type": "chat",
+			"pid": 0,
+			"message": "PLAYING AT WORK"
+		},
+		{
+			"tic": 7442,
+			"type": "chat",
+			"pid": 2,
+			"message": "SEM, FRAG LIMIT KKKK"
+		},
+		{
+			"tic": 7748,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH Q VC NAO CARREGOU"
+		},
+		{
+			"tic": 7801,
+			"type": "chat",
+			"pid": 0,
+			"message": "O JSON PADRAO"
+		}
+	],
+	"Obituaries": []
+}

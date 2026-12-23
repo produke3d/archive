@@ -1,0 +1,161 @@
+{
+	"Id": "1b1a65cfdd138b4555309d4effb076fd2984646eccbf511219ad48802d331f29",
+	"Name": "proDuke(v0.3.1) 2026.06.30 22h21m09s e1l1 DM [PaDeRO(6) vs REU(20) vs ZeChibata(2) vs LAAARDE(8)].dmo",
+	"Inputs": 53508,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PaDeROo",
+			"Type": 0,
+			"Team": 4,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 2,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 3,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "LAAARDE",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 8,
+			"Winner": false
+		}
+	],
+	"Tics": 13377,
+	"StartDateTime": "2026-06-30 22:21:09",
+	"EndDateTime": "2026-06-30 22:29:43",
+	"Duration": "00:08:34",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 65,
+			"type": "chat",
+			"pid": 2,
+			"message": "MAS O INVINTEMS"
+		},
+		{
+			"tic": 108,
+			"type": "chat",
+			"pid": 2,
+			"message": "AINDA EH POSTO"
+		},
+		{
+			"tic": 163,
+			"type": "chat",
+			"pid": 2,
+			"message": "NO COMAND LINKE"
+		},
+		{
+			"tic": 224,
+			"type": "chat",
+			"pid": 1,
+			"message": "SIM"
+		},
+		{
+			"tic": 260,
+			"type": "chat",
+			"pid": 1,
+			"message": "DAI BUGA"
+		},
+		{
+			"tic": 292,
+			"type": "chat",
+			"pid": 2,
+			"message": "TEM Q FALAR COM ELE"
+		},
+		{
+			"tic": 351,
+			"type": "chat",
+			"pid": 2,
+			"message": "ISO, FALAREI COM ELE"
+		},
+		{
+			"tic": 2131,
+			"type": "chat",
+			"pid": 0,
+			"message": "DE Q JEITO "
+		},
+		{
+			"tic": 8443,
+			"type": "chat",
+			"pid": 0,
+			"message": "PORRA LARD "
+		},
+		{
+			"tic": 8561,
+			"type": "chat",
+			"pid": 3,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 8567,
+			"type": "macro",
+			"pid": 2,
+			"message": "GARGANTEADOR: Po parahh! Deixa ¯!"
+		},
+		{
+			"tic": 8623,
+			"type": "chat",
+			"pid": 0,
+			"message": "NEM TINHA ME VISTO"
+		},
+		{
+			"tic": 8625,
+			"type": "chat",
+			"pid": 3,
+			"message": "EU OUVI A PORTA"
+		},
+		{
+			"tic": 13319,
+			"type": "chat",
+			"pid": 3,
+			"message": "CANSED GUYS"
+		}
+	],
+	"Obituaries": []
+}

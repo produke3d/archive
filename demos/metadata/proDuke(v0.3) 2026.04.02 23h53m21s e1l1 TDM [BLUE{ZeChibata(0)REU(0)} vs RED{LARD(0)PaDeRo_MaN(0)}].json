@@ -1,0 +1,76 @@
+{
+	"Id": "f8c555aa8fbbb1976b39b58980ca3e34cfa69de88de169fcf4dad3c52368b16e",
+	"Name": "proDuke(v0.3) 2026.04.02 23h53m21s e1l1 TDM [BLUE{ZeChibata(0)REU(0)} vs RED{LARD(0)PaDeRo_MaN(0)}].dmo",
+	"Inputs": 520,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 2,
+	"Mode": 2,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 201884670,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "PaDeRo_MaN",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 130,
+	"StartDateTime": "2026-04-02 23:53:21",
+	"EndDateTime": "2026-04-02 23:53:26",
+	"Duration": "00:00:05",
+	"Finished": false,
+	"Chat": [],
+	"Obituaries": []
+}

@@ -1,0 +1,115 @@
+{
+	"Id": "7695801da081f627590176b900924171d839f1b8e567bcff3712ede6064fb388",
+	"Name": "proDuke(v0.4) 2026.12.16 21h05m39s HFIOD2 DM [REU(0) vs LARD(0) vs ZECHIBATA(0)].dmo",
+	"Inputs": 1794,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 1,
+	"Mode": 0,
+	"Map": "HFIOD2",
+	"MapCRC": 3704144697,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 33788,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 3,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 598,
+	"StartDateTime": "2026-12-16 21:05:39",
+	"EndDateTime": "2026-12-16 21:06:02",
+	"Duration": "00:00:23",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 85,
+			"type": "chat",
+			"pid": 1,
+			"message": "EU TO SEM"
+		},
+		{
+			"tic": 162,
+			"type": "chat",
+			"pid": 0,
+			"message": "DRAL FOLDER ZUED"
+		},
+		{
+			"tic": 178,
+			"type": "chat",
+			"pid": 1,
+			"message": "AP[AGUEI SEM QUERER"
+		},
+		{
+			"tic": 219,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 247,
+			"type": "chat",
+			"pid": 1,
+			"message": "SIM"
+		},
+		{
+			"tic": 336,
+			"type": "rts",
+			"pid": 2,
+			"message": "padero_1.rts:0xdb7852c3:-1"
+		},
+		{
+			"tic": 471,
+			"type": "chat",
+			"pid": 1,
+			"message": "FIZ M LA"
+		},
+		{
+			"tic": 473,
+			"type": "chat",
+			"pid": 0,
+			"message": "E AGR"
+		}
+	],
+	"Obituaries": []
+}

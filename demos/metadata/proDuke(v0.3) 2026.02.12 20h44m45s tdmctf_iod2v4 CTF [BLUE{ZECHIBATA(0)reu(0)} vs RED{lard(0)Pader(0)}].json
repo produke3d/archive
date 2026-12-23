@@ -1,0 +1,257 @@
+{
+	"Id": "9f6871b88f57a6c728bc74811ddcb75d0566dd2aca9691209f1756ac88acc3e0",
+	"Name": "proDuke(v0.3) 2026.02.12 20h44m45s tdmctf_iod2v4 CTF [BLUE{ZECHIBATA(0)reu(0)} vs RED{lard(0)Pader(0)}].dmo",
+	"Inputs": 5884,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 3,
+	"Map": "TDMCTF_IOD2V4",
+	"MapCRC": 1703219653,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 33788,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "lard",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "Pader",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 1471,
+	"StartDateTime": "2026-02-12 20:44:45",
+	"EndDateTime": "2026-02-12 20:45:41",
+	"Duration": "00:00:56",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 107,
+			"type": "chat",
+			"pid": 2,
+			"message": "PADER"
+		},
+		{
+			"tic": 219,
+			"type": "chat",
+			"pid": 2,
+			"message": "PEGA A BANDEIRA AZUUUUUL"
+		},
+		{
+			"tic": 247,
+			"type": "chat",
+			"pid": 1,
+			"message": "ZE ATACA"
+		},
+		{
+			"tic": 281,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKKKK"
+		},
+		{
+			"tic": 292,
+			"type": "chat",
+			"pid": 1,
+			"message": "EU DEFENDO"
+		},
+		{
+			"tic": 340,
+			"type": "chat",
+			"pid": 2,
+			"message": "3"
+		},
+		{
+			"tic": 340,
+			"type": "chat",
+			"pid": 2,
+			"message": "2"
+		},
+		{
+			"tic": 340,
+			"type": "chat",
+			"pid": 2,
+			"message": "1"
+		},
+		{
+			"tic": 388,
+			"type": "chat",
+			"pid": 0,
+			"message": "OK"
+		},
+		{
+			"tic": 395,
+			"type": "chat",
+			"pid": 2,
+			"message": "GO"
+		},
+		{
+			"tic": 533,
+			"type": "chat",
+			"pid": 3,
+			"message": "E  VC DFENDE"
+		},
+		{
+			"tic": 627,
+			"type": "chat",
+			"pid": 2,
+			"message": "OK"
+		},
+		{
+			"tic": 627,
+			"type": "chat",
+			"pid": 1,
+			"message": "CARACA"
+		},
+		{
+			"tic": 627,
+			"type": "chat",
+			"pid": 2,
+			"message": "XI"
+		},
+		{
+			"tic": 627,
+			"type": "chat",
+			"pid": 1,
+			"message": "LAG"
+		},
+		{
+			"tic": 633,
+			"type": "chat",
+			"pid": 2,
+			"message": "LAGZAO"
+		},
+		{
+			"tic": 886,
+			"type": "chat",
+			"pid": 1,
+			"message": "EH ZE"
+		},
+		{
+			"tic": 1001,
+			"type": "chat",
+			"pid": 1,
+			"message": "TEMN Q VIR O PLC"
+		},
+		{
+			"tic": 1075,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH ROTA"
+		},
+		{
+			"tic": 1080,
+			"type": "chat",
+			"pid": 3,
+			"message": "VAMOS TENTAR SEM ZE"
+		},
+		{
+			"tic": 1111,
+			"type": "chat",
+			"pid": 0,
+			"message": "AQUI TA 2MS"
+		},
+		{
+			"tic": 1111,
+			"type": "chat",
+			"pid": 0,
+			"message": "AUQI TA MIMO"
+		},
+		{
+			"tic": 1132,
+			"type": "chat",
+			"pid": 0,
+			"message": "5GHZ"
+		},
+		{
+			"tic": 1133,
+			"type": "chat",
+			"pid": 3,
+			"message": "PRA VE"
+		},
+		{
+			"tic": 1242,
+			"type": "chat",
+			"pid": 0,
+			"message": "SE TENTAR SO 3"
+		},
+		{
+			"tic": 1279,
+			"type": "chat",
+			"pid": 0,
+			"message": "OU SO 2"
+		},
+		{
+			"tic": 1338,
+			"type": "chat",
+			"pid": 0,
+			"message": "VAI VER Q NAO LAGA"
+		},
+		{
+			"tic": 1413,
+			"type": "chat",
+			"pid": 1,
+			"message": "EH Q SEMPRE Q LAHGA"
+		},
+		{
+			"tic": 1471,
+			"type": "chat",
+			"pid": 1,
+			"message": "VC FICA RED"
+		},
+		{
+			"tic": 1471,
+			"type": "chat",
+			"pid": 1,
+			"message": "EH SOH POR ISSO"
+		}
+	],
+	"Obituaries": []
+}

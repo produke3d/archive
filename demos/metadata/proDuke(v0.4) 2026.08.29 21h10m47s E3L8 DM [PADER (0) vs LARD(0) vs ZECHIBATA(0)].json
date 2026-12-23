@@ -1,0 +1,66 @@
+{
+	"Id": "087cf699768add9d040970a2d9aa15984dba4183b12a3ddd7ba3349c0ce14ac7",
+	"Name": "proDuke(v0.4) 2026.08.29 21h10m47s E3L8 DM [PADER (0) vs LARD(0) vs ZECHIBATA(0)].dmo",
+	"Inputs": 1563,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 2,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2049927706,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PADER ",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 521,
+	"StartDateTime": "2026-08-29 21:10:47",
+	"EndDateTime": "2026-08-29 21:11:07",
+	"Duration": "00:00:20",
+	"Finished": false,
+	"Chat": [],
+	"Obituaries": []
+}

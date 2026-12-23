@@ -1,0 +1,103 @@
+{
+	"Id": "78a64b8fa7d60158745ca3a0b74613cbf5bda75d21ff9c7005245095493d580f",
+	"Name": "proDuke(v0.3.1) 2026.06.29 22h05m24s e4l5 DM [REU(19) vs ZeChibata(5) vs LARD(20)].dmo",
+	"Inputs": 82387,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 3,
+	"Level": 4,
+	"Skill": 3,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2433707549,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 19,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 3,
+			"Spectator": 0,
+			"Score": 5,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		}
+	],
+	"Tics": 27531,
+	"StartDateTime": "2026-06-29 22:05:24",
+	"EndDateTime": "2026-06-29 22:23:02",
+	"Duration": "00:17:38",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 5783,
+			"type": "chat",
+			"pid": 1,
+			"message": "BOA"
+		},
+		{
+			"tic": 21311,
+			"type": "chat",
+			"pid": 2,
+			"message": "ANNI NO CHJAT"
+		},
+		{
+			"tic": 27341,
+			"type": "chat",
+			"pid": 1,
+			"message": "UF AVAMNOS PEGAR"
+		},
+		{
+			"tic": 27373,
+			"type": "chat",
+			"pid": 1,
+			"message": "ANNI"
+		},
+		{
+			"tic": 27417,
+			"type": "chat",
+			"pid": 2,
+			"message": "S"
+		},
+		{
+			"tic": 27452,
+			"type": "chat",
+			"pid": 0,
+			"message": "GG"
+		}
+	],
+	"Obituaries": []
+}

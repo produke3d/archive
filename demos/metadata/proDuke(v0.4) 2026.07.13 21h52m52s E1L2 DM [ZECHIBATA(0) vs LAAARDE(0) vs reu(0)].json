@@ -1,0 +1,307 @@
+{
+	"Id": "328e8faa7a4dd86de8be28af0456b7b70ae1a302defd71f782ebf3fd27d059e0",
+	"Name": "proDuke(v0.4) 2026.07.13 21h52m52s E1L2 DM [ZECHIBATA(0) vs LAAARDE(0) vs reu(0)].dmo",
+	"Inputs": 7764,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 1,
+	"Skill": 3,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2725301659,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 1,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 3,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LAAARDE",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 2587,
+	"StartDateTime": "2026-07-13 21:52:52",
+	"EndDateTime": "2026-07-13 21:54:31",
+	"Duration": "00:01:39",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 71,
+			"type": "chat",
+			"pid": 2,
+			"message": "APARECE NBA QUOTE"
+		},
+		{
+			"tic": 110,
+			"type": "chat",
+			"pid": 2,
+			"message": "ALI EM CIMA"
+		},
+		{
+			"tic": 132,
+			"type": "chat",
+			"pid": 1,
+			"message": "AQUI N TA APARECENDO ESSA MSG"
+		},
+		{
+			"tic": 178,
+			"type": "chat",
+			"pid": 2,
+			"message": "MANDA UM DO LARD"
+		},
+		{
+			"tic": 196,
+			"type": "chat",
+			"pid": 0,
+			"message": "TEM SIM"
+		},
+		{
+			"tic": 283,
+			"type": "chat",
+			"pid": 0,
+			"message": "NAO APARECEU"
+		},
+		{
+			"tic": 331,
+			"type": "chat",
+			"pid": 0,
+			"message": "ESTRANHO"
+		},
+		{
+			"tic": 388,
+			"type": "chat",
+			"pid": 2,
+			"message": "UE"
+		},
+		{
+			"tic": 393,
+			"type": "chat",
+			"pid": 0,
+			"message": "TEM A VER COM O NOME"
+		},
+		{
+			"tic": 460,
+			"type": "chat",
+			"pid": 0,
+			"message": "SER LARD E O OU TRO"
+		},
+		{
+			"tic": 526,
+			"type": "chat",
+			"pid": 0,
+			"message": "LARD_0?"
+		},
+		{
+			"tic": 595,
+			"type": "chat",
+			"pid": 0,
+			"message": "DAI ELE ACHA Q TEM"
+		},
+		{
+			"tic": 645,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAS NAO TEM?"
+		},
+		{
+			"tic": 745,
+			"type": "chat",
+			"pid": 1,
+			"message": "TO MANDANDO O LARD_0"
+		},
+		{
+			"tic": 754,
+			"type": "chat",
+			"pid": 2,
+			"message": "Q DROGA"
+		},
+		{
+			"tic": 933,
+			"type": "chat",
+			"pid": 2,
+			"message": "MANDA DENOVO"
+		},
+		{
+			"tic": 959,
+			"type": "chat",
+			"pid": 2,
+			"message": "AGRT"
+		},
+		{
+			"tic": 1061,
+			"type": "rts",
+			"pid": 0,
+			"message": "lard_0.rts:0xa6260330:-1"
+		},
+		{
+			"tic": 1178,
+			"type": "chat",
+			"pid": 2,
+			"message": "APARECEU"
+		},
+		{
+			"tic": 1207,
+			"type": "chat",
+			"pid": 2,
+			"message": "PRA MIM"
+		},
+		{
+			"tic": 1232,
+			"type": "chat",
+			"pid": 0,
+			"message": "RTS MISMATCHED"
+		},
+		{
+			"tic": 1260,
+			"type": "chat",
+			"pid": 2,
+			"message": "Q EU N TINHA"
+		},
+		{
+			"tic": 1309,
+			"type": "chat",
+			"pid": 1,
+			"message": "AQUI N APARECE"
+		},
+		{
+			"tic": 1501,
+			"type": "chat",
+			"pid": 0,
+			"message": "ELE VE MESMO PREFIXO"
+		},
+		{
+			"tic": 1507,
+			"type": "chat",
+			"pid": 2,
+			"message": "ABRE O CONSOLE"
+		},
+		{
+			"tic": 1563,
+			"type": "chat",
+			"pid": 0,
+			"message": "LARD E LARD"
+		},
+		{
+			"tic": 1588,
+			"type": "chat",
+			"pid": 0,
+			"message": "ACHO"
+		},
+		{
+			"tic": 1754,
+			"type": "chat",
+			"pid": 2,
+			"message": "ESSA QUOTE EH SUX"
+		},
+		{
+			"tic": 1820,
+			"type": "chat",
+			"pid": 2,
+			"message": "SE TEM OUTRA MOSTRANDO"
+		},
+		{
+			"tic": 1824,
+			"type": "chat",
+			"pid": 0,
+			"message": "SIM EU VI"
+		},
+		{
+			"tic": 1901,
+			"type": "chat",
+			"pid": 2,
+			"message": "ELA MEIO Q NAO MOSTRAS"
+		},
+		{
+			"tic": 2004,
+			"type": "chat",
+			"pid": 0,
+			"message": "SIM"
+		},
+		{
+			"tic": 2008,
+			"type": "chat",
+			"pid": 2,
+			"message": "MAS EU TBM PUS NO CONSOLE"
+		},
+		{
+			"tic": 2103,
+			"type": "rts",
+			"pid": 0,
+			"message": "ivan_0.rts:0xa1074107:8"
+		},
+		{
+			"tic": 2231,
+			"type": "chat",
+			"pid": 2,
+			"message": "IVAN 0 NOT FOUND"
+		},
+		{
+			"tic": 2291,
+			"type": "chat",
+			"pid": 1,
+			"message": "NO CONSOLE N APARECE NADD PRA "
+		},
+		{
+			"tic": 2309,
+			"type": "chat",
+			"pid": 0,
+			"message": "VIX"
+		},
+		{
+			"tic": 2326,
+			"type": "chat",
+			"pid": 1,
+			"message": "MIM"
+		},
+		{
+			"tic": 2434,
+			"type": "chat",
+			"pid": 2,
+			"message": "PO Q MERDA"
+		},
+		{
+			"tic": 2470,
+			"type": "chat",
+			"pid": 0,
+			"message": "APAGA TODAS AS RTS"
+		}
+	],
+	"Obituaries": []
+}

@@ -1,0 +1,163 @@
+{
+	"Id": "3bc8a034f35075c648919590b7bbf3d3348645d346e9182f2642b9d0b9de7b25",
+	"Name": "proDuke(v0.3) 2025.12.11 23h22m05s IOD2 DM [PaDer(20) vs MADAME(15) vs reu(17)].dmo",
+	"Inputs": 27669,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "IOD2",
+	"MapCRC": 2973208575,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 1,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 5,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 2,
+			"Name": "MADAMEO",
+			"Type": 0,
+			"Team": 7,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 5,
+			"Color": 14,
+			"Spectator": 0,
+			"Score": 17,
+			"Winner": false
+		}
+	],
+	"Tics": 9236,
+	"StartDateTime": "2025-12-11 23:22:05",
+	"EndDateTime": "2025-12-11 23:28:00",
+	"Duration": "00:05:55",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 8145,
+			"type": "chat",
+			"pid": 2,
+			"message": "GG"
+		},
+		{
+			"tic": 8188,
+			"type": "chat",
+			"pid": 3,
+			"message": "GG"
+		},
+		{
+			"tic": 8326,
+			"type": "chat",
+			"pid": 1,
+			"message": "BLZ"
+		},
+		{
+			"tic": 8375,
+			"type": "chat",
+			"pid": 1,
+			"message": ""
+		},
+		{
+			"tic": 8500,
+			"type": "chat",
+			"pid": 3,
+			"message": "CHEGA?"
+		},
+		{
+			"tic": 8682,
+			"type": "chat",
+			"pid": 1,
+			"message": "POIS E "
+		},
+		{
+			"tic": 8704,
+			"type": "chat",
+			"pid": 2,
+			"message": "EU PRECISO IR DORMIR"
+		},
+		{
+			"tic": 8734,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKK"
+		},
+		{
+			"tic": 8834,
+			"type": "chat",
+			"pid": 3,
+			"message": "BLZ ENTAO"
+		},
+		{
+			"tic": 8877,
+			"type": "chat",
+			"pid": 2,
+			"message": "AMANHA ACORDO 5"
+		},
+		{
+			"tic": 8881,
+			"type": "chat",
+			"pid": 3,
+			"message": "VLW PESSOAL"
+		},
+		{
+			"tic": 9021,
+			"type": "chat",
+			"pid": 1,
+			"message": "AMANHA JOGAMOI MAIS"
+		},
+		{
+			"tic": 9096,
+			"type": "chat",
+			"pid": 2,
+			"message": "GGGG"
+		},
+		{
+			"tic": 9112,
+			"type": "chat",
+			"pid": 3,
+			"message": "BLZ"
+		},
+		{
+			"tic": 9142,
+			"type": "chat",
+			"pid": 3,
+			"message": "GG"
+		},
+		{
+			"tic": 9190,
+			"type": "chat",
+			"pid": 1,
+			"message": "VIU"
+		}
+	],
+	"Obituaries": []
+}

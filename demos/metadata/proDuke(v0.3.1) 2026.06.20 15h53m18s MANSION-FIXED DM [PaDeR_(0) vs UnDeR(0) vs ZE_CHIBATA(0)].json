@@ -1,0 +1,127 @@
+{
+	"Id": "2780acce22d3325709c330b08b288561fe2d82383dfe863d1eeba3423cda8c2e",
+	"Name": "proDuke(v0.3.1) 2026.06.20 15h53m18s MANSION-FIXED DM [PaDeR_(0) vs UnDeR(0) vs ZE_CHIBATA(0)].dmo",
+	"Inputs": 2742,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PaDeR_",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "UnDeR",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 914,
+	"StartDateTime": "2026-06-20 15:53:18",
+	"EndDateTime": "2026-06-20 15:53:53",
+	"Duration": "00:00:35",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 108,
+			"type": "chat",
+			"pid": 0,
+			"message": "21X1"
+		},
+		{
+			"tic": 198,
+			"type": "chat",
+			"pid": 0,
+			"message": "2X1"
+		},
+		{
+			"tic": 212,
+			"type": "chat",
+			"pid": 2,
+			"message": "ESQUENTING 22%"
+		},
+		{
+			"tic": 351,
+			"type": "chat",
+			"pid": 2,
+			"message": "PODE SER"
+		},
+		{
+			"tic": 426,
+			"type": "chat",
+			"pid": 2,
+			"message": "POE AI NO CONSOLE"
+		},
+		{
+			"tic": 552,
+			"type": "chat",
+			"pid": 2,
+			"message": "PADER POE"
+		},
+		{
+			"tic": 584,
+			"type": "chat",
+			"pid": 2,
+			"message": "TEAM 1"
+		},
+		{
+			"tic": 602,
+			"type": "chat",
+			"pid": 0,
+			"message": "VAI NESSA AQUI 2X1"
+		},
+		{
+			"tic": 669,
+			"type": "chat",
+			"pid": 2,
+			"message": "EU E UNDER POE"
+		},
+		{
+			"tic": 714,
+			"type": "chat",
+			"pid": 2,
+			"message": "TEAM 2"
+		}
+	],
+	"Obituaries": []
+}

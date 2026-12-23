@@ -1,0 +1,175 @@
+{
+	"Id": "4d9ce2e4ec11f63f7b6b174c4ea5827cea0724e913eac85105ad3f34d71ff0cc",
+	"Name": "proDuke(v0.3) 2025.11.28 17h59m17s e2l8 SURV [reu(108) vs ZECHIBATA(29) vs Pedrinho(44)].dmo",
+	"Inputs": 43815,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 1,
+	"Level": 7,
+	"Skill": 3,
+	"Mode": 6,
+	"Map": null,
+	"MapCRC": 3158420605,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 7375625,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 0,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 2,
+			"Color": 14,
+			"Spectator": 0,
+			"Score": 108,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 29,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "Pedrinho",
+			"Type": 0,
+			"Team": 3,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 44,
+			"Winner": false
+		}
+	],
+	"Tics": 14604,
+	"StartDateTime": "2025-11-28 17:59:17",
+	"EndDateTime": "2025-11-28 18:08:38",
+	"Duration": "00:09:21",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 60,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKK BOA"
+		},
+		{
+			"tic": 5088,
+			"type": "chat",
+			"pid": 2,
+			"message": "TO COM O CARTAO"
+		},
+		{
+			"tic": 5164,
+			"type": "chat",
+			"pid": 2,
+			"message": "MAS TO COM 19 DE VIDA"
+		},
+		{
+			"tic": 5208,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 5381,
+			"type": "chat",
+			"pid": 1,
+			"message": "DROPA AIO"
+		},
+		{
+			"tic": 5468,
+			"type": "chat",
+			"pid": 1,
+			"message": "DROPA!KKKK"
+		},
+		{
+			"tic": 5535,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 8724,
+			"type": "chat",
+			"pid": 2,
+			"message": "VENHAM"
+		},
+		{
+			"tic": 8784,
+			"type": "chat",
+			"pid": 2,
+			"message": "NO AMARELO"
+		},
+		{
+			"tic": 9300,
+			"type": "chat",
+			"pid": 0,
+			"message": "TEM UM BUG AQUI"
+		},
+		{
+			"tic": 9611,
+			"type": "chat",
+			"pid": 2,
+			"message": "AH S"
+		},
+		{
+			"tic": 9770,
+			"type": "chat",
+			"pid": 2,
+			"message": "EU VI ESSE NO CUTTING ROOM"
+		},
+		{
+			"tic": 9811,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKK"
+		},
+		{
+			"tic": 9814,
+			"type": "chat",
+			"pid": 0,
+			"message": "EELVADOR PERDIDO"
+		},
+		{
+			"tic": 11645,
+			"type": "chat",
+			"pid": 1,
+			"message": "ESSA DEMO VAI TA CROCANTE"
+		},
+		{
+			"tic": 11704,
+			"type": "chat",
+			"pid": 1,
+			"message": "POR FORA KK"
+		},
+		{
+			"tic": 12002,
+			"type": "chat",
+			"pid": 2,
+			"message": "E COM CHAT"
+		},
+		{
+			"tic": 12143,
+			"type": "chat",
+			"pid": 1,
+			"message": "S"
+		}
+	],
+	"Obituaries": []
+}

@@ -1,0 +1,97 @@
+{
+	"Id": "2fbdb5e817f0f75809662d9ff999138147c191873d908b3348932312ce34582e",
+	"Name": "proDuke(v0.4) 2026.11.25 22h34m25s ARGHSPACESHIP DM [LARD(0) vs ZECHIBATA(0) vs P4FT(0)].dmo",
+	"Inputs": 1383,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 1,
+	"Mode": 0,
+	"Map": "ARGHSPACESHIP",
+	"MapCRC": 3420060209,
+	"ScoreLimit": 20,
+	"TimeLimit": 20,
+	"ExtraLives": 0,
+	"NetFlagsA": 58364,
+	"NetFlagsB": 1,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "P4FT",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 460,
+	"StartDateTime": "2026-11-25 22:34:25",
+	"EndDateTime": "2026-11-25 22:34:42",
+	"Duration": "00:00:17",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 53,
+			"type": "chat",
+			"pid": 1,
+			"message": "MY GOD"
+		},
+		{
+			"tic": 127,
+			"type": "chat",
+			"pid": 1,
+			"message": "MASTER SLAVE BUGGED?"
+		},
+		{
+			"tic": 327,
+			"type": "chat",
+			"pid": 0,
+			"message": "AINDA TA COM MASTER SLAVE"
+		},
+		{
+			"tic": 372,
+			"type": "chat",
+			"pid": 2,
+			"message": "VERY STRANGE"
+		},
+		{
+			"tic": 376,
+			"type": "chat",
+			"pid": 0,
+			"message": "EU N TIREI"
+		}
+	],
+	"Obituaries": []
+}

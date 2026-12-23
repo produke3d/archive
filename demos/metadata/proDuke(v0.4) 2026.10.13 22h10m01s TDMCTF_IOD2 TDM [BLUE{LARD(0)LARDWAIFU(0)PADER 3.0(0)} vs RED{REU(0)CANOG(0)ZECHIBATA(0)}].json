@@ -1,0 +1,103 @@
+{
+	"Id": "020ddb731a604b221b3a1cb9520d3c84b6bd5b104e5e71b25877a8157a91c6f3",
+	"Name": "proDuke(v0.4) 2026.10.13 22h10m01s TDMCTF_IOD2 TDM [BLUE{LARD(0)LARDWAIFU(0)PADER 3.0(0)} vs RED{REU(0)CANOG(0)ZECHIBATA(0)}].dmo",
+	"Inputs": 678,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 2,
+	"Map": "TDMCTF_IOD2",
+	"MapCRC": 43125489,
+	"ScoreLimit": 10,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 211870716,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "CANOG",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "LARDWAIFU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 4,
+			"Name": "PADER 3.0",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 5,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 113,
+	"StartDateTime": "2026-10-13 22:10:01",
+	"EndDateTime": "2026-10-13 22:10:05",
+	"Duration": "00:00:04",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 74,
+			"type": "chat",
+			"pid": 1,
+			"message": "OPS"
+		}
+	],
+	"Obituaries": []
+}

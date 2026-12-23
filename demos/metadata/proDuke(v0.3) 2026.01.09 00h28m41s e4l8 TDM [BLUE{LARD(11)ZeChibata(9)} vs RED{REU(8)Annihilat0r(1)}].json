@@ -1,0 +1,233 @@
+{
+	"Id": "3eced9a321deedef35189099a034f4d178486dd953fe0215e949c56a3ca83715",
+	"Name": "proDuke(v0.3) 2026.01.09 00h28m41s e4l8 TDM [BLUE{LARD(11)ZeChibata(9)} vs RED{REU(8)Annihilat0r(1)}].dmo",
+	"Inputs": 74292,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 3,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 2,
+	"Map": null,
+	"MapCRC": 3021250992,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 201884668,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 11,
+			"Winner": true
+		},
+		{
+			"Id": 1,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 9,
+			"Winner": true
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 8,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "Annihilat0r",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		}
+	],
+	"Tics": 18573,
+	"StartDateTime": "2026-01-09 00:28:41",
+	"EndDateTime": "2026-01-09 00:40:35",
+	"Duration": "00:11:54",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 2004,
+			"type": "chat",
+			"pid": 0,
+			"message": "ESSE MAPA"
+		},
+		{
+			"tic": 2096,
+			"type": "chat",
+			"pid": 0,
+			"message": "TEM AMMO DE FREEZER?"
+		},
+		{
+			"tic": 2126,
+			"type": "chat",
+			"pid": 3,
+			"message": "MANJO ZERO"
+		},
+		{
+			"tic": 2203,
+			"type": "chat",
+			"pid": 3,
+			"message": "DESSE MAPA"
+		},
+		{
+			"tic": 2265,
+			"type": "chat",
+			"pid": 2,
+			"message": "ACHO Q NA RUA"
+		},
+		{
+			"tic": 2276,
+			"type": "chat",
+			"pid": 1,
+			"message": "NAO SEI"
+		},
+		{
+			"tic": 2366,
+			"type": "chat",
+			"pid": 1,
+			"message": "ACHO Q SIM NO COMECO"
+		},
+		{
+			"tic": 2394,
+			"type": "chat",
+			"pid": 1,
+			"message": "DA FASE"
+		},
+		{
+			"tic": 2782,
+			"type": "chat",
+			"pid": 1,
+			"message": "EITA"
+		},
+		{
+			"tic": 2872,
+			"type": "chat",
+			"pid": 3,
+			"message": "KKKK"
+		},
+		{
+			"tic": 13926,
+			"type": "chat",
+			"pid": 2,
+			"message": "PUTZ"
+		},
+		{
+			"tic": 15364,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKK KRAI"
+		},
+		{
+			"tic": 15445,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKK"
+		},
+		{
+			"tic": 15494,
+			"type": "chat",
+			"pid": 0,
+			"message": "FUNCOINOU"
+		},
+		{
+			"tic": 16617,
+			"type": "chat",
+			"pid": 3,
+			"message": "MALZ"
+		},
+		{
+			"tic": 17571,
+			"type": "chat",
+			"pid": 0,
+			"message": "KRL"
+		},
+		{
+			"tic": 17588,
+			"type": "chat",
+			"pid": 1,
+			"message": "UFA KKK"
+		},
+		{
+			"tic": 17883,
+			"type": "chat",
+			"pid": 2,
+			"message": "FODA"
+		},
+		{
+			"tic": 17891,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAIS UMA?"
+		},
+		{
+			"tic": 17908,
+			"type": "chat",
+			"pid": 3,
+			"message": "EH ISSO AI"
+		},
+		{
+			"tic": 18033,
+			"type": "chat",
+			"pid": 1,
+			"message": "OK"
+		},
+		{
+			"tic": 18054,
+			"type": "chat",
+			"pid": 2,
+			"message": ""
+		},
+		{
+			"tic": 18154,
+			"type": "chat",
+			"pid": 2,
+			"message": "TO POIR VCS"
+		},
+		{
+			"tic": 18259,
+			"type": "chat",
+			"pid": 0,
+			"message": "OLHO JA TA ARDENDO MAS GO"
+		},
+		{
+			"tic": 18419,
+			"type": "chat",
+			"pid": 2,
+			"message": "TO DE FERIAS"
+		},
+		{
+			"tic": 18522,
+			"type": "chat",
+			"pid": 2,
+			"message": "POSSO ACORCAR AS 11 KKK"
+		}
+	],
+	"Obituaries": []
+}

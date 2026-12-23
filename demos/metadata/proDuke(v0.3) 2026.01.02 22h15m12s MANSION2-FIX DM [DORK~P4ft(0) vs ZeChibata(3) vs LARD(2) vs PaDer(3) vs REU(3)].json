@@ -1,0 +1,255 @@
+{
+	"Id": "e0acb2bae9728cebe16dc2426569a221b2487c62147026dece8ffc4dc301258e",
+	"Name": "proDuke(v0.3) 2026.01.02 22h15m12s MANSION2-FIX DM [DORK~P4ft(0) vs ZeChibata(3) vs LARD(2) vs PaDer(3) vs REU(3)].dmo",
+	"Inputs": 16469,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "MANSION2-FIX",
+	"MapCRC": 2858509641,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "DORK~P4ft",
+			"Type": 0,
+			"Team": 1,
+			"Color": 3,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 2,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 3,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 3,
+			"Winner": false
+		},
+		{
+			"Id": 4,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 3,
+			"Winner": false
+		}
+	],
+	"Tics": 3396,
+	"StartDateTime": "2026-01-02 22:15:12",
+	"EndDateTime": "2026-01-02 22:17:22",
+	"Duration": "00:02:10",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 52,
+			"type": "chat",
+			"pid": 1,
+			"message": "OK AGAIN"
+		},
+		{
+			"tic": 145,
+			"type": "chat",
+			"pid": 0,
+			"message": "BOO"
+		},
+		{
+			"tic": 296,
+			"type": "chat",
+			"pid": 0,
+			"message": "OTHER MAP"
+		},
+		{
+			"tic": 574,
+			"type": "chat",
+			"pid": 1,
+			"message": "THIS IS BEST MAP"
+		},
+		{
+			"tic": 703,
+			"type": "chat",
+			"pid": 0,
+			"message": "IM LAGGING ASF"
+		},
+		{
+			"tic": 791,
+			"type": "chat",
+			"pid": 4,
+			"message": "YEAH"
+		},
+		{
+			"tic": 1200,
+			"type": "chat",
+			"pid": 2,
+			"message": "WE ARE TOO"
+		},
+		{
+			"tic": 1645,
+			"type": "chat",
+			"pid": 4,
+			"message": "BETTER TO DEFAULT TO RPG"
+		},
+		{
+			"tic": 2190,
+			"type": "chat",
+			"pid": 2,
+			"message": "I DEFAULT TO TRIPS"
+		},
+		{
+			"tic": 2259,
+			"type": "chat",
+			"pid": 2,
+			"message": "HIHIHIH HOHOHOHO"
+		},
+		{
+			"tic": 2352,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUNTER: Como ousa?"
+		},
+		{
+			"tic": 2465,
+			"type": "macro",
+			"pid": 2,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 2668,
+			"type": "chat",
+			"pid": 3,
+			"message": "SAI DAI CARA"
+		},
+		{
+			"tic": 2756,
+			"type": "chat",
+			"pid": 4,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 2893,
+			"type": "chat",
+			"pid": 4,
+			"message": "\\KKKKK"
+		},
+		{
+			"tic": 2955,
+			"type": "chat",
+			"pid": 4,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 2996,
+			"type": "chat",
+			"pid": 4,
+			"message": "KKKKKKK"
+		},
+		{
+			"tic": 2999,
+			"type": "chat",
+			"pid": 2,
+			"message": "AFF"
+		},
+		{
+			"tic": 3016,
+			"type": "chat",
+			"pid": 1,
+			"message": "CARAI"
+		},
+		{
+			"tic": 3084,
+			"type": "chat",
+			"pid": 2,
+			"message": "AI NAO DA"
+		},
+		{
+			"tic": 3105,
+			"type": "chat",
+			"pid": 4,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 3163,
+			"type": "chat",
+			"pid": 4,
+			"message": "KKKKKKKK"
+		},
+		{
+			"tic": 3218,
+			"type": "chat",
+			"pid": 2,
+			"message": "JOGANDO NORMAL"
+		},
+		{
+			"tic": 3274,
+			"type": "chat",
+			"pid": 2,
+			"message": "O CARA QUITA"
+		},
+		{
+			"tic": 3285,
+			"type": "chat",
+			"pid": 1,
+			"message": "FOMSO POR CAUSA DELE"
+		},
+		{
+			"tic": 3299,
+			"type": "chat",
+			"pid": 4,
+			"message": "SHRINKEI ELE 3X"
+		},
+		{
+			"tic": 3342,
+			"type": "chat",
+			"pid": 4,
+			"message": "SEGHUIDA"
+		},
+		{
+			"tic": 3379,
+			"type": "chat",
+			"pid": 4,
+			"message": "JHJJJJJ"
+		}
+	],
+	"Obituaries": []
+}

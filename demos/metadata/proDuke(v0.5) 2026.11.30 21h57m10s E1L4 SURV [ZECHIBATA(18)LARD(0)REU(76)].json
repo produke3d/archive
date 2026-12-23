@@ -1,0 +1,498 @@
+{
+	"Id": "4b90e33205f82b3e16c7c92edb167e2200c8b349e429a97ce61b4aa5a15e7485",
+	"Name": "proDuke(v0.5) 2026.11.30 21h57m10s E1L4 SURV [ZECHIBATA(18)LARD(0)REU(76)].dmo",
+	"Inputs": 61167,
+	"Version": 152,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 3,
+	"Skill": 4,
+	"Mode": 6,
+	"Map": null,
+	"MapCRC": 3936609358,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 5,
+	"NetFlagsA": 1348471561,
+	"NetFlagsB": 1,
+	"NetFlagsC": 1,
+	"WeapFlags": 1,
+	"InvFlags": 0,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 18,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 3,
+			"Color": 0,
+			"Spectator": 1,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 8,
+			"Spectator": 0,
+			"Score": 76,
+			"Winner": false
+		}
+	],
+	"Tics": 20388,
+	"StartDateTime": "2026-11-30 21:57:10",
+	"EndDateTime": "2026-11-30 22:10:14",
+	"Duration": "00:13:04",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 889,
+			"type": "chat",
+			"pid": 1,
+			"message": "TA SEM SCUBA ZE"
+		},
+		{
+			"tic": 933,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKK"
+		},
+		{
+			"tic": 1137,
+			"type": "chat",
+			"pid": 2,
+			"message": "TEM LA EM BAIXO DAGHUA"
+		},
+		{
+			"tic": 1252,
+			"type": "chat",
+			"pid": 2,
+			"message": "PERTO DA SAIDA DO SUBMARINO"
+		},
+		{
+			"tic": 1295,
+			"type": "chat",
+			"pid": 2,
+			"message": "PEGA LA"
+		},
+		{
+			"tic": 1493,
+			"type": "chat",
+			"pid": 0,
+			"message": "TAKEN"
+		},
+		{
+			"tic": 1535,
+			"type": "chat",
+			"pid": 0,
+			"message": "VALEU"
+		},
+		{
+			"tic": 1591,
+			"type": "rts",
+			"pid": 0,
+			"message": "SilvioSantos_2.rts:0xeb2fb502:8"
+		},
+		{
+			"tic": 1869,
+			"type": "rts",
+			"pid": 1,
+			"message": "padero_5.rts:0x3ee291f1:6"
+		},
+		{
+			"tic": 2285,
+			"type": "rts",
+			"pid": 0,
+			"message": "trump_1.rts:0xa6a8b552:-1"
+		},
+		{
+			"tic": 4112,
+			"type": "chat",
+			"pid": 2,
+			"message": "EITA"
+		},
+		{
+			"tic": 4142,
+			"type": "rts",
+			"pid": 0,
+			"message": "trump_1.rts:0xa6a8b552:0"
+		},
+		{
+			"tic": 4152,
+			"type": "chat",
+			"pid": 2,
+			"message": "NAO DEWU TEMPO"
+		},
+		{
+			"tic": 4291,
+			"type": "chat",
+			"pid": 2,
+			"message": "EU VI Q VC IA MORER KKK"
+		},
+		{
+			"tic": 4336,
+			"type": "chat",
+			"pid": 2,
+			"message": "TENTEI SALVAR"
+		},
+		{
+			"tic": 4492,
+			"type": "chat",
+			"pid": 0,
+			"message": "TUDO BEM KK"
+		},
+		{
+			"tic": 8798,
+			"type": "chat",
+			"pid": 0,
+			"message": "NAO SEI CHEGAR AI"
+		},
+		{
+			"tic": 8866,
+			"type": "chat",
+			"pid": 0,
+			"message": "ESQUECI KK"
+		},
+		{
+			"tic": 8939,
+			"type": "chat",
+			"pid": 2,
+			"message": "ENCOLHE"
+		},
+		{
+			"tic": 9032,
+			"type": "chat",
+			"pid": 2,
+			"message": "E VAI PELO BURACO"
+		},
+		{
+			"tic": 9068,
+			"type": "chat",
+			"pid": 2,
+			"message": "DA DIREITA"
+		},
+		{
+			"tic": 9140,
+			"type": "chat",
+			"pid": 2,
+			"message": "APERTA O BOTAO"
+		},
+		{
+			"tic": 9175,
+			"type": "chat",
+			"pid": 2,
+			"message": "E VAI"
+		},
+		{
+			"tic": 9511,
+			"type": "chat",
+			"pid": 0,
+			"message": "ACHEI"
+		},
+		{
+			"tic": 10634,
+			"type": "chat",
+			"pid": 2,
+			"message": "OXE"
+		},
+		{
+			"tic": 10796,
+			"type": "chat",
+			"pid": 2,
+			"message": "COMO Q VC MORREU"
+		},
+		{
+			"tic": 10847,
+			"type": "chat",
+			"pid": 0,
+			"message": "FIQUEI ESPREMIDO"
+		},
+		{
+			"tic": 10951,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKKKKKK"
+		},
+		{
+			"tic": 10963,
+			"type": "chat",
+			"pid": 0,
+			"message": "E AUMENTEI"
+		},
+		{
+			"tic": 11077,
+			"type": "chat",
+			"pid": 0,
+			"message": "ANTES DE SAIR"
+		},
+		{
+			"tic": 13996,
+			"type": "chat",
+			"pid": 2,
+			"message": "ALI ZE"
+		},
+		{
+			"tic": 14017,
+			"type": "chat",
+			"pid": 2,
+			"message": "ME"
+		},
+		{
+			"tic": 14155,
+			"type": "chat",
+			"pid": 2,
+			"message": "PASSA PELO DENTE QUEBRADO"
+		},
+		{
+			"tic": 14206,
+			"type": "chat",
+			"pid": 2,
+			"message": "DA ENGRENAGEM"
+		},
+		{
+			"tic": 15182,
+			"type": "chat",
+			"pid": 2,
+			"message": "TEM UM SECRET Q NAO CONTA"
+		},
+		{
+			"tic": 15201,
+			"type": "chat",
+			"pid": 2,
+			"message": "AQ"
+		},
+		{
+			"tic": 15228,
+			"type": "chat",
+			"pid": 2,
+			"message": "Q EH HARD"
+		},
+		{
+			"tic": 15331,
+			"type": "chat",
+			"pid": 2,
+			"message": "TA LIGADO"
+		},
+		{
+			"tic": 15355,
+			"type": "chat",
+			"pid": 2,
+			"message": "?"
+		},
+		{
+			"tic": 15439,
+			"type": "chat",
+			"pid": 1,
+			"message": "EU N SEI"
+		},
+		{
+			"tic": 15453,
+			"type": "chat",
+			"pid": 0,
+			"message": "NAO"
+		},
+		{
+			"tic": 16136,
+			"type": "chat",
+			"pid": 2,
+			"message": "ALI"
+		},
+		{
+			"tic": 16176,
+			"type": "chat",
+			"pid": 2,
+			"message": "ABRE DE NOVO"
+		},
+		{
+			"tic": 16350,
+			"type": "chat",
+			"pid": 2,
+			"message": "VLW KKK"
+		},
+		{
+			"tic": 16544,
+			"type": "chat",
+			"pid": 0,
+			"message": "PARA EU IR TERIA Q EU TER"
+		},
+		{
+			"tic": 16607,
+			"type": "chat",
+			"pid": 0,
+			"message": "STEROIDS E OLHE LA"
+		},
+		{
+			"tic": 16832,
+			"type": "chat",
+			"pid": 1,
+			"message": "M,INHA MAE ME CHAMOU N CONSEGU"
+		},
+		{
+			"tic": 16850,
+			"type": "chat",
+			"pid": 1,
+			"message": "VER"
+		},
+		{
+			"tic": 16886,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKK"
+		},
+		{
+			"tic": 17237,
+			"type": "chat",
+			"pid": 2,
+			"message": "AQ OH"
+		},
+		{
+			"tic": 17461,
+			"type": "chat",
+			"pid": 1,
+			"message": "CARAO"
+		},
+		{
+			"tic": 17556,
+			"type": "chat",
+			"pid": 1,
+			"message": "NUNCA VI ISSO"
+		},
+		{
+			"tic": 17607,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKKKK"
+		},
+		{
+			"tic": 17787,
+			"type": "chat",
+			"pid": 2,
+			"message": "TEM VARIUOS SERCRETS"
+		},
+		{
+			"tic": 17826,
+			"type": "chat",
+			"pid": 2,
+			"message": "PELSO AMPAS"
+		},
+		{
+			"tic": 17870,
+			"type": "chat",
+			"pid": 2,
+			"message": "Q NAO CONTAM"
+		},
+		{
+			"tic": 17930,
+			"type": "chat",
+			"pid": 2,
+			"message": "NA CONTAGEM"
+		},
+		{
+			"tic": 18095,
+			"type": "chat",
+			"pid": 0,
+			"message": "DE TAO DIFICEIS Q EH"
+		},
+		{
+			"tic": 18190,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH TIPO EASTER EGG MESMO"
+		},
+		{
+			"tic": 18320,
+			"type": "chat",
+			"pid": 2,
+			"message": "EH"
+		},
+		{
+			"tic": 18437,
+			"type": "chat",
+			"pid": 2,
+			"message": "MAS CARAI TA FALTANDO IM"
+		},
+		{
+			"tic": 18463,
+			"type": "chat",
+			"pid": 2,
+			"message": "UM"
+		},
+		{
+			"tic": 18545,
+			"type": "chat",
+			"pid": 2,
+			"message": "ERA P JA TER TODOS KKK"
+		},
+		{
+			"tic": 18649,
+			"type": "chat",
+			"pid": 2,
+			"message": "TO VENDO SE LEMBRO"
+		},
+		{
+			"tic": 19737,
+			"type": "chat",
+			"pid": 2,
+			"message": "A HCLARO"
+		},
+		{
+			"tic": 19773,
+			"type": "chat",
+			"pid": 2,
+			"message": "PRONTO"
+		},
+		{
+			"tic": 19847,
+			"type": "chat",
+			"pid": 1,
+			"message": "NICE"
+		},
+		{
+			"tic": 20250,
+			"type": "chat",
+			"pid": 2,
+			"message": "SOH APSSAR AGR"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 4038,
+			"pid": 0,
+			"kid": 2,
+			"type": 9,
+			"frozen": 0,
+			"sect": 103,
+			"x": 24065,
+			"y": 29925,
+			"z": -57600
+		},
+		{
+			"tic": 10515,
+			"pid": 0,
+			"kid": 0,
+			"type": 87,
+			"frozen": 0,
+			"sect": 494,
+			"x": 32520,
+			"y": 26768,
+			"z": 14848
+		}
+	]
+}

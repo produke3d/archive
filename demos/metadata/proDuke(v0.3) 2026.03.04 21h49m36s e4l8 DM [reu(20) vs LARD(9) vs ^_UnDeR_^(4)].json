@@ -1,0 +1,265 @@
+{
+	"Id": "cea5e283315bd8bea41d1280d6890dd0ca390931145c7c135b492c60c6e43604",
+	"Name": "proDuke(v0.3) 2026.03.04 21h49m36s e4l8 DM [reu(20) vs LARD(9) vs ^_UnDeR_^(4)].dmo",
+	"Inputs": 69624,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 3,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 3021250992,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 10544124,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 3,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 9,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "^|UnDeR|^",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 23208,
+	"StartDateTime": "2026-03-04 21:49:36",
+	"EndDateTime": "2026-03-04 22:04:28",
+	"Duration": "00:14:52",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 133,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH IOD2 Q EU REFIZ"
+		},
+		{
+			"tic": 250,
+			"type": "chat",
+			"pid": 0,
+			"message": "APENAS DEIXEI MAIS VBONITA"
+		},
+		{
+			"tic": 280,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKK"
+		},
+		{
+			"tic": 1755,
+			"type": "chat",
+			"pid": 2,
+			"message": "PORTA NAO ABRE AHAH"
+		},
+		{
+			"tic": 3109,
+			"type": "chat",
+			"pid": 0,
+			"message": "\\KKKKKKK"
+		},
+		{
+			"tic": 3110,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKKKKK"
+		},
+		{
+			"tic": 4561,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 6604,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKK"
+		},
+		{
+			"tic": 6652,
+			"type": "chat",
+			"pid": 0,
+			"message": "ATIREI NA PIPE"
+		},
+		{
+			"tic": 6662,
+			"type": "chat",
+			"pid": 1,
+			"message": "ATIROU"
+		},
+		{
+			"tic": 6738,
+			"type": "chat",
+			"pid": 1,
+			"message": "NA MINHA PIPOE"
+		},
+		{
+			"tic": 6771,
+			"type": "chat",
+			"pid": 1,
+			"message": "NO AR"
+		},
+		{
+			"tic": 6797,
+			"type": "chat",
+			"pid": 1,
+			"message": "KRL"
+		},
+		{
+			"tic": 6827,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 7161,
+			"type": "chat",
+			"pid": 1,
+			"message": "QUASE"
+		},
+		{
+			"tic": 7191,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKK"
+		},
+		{
+			"tic": 7244,
+			"type": "chat",
+			"pid": 0,
+			"message": "SIM KKKKK"
+		},
+		{
+			"tic": 8671,
+			"type": "chat",
+			"pid": 2,
+			"message": "SDLC"
+		},
+		{
+			"tic": 8790,
+			"type": "chat",
+			"pid": 2,
+			"message": "SLC"
+		},
+		{
+			"tic": 8844,
+			"type": "chat",
+			"pid": 2,
+			"message": "AHHA"
+		},
+		{
+			"tic": 9321,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKK"
+		},
+		{
+			"tic": 9403,
+			"type": "chat",
+			"pid": 1,
+			"message": "CAGA DE MAIS"
+		},
+		{
+			"tic": 11477,
+			"type": "macro",
+			"pid": 2,
+			"message": "Hmmm....Payback time."
+		},
+		{
+			"tic": 11481,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 11483,
+			"type": "macro",
+			"pid": 2,
+			"message": "Hmmm....Payback time."
+		},
+		{
+			"tic": 11486,
+			"type": "macro",
+			"pid": 2,
+			"message": "Hmmm....Payback time."
+		},
+		{
+			"tic": 11549,
+			"type": "chat",
+			"pid": 0,
+			"message": "SAFADO"
+		},
+		{
+			"tic": 12870,
+			"type": "chat",
+			"pid": 2,
+			"message": "AHAHA"
+		},
+		{
+			"tic": 12934,
+			"type": "chat",
+			"pid": 0,
+			"message": "LKKKKKKK"
+		},
+		{
+			"tic": 17877,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKKK"
+		},
+		{
+			"tic": 17986,
+			"type": "macro",
+			"pid": 2,
+			"message": "Hmmm....Payback time."
+		},
+		{
+			"tic": 22801,
+			"type": "chat",
+			"pid": 1,
+			"message": "KLKKK"
+		},
+		{
+			"tic": 23062,
+			"type": "chat",
+			"pid": 0,
+			"message": "BURGUER"
+		}
+	],
+	"Obituaries": []
+}

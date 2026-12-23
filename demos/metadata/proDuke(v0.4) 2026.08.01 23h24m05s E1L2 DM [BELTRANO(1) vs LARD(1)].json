@@ -1,0 +1,123 @@
+{
+	"Id": "cbd76b73dabee40ff9a36bfd6fd01c9bbba7b0fc384ec125b3e04aac567d3087",
+	"Name": "proDuke(v0.4) 2026.08.01 23h24m05s E1L2 DM [BELTRANO(1) vs LARD(1)].dmo",
+	"Inputs": 39508,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 1,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2725301659,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "BELTRANO",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		}
+	],
+	"Tics": 19754,
+	"StartDateTime": "2026-08-01 23:24:05",
+	"EndDateTime": "2026-08-01 23:36:44",
+	"Duration": "00:12:39",
+	"Finished": false,
+	"Chat": [],
+	"Obituaries": [
+		{
+			"tic": 8226,
+			"pid": 1,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 179,
+			"x": -5922,
+			"y": 35473,
+			"z": -17772
+		},
+		{
+			"tic": 9498,
+			"pid": 1,
+			"kid": 1,
+			"type": 5,
+			"frozen": 0,
+			"sect": 216,
+			"x": 1701,
+			"y": 39515,
+			"z": 5249
+		},
+		{
+			"tic": 12882,
+			"pid": 0,
+			"kid": 1,
+			"type": 5,
+			"frozen": 0,
+			"sect": 191,
+			"x": -23117,
+			"y": 27011,
+			"z": -75008
+		},
+		{
+			"tic": 13950,
+			"pid": 1,
+			"kid": 1,
+			"type": 5,
+			"frozen": 0,
+			"sect": 140,
+			"x": -10759,
+			"y": 28727,
+			"z": -60416
+		},
+		{
+			"tic": 18367,
+			"pid": 0,
+			"kid": 1,
+			"type": 5,
+			"frozen": 0,
+			"sect": 183,
+			"x": -15453,
+			"y": 29003,
+			"z": -62464
+		},
+		{
+			"tic": 19634,
+			"pid": 0,
+			"kid": 1,
+			"type": 5,
+			"frozen": 0,
+			"sect": 112,
+			"x": 175,
+			"y": 4714,
+			"z": 4095
+		}
+	]
+}

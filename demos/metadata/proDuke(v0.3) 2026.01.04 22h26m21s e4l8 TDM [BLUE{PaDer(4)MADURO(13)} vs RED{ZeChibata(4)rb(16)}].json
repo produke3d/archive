@@ -1,0 +1,149 @@
+{
+	"Id": "63384f162bf6c58c7812ab465aa2363febcbe39b0f545ee805e3ba4478f7ee3a",
+	"Name": "proDuke(v0.3) 2026.01.04 22h26m21s e4l8 TDM [BLUE{PaDer(4)MADURO(13)} vs RED{ZeChibata(4)rb(16)}].dmo",
+	"Inputs": 107996,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 3,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 2,
+	"Map": null,
+	"MapCRC": 3021250992,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 201884668,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 4,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "MADURO",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 13,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 2,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 4,
+			"Winner": true
+		},
+		{
+			"Id": 3,
+			"Name": "rb",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 16,
+			"Winner": true
+		}
+	],
+	"Tics": 26999,
+	"StartDateTime": "2026-01-04 22:26:21",
+	"EndDateTime": "2026-01-04 22:43:39",
+	"Duration": "00:17:18",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 991,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 1615,
+			"type": "chat",
+			"pid": 0,
+			"message": "VIXE"
+		},
+		{
+			"tic": 3511,
+			"type": "chat",
+			"pid": 1,
+			"message": "PADER"
+		},
+		{
+			"tic": 3578,
+			"type": "chat",
+			"pid": 1,
+			"message": "PEGA PELO CANTINHO"
+		},
+		{
+			"tic": 3607,
+			"type": "chat",
+			"pid": 1,
+			"message": "QUE DA"
+		},
+		{
+			"tic": 13634,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKKKKK"
+		},
+		{
+			"tic": 14420,
+			"type": "chat",
+			"pid": 2,
+			"message": "VINGUED"
+		},
+		{
+			"tic": 19953,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHöM"
+		},
+		{
+			"tic": 19958,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHúM"
+		},
+		{
+			"tic": 19962,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHih"
+		},
+		{
+			"tic": 26729,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKK QUASE"
+		},
+		{
+			"tic": 26883,
+			"type": "chat",
+			"pid": 1,
+			"message": "HOLLY AGORA"
+		}
+	],
+	"Obituaries": []
+}

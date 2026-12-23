@@ -1,0 +1,263 @@
+{
+	"Id": "dfd5e4e257a4c858d18b5c6ec7fddd868fa3e8c3648d5180fab49ca74d19b6c1",
+	"Name": "proDuke(v0.3) 2026.02.14 16h37m19s MANSION-FIXED DM [_UnDeR_(7) vs lard(19) vs Pader(20) vs ZECHIBATA(15)].dmo",
+	"Inputs": 83068,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 50172,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "_UnDeR_",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 7,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "lard",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 19,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "Pader",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 3,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 15,
+			"Winner": false
+		}
+	],
+	"Tics": 21580,
+	"StartDateTime": "2026-02-14 16:37:19",
+	"EndDateTime": "2026-02-14 16:51:09",
+	"Duration": "00:13:50",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 71,
+			"type": "chat",
+			"pid": 1,
+			"message": "BOA"
+		},
+		{
+			"tic": 418,
+			"type": "chat",
+			"pid": 3,
+			"message": "PADER TA MARRENTO"
+		},
+		{
+			"tic": 2211,
+			"type": "macro",
+			"pid": 2,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 2216,
+			"type": "macro",
+			"pid": 2,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 2220,
+			"type": "macro",
+			"pid": 2,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 4227,
+			"type": "chat",
+			"pid": 0,
+			"message": "AHHA"
+		},
+		{
+			"tic": 4566,
+			"type": "chat",
+			"pid": 0,
+			"message": "KCT"
+		},
+		{
+			"tic": 8831,
+			"type": "chat",
+			"pid": 0,
+			"message": "AHHA PERDIDO NESSE MAPA"
+		},
+		{
+			"tic": 9011,
+			"type": "chat",
+			"pid": 3,
+			"message": "JAJA VC APRENDE"
+		},
+		{
+			"tic": 9107,
+			"type": "chat",
+			"pid": 3,
+			"message": "ELE EH MTO JOGADO"
+		},
+		{
+			"tic": 12207,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH¯/"
+		},
+		{
+			"tic": 12207,
+			"type": "macro",
+			"pid": 2,
+			"message": "HAHAHA VC E FRACO..."
+		},
+		{
+			"tic": 12212,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHµ0"
+		},
+		{
+			"tic": 12469,
+			"type": "macro",
+			"pid": 3,
+			"message": "GARGANTEADOR: Po parahh! Deixa -="
+		},
+		{
+			"tic": 15661,
+			"type": "chat",
+			"pid": 2,
+			"message": "BOA"
+		},
+		{
+			"tic": 15689,
+			"type": "chat",
+			"pid": 0,
+			"message": "AHHAHA"
+		},
+		{
+			"tic": 17752,
+			"type": "chat",
+			"pid": 0,
+			"message": "GALERA VOU PRECISAR SAIR"
+		},
+		{
+			"tic": 17966,
+			"type": "chat",
+			"pid": 3,
+			"message": "OK"
+		},
+		{
+			"tic": 18073,
+			"type": "chat",
+			"pid": 3,
+			"message": "VLW UNDER"
+		},
+		{
+			"tic": 18163,
+			"type": "chat",
+			"pid": 0,
+			"message": "DAHORA VALEU PELO JOGO"
+		},
+		{
+			"tic": 19769,
+			"type": "chat",
+			"pid": 3,
+			"message": "LARD SURGE DO NADA KK"
+		},
+		{
+			"tic": 20616,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKK"
+		},
+		{
+			"tic": 20695,
+			"type": "chat",
+			"pid": 1,
+			"message": "PADERO DEVE TER"
+		},
+		{
+			"tic": 20730,
+			"type": "chat",
+			"pid": 1,
+			"message": "SUADO"
+		},
+		{
+			"tic": 20829,
+			"type": "chat",
+			"pid": 3,
+			"message": "KKK"
+		},
+		{
+			"tic": 20846,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKK"
+		},
+		{
+			"tic": 20930,
+			"type": "chat",
+			"pid": 1,
+			"message": "GG"
+		},
+		{
+			"tic": 20978,
+			"type": "chat",
+			"pid": 3,
+			"message": "GG"
+		},
+		{
+			"tic": 21018,
+			"type": "chat",
+			"pid": 1,
+			"message": "VAO M,AIS?"
+		},
+		{
+			"tic": 21089,
+			"type": "chat",
+			"pid": 3,
+			"message": "NAOS EI"
+		},
+		{
+			"tic": 21199,
+			"type": "chat",
+			"pid": 2,
+			"message": ""
+		}
+	],
+	"Obituaries": []
+}

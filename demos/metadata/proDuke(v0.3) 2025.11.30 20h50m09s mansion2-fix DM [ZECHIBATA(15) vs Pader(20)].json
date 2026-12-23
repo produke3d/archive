@@ -1,0 +1,235 @@
+{
+	"Id": "6d55649b64c3e5dd8cec53cce874b19deb7bd4976188f24adc11be6ffcdc6544",
+	"Name": "proDuke(v0.3) 2025.11.30 20h50m09s mansion2-fix DM [ZECHIBATA(15) vs Pader(20)].dmo",
+	"Inputs": 110046,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "MANSION2-FIX",
+	"MapCRC": 2858509641,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "Pedrinho",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 3,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 15,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "Pader",
+			"Type": 0,
+			"Team": 3,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		}
+	],
+	"Tics": 36698,
+	"StartDateTime": "2025-11-30 20:50:09",
+	"EndDateTime": "2025-11-30 21:13:40",
+	"Duration": "00:23:31",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 5312,
+			"type": "macro",
+			"pid": 2,
+			"message": "CARA TEM SORTE MESMO!!!"
+		},
+		{
+			"tic": 5319,
+			"type": "macro",
+			"pid": 2,
+			"message": "VOU TE PEGAR !"
+		},
+		{
+			"tic": 5325,
+			"type": "macro",
+			"pid": 2,
+			"message": "VOU TE PEGAR !"
+		},
+		{
+			"tic": 5330,
+			"type": "macro",
+			"pid": 2,
+			"message": "VC ESTA NA MINHA MIRA!"
+		},
+		{
+			"tic": 5334,
+			"type": "macro",
+			"pid": 2,
+			"message": "VC ESTA NA MINHA MIRA!"
+		},
+		{
+			"tic": 9728,
+			"type": "chat",
+			"pid": 2,
+			"message": "ANOS"
+		},
+		{
+			"tic": 10026,
+			"type": "chat",
+			"pid": 0,
+			"message": "SAO AS ANTENAS HAARP"
+		},
+		{
+			"tic": 12493,
+			"type": "chat",
+			"pid": 0,
+			"message": "OXE"
+		},
+		{
+			"tic": 12529,
+			"type": "chat",
+			"pid": 0,
+			"message": "COMO"
+		},
+		{
+			"tic": 17408,
+			"type": "chat",
+			"pid": 2,
+			"message": "DEU CRASH"
+		},
+		{
+			"tic": 17556,
+			"type": "chat",
+			"pid": 0,
+			"message": "CUCUCUCU"
+		},
+		{
+			"tic": 18175,
+			"type": "chat",
+			"pid": 0,
+			"message": "TEM DEMO AGORA PADER"
+		},
+		{
+			"tic": 23658,
+			"type": "chat",
+			"pid": 0,
+			"message": "CUCUCUCUC"
+		},
+		{
+			"tic": 34389,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHZ"
+		},
+		{
+			"tic": 34394,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH\u0003"
+		},
+		{
+			"tic": 34563,
+			"type": "chat",
+			"pid": 1,
+			"message": "BOA"
+		},
+		{
+			"tic": 35534,
+			"type": "chat",
+			"pid": 2,
+			"message": "BOS"
+		},
+		{
+			"tic": 35560,
+			"type": "chat",
+			"pid": 0,
+			"message": "GG"
+		},
+		{
+			"tic": 35833,
+			"type": "chat",
+			"pid": 2,
+			"message": "Q JOGAO"
+		},
+		{
+			"tic": 36020,
+			"type": "chat",
+			"pid": 1,
+			"message": "PRA VC KKK"
+		},
+		{
+			"tic": 36045,
+			"type": "chat",
+			"pid": 2,
+			"message": ""
+		},
+		{
+			"tic": 36057,
+			"type": "chat",
+			"pid": 1,
+			"message": "MAS GOSTEI"
+		},
+		{
+			"tic": 36096,
+			"type": "chat",
+			"pid": 1,
+			"message": "ME DESAFIEI"
+		},
+		{
+			"tic": 36212,
+			"type": "chat",
+			"pid": 0,
+			"message": "PROX MAPA"
+		},
+		{
+			"tic": 36257,
+			"type": "chat",
+			"pid": 2,
+			"message": "SO COME RAPIDINHO "
+		},
+		{
+			"tic": 36352,
+			"type": "chat",
+			"pid": 2,
+			"message": "QUERO JOGA MAIS"
+		},
+		{
+			"tic": 36436,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKK"
+		},
+		{
+			"tic": 36477,
+			"type": "chat",
+			"pid": 0,
+			"message": "OK VO JKANTAR TBM"
+		}
+	],
+	"Obituaries": []
+}

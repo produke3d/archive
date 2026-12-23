@@ -1,0 +1,259 @@
+{
+	"Id": "7555016b462349f75b4a17feafd8b70cc216849ec240544c8702719622606186",
+	"Name": "proDuke(v0.3.1) 2026.07.06 22h11m54s LEDGESB1 DM [ZE_CHIBATA(-1) vs REU(20) vs LAAARDE(9)].dmo",
+	"Inputs": 42084,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 3,
+	"Mode": 0,
+	"Map": "LEDGESB1",
+	"MapCRC": 3168191348,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": -1,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 2,
+			"Name": "LAAARDE",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 9,
+			"Winner": false
+		}
+	],
+	"Tics": 14028,
+	"StartDateTime": "2026-07-06 22:11:54",
+	"EndDateTime": "2026-07-06 22:20:53",
+	"Duration": "00:08:59",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 1906,
+			"type": "chat",
+			"pid": 1,
+			"message": "CARAI"
+		},
+		{
+			"tic": 1936,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 2884,
+			"type": "chat",
+			"pid": 1,
+			"message": "OXE"
+		},
+		{
+			"tic": 2930,
+			"type": "chat",
+			"pid": 1,
+			"message": "BUGADO"
+		},
+		{
+			"tic": 2952,
+			"type": "chat",
+			"pid": 1,
+			"message": "ALA"
+		},
+		{
+			"tic": 3043,
+			"type": "chat",
+			"pid": 2,
+			"message": "EU VI"
+		},
+		{
+			"tic": 3101,
+			"type": "chat",
+			"pid": 2,
+			"message": "2 FREEZER"
+		},
+		{
+			"tic": 3153,
+			"type": "chat",
+			"pid": 1,
+			"message": "EH"
+		},
+		{
+			"tic": 3236,
+			"type": "chat",
+			"pid": 1,
+			"message": "ERA PSER IMPOSSIVEL"
+		},
+		{
+			"tic": 3454,
+			"type": "chat",
+			"pid": 1,
+			"message": "DEVE TER DADO HIT"
+		},
+		{
+			"tic": 3525,
+			"type": "chat",
+			"pid": 1,
+			"message": "NO MESMO FRAME DO CHUTE"
+		},
+		{
+			"tic": 3575,
+			"type": "chat",
+			"pid": 1,
+			"message": "E DAI FOI ISSO"
+		},
+		{
+			"tic": 3688,
+			"type": "chat",
+			"pid": 1,
+			"message": "BOM, LIMITACAO DO SISTEMA"
+		},
+		{
+			"tic": 3719,
+			"type": "chat",
+			"pid": 1,
+			"message": "EH A VIDA"
+		},
+		{
+			"tic": 3960,
+			"type": "chat",
+			"pid": 2,
+			"message": "QQR COISA TEM DMO PRA"
+		},
+		{
+			"tic": 3989,
+			"type": "chat",
+			"pid": 2,
+			"message": "DEBUG"
+		},
+		{
+			"tic": 5220,
+			"type": "chat",
+			"pid": 2,
+			"message": "KRL"
+		},
+		{
+			"tic": 5321,
+			"type": "chat",
+			"pid": 2,
+			"message": "ROIDS ACABOU NO AR"
+		},
+		{
+			"tic": 5418,
+			"type": "chat",
+			"pid": 2,
+			"message": "O PULO N DEU"
+		},
+		{
+			"tic": 5438,
+			"type": "chat",
+			"pid": 1,
+			"message": "KJKKKKKKKK"
+		},
+		{
+			"tic": 5482,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKKKKKKKKK"
+		},
+		{
+			"tic": 11562,
+			"type": "chat",
+			"pid": 2,
+			"message": "VI 2 BUGS ACONTECEREM"
+		},
+		{
+			"tic": 11669,
+			"type": "chat",
+			"pid": 2,
+			"message": "Q JA CORRIGIMOS NA 0.4"
+		},
+		{
+			"tic": 11696,
+			"type": "chat",
+			"pid": 2,
+			"message": "ROX"
+		},
+		{
+			"tic": 11705,
+			"type": "chat",
+			"pid": 1,
+			"message": "QUALK O OUTRO"
+		},
+		{
+			"tic": 11775,
+			"type": "chat",
+			"pid": 1,
+			"message": "AH S"
+		},
+		{
+			"tic": 11978,
+			"type": "chat",
+			"pid": 2,
+			"message": "O DA RPG AUTOAIMADA"
+		},
+		{
+			"tic": 12042,
+			"type": "chat",
+			"pid": 2,
+			"message": "ACABEI DE VER"
+		},
+		{
+			"tic": 12449,
+			"type": "chat",
+			"pid": 2,
+			"message": "E O OUTRO ESQUECI JA"
+		},
+		{
+			"tic": 12501,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 12553,
+			"type": "chat",
+			"pid": 2,
+			"message": "MAS ACONTECEU"
+		},
+		{
+			"tic": 14004,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKK"
+		}
+	],
+	"Obituaries": []
+}

@@ -1,0 +1,107 @@
+{
+	"Id": "2682a02780fe7cd36f0b66e18e77d276e38ae8e871fc1cf6ede0c72b118fed6c",
+	"Name": "proDuke(v0.4) 2026.10.13 20h42m18s MANSION-FIXED DM [CANOG(0) vs REU(0) vs LARD(0) vs ZECHIBATA(0)].dmo",
+	"Inputs": 1890,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 58364,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "CANOG",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 4,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 522,
+	"StartDateTime": "2026-10-13 20:42:18",
+	"EndDateTime": "2026-10-13 20:42:38",
+	"Duration": "00:00:20",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 37,
+			"type": "rts",
+			"pid": 3,
+			"message": "marquinhos_1.rts:0xe93f7104:0"
+		},
+		{
+			"tic": 246,
+			"type": "chat",
+			"pid": 2,
+			"message": "ANNIHILATOR AGORA"
+		},
+		{
+			"tic": 320,
+			"type": "chat",
+			"pid": 2,
+			"message": "VAMO PEGAR ELE"
+		},
+		{
+			"tic": 362,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 400,
+			"type": "chat",
+			"pid": 1,
+			"message": "EITA"
+		}
+	],
+	"Obituaries": []
+}

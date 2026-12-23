@@ -1,0 +1,79 @@
+{
+	"Id": "115a53a7b6a3936a4e7fee98c0600325f95df37a6ec5577b3caf4b703e268805",
+	"Name": "proDuke(v0.3) 2026.03.28 12h30m35s KARNAGE7 DM [PaDeRo_MaN(16) vs ZECHIBATA(16) vs reu(20)].dmo",
+	"Inputs": 57909,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "KARNAGE7",
+	"MapCRC": 2975596544,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 24,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PaDeRo_MaN",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 16,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 19303,
+	"StartDateTime": "2026-03-28 12:30:35",
+	"EndDateTime": "2026-03-28 12:42:57",
+	"Duration": "00:12:22",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 19176,
+			"type": "chat",
+			"pid": 1,
+			"message": "FRENETICO KK"
+		},
+		{
+			"tic": 19268,
+			"type": "chat",
+			"pid": 2,
+			"message": "EH"
+		}
+	],
+	"Obituaries": []
+}

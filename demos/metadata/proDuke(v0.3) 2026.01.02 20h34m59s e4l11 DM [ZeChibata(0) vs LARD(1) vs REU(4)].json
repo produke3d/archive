@@ -1,0 +1,199 @@
+{
+	"Id": "bd8be58b225382ec0f8954d60a178f05b2087f113b0831f16d22f6f5faad25b7",
+	"Name": "proDuke(v0.3) 2026.01.02 20h34m59s e4l11 DM [ZeChibata(0) vs LARD(1) vs REU(4)].dmo",
+	"Inputs": 21158,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 3,
+	"Level": 10,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 3848014213,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 2,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 4,
+			"Winner": false
+		}
+	],
+	"Tics": 7133,
+	"StartDateTime": "2026-01-02 20:34:59",
+	"EndDateTime": "2026-01-02 20:39:33",
+	"Duration": "00:04:34",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 114,
+			"type": "chat",
+			"pid": 0,
+			"message": "SO DIGITAR NO CONSOLE"
+		},
+		{
+			"tic": 171,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAP 4 11"
+		},
+		{
+			"tic": 372,
+			"type": "chat",
+			"pid": 2,
+			"message": "DEIXIE PA VC ESCOLEHR MSM"
+		},
+		{
+			"tic": 570,
+			"type": "chat",
+			"pid": 0,
+			"message": "FICOU MTO DAHORA"
+		},
+		{
+			"tic": 1871,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKKKK"
+		},
+		{
+			"tic": 1885,
+			"type": "chat",
+			"pid": 0,
+			"message": "EITA"
+		},
+		{
+			"tic": 1888,
+			"type": "chat",
+			"pid": 1,
+			"message": "KRL"
+		},
+		{
+			"tic": 4310,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKK BOA"
+		},
+		{
+			"tic": 4345,
+			"type": "chat",
+			"pid": 2,
+			"message": "SAFADO"
+		},
+		{
+			"tic": 4408,
+			"type": "chat",
+			"pid": 0,
+			"message": "QUSE"
+		},
+		{
+			"tic": 4434,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKK"
+		},
+		{
+			"tic": 4980,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 5047,
+			"type": "chat",
+			"pid": 2,
+			"message": "ESSE ZE"
+		},
+		{
+			"tic": 5118,
+			"type": "chat",
+			"pid": 2,
+			"message": "MTO SAFADFO KKKK"
+		},
+		{
+			"tic": 5121,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKK"
+		},
+		{
+			"tic": 5383,
+			"type": "chat",
+			"pid": 2,
+			"message": "PIOR Q FOI COMEDIA"
+		},
+		{
+			"tic": 5485,
+			"type": "chat",
+			"pid": 2,
+			"message": "EU CAI FEITO UM PATO"
+		},
+		{
+			"tic": 5780,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAS EU PRECISO SER MTO RPIDO"
+		},
+		{
+			"tic": 6837,
+			"type": "chat",
+			"pid": 1,
+			"message": "PADER?"
+		},
+		{
+			"tic": 6864,
+			"type": "chat",
+			"pid": 0,
+			"message": "PADER"
+		},
+		{
+			"tic": 7048,
+			"type": "chat",
+			"pid": 2,
+			"message": "SIM"
+		},
+		{
+			"tic": 7079,
+			"type": "chat",
+			"pid": 2,
+			"message": "EH ELE"
+		}
+	],
+	"Obituaries": []
+}

@@ -1,0 +1,117 @@
+{
+	"Id": "7390a540e953b337670ecbcc78f4823247798710e7cc0764a4a4a4f416b38672",
+	"Name": "proDuke(v0.3.1) 2026.04.20 13h39m01s 1osiris32 DM [REU(5) vs ^_UnDeR_^(5)].dmo",
+	"Inputs": 9422,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "1OSIRIS32",
+	"MapCRC": 1002530821,
+	"ScoreLimit": 10,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 32,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 0,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 4,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 5,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "^|UnDeR|^",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 4711,
+	"StartDateTime": "2026-04-20 13:39:01",
+	"EndDateTime": "2026-04-20 13:42:02",
+	"Duration": "00:03:01",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 3727,
+			"type": "chat",
+			"pid": 0,
+			"message": "OI"
+		},
+		{
+			"tic": 3914,
+			"type": "chat",
+			"pid": 1,
+			"message": "PORQUE NAO TA DANDO RESPAW"
+		},
+		{
+			"tic": 4167,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH Q TA CONFIG ERRADO"
+		},
+		{
+			"tic": 4260,
+			"type": "chat",
+			"pid": 0,
+			"message": "POSSO ARRUMAR"
+		},
+		{
+			"tic": 4306,
+			"type": "chat",
+			"pid": 1,
+			"message": "NOS ITENS"
+		},
+		{
+			"tic": 4334,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAS DAI TEM Q RESETAR"
+		},
+		{
+			"tic": 4423,
+			"type": "chat",
+			"pid": 0,
+			"message": "TA 5 A 5 MESMO"
+		},
+		{
+			"tic": 4465,
+			"type": "chat",
+			"pid": 0,
+			"message": "ENTAO N DA NADA"
+		},
+		{
+			"tic": 4513,
+			"type": "chat",
+			"pid": 0,
+			"message": "XO ARRUYMAR"
+		},
+		{
+			"tic": 4542,
+			"type": "chat",
+			"pid": 1,
+			"message": "BLZ"
+		}
+	],
+	"Obituaries": []
+}

@@ -1,0 +1,249 @@
+{
+	"Id": "f6a5385d05a802a2b511ae78ac57f78b2c3bcb1711e807180709ef887723c6db",
+	"Name": "proDuke(v0.4) 2026.10.17 14h35m35s 1OSIRIS32 DM [PADER 3.0(5) vs LARD(1) vs ^_UNDER_^(1) vs ZECHIBATA(2)].dmo",
+	"Inputs": 8016,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "1OSIRIS32",
+	"MapCRC": 1002530821,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PADER 3.0",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 5,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "^|UNDER|^",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		}
+	],
+	"Tics": 2031,
+	"StartDateTime": "2026-10-17 14:35:35",
+	"EndDateTime": "2026-10-17 14:36:53",
+	"Duration": "00:01:18",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 170,
+			"type": "rts",
+			"pid": 3,
+			"message": "padero_1.rts:0xdb7852c3:-1"
+		},
+		{
+			"tic": 880,
+			"type": "chat",
+			"pid": 2,
+			"message": "PORQUE EU NAO ESTOU RETORNANDO"
+		},
+		{
+			"tic": 1075,
+			"type": "chat",
+			"pid": 3,
+			"message": "AS ARMAS?"
+		},
+		{
+			"tic": 1327,
+			"type": "chat",
+			"pid": 3,
+			"message": "TA RESPAWN OK"
+		},
+		{
+			"tic": 1361,
+			"type": "chat",
+			"pid": 2,
+			"message": "EU NAO ESTOU RENASCENDOP"
+		},
+		{
+			"tic": 1449,
+			"type": "chat",
+			"pid": 3,
+			"message": "UE"
+		},
+		{
+			"tic": 1513,
+			"type": "chat",
+			"pid": 1,
+			"message": "CONFIG"
+		},
+		{
+			"tic": 1518,
+			"type": "chat",
+			"pid": 3,
+			"message": "APERTA SPACE"
+		},
+		{
+			"tic": 1587,
+			"type": "chat",
+			"pid": 3,
+			"message": "OU A TECLA MUDOU"
+		},
+		{
+			"tic": 1725,
+			"type": "chat",
+			"pid": 1,
+			"message": "VE ONDE VC COLOCOU O OPEN"
+		},
+		{
+			"tic": 1754,
+			"type": "chat",
+			"pid": 3,
+			"message": "EH ATECLA DE ABRIR PORTA"
+		},
+		{
+			"tic": 1784,
+			"type": "chat",
+			"pid": 2,
+			"message": "NAO VAI"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 260,
+			"pid": 3,
+			"kid": 0,
+			"type": 3,
+			"frozen": 0,
+			"sect": 57,
+			"x": 29238,
+			"y": 29648,
+			"z": -1096
+		},
+		{
+			"tic": 419,
+			"pid": 1,
+			"kid": 0,
+			"type": 3,
+			"frozen": 0,
+			"sect": 57,
+			"x": 29035,
+			"y": 30468,
+			"z": -1187
+		},
+		{
+			"tic": 422,
+			"pid": 0,
+			"kid": 2,
+			"type": 3,
+			"frozen": 0,
+			"sect": 13,
+			"x": 27973,
+			"y": 31823,
+			"z": -1304
+		},
+		{
+			"tic": 473,
+			"pid": 2,
+			"kid": 0,
+			"type": 3,
+			"frozen": 0,
+			"sect": 58,
+			"x": 31355,
+			"y": 31717,
+			"z": -1195
+		},
+		{
+			"tic": 586,
+			"pid": 1,
+			"kid": 3,
+			"type": 3,
+			"frozen": 0,
+			"sect": 13,
+			"x": 30043,
+			"y": 35059,
+			"z": 15800
+		},
+		{
+			"tic": 736,
+			"pid": 1,
+			"kid": 0,
+			"type": 3,
+			"frozen": 0,
+			"sect": 58,
+			"x": 33498,
+			"y": 29881,
+			"z": -1168
+		},
+		{
+			"tic": 930,
+			"pid": 0,
+			"kid": 3,
+			"type": 3,
+			"frozen": 0,
+			"sect": 56,
+			"x": 48883,
+			"y": 30569,
+			"z": -11106
+		},
+		{
+			"tic": 981,
+			"pid": 3,
+			"kid": 1,
+			"type": 4,
+			"frozen": 0,
+			"sect": 56,
+			"x": 45083,
+			"y": 28325,
+			"z": -1243
+		},
+		{
+			"tic": 1068,
+			"pid": 1,
+			"kid": 0,
+			"type": 3,
+			"frozen": 0,
+			"sect": 8,
+			"x": 38613,
+			"y": 30510,
+			"z": -16059
+		}
+	]
+}

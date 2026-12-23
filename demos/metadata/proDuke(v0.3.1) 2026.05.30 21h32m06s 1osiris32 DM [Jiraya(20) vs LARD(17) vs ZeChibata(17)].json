@@ -1,0 +1,79 @@
+{
+	"Id": "5849bd80d1fb015fec0a5ac2fa0b899c5cb39e15feab02d5161e7ce43a87ec30",
+	"Name": "proDuke(v0.3.1) 2026.05.30 21h32m06s 1osiris32 DM [Jiraya(20) vs LARD(17) vs ZeChibata(17)].dmo",
+	"Inputs": 30705,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "1OSIRIS32",
+	"MapCRC": 1002530821,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "Jirayaaya",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 17,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 3,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 17,
+			"Winner": false
+		}
+	],
+	"Tics": 10235,
+	"StartDateTime": "2026-05-30 21:32:06",
+	"EndDateTime": "2026-05-30 21:38:39",
+	"Duration": "00:06:33",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 10136,
+			"type": "chat",
+			"pid": 1,
+			"message": "GG"
+		},
+		{
+			"tic": 10167,
+			"type": "chat",
+			"pid": 0,
+			"message": "GG"
+		}
+	],
+	"Obituaries": []
+}

@@ -1,0 +1,853 @@
+{
+	"Id": "89267fa24f1d6bb9ca26b431e9bbda22e028b3cef966548e9502c2ab0cc6a303",
+	"Name": "proDuke(v0.3) 2026.03.28 11h06m18s e1l1 DM [ZECHIBATA(3) vs reu(7) vs PaDeRo_MaN(2)].dmo",
+	"Inputs": 85706,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 24,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "PaDeRo_MaN",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		}
+	],
+	"Tics": 28584,
+	"StartDateTime": "2026-03-28 11:06:18",
+	"EndDateTime": "2026-03-28 11:24:37",
+	"Duration": "00:18:19",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 47,
+			"type": "chat",
+			"pid": 0,
+			"message": "TER MAIS CHANCE"
+		},
+		{
+			"tic": 102,
+			"type": "chat",
+			"pid": 0,
+			"message": "E EU TB KKK"
+		},
+		{
+			"tic": 1166,
+			"type": "chat",
+			"pid": 2,
+			"message": "PADER SUX N TEM JEITO"
+		},
+		{
+			"tic": 1319,
+			"type": "chat",
+			"pid": 0,
+			"message": "CALMA, ESQUENTE AI"
+		},
+		{
+			"tic": 1529,
+			"type": "chat",
+			"pid": 2,
+			"message": "TO HORRIVEL"
+		},
+		{
+			"tic": 1589,
+			"type": "chat",
+			"pid": 0,
+			"message": "SABADO CEDO"
+		},
+		{
+			"tic": 1642,
+			"type": "chat",
+			"pid": 0,
+			"message": "POVO ESQUENTANDO"
+		},
+		{
+			"tic": 1841,
+			"type": "chat",
+			"pid": 0,
+			"message": "REU JA ACORDA ENDEMONIADO"
+		},
+		{
+			"tic": 1924,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 3213,
+			"type": "chat",
+			"pid": 0,
+			"message": "CARAI"
+		},
+		{
+			"tic": 4756,
+			"type": "chat",
+			"pid": 1,
+			"message": "Q"
+		},
+		{
+			"tic": 4773,
+			"type": "chat",
+			"pid": 2,
+			"message": "VIU"
+		},
+		{
+			"tic": 4829,
+			"type": "chat",
+			"pid": 1,
+			"message": "DIGA"
+		},
+		{
+			"tic": 4932,
+			"type": "chat",
+			"pid": 2,
+			"message": "QUAL BOTAO DA HORA JOGO"
+		},
+		{
+			"tic": 5267,
+			"type": "chat",
+			"pid": 0,
+			"message": "O RELOGIO A DIREITA?"
+		},
+		{
+			"tic": 5301,
+			"type": "chat",
+			"pid": 2,
+			"message": "TEM AQUI NO PRODUIKE"
+		},
+		{
+			"tic": 5364,
+			"type": "chat",
+			"pid": 2,
+			"message": "SIM"
+		},
+		{
+			"tic": 5414,
+			"type": "chat",
+			"pid": 1,
+			"message": "BOTAO PRA Q"
+		},
+		{
+			"tic": 5572,
+			"type": "chat",
+			"pid": 0,
+			"message": "NAO APARECE AI? AQUI TA"
+		},
+		{
+			"tic": 5621,
+			"type": "chat",
+			"pid": 1,
+			"message": "PRAL IBERAR O "
+		},
+		{
+			"tic": 5633,
+			"type": "chat",
+			"pid": 2,
+			"message": "TEMPOP JOGO"
+		},
+		{
+			"tic": 5668,
+			"type": "chat",
+			"pid": 1,
+			"message": "RELOGIO"
+		},
+		{
+			"tic": 5679,
+			"type": "chat",
+			"pid": 0,
+			"message": "3MIN34SEG"
+		},
+		{
+			"tic": 5727,
+			"type": "chat",
+			"pid": 1,
+			"message": "TEM Q IR EM OPTIONS"
+		},
+		{
+			"tic": 5830,
+			"type": "chat",
+			"pid": 1,
+			"message": "E LIGAR O CLOCKJ"
+		},
+		{
+			"tic": 5892,
+			"type": "chat",
+			"pid": 2,
+			"message": ""
+		},
+		{
+			"tic": 6147,
+			"type": "chat",
+			"pid": 1,
+			"message": "OPTIONS > HUD MENU"
+		},
+		{
+			"tic": 6203,
+			"type": "chat",
+			"pid": 1,
+			"message": "E DAI CLOCK"
+		},
+		{
+			"tic": 6543,
+			"type": "chat",
+			"pid": 2,
+			"message": "AE"
+		},
+		{
+			"tic": 6601,
+			"type": "chat",
+			"pid": 2,
+			"message": "GO KK"
+		},
+		{
+			"tic": 6657,
+			"type": "chat",
+			"pid": 1,
+			"message": "GO"
+		},
+		{
+			"tic": 6724,
+			"type": "chat",
+			"pid": 0,
+			"message": "PADERO SEM RELOGIO"
+		},
+		{
+			"tic": 6800,
+			"type": "chat",
+			"pid": 0,
+			"message": "ROUBARAM O TECNOS DELE"
+		},
+		{
+			"tic": 6884,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKK"
+		},
+		{
+			"tic": 6902,
+			"type": "chat",
+			"pid": 0,
+			"message": "GO"
+		},
+		{
+			"tic": 8200,
+			"type": "chat",
+			"pid": 2,
+			"message": "PORRA "
+		},
+		{
+			"tic": 9066,
+			"type": "chat",
+			"pid": 2,
+			"message": "P[OIR"
+		},
+		{
+			"tic": 9119,
+			"type": "chat",
+			"pid": 2,
+			"message": "\\"
+		},
+		{
+			"tic": 9136,
+			"type": "chat",
+			"pid": 2,
+			"message": ""
+		},
+		{
+			"tic": 9146,
+			"type": "chat",
+			"pid": 2,
+			"message": "SDF"
+		},
+		{
+			"tic": 9153,
+			"type": "chat",
+			"pid": 2,
+			"message": "F "
+		},
+		{
+			"tic": 9161,
+			"type": "chat",
+			"pid": 2,
+			"message": "FA"
+		},
+		{
+			"tic": 9174,
+			"type": "chat",
+			"pid": 2,
+			"message": "SDFADFW"
+		},
+		{
+			"tic": 9183,
+			"type": "chat",
+			"pid": 2,
+			"message": "AFG"
+		},
+		{
+			"tic": 9191,
+			"type": "chat",
+			"pid": 2,
+			"message": ""
+		},
+		{
+			"tic": 9218,
+			"type": "chat",
+			"pid": 2,
+			"message": ""
+		},
+		{
+			"tic": 9245,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKK"
+		},
+		{
+			"tic": 9315,
+			"type": "chat",
+			"pid": 0,
+			"message": "CALMA HOMI"
+		},
+		{
+			"tic": 9519,
+			"type": "chat",
+			"pid": 0,
+			"message": "RESPIRA HOMI PELO AMOR DE DEUS"
+		},
+		{
+			"tic": 9741,
+			"type": "chat",
+			"pid": 2,
+			"message": "JOGA ESSA E ALMOCA"
+		},
+		{
+			"tic": 11245,
+			"type": "chat",
+			"pid": 2,
+			"message": "PORRA"
+		},
+		{
+			"tic": 11301,
+			"type": "chat",
+			"pid": 2,
+			"message": "N ML"
+		},
+		{
+			"tic": 11375,
+			"type": "chat",
+			"pid": 2,
+			"message": "CARA Q MERDA"
+		},
+		{
+			"tic": 11467,
+			"type": "chat",
+			"pid": 2,
+			"message": "ISSO Q FICO DOIDO"
+		},
+		{
+			"tic": 11613,
+			"type": "chat",
+			"pid": 0,
+			"message": "TEM Q AZER TERAPIA"
+		},
+		{
+			"tic": 11659,
+			"type": "chat",
+			"pid": 2,
+			"message": "ENTREI PRA ATIRAR NO HGELL"
+		},
+		{
+			"tic": 11780,
+			"type": "chat",
+			"pid": 2,
+			"message": "E VC ENTRO NA FRENTE"
+		},
+		{
+			"tic": 11814,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH Q TINHA PIPES"
+		},
+		{
+			"tic": 11833,
+			"type": "chat",
+			"pid": 2,
+			"message": "DO ND"
+		},
+		{
+			"tic": 11866,
+			"type": "chat",
+			"pid": 0,
+			"message": "VC P[ERDEU ENERGIA"
+		},
+		{
+			"tic": 11867,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKKKKKKKKK"
+		},
+		{
+			"tic": 11924,
+			"type": "chat",
+			"pid": 2,
+			"message": "ISSO N PODO"
+		},
+		{
+			"tic": 12101,
+			"type": "chat",
+			"pid": 1,
+			"message": "FFA EH ISSO AI"
+		},
+		{
+			"tic": 12342,
+			"type": "chat",
+			"pid": 1,
+			"message": "TEM QS E PREOCUPAR"
+		},
+		{
+			"tic": 12356,
+			"type": "chat",
+			"pid": 2,
+			"message": "SUKBI O PROJETO PELA ESCADA "
+		},
+		{
+			"tic": 12367,
+			"type": "chat",
+			"pid": 0,
+			"message": "AGORA REU TA"
+		},
+		{
+			"tic": 12370,
+			"type": "chat",
+			"pid": 1,
+			"message": "COM TODOS"
+		},
+		{
+			"tic": 12451,
+			"type": "chat",
+			"pid": 2,
+			"message": "SABNENDO Q VC IA TA LA \\"
+		},
+		{
+			"tic": 12454,
+			"type": "chat",
+			"pid": 0,
+			"message": "DESFIALNDO VOANDO"
+		},
+		{
+			"tic": 12479,
+			"type": "chat",
+			"pid": 0,
+			"message": "DIRETO"
+		},
+		{
+			"tic": 12518,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH FODA KKK"
+		},
+		{
+			"tic": 12608,
+			"type": "chat",
+			"pid": 2,
+			"message": "ENTREI ATIRANDO E ZE"
+		},
+		{
+			"tic": 12702,
+			"type": "chat",
+			"pid": 2,
+			"message": "DO ND NA FRENTE"
+		},
+		{
+			"tic": 12766,
+			"type": "chat",
+			"pid": 1,
+			"message": "SIM"
+		},
+		{
+			"tic": 12781,
+			"type": "chat",
+			"pid": 0,
+			"message": "KJKKK"
+		},
+		{
+			"tic": 12801,
+			"type": "chat",
+			"pid": 1,
+			"message": "EU VI KKK"
+		},
+		{
+			"tic": 12854,
+			"type": "chat",
+			"pid": 2,
+			"message": "ME MATEI PORRA"
+		},
+		{
+			"tic": 13120,
+			"type": "chat",
+			"pid": 0,
+			"message": "EU TB JA ME MATEI ASSIM"
+		},
+		{
+			"tic": 13173,
+			"type": "chat",
+			"pid": 2,
+			"message": "PRA MIN ISSO E DIA PESSIMO"
+		},
+		{
+			"tic": 13215,
+			"type": "chat",
+			"pid": 2,
+			"message": "PRA JOGO"
+		},
+		{
+			"tic": 13311,
+			"type": "chat",
+			"pid": 0,
+			"message": "CARA, EH COSTUME"
+		},
+		{
+			"tic": 13397,
+			"type": "chat",
+			"pid": 0,
+			"message": "NAO ESTAMOS NOS ANOS 90"
+		},
+		{
+			"tic": 13592,
+			"type": "chat",
+			"pid": 0,
+			"message": "TENTA FOCAR NO CONTRA ATAQUE"
+		},
+		{
+			"tic": 13644,
+			"type": "chat",
+			"pid": 0,
+			"message": "NA ESTRATEGIA"
+		},
+		{
+			"tic": 13685,
+			"type": "chat",
+			"pid": 0,
+			"message": "RESPIRA"
+		},
+		{
+			"tic": 19270,
+			"type": "chat",
+			"pid": 2,
+			"message": "TA LOCO"
+		},
+		{
+			"tic": 19462,
+			"type": "chat",
+			"pid": 2,
+			"message": "SAI DE UMA TEM OUTOR LA"
+		},
+		{
+			"tic": 19643,
+			"type": "chat",
+			"pid": 1,
+			"message": "ZE TA SOH COMENDO PELA BEIRADA"
+		},
+		{
+			"tic": 19684,
+			"type": "chat",
+			"pid": 1,
+			"message": "KLKKKKK"
+		},
+		{
+			"tic": 19755,
+			"type": "chat",
+			"pid": 0,
+			"message": "SIM KKK"
+		},
+		{
+			"tic": 19851,
+			"type": "chat",
+			"pid": 0,
+			"message": "E PLACAR AINDA ESTAVEL TA"
+		},
+		{
+			"tic": 19951,
+			"type": "chat",
+			"pid": 0,
+			"message": "6 A 2 A 2"
+		},
+		{
+			"tic": 20468,
+			"type": "chat",
+			"pid": 1,
+			"message": "BOA"
+		},
+		{
+			"tic": 20567,
+			"type": "chat",
+			"pid": 1,
+			"message": "PENSEI Q IA MORRE CAINDO"
+		},
+		{
+			"tic": 20768,
+			"type": "chat",
+			"pid": 2,
+			"message": "AS VEZES CONSIGO"
+		},
+		{
+			"tic": 22322,
+			"type": "chat",
+			"pid": 1,
+			"message": "KD KKKK"
+		},
+		{
+			"tic": 24567,
+			"type": "chat",
+			"pid": 2,
+			"message": "PORRA Z3E"
+		},
+		{
+			"tic": 25000,
+			"type": "chat",
+			"pid": 0,
+			"message": "PLACAR BEM ESTAVEL"
+		},
+		{
+			"tic": 25111,
+			"type": "chat",
+			"pid": 0,
+			"message": " NA MANSION REU LOGO FICOU"
+		},
+		{
+			"tic": 25255,
+			"type": "chat",
+			"pid": 0,
+			"message": "TIPO 18 A 10 A 8"
+		},
+		{
+			"tic": 25313,
+			"type": "chat",
+			"pid": 0,
+			"message": "AI FOI FODA"
+		},
+		{
+			"tic": 25920,
+			"type": "chat",
+			"pid": 0,
+			"message": "PADERO PIPEIRO"
+		},
+		{
+			"tic": 26020,
+			"type": "chat",
+			"pid": 1,
+			"message": "ERA EU KKKK"
+		},
+		{
+			"tic": 26129,
+			"type": "chat",
+			"pid": 0,
+			"message": "VIX KKK"
+		},
+		{
+			"tic": 26320,
+			"type": "chat",
+			"pid": 1,
+			"message": "CARIA"
+		},
+		{
+			"tic": 26354,
+			"type": "chat",
+			"pid": 1,
+			"message": "CARAI"
+		},
+		{
+			"tic": 26383,
+			"type": "chat",
+			"pid": 1,
+			"message": "Q DOIDO"
+		},
+		{
+			"tic": 26412,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 26677,
+			"type": "chat",
+			"pid": 1,
+			"message": "TU N MORREU PQ"
+		},
+		{
+			"tic": 26749,
+			"type": "chat",
+			"pid": 1,
+			"message": "PISOU EM CIMA DE MIM"
+		},
+		{
+			"tic": 26772,
+			"type": "chat",
+			"pid": 1,
+			"message": "NO AR"
+		},
+		{
+			"tic": 26815,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKKKKK"
+		},
+		{
+			"tic": 26844,
+			"type": "chat",
+			"pid": 2,
+			"message": "N"
+		},
+		{
+			"tic": 26874,
+			"type": "chat",
+			"pid": 2,
+			"message": "SIM"
+		},
+		{
+			"tic": 27492,
+			"type": "chat",
+			"pid": 1,
+			"message": "LAG"
+		},
+		{
+			"tic": 27600,
+			"type": "chat",
+			"pid": 0,
+			"message": "VIX"
+		},
+		{
+			"tic": 27778,
+			"type": "chat",
+			"pid": 1,
+			"message": "EITA"
+		},
+		{
+			"tic": 27778,
+			"type": "chat",
+			"pid": 2,
+			"message": "ICHE"
+		},
+		{
+			"tic": 27801,
+			"type": "chat",
+			"pid": 1,
+			"message": "LAGOU TOTAL"
+		},
+		{
+			"tic": 27868,
+			"type": "chat",
+			"pid": 0,
+			"message": "LAG DE BACKBONE"
+		},
+		{
+			"tic": 28031,
+			"type": "chat",
+			"pid": 2,
+			"message": "VIU TENBHO Q PEGA ALMOCO"
+		},
+		{
+			"tic": 28133,
+			"type": "chat",
+			"pid": 1,
+			"message": "DE BOA PADER"
+		},
+		{
+			"tic": 28133,
+			"type": "chat",
+			"pid": 1,
+			"message": "GG"
+		},
+		{
+			"tic": 28133,
+			"type": "chat",
+			"pid": 2,
+			"message": "DEPOPIS JOGO MAIS SE QUISER"
+		},
+		{
+			"tic": 28133,
+			"type": "chat",
+			"pid": 1,
+			"message": "FOI DAHORA"
+		},
+		{
+			"tic": 28183,
+			"type": "chat",
+			"pid": 0,
+			"message": "OK PADER"
+		},
+		{
+			"tic": 28400,
+			"type": "chat",
+			"pid": 1,
+			"message": "VLWZ"
+		},
+		{
+			"tic": 28440,
+			"type": "chat",
+			"pid": 0,
+			"message": "OK"
+		},
+		{
+			"tic": 28443,
+			"type": "chat",
+			"pid": 2,
+			"message": "VALEU"
+		},
+		{
+			"tic": 28449,
+			"type": "chat",
+			"pid": 0,
+			"message": "GG"
+		},
+		{
+			"tic": 28462,
+			"type": "rts",
+			"pid": 1,
+			"message": "DUKE.RTS:2"
+		}
+	],
+	"Obituaries": []
+}

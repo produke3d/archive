@@ -1,0 +1,143 @@
+{
+	"Id": "aa632bb27b7a729b9fb89a22dbb029b815e190ef8748adc117bb46cf352778eb",
+	"Name": "proDuke(v0.3) 2026.02.14 21h50m04s usniper3 DM [Pader(2) vs Jiraya(2) vs ZeChibata(2) vs LARD(5)].dmo",
+	"Inputs": 19912,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "USNIPER3",
+	"MapCRC": 701904037,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 58364,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "Pader",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "Jiraya",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 5,
+			"Winner": false
+		}
+	],
+	"Tics": 4977,
+	"StartDateTime": "2026-02-14 21:50:04",
+	"EndDateTime": "2026-02-14 21:53:15",
+	"Duration": "00:03:11",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 3114,
+			"type": "chat",
+			"pid": 3,
+			"message": "LAG"
+		},
+		{
+			"tic": 3174,
+			"type": "chat",
+			"pid": 3,
+			"message": "TA FODA"
+		},
+		{
+			"tic": 4460,
+			"type": "chat",
+			"pid": 3,
+			"message": "ZE RED AQUI"
+		},
+		{
+			"tic": 4549,
+			"type": "chat",
+			"pid": 3,
+			"message": "EITA"
+		},
+		{
+			"tic": 4638,
+			"type": "chat",
+			"pid": 0,
+			"message": "EITA"
+		},
+		{
+			"tic": 4762,
+			"type": "chat",
+			"pid": 3,
+			"message": "VAMO JANTA"
+		},
+		{
+			"tic": 4798,
+			"type": "chat",
+			"pid": 2,
+			"message": "AQUI JIRAYA"
+		},
+		{
+			"tic": 4871,
+			"type": "chat",
+			"pid": 3,
+			"message": "TALVEZ DPS ESTEJA MELHOR"
+		},
+		{
+			"tic": 4909,
+			"type": "chat",
+			"pid": 2,
+			"message": "EH VAMOS"
+		},
+		{
+			"tic": 4938,
+			"type": "chat",
+			"pid": 2,
+			"message": "TA FODA"
+		},
+		{
+			"tic": 4969,
+			"type": "chat",
+			"pid": 2,
+			"message": "GG"
+		}
+	],
+	"Obituaries": []
+}

@@ -1,0 +1,263 @@
+{
+	"Id": "a179bda42963a44f2cdbcecaff7f919774056fb3842591bf43eace37aa948112",
+	"Name": "proDuke(v0.3) 2026.01.07 22h20m10s mansion-fixed TDM [BLUE{reu(18)ZECHIBATA(2)} vs RED{LARD(8)PaDer(9)}].dmo",
+	"Inputs": 74572,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 2,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 201884668,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 1,
+			"Color": 16,
+			"Spectator": 0,
+			"Score": 18,
+			"Winner": true
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": true
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 8,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 9,
+			"Winner": false
+		}
+	],
+	"Tics": 18643,
+	"StartDateTime": "2026-01-07 22:20:10",
+	"EndDateTime": "2026-01-07 22:32:07",
+	"Duration": "00:11:57",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 343,
+			"type": "chat",
+			"pid": 2,
+			"message": "VAI SER UMA DAQUELAS NOITES"
+		},
+		{
+			"tic": 585,
+			"type": "chat",
+			"pid": 1,
+			"message": "NOIES DISPUTED"
+		},
+		{
+			"tic": 787,
+			"type": "chat",
+			"pid": 2,
+			"message": "LARD LEZED"
+		},
+		{
+			"tic": 1170,
+			"type": "macro",
+			"pid": 3,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHK\u0006"
+		},
+		{
+			"tic": 1611,
+			"type": "chat",
+			"pid": 2,
+			"message": "KRL"
+		},
+		{
+			"tic": 1648,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKK"
+		},
+		{
+			"tic": 1978,
+			"type": "chat",
+			"pid": 2,
+			"message": "ESSA FOI WALLHACK"
+		},
+		{
+			"tic": 5309,
+			"type": "chat",
+			"pid": 2,
+			"message": "PORRA PADER"
+		},
+		{
+			"tic": 5418,
+			"type": "chat",
+			"pid": 3,
+			"message": "Q FOI"
+		},
+		{
+			"tic": 5581,
+			"type": "chat",
+			"pid": 2,
+			"message": "VC SE JOGOU NO MEU PE"
+		},
+		{
+			"tic": 5682,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKK"
+		},
+		{
+			"tic": 5776,
+			"type": "chat",
+			"pid": 3,
+			"message": "N TAVA VOANDO"
+		},
+		{
+			"tic": 11259,
+			"type": "macro",
+			"pid": 3,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH\u0001,"
+		},
+		{
+			"tic": 11265,
+			"type": "macro",
+			"pid": 3,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH=,"
+		},
+		{
+			"tic": 11325,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 12032,
+			"type": "chat",
+			"pid": 1,
+			"message": "VINGUED"
+		},
+		{
+			"tic": 13072,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 13104,
+			"type": "chat",
+			"pid": 0,
+			"message": "DROGA"
+		},
+		{
+			"tic": 13169,
+			"type": "chat",
+			"pid": 0,
+			"message": "ACREDITEI"
+		},
+		{
+			"tic": 14060,
+			"type": "chat",
+			"pid": 3,
+			"message": "EU N SEI MATA ASSIM SOU PESSIM"
+		},
+		{
+			"tic": 15428,
+			"type": "chat",
+			"pid": 1,
+			"message": "VIX"
+		},
+		{
+			"tic": 15515,
+			"type": "chat",
+			"pid": 0,
+			"message": "TEST"
+		},
+		{
+			"tic": 15515,
+			"type": "chat",
+			"pid": 2,
+			"message": "LAG"
+		},
+		{
+			"tic": 15779,
+			"type": "chat",
+			"pid": 2,
+			"message": "ZE RED"
+		},
+		{
+			"tic": 15934,
+			"type": "chat",
+			"pid": 0,
+			"message": "SOH 1 SEG"
+		},
+		{
+			"tic": 15950,
+			"type": "chat",
+			"pid": 1,
+			"message": "AUQI PLC OK"
+		},
+		{
+			"tic": 15997,
+			"type": "chat",
+			"pid": 0,
+			"message": "JA JA PASSA"
+		},
+		{
+			"tic": 16384,
+			"type": "chat",
+			"pid": 0,
+			"message": "OK GO"
+		},
+		{
+			"tic": 18314,
+			"type": "chat",
+			"pid": 1,
+			"message": "AE KK"
+		},
+		{
+			"tic": 18382,
+			"type": "chat",
+			"pid": 3,
+			"message": "NEGFA"
+		},
+		{
+			"tic": 18412,
+			"type": "chat",
+			"pid": 1,
+			"message": "AS DUAS DISPUTED"
+		}
+	],
+	"Obituaries": []
+}

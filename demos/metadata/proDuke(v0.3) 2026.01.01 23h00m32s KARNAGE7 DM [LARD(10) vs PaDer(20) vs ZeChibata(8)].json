@@ -1,0 +1,79 @@
+{
+	"Id": "59ae7fde05934fd379b0c69a5180854d3b83f977a1c29c70266cc54accc91603",
+	"Name": "proDuke(v0.3) 2026.01.01 23h00m32s KARNAGE7 DM [LARD(10) vs PaDer(20) vs ZeChibata(8)].dmo",
+	"Inputs": 78205,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "KARNAGE7",
+	"MapCRC": 2975596544,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 10,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 2,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 2,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 8,
+			"Winner": false
+		}
+	],
+	"Tics": 26090,
+	"StartDateTime": "2026-01-01 23:00:32",
+	"EndDateTime": "2026-01-01 23:17:15",
+	"Duration": "00:16:43",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 25965,
+			"type": "chat",
+			"pid": 2,
+			"message": "CANSED"
+		},
+		{
+			"tic": 25989,
+			"type": "chat",
+			"pid": 2,
+			"message": "GG"
+		}
+	],
+	"Obituaries": []
+}

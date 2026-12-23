@@ -1,0 +1,66 @@
+{
+	"Id": "55a82db59399db2d24f66950506b478ff6700f3a521f047ae684ad3a2f54d49d",
+	"Name": "proDuke(v0.3) 2025.12.17 23h33m51s mansion2-fix DM [DRAL(0) vs REU(-1) vs LARD(0)].dmo",
+	"Inputs": 15873,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "MANSION2-FIX",
+	"MapCRC": 2858509641,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "DRAL",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 4,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": -1,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 4,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 5290,
+	"StartDateTime": "2025-12-17 23:33:51",
+	"EndDateTime": "2025-12-17 23:37:14",
+	"Duration": "00:03:23",
+	"Finished": false,
+	"Chat": [],
+	"Obituaries": []
+}

@@ -1,0 +1,119 @@
+{
+	"Id": "39de24ff54651b678839275016a9d5492b54ae2207c1435f34ff1d88ba947f31",
+	"Name": "proDuke(v0.3) 2026.02.03 23h14m20s e3l4 DM [REU(20) vs LARD(11) vs ZeChibata(8) vs PaDer(2)].dmo",
+	"Inputs": 50690,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 2,
+	"Level": 3,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 84795113,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 58364,
+	"NetFlagsB": 0,
+	"NetFlagsC": 1,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 11,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 8,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		}
+	],
+	"Tics": 12673,
+	"StartDateTime": "2026-02-03 23:14:20",
+	"EndDateTime": "2026-02-03 23:22:27",
+	"Duration": "00:08:07",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 7458,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 10028,
+			"type": "chat",
+			"pid": 0,
+			"message": "KD PADER"
+		},
+		{
+			"tic": 12472,
+			"type": "chat",
+			"pid": 1,
+			"message": "GG"
+		},
+		{
+			"tic": 12532,
+			"type": "chat",
+			"pid": 1,
+			"message": "PADER PEIDED"
+		},
+		{
+			"tic": 12607,
+			"type": "chat",
+			"pid": 0,
+			"message": "GG"
+		},
+		{
+			"tic": 12618,
+			"type": "chat",
+			"pid": 2,
+			"message": "CANSED"
+		},
+		{
+			"tic": 12643,
+			"type": "chat",
+			"pid": 2,
+			"message": "GG"
+		}
+	],
+	"Obituaries": []
+}

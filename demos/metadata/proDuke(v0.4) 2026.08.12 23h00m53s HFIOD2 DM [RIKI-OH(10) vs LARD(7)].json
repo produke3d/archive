@@ -1,0 +1,281 @@
+{
+	"Id": "a7805dc844335c05215a46c38bdee0f9a02535940aa5184633ce9f142c2167e3",
+	"Name": "proDuke(v0.4) 2026.08.12 23h00m53s HFIOD2 DM [RIKI-OH(10) vs LARD(7)].dmo",
+	"Inputs": 38138,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "HFIOD2",
+	"MapCRC": 3450001864,
+	"ScoreLimit": 10,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 58364,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "RIKI-OH",
+			"Type": 0,
+			"Team": 1,
+			"Color": 16,
+			"Spectator": 0,
+			"Score": 10,
+			"Winner": true
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 7,
+			"Winner": false
+		}
+	],
+	"Tics": 19068,
+	"StartDateTime": "2026-08-12 23:00:53",
+	"EndDateTime": "2026-08-12 23:13:06",
+	"Duration": "00:12:13",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 8604,
+			"type": "chat",
+			"pid": 1,
+			"message": "LAG"
+		},
+		{
+			"tic": 9220,
+			"type": "chat",
+			"pid": 1,
+			"message": "3"
+		},
+		{
+			"tic": 9242,
+			"type": "chat",
+			"pid": 1,
+			"message": "2"
+		},
+		{
+			"tic": 9272,
+			"type": "chat",
+			"pid": 1,
+			"message": "1"
+		},
+		{
+			"tic": 18878,
+			"type": "chat",
+			"pid": 1,
+			"message": "GG"
+		},
+		{
+			"tic": 18926,
+			"type": "chat",
+			"pid": 0,
+			"message": "GG"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 1569,
+			"pid": 0,
+			"kid": 1,
+			"type": 3,
+			"frozen": 0,
+			"sect": 178,
+			"x": 6902,
+			"y": -10502,
+			"z": -8262
+		},
+		{
+			"tic": 2700,
+			"pid": 1,
+			"kid": 0,
+			"type": 3,
+			"frozen": 0,
+			"sect": 46,
+			"x": 514,
+			"y": -6554,
+			"z": -9468
+		},
+		{
+			"tic": 6807,
+			"pid": 1,
+			"kid": 0,
+			"type": 3,
+			"frozen": 0,
+			"sect": 219,
+			"x": 5938,
+			"y": -4955,
+			"z": -33808
+		},
+		{
+			"tic": 7169,
+			"pid": 0,
+			"kid": 1,
+			"type": 3,
+			"frozen": 0,
+			"sect": 440,
+			"x": 9527,
+			"y": -2183,
+			"z": -50388
+		},
+		{
+			"tic": 7431,
+			"pid": 0,
+			"kid": 1,
+			"type": 5,
+			"frozen": 0,
+			"sect": 444,
+			"x": 9048,
+			"y": 4149,
+			"z": -32770
+		},
+		{
+			"tic": 9459,
+			"pid": 1,
+			"kid": 0,
+			"type": 3,
+			"frozen": 0,
+			"sect": 161,
+			"x": 8546,
+			"y": -10422,
+			"z": -8397
+		},
+		{
+			"tic": 9838,
+			"pid": 1,
+			"kid": 0,
+			"type": 3,
+			"frozen": 0,
+			"sect": 37,
+			"x": -75,
+			"y": 823,
+			"z": -7222
+		},
+		{
+			"tic": 10044,
+			"pid": 1,
+			"kid": 0,
+			"type": 3,
+			"frozen": 0,
+			"sect": 449,
+			"x": 9890,
+			"y": 4088,
+			"z": -33255
+		},
+		{
+			"tic": 11068,
+			"pid": 0,
+			"kid": 1,
+			"type": 3,
+			"frozen": 0,
+			"sect": 189,
+			"x": 1790,
+			"y": -10177,
+			"z": -20413
+		},
+		{
+			"tic": 11124,
+			"pid": 1,
+			"kid": 0,
+			"type": 2,
+			"frozen": 0,
+			"sect": 301,
+			"x": 14071,
+			"y": -7619,
+			"z": -34049
+		},
+		{
+			"tic": 12701,
+			"pid": 1,
+			"kid": 0,
+			"type": 3,
+			"frozen": 0,
+			"sect": 533,
+			"x": 34,
+			"y": 4203,
+			"z": -9437
+		},
+		{
+			"tic": 13320,
+			"pid": 0,
+			"kid": 1,
+			"type": 3,
+			"frozen": 0,
+			"sect": 79,
+			"x": 5963,
+			"y": 1326,
+			"z": -40522
+		},
+		{
+			"tic": 14794,
+			"pid": 0,
+			"kid": 1,
+			"type": 5,
+			"frozen": 0,
+			"sect": 46,
+			"x": -657,
+			"y": -6840,
+			"z": -9414
+		},
+		{
+			"tic": 16068,
+			"pid": 0,
+			"kid": 1,
+			"type": 3,
+			"frozen": 0,
+			"sect": 53,
+			"x": 264,
+			"y": -5763,
+			"z": -6214
+		},
+		{
+			"tic": 16359,
+			"pid": 1,
+			"kid": 0,
+			"type": 3,
+			"frozen": 0,
+			"sect": 82,
+			"x": 1168,
+			"y": 1421,
+			"z": -9320
+		},
+		{
+			"tic": 16584,
+			"pid": 1,
+			"kid": 0,
+			"type": 3,
+			"frozen": 0,
+			"sect": 53,
+			"x": -332,
+			"y": -5477,
+			"z": -3798
+		},
+		{
+			"tic": 18734,
+			"pid": 1,
+			"kid": 0,
+			"type": 3,
+			"frozen": 0,
+			"sect": 84,
+			"x": 562,
+			"y": 3072,
+			"z": -19054
+		}
+	]
+}

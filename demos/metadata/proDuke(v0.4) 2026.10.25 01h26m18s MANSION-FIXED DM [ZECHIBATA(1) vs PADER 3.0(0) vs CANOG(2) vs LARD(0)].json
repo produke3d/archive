@@ -1,0 +1,123 @@
+{
+	"Id": "b30811690937fecd3d1ac5a705bfa7df63ed729cc665803b60703f8713d0b664",
+	"Name": "proDuke(v0.4) 2026.10.25 01h26m18s MANSION-FIXED DM [ZECHIBATA(1) vs PADER 3.0(0) vs CANOG(2) vs LARD(0)].dmo",
+	"Inputs": 3648,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PADER 3.0",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "CANOG",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 3,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 912,
+	"StartDateTime": "2026-10-25 01:26:18",
+	"EndDateTime": "2026-10-25 01:26:53",
+	"Duration": "00:00:35",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 541,
+			"type": "chat",
+			"pid": 3,
+			"message": "TREMEDEIRA"
+		},
+		{
+			"tic": 807,
+			"type": "chat",
+			"pid": 3,
+			"message": "VOU REINICIAR"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 426,
+			"pid": 0,
+			"kid": 2,
+			"type": 3,
+			"frozen": 0,
+			"sect": 247,
+			"x": 10484,
+			"y": -10501,
+			"z": -35584
+		},
+		{
+			"tic": 701,
+			"pid": 1,
+			"kid": 2,
+			"type": 3,
+			"frozen": 0,
+			"sect": 151,
+			"x": 5690,
+			"y": -8795,
+			"z": -34992
+		},
+		{
+			"tic": 839,
+			"pid": 3,
+			"kid": 0,
+			"type": 2,
+			"frozen": 0,
+			"sect": 70,
+			"x": 1722,
+			"y": 774,
+			"z": -30944
+		}
+	]
+}

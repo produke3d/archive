@@ -1,0 +1,157 @@
+{
+	"Id": "6ac19d950f446c491de494a1b61b2bcc21604b6b6a192feb9dcfbafd35d3406e",
+	"Name": "proDuke(v0.3) 2025.12.11 22h27m04s e1l1 DM [ vs PaDer(-2) vs Pedrinho(3)REU(-2)].dmo",
+	"Inputs": 5951,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 91132,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 129,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": -2,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "Pedrinho",
+			"Type": 0,
+			"Team": 4,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 3,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 14,
+			"Spectator": 0,
+			"Score": -2,
+			"Winner": false
+		}
+	],
+	"Tics": 2080,
+	"StartDateTime": "2025-12-11 22:27:04",
+	"EndDateTime": "2025-12-11 22:28:24",
+	"Duration": "00:01:20",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 496,
+			"type": "chat",
+			"pid": 2,
+			"message": "PQ Q SOH NA PRIMEIRA"
+		},
+		{
+			"tic": 776,
+			"type": "chat",
+			"pid": 1,
+			"message": "ALGUMA VARIAVEL COM SUJEIRA"
+		},
+		{
+			"tic": 869,
+			"type": "chat",
+			"pid": 1,
+			"message": "Q N FOI RESETADA"
+		},
+		{
+			"tic": 878,
+			"type": "chat",
+			"pid": 0,
+			"message": "Q MAPA [E ESSE "
+		},
+		{
+			"tic": 1028,
+			"type": "chat",
+			"pid": 2,
+			"message": "HOLLY"
+		},
+		{
+			"tic": 1220,
+			"type": "chat",
+			"pid": 0,
+			"message": "ATE LASER TEM"
+		},
+		{
+			"tic": 1368,
+			"type": "chat",
+			"pid": 2,
+			"message": "STARTYIGN WEAPON"
+		},
+		{
+			"tic": 1467,
+			"type": "chat",
+			"pid": 2,
+			"message": "OPCAO DO PRODUKE"
+		},
+		{
+			"tic": 1516,
+			"type": "chat",
+			"pid": 2,
+			"message": "DA PRA MUDAR"
+		},
+		{
+			"tic": 1589,
+			"type": "chat",
+			"pid": 2,
+			"message": "AS ARMAS QUE VC NASCE"
+		},
+		{
+			"tic": 1649,
+			"type": "chat",
+			"pid": 1,
+			"message": "COLOQUEI SOH PRA"
+		},
+		{
+			"tic": 1737,
+			"type": "chat",
+			"pid": 1,
+			"message": "TE IRRITAR PADER KKK"
+		},
+		{
+			"tic": 1818,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKKKK"
+		},
+		{
+			"tic": 1939,
+			"type": "chat",
+			"pid": 1,
+			"message": "BAH KKKKK"
+		},
+		{
+			"tic": 2032,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKK"
+		}
+	],
+	"Obituaries": []
+}

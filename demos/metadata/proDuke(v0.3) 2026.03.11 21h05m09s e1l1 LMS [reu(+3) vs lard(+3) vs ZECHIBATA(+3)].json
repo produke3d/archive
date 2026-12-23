@@ -1,0 +1,79 @@
+{
+	"Id": "ade9a305061c49a8763f7b446f2c0dd01f4c29919a9cd324167a846c702fafd2",
+	"Name": "proDuke(v0.3) 2026.03.11 21h05m09s e1l1 LMS [reu(+3) vs lard(+3) vs ZECHIBATA(+3)].dmo",
+	"Inputs": 645,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 0,
+	"Mode": 7,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 3,
+	"NetFlagsA": 394236,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "lard",
+			"Type": 0,
+			"Team": 3,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 3,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 215,
+	"StartDateTime": "2026-03-11 21:05:09",
+	"EndDateTime": "2026-03-11 21:05:17",
+	"Duration": "00:00:08",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 70,
+			"type": "chat",
+			"pid": 2,
+			"message": "SHOW"
+		},
+		{
+			"tic": 175,
+			"type": "chat",
+			"pid": 2,
+			"message": "UMA COISA Q EU NOTO"
+		}
+	],
+	"Obituaries": []
+}

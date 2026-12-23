@@ -1,0 +1,283 @@
+{
+	"Id": "915d7fab193f3e856dab38193a8c1f22365238862dcf06ed1538f00d71c1d9ed",
+	"Name": "proDuke(v0.4) 2026.08.26 20h48m53s MANSION-FIXED DM [PADER (5) vs LARD(2) vs ZECHIBATA(4)].dmo",
+	"Inputs": 18303,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 50172,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PADER ",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 5,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 4,
+			"Winner": false
+		}
+	],
+	"Tics": 6101,
+	"StartDateTime": "2026-08-26 20:48:53",
+	"EndDateTime": "2026-08-26 20:52:47",
+	"Duration": "00:03:54",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 175,
+			"type": "rts",
+			"pid": 2,
+			"message": "padero2_1.rts:0xa1e4183a:2"
+		},
+		{
+			"tic": 1587,
+			"type": "rts",
+			"pid": 1,
+			"message": "rafab_0.rts:0x32073565:1"
+		},
+		{
+			"tic": 2227,
+			"type": "rts",
+			"pid": 1,
+			"message": "rafab_0.rts:0x32073565:-1"
+		},
+		{
+			"tic": 3735,
+			"type": "rts",
+			"pid": 1,
+			"message": "rafab_0.rts:0x32073565:0"
+		},
+		{
+			"tic": 3926,
+			"type": "chat",
+			"pid": 2,
+			"message": "RRAFAB 0 NAO EH MAIS USADO"
+		},
+		{
+			"tic": 3980,
+			"type": "chat",
+			"pid": 2,
+			"message": "UFA RAFAB1"
+		},
+		{
+			"tic": 4445,
+			"type": "chat",
+			"pid": 0,
+			"message": "TA LAG"
+		},
+		{
+			"tic": 4704,
+			"type": "chat",
+			"pid": 1,
+			"message": "AQUI TA LISO"
+		},
+		{
+			"tic": 5820,
+			"type": "rts",
+			"pid": 2,
+			"message": "padero2_1.rts:0xa1e4183a:-1"
+		},
+		{
+			"tic": 5859,
+			"type": "chat",
+			"pid": 0,
+			"message": "TA MUITO LAG"
+		},
+		{
+			"tic": 6011,
+			"type": "chat",
+			"pid": 1,
+			"message": "AUI TA LISOI"
+		},
+		{
+			"tic": 6033,
+			"type": "chat",
+			"pid": 0,
+			"message": ""
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 618,
+			"pid": 2,
+			"kid": 1,
+			"type": 5,
+			"frozen": 0,
+			"sect": 248,
+			"x": 12886,
+			"y": 16434,
+			"z": 42588
+		},
+		{
+			"tic": 1055,
+			"pid": 1,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 151,
+			"x": 2732,
+			"y": -11322,
+			"z": -34977
+		},
+		{
+			"tic": 1591,
+			"pid": 2,
+			"kid": 0,
+			"type": 3,
+			"frozen": 0,
+			"sect": 256,
+			"x": 18853,
+			"y": 17467,
+			"z": 41320
+		},
+		{
+			"tic": 1860,
+			"pid": 2,
+			"kid": 0,
+			"type": 3,
+			"frozen": 0,
+			"sect": 208,
+			"x": 1164,
+			"y": 8482,
+			"z": -1098
+		},
+		{
+			"tic": 2670,
+			"pid": 1,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 165,
+			"x": -8852,
+			"y": -2020,
+			"z": -43008
+		},
+		{
+			"tic": 3148,
+			"pid": 0,
+			"kid": 1,
+			"type": 3,
+			"frozen": 0,
+			"sect": 151,
+			"x": 3125,
+			"y": -11334,
+			"z": -36151
+		},
+		{
+			"tic": 4157,
+			"pid": 2,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 234,
+			"x": -10783,
+			"y": -4261,
+			"z": -35211
+		},
+		{
+			"tic": 4172,
+			"pid": 0,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 234,
+			"x": -6818,
+			"y": -4794,
+			"z": -50003
+		},
+		{
+			"tic": 4613,
+			"pid": 1,
+			"kid": 2,
+			"type": 7,
+			"frozen": 0,
+			"sect": 150,
+			"x": 3879,
+			"y": -9887,
+			"z": -41808
+		},
+		{
+			"tic": 4802,
+			"pid": 2,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 165,
+			"x": -7451,
+			"y": -606,
+			"z": -35005
+		},
+		{
+			"tic": 4947,
+			"pid": 1,
+			"kid": 2,
+			"type": 2,
+			"frozen": 0,
+			"sect": 234,
+			"x": 3347,
+			"y": -5979,
+			"z": -34979
+		},
+		{
+			"tic": 5734,
+			"pid": 0,
+			"kid": 2,
+			"type": 3,
+			"frozen": 0,
+			"sect": 234,
+			"x": 9109,
+			"y": -5356,
+			"z": -34889
+		},
+		{
+			"tic": 5936,
+			"pid": 1,
+			"kid": 2,
+			"type": 3,
+			"frozen": 0,
+			"sect": 256,
+			"x": 19252,
+			"y": 16101,
+			"z": 47872
+		}
+	]
+}

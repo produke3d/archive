@@ -1,0 +1,349 @@
+{
+	"Id": "5f3c4a97724f4eecb7e02348f80f75fea9aeeee1246b9c5c7d0f5172ddbe19e6",
+	"Name": "proDuke(v0.3.1) 2026.04.08 21h44m18s e4l11 DM [ZeChibata(0) vs PaDeRo_MaN(3) vs LARD(18)].dmo",
+	"Inputs": 68796,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 3,
+	"Level": 10,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 3848014213,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 50172,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PaDeRo_MaN",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 3,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 18,
+			"Winner": false
+		}
+	],
+	"Tics": 22932,
+	"StartDateTime": "2026-04-08 21:44:18",
+	"EndDateTime": "2026-04-08 21:59:00",
+	"Duration": "00:14:42",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 367,
+			"type": "chat",
+			"pid": 1,
+			"message": "JHOGA ESSE DA UMA CHANCE PRO L"
+		},
+		{
+			"tic": 404,
+			"type": "chat",
+			"pid": 1,
+			"message": "LARD"
+		},
+		{
+			"tic": 562,
+			"type": "chat",
+			"pid": 1,
+			"message": "ESSA ELE GANHA LKKK"
+		},
+		{
+			"tic": 736,
+			"type": "chat",
+			"pid": 0,
+			"message": "TOU NAO"
+		},
+		{
+			"tic": 766,
+			"type": "chat",
+			"pid": 2,
+			"message": "VOU OBLITERAR"
+		},
+		{
+			"tic": 806,
+			"type": "chat",
+			"pid": 2,
+			"message": "CUCUCUCU"
+		},
+		{
+			"tic": 843,
+			"type": "chat",
+			"pid": 0,
+			"message": "OU NAO"
+		},
+		{
+			"tic": 5243,
+			"type": "chat",
+			"pid": 0,
+			"message": "LARD EXPANDEIRO"
+		},
+		{
+			"tic": 7023,
+			"type": "chat",
+			"pid": 0,
+			"message": "EU CAIO MAS CAIO ATIRANDO"
+		},
+		{
+			"tic": 7068,
+			"type": "chat",
+			"pid": 0,
+			"message": "FODA-SE KK"
+		},
+		{
+			"tic": 8605,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKKKKKKKK"
+		},
+		{
+			"tic": 8691,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKKKKKKKKKKKKK"
+		},
+		{
+			"tic": 8753,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKKKKKKKKKKK"
+		},
+		{
+			"tic": 8888,
+			"type": "chat",
+			"pid": 2,
+			"message": "ESSA DEMO "
+		},
+		{
+			"tic": 8969,
+			"type": "macro",
+			"pid": 0,
+			"message": "RB: So vou se for EPISODIO 4!"
+		},
+		{
+			"tic": 9004,
+			"type": "chat",
+			"pid": 2,
+			"message": "VAI FICAR ENGRACADA"
+		},
+		{
+			"tic": 9567,
+			"type": "chat",
+			"pid": 1,
+			"message": ""
+		},
+		{
+			"tic": 16674,
+			"type": "chat",
+			"pid": 1,
+			"message": "OLOCO"
+		},
+		{
+			"tic": 16740,
+			"type": "chat",
+			"pid": 1,
+			"message": "POR ONDE"
+		},
+		{
+			"tic": 17172,
+			"type": "chat",
+			"pid": 2,
+			"message": "A JANELA NEH"
+		},
+		{
+			"tic": 17299,
+			"type": "chat",
+			"pid": 1,
+			"message": "N CONHECO"
+		},
+		{
+			"tic": 21034,
+			"type": "chat",
+			"pid": 1,
+			"message": "TA LOCO Q MAPA SUX"
+		},
+		{
+			"tic": 21191,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH MAS OLHA MEU PLACATAR"
+		},
+		{
+			"tic": 21235,
+			"type": "chat",
+			"pid": 0,
+			"message": "PLACAR"
+		},
+		{
+			"tic": 21312,
+			"type": "chat",
+			"pid": 1,
+			"message": "SEM GRACA ESSE MAPA"
+		},
+		{
+			"tic": 21316,
+			"type": "chat",
+			"pid": 2,
+			"message": "EH SOH MEMORIZAR"
+		},
+		{
+			"tic": 21382,
+			"type": "chat",
+			"pid": 2,
+			"message": "IGUAL HOLLY"
+		},
+		{
+			"tic": 21443,
+			"type": "chat",
+			"pid": 1,
+			"message": "MUITO POARADO"
+		},
+		{
+			"tic": 21495,
+			"type": "chat",
+			"pid": 0,
+			"message": "EU COM ZERO AMO O MAPA"
+		},
+		{
+			"tic": 21534,
+			"type": "chat",
+			"pid": 0,
+			"message": "E AI"
+		},
+		{
+			"tic": 21712,
+			"type": "chat",
+			"pid": 1,
+			"message": "EU GOSTO DE CORRERIA E ACAO"
+		},
+		{
+			"tic": 21715,
+			"type": "chat",
+			"pid": 2,
+			"message": "EH PQ VC N CONHECE PADER"
+		},
+		{
+			"tic": 21829,
+			"type": "chat",
+			"pid": 2,
+			"message": "EH IHUALZINHA HOLLY"
+		},
+		{
+			"tic": 21857,
+			"type": "chat",
+			"pid": 1,
+			"message": "N GOSTO ASSIM ODEIO"
+		},
+		{
+			"tic": 22042,
+			"type": "chat",
+			"pid": 1,
+			"message": "Q IGUAL O Q CARA "
+		},
+		{
+			"tic": 22044,
+			"type": "chat",
+			"pid": 0,
+			"message": "VC Q POS ISSO NA SUA CABECA"
+		},
+		{
+			"tic": 22096,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAS POEDMOS IR OUTROS"
+		},
+		{
+			"tic": 22167,
+			"type": "chat",
+			"pid": 1,
+			"message": "MUITO DIFERENTE"
+		},
+		{
+			"tic": 22253,
+			"type": "chat",
+			"pid": 2,
+			"message": "SERIA IGUAL SE VC N CONHECESSE"
+		},
+		{
+			"tic": 22259,
+			"type": "chat",
+			"pid": 1,
+			"message": "LA E PEGADO"
+		},
+		{
+			"tic": 22289,
+			"type": "chat",
+			"pid": 2,
+			"message": "A HOLLY"
+		},
+		{
+			"tic": 22396,
+			"type": "chat",
+			"pid": 2,
+			"message": "CLARO"
+		},
+		{
+			"tic": 22440,
+			"type": "chat",
+			"pid": 1,
+			"message": "SEM ESSA ARMA DE BOIOLA"
+		},
+		{
+			"tic": 22461,
+			"type": "chat",
+			"pid": 2,
+			"message": "PQ TODOS CONHECEM"
+		},
+		{
+			"tic": 22577,
+			"type": "chat",
+			"pid": 0,
+			"message": "EU ODEIO A HOLLY"
+		},
+		{
+			"tic": 22620,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAS EU JOGO"
+		},
+		{
+			"tic": 22667,
+			"type": "chat",
+			"pid": 1,
+			"message": "GAY ARMA DE GAY"
+		}
+	],
+	"Obituaries": []
+}

@@ -1,0 +1,119 @@
+{
+	"Id": "7a88f2069a350ea6c2a41f65cdb22463c02af913e20d0afc43e961062bb27a81",
+	"Name": "proDuke(v0.3.1) 2026.04.25 23h13m15s e1l1 TDM [BLUE{LARD(0)PaDeR(2)} vs RED{reu(0)ZECHIBATA(0)}].dmo",
+	"Inputs": 5304,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 2,
+	"Mode": 2,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 2147324,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 1326,
+	"StartDateTime": "2026-04-25 23:13:15",
+	"EndDateTime": "2026-04-25 23:14:06",
+	"Duration": "00:00:51",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 570,
+			"type": "chat",
+			"pid": 1,
+			"message": "HOLLY NORMAL?"
+		},
+		{
+			"tic": 674,
+			"type": "chat",
+			"pid": 3,
+			"message": "ERA HTTDDM"
+		},
+		{
+			"tic": 837,
+			"type": "chat",
+			"pid": 0,
+			"message": "A"
+		},
+		{
+			"tic": 1035,
+			"type": "chat",
+			"pid": 0,
+			"message": "VAMO UMA AQUI"
+		},
+		{
+			"tic": 1126,
+			"type": "chat",
+			"pid": 0,
+			"message": "DPS A TDM"
+		},
+		{
+			"tic": 1208,
+			"type": "chat",
+			"pid": 3,
+			"message": "OK"
+		},
+		{
+			"tic": 1286,
+			"type": "chat",
+			"pid": 0,
+			"message": "RESET ENTAO"
+		}
+	],
+	"Obituaries": []
+}

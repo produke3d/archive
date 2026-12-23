@@ -1,0 +1,118 @@
+{
+	"Id": "fc3c551f65ffcb12e826427678cfcec951ca7984729941aaaa5eb9eb9f1b13c7",
+	"Name": "proDuke(v0.5) 2026.12.19 14h23m47s SSL2.MAP TDM [BLUE{LARD(0)^_UNDER_^(0)} vs RED{ZECHIBATA(0)REU(2)}].dmo",
+	"Inputs": 1292,
+	"Version": 152,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 1,
+	"Mode": 2,
+	"Map": "SSL2",
+	"MapCRC": 3433605949,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 558076,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "^|UNDER|^",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 323,
+	"StartDateTime": "2026-12-19 14:23:47",
+	"EndDateTime": "2026-12-19 14:23:59",
+	"Duration": "00:00:12",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 36,
+			"type": "chat",
+			"pid": 0,
+			"message": "PERA"
+		},
+		{
+			"tic": 68,
+			"type": "rts",
+			"pid": 1,
+			"message": "dukePortuga_1.rts:0xaf0d38f3:1"
+		},
+		{
+			"tic": 121,
+			"type": "chat",
+			"pid": 0,
+			"message": "TEM UMA MELHORA"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 153,
+			"pid": 3,
+			"kid": 2,
+			"type": 3,
+			"frozen": 0,
+			"sect": 34,
+			"x": -214,
+			"y": 7751,
+			"z": -1094
+		},
+		{
+			"tic": 306,
+			"pid": 3,
+			"kid": 2,
+			"type": 3,
+			"frozen": 0,
+			"sect": 34,
+			"x": -7517,
+			"y": 7155,
+			"z": -17595
+		}
+	]
+}

@@ -1,0 +1,123 @@
+{
+	"Id": "3a8464c08699a3fc0791b7e6d852d24dc9c4152a849bfbff573dcde60068ca61",
+	"Name": "proDuke(v0.3) 2026.01.02 21h24m50s tdmctf_larumblev3 DM [reu(1) vs PaDer(0) vs ZECHIBATA(0) vs DORK~P4ft(1) vs LARD(0)].dmo",
+	"Inputs": 5595,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "TDMCTF_LARUMBLEV3",
+	"MapCRC": 880318076,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "DORK~P4ft",
+			"Type": 0,
+			"Team": 1,
+			"Color": 3,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 4,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 1119,
+	"StartDateTime": "2026-01-02 21:24:50",
+	"EndDateTime": "2026-01-02 21:25:33",
+	"Duration": "00:00:43",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 694,
+			"type": "chat",
+			"pid": 0,
+			"message": "PQP"
+		},
+		{
+			"tic": 739,
+			"type": "chat",
+			"pid": 3,
+			"message": "AGAIN _"
+		},
+		{
+			"tic": 745,
+			"type": "chat",
+			"pid": 4,
+			"message": "AGORA"
+		},
+		{
+			"tic": 809,
+			"type": "chat",
+			"pid": 1,
+			"message": "TIRA DESSE MAPA"
+		},
+		{
+			"tic": 846,
+			"type": "chat",
+			"pid": 4,
+			"message": "FOI OUT MESMO"
+		},
+		{
+			"tic": 954,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH TBM ACHO"
+		}
+	],
+	"Obituaries": []
+}

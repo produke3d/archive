@@ -1,0 +1,97 @@
+{
+	"Id": "ef93ca15b148f3d6e37793fb7973818d5668735a560c4d07cf3540df8aa0cf13",
+	"Name": "proDuke(v0.4) 2026.09.19 20h41m26s UKUDBDED DM [ZECHIBATA(0) vs LARD(0) vs REU(0)].dmo",
+	"Inputs": 2556,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "UKUDBDED",
+	"MapCRC": 1933730859,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 58364,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 852,
+	"StartDateTime": "2026-09-19 20:41:26",
+	"EndDateTime": "2026-09-19 20:41:58",
+	"Duration": "00:00:32",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 53,
+			"type": "chat",
+			"pid": 0,
+			"message": "AGAIN"
+		},
+		{
+			"tic": 404,
+			"type": "chat",
+			"pid": 1,
+			"message": "EH N VAI DAR"
+		},
+		{
+			"tic": 496,
+			"type": "chat",
+			"pid": 0,
+			"message": "VCS AI"
+		},
+		{
+			"tic": 625,
+			"type": "chat",
+			"pid": 0,
+			"message": "DEEM PING NO UOL.COM.BR"
+		},
+		{
+			"tic": 741,
+			"type": "chat",
+			"pid": 0,
+			"message": "AQUI TA 2MS A 5MS"
+		}
+	],
+	"Obituaries": []
+}

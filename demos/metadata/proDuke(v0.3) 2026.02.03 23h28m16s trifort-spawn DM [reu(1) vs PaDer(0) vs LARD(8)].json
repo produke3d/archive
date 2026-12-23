@@ -1,0 +1,427 @@
+{
+	"Id": "54f22648a45abea728adf5e8fa5b863309bdf209104875bab9cd316970ec05c6",
+	"Name": "proDuke(v0.3) 2026.02.03 23h28m16s trifort-spawn DM [reu(1) vs PaDer(0) vs LARD(8)].dmo",
+	"Inputs": 56575,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "TRIFORT-SPAWN",
+	"MapCRC": 3517829703,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 58364,
+	"NetFlagsB": 0,
+	"NetFlagsC": 1,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 8,
+			"Winner": false
+		}
+	],
+	"Tics": 18871,
+	"StartDateTime": "2026-02-03 23:28:16",
+	"EndDateTime": "2026-02-03 23:40:21",
+	"Duration": "00:12:05",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 1579,
+			"type": "macro",
+			"pid": 2,
+			"message": "It hurts to be you."
+		},
+		{
+			"tic": 1584,
+			"type": "macro",
+			"pid": 2,
+			"message": "It hurts to be you."
+		},
+		{
+			"tic": 1589,
+			"type": "macro",
+			"pid": 2,
+			"message": "It hurts to be you."
+		},
+		{
+			"tic": 1594,
+			"type": "macro",
+			"pid": 2,
+			"message": "It hurts to be you."
+		},
+		{
+			"tic": 1598,
+			"type": "macro",
+			"pid": 2,
+			"message": "It hurts to be you."
+		},
+		{
+			"tic": 2076,
+			"type": "chat",
+			"pid": 0,
+			"message": "N LEMBRO NADA KKK"
+		},
+		{
+			"tic": 2151,
+			"type": "chat",
+			"pid": 0,
+			"message": "NA EPOCA EU SABIA"
+		},
+		{
+			"tic": 2196,
+			"type": "chat",
+			"pid": 1,
+			"message": "TB N KKK"
+		},
+		{
+			"tic": 2206,
+			"type": "chat",
+			"pid": 1,
+			"message": ""
+		},
+		{
+			"tic": 2416,
+			"type": "chat",
+			"pid": 2,
+			"message": "IMFELIZMENTE EU SEI TD"
+		},
+		{
+			"tic": 2448,
+			"type": "chat",
+			"pid": 2,
+			"message": "AINDA"
+		},
+		{
+			"tic": 3263,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHã\f"
+		},
+		{
+			"tic": 3299,
+			"type": "macro",
+			"pid": 2,
+			"message": "It hurts to be you."
+		},
+		{
+			"tic": 3305,
+			"type": "macro",
+			"pid": 2,
+			"message": "It hurts to be you."
+		},
+		{
+			"tic": 3309,
+			"type": "macro",
+			"pid": 2,
+			"message": "It hurts to be you."
+		},
+		{
+			"tic": 3313,
+			"type": "macro",
+			"pid": 2,
+			"message": "It hurts to be you."
+		},
+		{
+			"tic": 3318,
+			"type": "macro",
+			"pid": 2,
+			"message": "It hurts to be you."
+		},
+		{
+			"tic": 3412,
+			"type": "macro",
+			"pid": 2,
+			"message": "It hurts to be you."
+		},
+		{
+			"tic": 3482,
+			"type": "chat",
+			"pid": 2,
+			"message": "EITA HEL"
+		},
+		{
+			"tic": 3612,
+			"type": "chat",
+			"pid": 2,
+			"message": "N SALVOU MEU MACRO"
+		},
+		{
+			"tic": 3618,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH(\u000e"
+		},
+		{
+			"tic": 3624,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH,\u000e"
+		},
+		{
+			"tic": 3628,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH1\u000e"
+		},
+		{
+			"tic": 3633,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH5\u000e"
+		},
+		{
+			"tic": 3637,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHD\u000e"
+		},
+		{
+			"tic": 3652,
+			"type": "chat",
+			"pid": 2,
+			"message": "Q EDITEI"
+		},
+		{
+			"tic": 3722,
+			"type": "chat",
+			"pid": 2,
+			"message": "PELO MENU"
+		},
+		{
+			"tic": 3918,
+			"type": "chat",
+			"pid": 0,
+			"message": "UE"
+		},
+		{
+			"tic": 4050,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH PRA SALVAR"
+		},
+		{
+			"tic": 4094,
+			"type": "chat",
+			"pid": 0,
+			"message": "ESTRNAHO"
+		},
+		{
+			"tic": 8800,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKK"
+		},
+		{
+			"tic": 8820,
+			"type": "chat",
+			"pid": 2,
+			"message": "3X"
+		},
+		{
+			"tic": 8828,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 11530,
+			"type": "chat",
+			"pid": 2,
+			"message": "PRECISO TOMAR BANHO"
+		},
+		{
+			"tic": 11653,
+			"type": "chat",
+			"pid": 2,
+			"message": "ANTES QUE ACABE A AGUA"
+		},
+		{
+			"tic": 11827,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKKKKK"
+		},
+		{
+			"tic": 11882,
+			"type": "chat",
+			"pid": 2,
+			"message": "TA COM ESSA PROBLEMA AQUI"
+		},
+		{
+			"tic": 11949,
+			"type": "chat",
+			"pid": 2,
+			"message": "NO BAIRRO"
+		},
+		{
+			"tic": 11990,
+			"type": "chat",
+			"pid": 2,
+			"message": "1 MERDA"
+		},
+		{
+			"tic": 16038,
+			"type": "chat",
+			"pid": 1,
+			"message": "LARD REI DO MAPAS FRAN"
+		},
+		{
+			"tic": 16108,
+			"type": "chat",
+			"pid": 1,
+			"message": "E GUGA"
+		},
+		{
+			"tic": 16796,
+			"type": "chat",
+			"pid": 2,
+			"message": "CHEGA AI VCS 2"
+		},
+		{
+			"tic": 16885,
+			"type": "chat",
+			"pid": 2,
+			"message": "AQUI FORA"
+		},
+		{
+			"tic": 17173,
+			"type": "chat",
+			"pid": 2,
+			"message": "VEM PADER"
+		},
+		{
+			"tic": 17376,
+			"type": "chat",
+			"pid": 2,
+			"message": "VEM CA"
+		},
+		{
+			"tic": 18088,
+			"type": "chat",
+			"pid": 1,
+			"message": "Q GAYU"
+		},
+		{
+			"tic": 18096,
+			"type": "chat",
+			"pid": 2,
+			"message": "BY EU"
+		},
+		{
+			"tic": 18140,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKK"
+		},
+		{
+			"tic": 18217,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKKKKKKKK"
+		},
+		{
+			"tic": 18353,
+			"type": "chat",
+			"pid": 2,
+			"message": "PO"
+		},
+		{
+			"tic": 18404,
+			"type": "chat",
+			"pid": 2,
+			"message": "PRECISO SAIR"
+		},
+		{
+			"tic": 18494,
+			"type": "chat",
+			"pid": 2,
+			"message": "POR CAUSA DA BOSTA"
+		},
+		{
+			"tic": 18526,
+			"type": "chat",
+			"pid": 2,
+			"message": "DA AGUA"
+		},
+		{
+			"tic": 18542,
+			"type": "chat",
+			"pid": 1,
+			"message": "ETA"
+		},
+		{
+			"tic": 18585,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKKK"
+		},
+		{
+			"tic": 18619,
+			"type": "chat",
+			"pid": 0,
+			"message": "BLZ"
+		},
+		{
+			"tic": 18631,
+			"type": "chat",
+			"pid": 2,
+			"message": "UMA MERDA"
+		},
+		{
+			"tic": 18650,
+			"type": "chat",
+			"pid": 0,
+			"message": "GG"
+		},
+		{
+			"tic": 18690,
+			"type": "chat",
+			"pid": 1,
+			"message": "Q PODRE ISSO"
+		},
+		{
+			"tic": 18711,
+			"type": "chat",
+			"pid": 2,
+			"message": "SABESP LIXO"
+		}
+	],
+	"Obituaries": []
+}

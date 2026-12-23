@@ -1,0 +1,99 @@
+{
+	"Id": "31aa55cf7d2a7326ab53d6ec908c2d38e4e905ef06f1f6a0d792f1931fd87187",
+	"Name": "proDuke(v0.4) 2026.11.25 23h07m18s IOD2 DM [REU(0) vs P4FT(0) vs FRAMZAN(0) vs ZECHIBATA(0) vs LARD(0)].dmo",
+	"Inputs": 1270,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 1,
+	"Mode": 0,
+	"Map": "IOD2",
+	"MapCRC": 2973208575,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 58364,
+	"NetFlagsB": 1,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 6,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "P4FT",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "FRAMZAN",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 4,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 254,
+	"StartDateTime": "2026-11-25 23:07:18",
+	"EndDateTime": "2026-11-25 23:07:27",
+	"Duration": "00:00:09",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 110,
+			"type": "chat",
+			"pid": 0,
+			"message": "NOSSA"
+		},
+		{
+			"tic": 154,
+			"type": "chat",
+			"pid": 0,
+			"message": "ELES NAO TEM IOD"
+		}
+	],
+	"Obituaries": []
+}

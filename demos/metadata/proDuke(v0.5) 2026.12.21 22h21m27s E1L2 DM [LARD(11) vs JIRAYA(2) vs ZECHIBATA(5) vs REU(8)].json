@@ -1,0 +1,976 @@
+{
+	"Id": "72eb884ec4d7574bb7e5392d6c36e65529f3072c48ca7da33a165c619480b76a",
+	"Name": "proDuke(v0.5) 2026.12.21 22h21m27s E1L2 DM [LARD(11) vs JIRAYA(2) vs ZECHIBATA(5) vs REU(8)].dmo",
+	"Inputs": 64359,
+	"Version": 152,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 1,
+	"Skill": 1,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 4010358864,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 33788,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 11,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "JIRAYA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 5,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 9,
+			"Spectator": 0,
+			"Score": 8,
+			"Winner": false
+		}
+	],
+	"Tics": 16303,
+	"StartDateTime": "2026-12-21 22:21:27",
+	"EndDateTime": "2026-12-21 22:31:54",
+	"Duration": "00:10:27",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 935,
+			"type": "rts",
+			"pid": 2,
+			"message": "ageofempires_1.rts:0xb73d6647:-1"
+		},
+		{
+			"tic": 1037,
+			"type": "rts",
+			"pid": 2,
+			"message": "padero_1.rts:0xdb7852c3:-1"
+		},
+		{
+			"tic": 2441,
+			"type": "rts",
+			"pid": 2,
+			"message": "padero_1.rts:0xdb7852c3:-1"
+		},
+		{
+			"tic": 2654,
+			"type": "rts",
+			"pid": 2,
+			"message": "padero_1.rts:0xdb7852c3:-1"
+		},
+		{
+			"tic": 8807,
+			"type": "chat",
+			"pid": 3,
+			"message": "JRIAYA ANTES DE VC VAZXAR"
+		},
+		{
+			"tic": 8894,
+			"type": "chat",
+			"pid": 3,
+			"message": "DPS ESPERA PRA VER"
+		},
+		{
+			"tic": 8973,
+			"type": "chat",
+			"pid": 3,
+			"message": "O NOVO MODO ESPECTADOR"
+		},
+		{
+			"tic": 10439,
+			"type": "chat",
+			"pid": 1,
+			"message": "VOU VAZAR"
+		},
+		{
+			"tic": 10529,
+			"type": "chat",
+			"pid": 1,
+			"message": "JANTAR"
+		},
+		{
+			"tic": 10559,
+			"type": "chat",
+			"pid": 3,
+			"message": "JA"
+		},
+		{
+			"tic": 10625,
+			"type": "chat",
+			"pid": 3,
+			"message": "PERAI"
+		},
+		{
+			"tic": 10642,
+			"type": "chat",
+			"pid": 0,
+			"message": "ENTRA SPEC"
+		},
+		{
+			"tic": 10683,
+			"type": "chat",
+			"pid": 2,
+			"message": "APERTA ESC"
+		},
+		{
+			"tic": 10688,
+			"type": "chat",
+			"pid": 3,
+			"message": "FAZ O SEGHUINTE"
+		},
+		{
+			"tic": 10718,
+			"type": "chat",
+			"pid": 0,
+			"message": "ENQUANTO COME"
+		},
+		{
+			"tic": 10732,
+			"type": "chat",
+			"pid": 3,
+			"message": "ENTRA DE SPEC"
+		},
+		{
+			"tic": 10774,
+			"type": "chat",
+			"pid": 2,
+			"message": "POE SPECTAE GAME"
+		},
+		{
+			"tic": 10814,
+			"type": "chat",
+			"pid": 3,
+			"message": "E FICA COMENDO"
+		},
+		{
+			"tic": 10867,
+			"type": "chat",
+			"pid": 3,
+			"message": "ENQUANTO ASSSITE"
+		},
+		{
+			"tic": 10898,
+			"type": "chat",
+			"pid": 3,
+			"message": "VAI EM"
+		},
+		{
+			"tic": 11009,
+			"type": "chat",
+			"pid": 3,
+			"message": "SPECTATE GAME"
+		},
+		{
+			"tic": 11084,
+			"type": "chat",
+			"pid": 3,
+			"message": "NO  MENU PRICNIPAL"
+		},
+		{
+			"tic": 11218,
+			"type": "chat",
+			"pid": 3,
+			"message": "E DA ENTER 2X"
+		},
+		{
+			"tic": 11219,
+			"type": "chat",
+			"pid": 0,
+			"message": "SOH APERTAR ESC"
+		},
+		{
+			"tic": 11294,
+			"type": "chat",
+			"pid": 3,
+			"message": "AE"
+		},
+		{
+			"tic": 11351,
+			"type": "chat",
+			"pid": 3,
+			"message": "PRONTO"
+		},
+		{
+			"tic": 11421,
+			"type": "chat",
+			"pid": 3,
+			"message": "DA PRA FICAR VOANDO"
+		},
+		{
+			"tic": 11486,
+			"type": "chat",
+			"pid": 3,
+			"message": "E ASSISTINDO KKK"
+		},
+		{
+			"tic": 11552,
+			"type": "chat",
+			"pid": 2,
+			"message": "AI ACHO QUE BACKSPACE"
+		},
+		{
+			"tic": 11583,
+			"type": "chat",
+			"pid": 3,
+			"message": "EH A FEATURE NOVA"
+		},
+		{
+			"tic": 11595,
+			"type": "chat",
+			"pid": 2,
+			"message": "MUDA O MODO"
+		},
+		{
+			"tic": 11628,
+			"type": "chat",
+			"pid": 3,
+			"message": "DO 0.5"
+		},
+		{
+			"tic": 11663,
+			"type": "chat",
+			"pid": 2,
+			"message": "E K MUDA O PLAYER"
+		},
+		{
+			"tic": 12009,
+			"type": "chat",
+			"pid": 1,
+			"message": "TOP HEIN"
+		},
+		{
+			"tic": 12040,
+			"type": "chat",
+			"pid": 0,
+			"message": "LIGA AS OUTLINES DE SPEC TBM"
+		},
+		{
+			"tic": 12075,
+			"type": "chat",
+			"pid": 1,
+			"message": "ESTILO CS"
+		},
+		{
+			"tic": 12166,
+			"type": "chat",
+			"pid": 3,
+			"message": "EXATAMENTE"
+		},
+		{
+			"tic": 12476,
+			"type": "chat",
+			"pid": 2,
+			"message": "PENSANDO BEM"
+		},
+		{
+			"tic": 12550,
+			"type": "chat",
+			"pid": 2,
+			"message": "EH UM ACHIEVEMENT "
+		},
+		{
+			"tic": 12590,
+			"type": "chat",
+			"pid": 2,
+			"message": "MTO DAHORA"
+		},
+		{
+			"tic": 12638,
+			"type": "chat",
+			"pid": 0,
+			"message": "VAI EM DEMO SPEC SETUP"
+		},
+		{
+			"tic": 12673,
+			"type": "chat",
+			"pid": 2,
+			"message": "LMEBRO DE VOCES"
+		},
+		{
+			"tic": 12748,
+			"type": "chat",
+			"pid": 2,
+			"message": "FALANDO DO SPEC"
+		},
+		{
+			"tic": 12791,
+			"type": "chat",
+			"pid": 1,
+			"message": "DEMAIS"
+		},
+		{
+			"tic": 12814,
+			"type": "chat",
+			"pid": 2,
+			"message": "Q IA SER MTO DICICIL"
+		},
+		{
+			"tic": 12843,
+			"type": "chat",
+			"pid": 0,
+			"message": "COLOCA EXTRA EM OUTLINE"
+		},
+		{
+			"tic": 12885,
+			"type": "chat",
+			"pid": 0,
+			"message": "E OVERHEAD"
+		},
+		{
+			"tic": 12890,
+			"type": "chat",
+			"pid": 2,
+			"message": "Q IA USAR O PLAYERA"
+		},
+		{
+			"tic": 12919,
+			"type": "chat",
+			"pid": 3,
+			"message": "AJ DEVE VIR LIGADO"
+		},
+		{
+			"tic": 12996,
+			"type": "chat",
+			"pid": 1,
+			"message": "NAO SEI COMO CONSEGUIRAM RSR"
+		},
+		{
+			"tic": 13052,
+			"type": "chat",
+			"pid": 3,
+			"message": "ACH OQ JA EH O PADRAO"
+		},
+		{
+			"tic": 13145,
+			"type": "chat",
+			"pid": 3,
+			"message": "FOI MTO TRABALHO"
+		},
+		{
+			"tic": 13364,
+			"type": "chat",
+			"pid": 2,
+			"message": "MERECIDO"
+		},
+		{
+			"tic": 13608,
+			"type": "chat",
+			"pid": 0,
+			"message": "LEO"
+		},
+		{
+			"tic": 13676,
+			"type": "chat",
+			"pid": 0,
+			"message": "TA COM OUTLINE AI?"
+		},
+		{
+			"tic": 13709,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKK"
+		},
+		{
+			"tic": 13849,
+			"type": "chat",
+			"pid": 3,
+			"message": "COSNEGUE VER"
+		},
+		{
+			"tic": 13909,
+			"type": "chat",
+			"pid": 3,
+			"message": "OS CONTORNOS"
+		},
+		{
+			"tic": 13948,
+			"type": "chat",
+			"pid": 3,
+			"message": "DOS PLAEYRS?"
+		},
+		{
+			"tic": 14051,
+			"type": "chat",
+			"pid": 1,
+			"message": "NAO"
+		},
+		{
+			"tic": 14111,
+			"type": "chat",
+			"pid": 3,
+			"message": "EITA"
+		},
+		{
+			"tic": 14118,
+			"type": "chat",
+			"pid": 2,
+			"message": "ESC"
+		},
+		{
+			"tic": 14125,
+			"type": "chat",
+			"pid": 0,
+			"message": "VAI EM"
+		},
+		{
+			"tic": 14166,
+			"type": "chat",
+			"pid": 0,
+			"message": "DEMO SPEC"
+		},
+		{
+			"tic": 14196,
+			"type": "chat",
+			"pid": 1,
+			"message": "TEM QUE ATIVAR"
+		},
+		{
+			"tic": 14216,
+			"type": "chat",
+			"pid": 0,
+			"message": "SETUP"
+		},
+		{
+			"tic": 14253,
+			"type": "chat",
+			"pid": 3,
+			"message": "EH"
+		},
+		{
+			"tic": 14268,
+			"type": "chat",
+			"pid": 0,
+			"message": "E LIGA"
+		},
+		{
+			"tic": 14344,
+			"type": "chat",
+			"pid": 3,
+			"message": "PENSEI Q JA VINHA LIGADO"
+		},
+		{
+			"tic": 14373,
+			"type": "chat",
+			"pid": 2,
+			"message": "DEMO SPEC SETUP"
+		},
+		{
+			"tic": 14461,
+			"type": "chat",
+			"pid": 3,
+			"message": "ACHO Q VOU MUDAR"
+		},
+		{
+			"tic": 14516,
+			"type": "chat",
+			"pid": 3,
+			"message": "POR COMO PADRAO"
+		},
+		{
+			"tic": 14516,
+			"type": "chat",
+			"pid": 0,
+			"message": "COLOCA OUTLINE EM EXTRA"
+		},
+		{
+			"tic": 14605,
+			"type": "chat",
+			"pid": 3,
+			"message": "AINDA DA TEMPO"
+		},
+		{
+			"tic": 14781,
+			"type": "chat",
+			"pid": 3,
+			"message": "POEM TODOS OS FORCE"
+		},
+		{
+			"tic": 14851,
+			"type": "chat",
+			"pid": 3,
+			"message": "NO MAXIMO RPA DIREITA"
+		},
+		{
+			"tic": 15411,
+			"type": "chat",
+			"pid": 1,
+			"message": "DEPOIS VEJO "
+		},
+		{
+			"tic": 15487,
+			"type": "chat",
+			"pid": 1,
+			"message": "GG"
+		},
+		{
+			"tic": 15545,
+			"type": "chat",
+			"pid": 0,
+			"message": "GGS"
+		},
+		{
+			"tic": 15561,
+			"type": "chat",
+			"pid": 3,
+			"message": "GG"
+		},
+		{
+			"tic": 15596,
+			"type": "chat",
+			"pid": 2,
+			"message": "VLW"
+		},
+		{
+			"tic": 15783,
+			"type": "chat",
+			"pid": 0,
+			"message": "CANSED AQUI"
+		},
+		{
+			"tic": 15790,
+			"type": "chat",
+			"pid": 2,
+			"message": "BOM, CANSED"
+		},
+		{
+			"tic": 15844,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKK"
+		},
+		{
+			"tic": 15862,
+			"type": "chat",
+			"pid": 3,
+			"message": "BOM"
+		},
+		{
+			"tic": 15922,
+			"type": "chat",
+			"pid": 3,
+			"message": "GG ENTAO KKKK"
+		},
+		{
+			"tic": 15998,
+			"type": "chat",
+			"pid": 0,
+			"message": "GGGS"
+		},
+		{
+			"tic": 16011,
+			"type": "chat",
+			"pid": 2,
+			"message": "E TA LISO"
+		},
+		{
+			"tic": 16074,
+			"type": "chat",
+			"pid": 2,
+			"message": "SO UM ZE LAG"
+		},
+		{
+			"tic": 16077,
+			"type": "chat",
+			"pid": 0,
+			"message": "SIM"
+		},
+		{
+			"tic": 16125,
+			"type": "chat",
+			"pid": 2,
+			"message": " E PAROU"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 228,
+			"pid": 2,
+			"kid": 3,
+			"type": 3,
+			"frozen": 0,
+			"sect": 235,
+			"x": 3328,
+			"y": 14501,
+			"z": 4086
+		},
+		{
+			"tic": 672,
+			"pid": 3,
+			"kid": 1,
+			"type": 3,
+			"frozen": 0,
+			"sect": 42,
+			"x": -1527,
+			"y": 12805,
+			"z": 3787
+		},
+		{
+			"tic": 689,
+			"pid": 1,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 163,
+			"x": -2471,
+			"y": 7252,
+			"z": -3504
+		},
+		{
+			"tic": 871,
+			"pid": 3,
+			"kid": 3,
+			"type": 5,
+			"frozen": 0,
+			"sect": 246,
+			"x": -7702,
+			"y": 30601,
+			"z": -25761
+		},
+		{
+			"tic": 1279,
+			"pid": 3,
+			"kid": 2,
+			"type": 6,
+			"frozen": 0,
+			"sect": 0,
+			"x": 957,
+			"y": 29885,
+			"z": -797
+		},
+		{
+			"tic": 2410,
+			"pid": 0,
+			"kid": 2,
+			"type": 5,
+			"frozen": 0,
+			"sect": 214,
+			"x": -688,
+			"y": 37842,
+			"z": -17060
+		},
+		{
+			"tic": 2410,
+			"pid": 2,
+			"kid": 2,
+			"type": 5,
+			"frozen": 0,
+			"sect": 214,
+			"x": -188,
+			"y": 37797,
+			"z": -17644
+		},
+		{
+			"tic": 2589,
+			"pid": 2,
+			"kid": 3,
+			"type": 5,
+			"frozen": 0,
+			"sect": 60,
+			"x": -4136,
+			"y": 677,
+			"z": -1257
+		},
+		{
+			"tic": 2589,
+			"pid": 3,
+			"kid": 3,
+			"type": 5,
+			"frozen": 0,
+			"sect": 59,
+			"x": -5552,
+			"y": 761,
+			"z": 3479
+		},
+		{
+			"tic": 3091,
+			"pid": 1,
+			"kid": 3,
+			"type": 5,
+			"frozen": 0,
+			"sect": 46,
+			"x": -3036,
+			"y": 3400,
+			"z": -1184
+		},
+		{
+			"tic": 3170,
+			"pid": 1,
+			"kid": 3,
+			"type": 5,
+			"frozen": 0,
+			"sect": 64,
+			"x": -1927,
+			"y": 1099,
+			"z": -1185
+		},
+		{
+			"tic": 3206,
+			"pid": 3,
+			"kid": 2,
+			"type": 5,
+			"frozen": 0,
+			"sect": 59,
+			"x": -5452,
+			"y": 677,
+			"z": 4086
+		},
+		{
+			"tic": 3654,
+			"pid": 1,
+			"kid": 2,
+			"type": 5,
+			"frozen": 0,
+			"sect": 245,
+			"x": -3537,
+			"y": 9959,
+			"z": -1257
+		},
+		{
+			"tic": 4810,
+			"pid": 2,
+			"kid": 3,
+			"type": 5,
+			"frozen": 0,
+			"sect": 191,
+			"x": -22988,
+			"y": 26675,
+			"z": -75008
+		},
+		{
+			"tic": 5078,
+			"pid": 1,
+			"kid": 3,
+			"type": 5,
+			"frozen": 0,
+			"sect": 92,
+			"x": -25893,
+			"y": 30426,
+			"z": -74822
+		},
+		{
+			"tic": 5174,
+			"pid": 2,
+			"kid": 3,
+			"type": 5,
+			"frozen": 0,
+			"sect": 92,
+			"x": -25809,
+			"y": 30934,
+			"z": -74898
+		},
+		{
+			"tic": 5725,
+			"pid": 2,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 216,
+			"x": 755,
+			"y": 37934,
+			"z": -12290
+		},
+		{
+			"tic": 5864,
+			"pid": 3,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 218,
+			"x": 4902,
+			"y": 39464,
+			"z": 11434
+		},
+		{
+			"tic": 5956,
+			"pid": 2,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 215,
+			"x": 2743,
+			"y": 40283,
+			"z": 6690
+		},
+		{
+			"tic": 6344,
+			"pid": 2,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 73,
+			"x": -9051,
+			"y": 32949,
+			"z": -20129
+		},
+		{
+			"tic": 6719,
+			"pid": 2,
+			"kid": 0,
+			"type": 3,
+			"frozen": 0,
+			"sect": 138,
+			"x": -22016,
+			"y": 25792,
+			"z": -75008
+		},
+		{
+			"tic": 6794,
+			"pid": 1,
+			"kid": 0,
+			"type": 3,
+			"frozen": 0,
+			"sect": 45,
+			"x": -5179,
+			"y": 3662,
+			"z": -1048
+		},
+		{
+			"tic": 6888,
+			"pid": 2,
+			"kid": 0,
+			"type": 3,
+			"frozen": 0,
+			"sect": 163,
+			"x": -2333,
+			"y": 6671,
+			"z": -7127
+		},
+		{
+			"tic": 7036,
+			"pid": 1,
+			"kid": 3,
+			"type": 3,
+			"frozen": 0,
+			"sect": 140,
+			"x": -11065,
+			"y": 26789,
+			"z": -41988
+		},
+		{
+			"tic": 7133,
+			"pid": 2,
+			"kid": 3,
+			"type": 3,
+			"frozen": 0,
+			"sect": 73,
+			"x": -9051,
+			"y": 33560,
+			"z": -17838
+		},
+		{
+			"tic": 7483,
+			"pid": 1,
+			"kid": 3,
+			"type": 3,
+			"frozen": 0,
+			"sect": 214,
+			"x": -1051,
+			"y": 37931,
+			"z": -17581
+		},
+		{
+			"tic": 8566,
+			"pid": 3,
+			"kid": 0,
+			"type": 4,
+			"frozen": 0,
+			"sect": 183,
+			"x": -13372,
+			"y": 30740,
+			"z": -41612
+		},
+		{
+			"tic": 9014,
+			"pid": 0,
+			"kid": 1,
+			"type": 2,
+			"frozen": 0,
+			"sect": 93,
+			"x": -23464,
+			"y": 30533,
+			"z": -81517
+		},
+		{
+			"tic": 9370,
+			"pid": 1,
+			"kid": 2,
+			"type": 5,
+			"frozen": 0,
+			"sect": 179,
+			"x": -4262,
+			"y": 34818,
+			"z": -17662
+		},
+		{
+			"tic": 9792,
+			"pid": 2,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 182,
+			"x": -2223,
+			"y": 37820,
+			"z": -12289
+		},
+		{
+			"tic": 9946,
+			"pid": 1,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 215,
+			"x": 2545,
+			"y": 40218,
+			"z": 6940
+		},
+		{
+			"tic": 10996,
+			"pid": 3,
+			"kid": 2,
+			"type": 6,
+			"frozen": 0,
+			"sect": 44,
+			"x": -449,
+			"y": 3336,
+			"z": -1047
+		}
+	]
+}

@@ -1,0 +1,79 @@
+{
+	"Id": "13ccb802bbf29f30e112624245145233ecc7c4d5b9ea1aafb97f95a2d46e73d2",
+	"Name": "proDuke(v0.3) 2026.02.08 02h10m12s e1l1 TRM [ZECHIBATA(0) vs superlula(0) vs lard(0)].dmo",
+	"Inputs": 1029,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 0,
+	"Mode": 9,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 6349820,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "superlula",
+			"Type": 0,
+			"Team": 1,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "lard",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 343,
+	"StartDateTime": "2026-02-08 02:10:12",
+	"EndDateTime": "2026-02-08 02:10:25",
+	"Duration": "00:00:13",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 87,
+			"type": "chat",
+			"pid": 2,
+			"message": "OPS"
+		},
+		{
+			"tic": 185,
+			"type": "chat",
+			"pid": 2,
+			"message": "FALTPU A FREE"
+		}
+	],
+	"Obituaries": []
+}

@@ -1,0 +1,79 @@
+{
+	"Id": "9f176cdfc09e2d38ede98d5b068c1df0c4ea680f2d2f4d3e5bd61e6563972403",
+	"Name": "proDuke(v0.3) 2025.12.27 21h51m24s 1osiris32 DM [LARD(20) vs ZECHIBATA(12) vs PaDer(18)].dmo",
+	"Inputs": 34620,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "1OSIRIS32",
+	"MapCRC": 1002530821,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 12,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 18,
+			"Winner": false
+		}
+	],
+	"Tics": 11540,
+	"StartDateTime": "2025-12-27 21:51:24",
+	"EndDateTime": "2025-12-27 21:58:47",
+	"Duration": "00:07:23",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 11494,
+			"type": "chat",
+			"pid": 1,
+			"message": "RED"
+		},
+		{
+			"tic": 11535,
+			"type": "chat",
+			"pid": 0,
+			"message": "GG"
+		}
+	],
+	"Obituaries": []
+}

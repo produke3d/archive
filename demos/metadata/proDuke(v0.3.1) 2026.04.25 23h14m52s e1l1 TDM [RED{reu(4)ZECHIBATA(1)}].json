@@ -1,0 +1,119 @@
+{
+	"Id": "449027baff68a51ff66bb3621fbc1cb0688e916c34a77d2e801f4536015e083d",
+	"Name": "proDuke(v0.3.1) 2026.04.25 23h14m52s e1l1 TDM [RED{reu(4)ZECHIBATA(1)}].dmo",
+	"Inputs": 11668,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 2,
+	"Mode": 2,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 2147324,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 2967,
+	"StartDateTime": "2026-04-25 23:14:52",
+	"EndDateTime": "2026-04-25 23:16:46",
+	"Duration": "00:01:54",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 145,
+			"type": "chat",
+			"pid": 3,
+			"message": "OK GO, FULL START"
+		},
+		{
+			"tic": 2090,
+			"type": "chat",
+			"pid": 2,
+			"message": "TAO DE SACANAGEM"
+		},
+		{
+			"tic": 2261,
+			"type": "chat",
+			"pid": 2,
+			"message": "TAVA LISO AGORA TA LAGADAO"
+		},
+		{
+			"tic": 2480,
+			"type": "chat",
+			"pid": 2,
+			"message": "AI N DA "
+		},
+		{
+			"tic": 2529,
+			"type": "chat",
+			"pid": 0,
+			"message": "AQUI TA LISO"
+		},
+		{
+			"tic": 2701,
+			"type": "chat",
+			"pid": 2,
+			"message": "VO SAI ENTRA DE NOVO TA TRAVAN"
+		},
+		{
+			"tic": 2766,
+			"type": "chat",
+			"pid": 2,
+			"message": ""
+		}
+	],
+	"Obituaries": []
+}

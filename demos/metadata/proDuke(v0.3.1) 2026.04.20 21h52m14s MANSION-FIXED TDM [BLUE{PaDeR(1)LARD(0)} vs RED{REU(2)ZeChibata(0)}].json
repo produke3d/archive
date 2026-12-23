@@ -1,0 +1,179 @@
+{
+	"Id": "771d83b4c344ebf351d41afac1b5cc67d76e05d5986a4799fa91efad6969a8ce",
+	"Name": "proDuke(v0.3.1) 2026.04.20 21h52m14s MANSION-FIXED TDM [BLUE{PaDeR(1)LARD(0)} vs RED{REU(2)ZeChibata(0)}].dmo",
+	"Inputs": 6052,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 2,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 203981820,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 1512,
+	"StartDateTime": "2026-04-20 21:52:14",
+	"EndDateTime": "2026-04-20 21:53:12",
+	"Duration": "00:00:58",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 213,
+			"type": "chat",
+			"pid": 2,
+			"message": "REU SOMOS VERMELHOS"
+		},
+		{
+			"tic": 311,
+			"type": "chat",
+			"pid": 2,
+			"message": "VAMOS PEGAR OS AZUIS"
+		},
+		{
+			"tic": 394,
+			"type": "chat",
+			"pid": 3,
+			"message": "TA UM HELLAGZINHO"
+		},
+		{
+			"tic": 517,
+			"type": "chat",
+			"pid": 2,
+			"message": "PADER E LARD SAO DA DIREITA"
+		},
+		{
+			"tic": 625,
+			"type": "chat",
+			"pid": 0,
+			"message": "LKKKKKK"
+		},
+		{
+			"tic": 652,
+			"type": "chat",
+			"pid": 0,
+			"message": "FODA"
+		},
+		{
+			"tic": 825,
+			"type": "chat",
+			"pid": 2,
+			"message": "SOMOS NOD"
+		},
+		{
+			"tic": 890,
+			"type": "chat",
+			"pid": 2,
+			"message": "ELES SAO GDI"
+		},
+		{
+			"tic": 967,
+			"type": "chat",
+			"pid": 1,
+			"message": "PURRO LAGGGG"
+		},
+		{
+			"tic": 1053,
+			"type": "chat",
+			"pid": 0,
+			"message": "TA LAG MSM"
+		},
+		{
+			"tic": 1083,
+			"type": "chat",
+			"pid": 3,
+			"message": "EH"
+		},
+		{
+			"tic": 1228,
+			"type": "chat",
+			"pid": 0,
+			"message": "POSSO RESTARTAR"
+		},
+		{
+			"tic": 1263,
+			"type": "chat",
+			"pid": 0,
+			"message": "O ROUTER"
+		},
+		{
+			"tic": 1297,
+			"type": "chat",
+			"pid": 1,
+			"message": "E O HELL"
+		},
+		{
+			"tic": 1345,
+			"type": "chat",
+			"pid": 0,
+			"message": "ESPERAM?"
+		},
+		{
+			"tic": 1433,
+			"type": "chat",
+			"pid": 3,
+			"message": "CLARO"
+		},
+		{
+			"tic": 1447,
+			"type": "chat",
+			"pid": 2,
+			"message": "SM"
+		}
+	],
+	"Obituaries": []
+}

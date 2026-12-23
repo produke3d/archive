@@ -1,0 +1,499 @@
+{
+	"Id": "1982210aaa9a4e893ca9197298b245231ba4af1e27aabae40e81f97d4b7830c7",
+	"Name": "proDuke(v0.3) 2025.11.30 22h37m45s mansion2-fix DM [Pader(18) vs PEDRINHO(20) vs IOD_P4ft_(10)].dmo",
+	"Inputs": 127008,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "MANSION2-FIX",
+	"MapCRC": 2858509641,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "Pader",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 18,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PEDRINHO",
+			"Type": 0,
+			"Team": 5,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 2,
+			"Name": "IOD*P4ft*",
+			"Type": 0,
+			"Team": 2,
+			"Color": 11,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 42335,
+	"StartDateTime": "2025-11-30 22:37:45",
+	"EndDateTime": "2025-11-30 23:04:53",
+	"Duration": "00:27:08",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 36,
+			"type": "chat",
+			"pid": 1,
+			"message": "OK"
+		},
+		{
+			"tic": 214,
+			"type": "chat",
+			"pid": 1,
+			"message": "FIXED?"
+		},
+		{
+			"tic": 2042,
+			"type": "chat",
+			"pid": 1,
+			"message": "SPAWN WITH PISTOL?"
+		},
+		{
+			"tic": 2123,
+			"type": "chat",
+			"pid": 2,
+			"message": "YUP"
+		},
+		{
+			"tic": 2182,
+			"type": "chat",
+			"pid": 1,
+			"message": "GOOD"
+		},
+		{
+			"tic": 10650,
+			"type": "chat",
+			"pid": 2,
+			"message": "OMG"
+		},
+		{
+			"tic": 10963,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH"
+		},
+		{
+			"tic": 40600,
+			"type": "chat",
+			"pid": 1,
+			"message": "GG"
+		},
+		{
+			"tic": 40693,
+			"type": "chat",
+			"pid": 2,
+			"message": "GG"
+		},
+		{
+			"tic": 40708,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKK ARMADIKHA"
+		},
+		{
+			"tic": 40888,
+			"type": "chat",
+			"pid": 1,
+			"message": "CUCUCUCUCU"
+		},
+		{
+			"tic": 40893,
+			"type": "chat",
+			"pid": 0,
+			"message": ""
+		},
+		{
+			"tic": 40946,
+			"type": "chat",
+			"pid": 0,
+			"message": ""
+		},
+		{
+			"tic": 41008,
+			"type": "chat",
+			"pid": 0,
+			"message": "VIU"
+		},
+		{
+			"tic": 41010,
+			"type": "rts",
+			"pid": 2,
+			"message": ":6"
+		},
+		{
+			"tic": 41014,
+			"type": "rts",
+			"pid": 2,
+			"message": ":6"
+		},
+		{
+			"tic": 41018,
+			"type": "rts",
+			"pid": 2,
+			"message": ":6"
+		},
+		{
+			"tic": 41025,
+			"type": "rts",
+			"pid": 2,
+			"message": ":5"
+		},
+		{
+			"tic": 41030,
+			"type": "rts",
+			"pid": 2,
+			"message": ":5"
+		},
+		{
+			"tic": 41038,
+			"type": "rts",
+			"pid": 2,
+			"message": ":4"
+		},
+		{
+			"tic": 41062,
+			"type": "rts",
+			"pid": 2,
+			"message": ":0"
+		},
+		{
+			"tic": 41095,
+			"type": "macro",
+			"pid": 2,
+			"message": "Damn, you're a retard!"
+		},
+		{
+			"tic": 41099,
+			"type": "macro",
+			"pid": 2,
+			"message": "Damn, you're a retard!"
+		},
+		{
+			"tic": 41102,
+			"type": "macro",
+			"pid": 2,
+			"message": "Damn, you're a retard!"
+		},
+		{
+			"tic": 41107,
+			"type": "macro",
+			"pid": 2,
+			"message": "Damn, you're a retard!"
+		},
+		{
+			"tic": 41111,
+			"type": "macro",
+			"pid": 2,
+			"message": "Damn, you're a retard!"
+		},
+		{
+			"tic": 41115,
+			"type": "macro",
+			"pid": 2,
+			"message": "Damn, you're a retard!"
+		},
+		{
+			"tic": 41119,
+			"type": "macro",
+			"pid": 2,
+			"message": "Damn, you're a retard!"
+		},
+		{
+			"tic": 41146,
+			"type": "macro",
+			"pid": 2,
+			"message": ""
+		},
+		{
+			"tic": 41147,
+			"type": "macro",
+			"pid": 2,
+			"message": "SE FUDEEEEEUUUUUUU!!!!!!!!"
+		},
+		{
+			"tic": 41149,
+			"type": "macro",
+			"pid": 2,
+			"message": ""
+		},
+		{
+			"tic": 41150,
+			"type": "macro",
+			"pid": 2,
+			"message": "SE FUDEEEEEUUUUUUU!!!!!!!!"
+		},
+		{
+			"tic": 41153,
+			"type": "macro",
+			"pid": 2,
+			"message": ""
+		},
+		{
+			"tic": 41158,
+			"type": "macro",
+			"pid": 2,
+			"message": ""
+		},
+		{
+			"tic": 41162,
+			"type": "macro",
+			"pid": 2,
+			"message": "SE FUDEEEEEUUUUUUU!!!!!!!!"
+		},
+		{
+			"tic": 41162,
+			"type": "macro",
+			"pid": 2,
+			"message": "Damn, you're a retard!"
+		},
+		{
+			"tic": 41164,
+			"type": "macro",
+			"pid": 2,
+			"message": "SE FUDEEEEEUUUUUUU!!!!!!!!"
+		},
+		{
+			"tic": 41167,
+			"type": "macro",
+			"pid": 2,
+			"message": ""
+		},
+		{
+			"tic": 41169,
+			"type": "macro",
+			"pid": 2,
+			"message": ""
+		},
+		{
+			"tic": 41169,
+			"type": "macro",
+			"pid": 2,
+			"message": "SE FUDEEEEEUUUUUUU!!!!!!!!"
+		},
+		{
+			"tic": 41172,
+			"type": "macro",
+			"pid": 2,
+			"message": ""
+		},
+		{
+			"tic": 41174,
+			"type": "macro",
+			"pid": 2,
+			"message": ""
+		},
+		{
+			"tic": 41174,
+			"type": "macro",
+			"pid": 2,
+			"message": "SE FUDEEEEEUUUUUUU!!!!!!!!"
+		},
+		{
+			"tic": 41177,
+			"type": "macro",
+			"pid": 2,
+			"message": ""
+		},
+		{
+			"tic": 41179,
+			"type": "macro",
+			"pid": 2,
+			"message": ""
+		},
+		{
+			"tic": 41181,
+			"type": "macro",
+			"pid": 2,
+			"message": ""
+		},
+		{
+			"tic": 41184,
+			"type": "macro",
+			"pid": 2,
+			"message": ""
+		},
+		{
+			"tic": 41184,
+			"type": "macro",
+			"pid": 2,
+			"message": "SE FUDEEEEEUUUUUUU!!!!!!!!"
+		},
+		{
+			"tic": 41205,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 41209,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 41211,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 41213,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 41216,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 41220,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 41222,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 41224,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 41227,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 41229,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 41231,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 41233,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 41235,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 41270,
+			"type": "chat",
+			"pid": 0,
+			"message": "SO MEU FILHO VE UMA COISA AQUI"
+		},
+		{
+			"tic": 41372,
+			"type": "chat",
+			"pid": 0,
+			"message": "NOP PC "
+		},
+		{
+			"tic": 41460,
+			"type": "chat",
+			"pid": 0,
+			"message": "AI VAMO OYUTRA"
+		},
+		{
+			"tic": 41491,
+			"type": "chat",
+			"pid": 1,
+			"message": "VOU TOMAR UM BANHO"
+		},
+		{
+			"tic": 41531,
+			"type": "chat",
+			"pid": 1,
+			"message": "AI VOLTO"
+		},
+		{
+			"tic": 41673,
+			"type": "chat",
+			"pid": 0,
+			"message": "PAFT"
+		},
+		{
+			"tic": 41750,
+			"type": "chat",
+			"pid": 2,
+			"message": "YO"
+		},
+		{
+			"tic": 41902,
+			"type": "chat",
+			"pid": 0,
+			"message": "10 MIN"
+		},
+		{
+			"tic": 42034,
+			"type": "chat",
+			"pid": 0,
+			"message": "OUTRA PARTIDA"
+		},
+		{
+			"tic": 42167,
+			"type": "chat",
+			"pid": 1,
+			"message": "GIVE ME 20MIN"
+		},
+		{
+			"tic": 42213,
+			"type": "chat",
+			"pid": 1,
+			"message": "BRB"
+		}
+	],
+	"Obituaries": []
+}

@@ -1,0 +1,97 @@
+{
+	"Id": "5c52d381f175ca75073d77abf0a0e3f271aecd1239934a78e706b908d6edf3ce",
+	"Name": "proDuke(v0.3) 2026.01.04 21h47m18s 1OSIRIS32 DM [ZECHIBATA(9) vs Maduro(20) vs PaDer(15)].dmo",
+	"Inputs": 25937,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "1OSIRIS32",
+	"MapCRC": 1002530821,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 9,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "Maduro",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 2,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 15,
+			"Winner": false
+		}
+	],
+	"Tics": 8688,
+	"StartDateTime": "2026-01-04 21:47:18",
+	"EndDateTime": "2026-01-04 21:52:52",
+	"Duration": "00:05:34",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 45,
+			"type": "chat",
+			"pid": 1,
+			"message": "SORIS"
+		},
+		{
+			"tic": 80,
+			"type": "chat",
+			"pid": 1,
+			"message": "LKKK"
+		},
+		{
+			"tic": 8358,
+			"type": "chat",
+			"pid": 0,
+			"message": "ESSA FUI MELHORZIM"
+		},
+		{
+			"tic": 8493,
+			"type": "chat",
+			"pid": 0,
+			"message": "RB TA NA SALA MAS ELE"
+		},
+		{
+			"tic": 8553,
+			"type": "chat",
+			"pid": 0,
+			"message": "TQUER AVACALHAR"
+		}
+	],
+	"Obituaries": []
+}

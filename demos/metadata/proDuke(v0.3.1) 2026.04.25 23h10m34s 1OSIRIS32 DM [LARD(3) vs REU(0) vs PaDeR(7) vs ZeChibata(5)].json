@@ -1,0 +1,209 @@
+{
+	"Id": "4690d6aebd9f60b5191a2c455e537b03fccc60677a28f8bda97bf9d8d1dd967d",
+	"Name": "proDuke(v0.3.1) 2026.04.25 23h10m34s 1OSIRIS32 DM [LARD(3) vs REU(0) vs PaDeR(7) vs ZeChibata(5)].dmo",
+	"Inputs": 13916,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "1OSIRIS32",
+	"MapCRC": 1002530821,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 2147324,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 3,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 7,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 5,
+			"Winner": false
+		}
+	],
+	"Tics": 3479,
+	"StartDateTime": "2026-04-25 23:10:34",
+	"EndDateTime": "2026-04-25 23:12:47",
+	"Duration": "00:02:13",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 41,
+			"type": "chat",
+			"pid": 3,
+			"message": "PODE SER"
+		},
+		{
+			"tic": 371,
+			"type": "chat",
+			"pid": 0,
+			"message": "QUAL BUG"
+		},
+		{
+			"tic": 512,
+			"type": "chat",
+			"pid": 1,
+			"message": "ENQUANTO DIGITA"
+		},
+		{
+			"tic": 592,
+			"type": "chat",
+			"pid": 1,
+			"message": "ELE GICA DESLIGANDO"
+		},
+		{
+			"tic": 785,
+			"type": "chat",
+			"pid": 1,
+			"message": "O AUTOAIM"
+		},
+		{
+			"tic": 966,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH"
+		},
+		{
+			"tic": 1168,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAS EH LOW TIER BUG ESSE"
+		},
+		{
+			"tic": 1249,
+			"type": "chat",
+			"pid": 1,
+			"message": "SIM SIM"
+		},
+		{
+			"tic": 1328,
+			"type": "chat",
+			"pid": 1,
+			"message": "MAS N PODEMO ESQUECE"
+		},
+		{
+			"tic": 1399,
+			"type": "chat",
+			"pid": 1,
+			"message": "DE POR NO LOG"
+		},
+		{
+			"tic": 1464,
+			"type": "chat",
+			"pid": 0,
+			"message": "ANOTA AI"
+		},
+		{
+			"tic": 2234,
+			"type": "chat",
+			"pid": 0,
+			"message": "EU E PADER VS REU E ZE"
+		},
+		{
+			"tic": 2665,
+			"type": "chat",
+			"pid": 3,
+			"message": "OK EU E REU 1"
+		},
+		{
+			"tic": 2801,
+			"type": "chat",
+			"pid": 0,
+			"message": "COLOQUEM RED"
+		},
+		{
+			"tic": 2884,
+			"type": "chat",
+			"pid": 0,
+			"message": "EU E PADER BLUE"
+		},
+		{
+			"tic": 2894,
+			"type": "chat",
+			"pid": 1,
+			"message": "ANOTED"
+		},
+		{
+			"tic": 3000,
+			"type": "chat",
+			"pid": 3,
+			"message": "PONHAM NO CONSOLE"
+		},
+		{
+			"tic": 3039,
+			"type": "chat",
+			"pid": 3,
+			"message": "TEAM 2"
+		},
+		{
+			"tic": 3054,
+			"type": "chat",
+			"pid": 1,
+			"message": "OQ DECIDIRAM AE"
+		},
+		{
+			"tic": 3191,
+			"type": "chat",
+			"pid": 1,
+			"message": "EU E VC ZE?"
+		},
+		{
+			"tic": 3297,
+			"type": "chat",
+			"pid": 3,
+			"message": "SIM"
+		},
+		{
+			"tic": 3347,
+			"type": "chat",
+			"pid": 3,
+			"message": "TEAM 1"
+		}
+	],
+	"Obituaries": []
+}

@@ -1,0 +1,91 @@
+{
+	"Id": "a866a98055300764bfefe5f6f490cb5712567e47a109828a38640df20cf7970f",
+	"Name": "proDuke(v0.3) 2026.02.06 21h12m38s mansion-fixed DM [superlula(0) vs ZECHIBATA(0) vs lard(0)].dmo",
+	"Inputs": 963,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "superlula",
+			"Type": 0,
+			"Team": 1,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "lard",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 342,
+	"StartDateTime": "2026-02-06 21:12:38",
+	"EndDateTime": "2026-02-06 21:12:51",
+	"Duration": "00:00:13",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 111,
+			"type": "chat",
+			"pid": 0,
+			"message": "MERDA"
+		},
+		{
+			"tic": 171,
+			"type": "chat",
+			"pid": 0,
+			"message": "TILES ERRADO"
+		},
+		{
+			"tic": 243,
+			"type": "chat",
+			"pid": 0,
+			"message": "1MIN"
+		},
+		{
+			"tic": 297,
+			"type": "chat",
+			"pid": 1,
+			"message": "OK"
+		}
+	],
+	"Obituaries": []
+}

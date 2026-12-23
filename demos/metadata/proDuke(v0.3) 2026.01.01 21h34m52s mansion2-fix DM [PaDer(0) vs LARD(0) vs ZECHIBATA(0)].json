@@ -1,0 +1,79 @@
+{
+	"Id": "141d4866153adfc04eaa57040e2d9b44ec08e5bde706f28624fd886563f68b5a",
+	"Name": "proDuke(v0.3) 2026.01.01 21h34m52s mansion2-fix DM [PaDer(0) vs LARD(0) vs ZECHIBATA(0)].dmo",
+	"Inputs": 516,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "MANSION2-FIX",
+	"MapCRC": 2858509641,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 198,
+	"StartDateTime": "2026-01-01 21:34:52",
+	"EndDateTime": "2026-01-01 21:34:59",
+	"Duration": "00:00:07",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 54,
+			"type": "chat",
+			"pid": 2,
+			"message": "POE HOLLY TB"
+		},
+		{
+			"tic": 95,
+			"type": "chat",
+			"pid": 1,
+			"message": "IOS"
+		}
+	],
+	"Obituaries": []
+}

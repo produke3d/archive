@@ -1,0 +1,85 @@
+{
+	"Id": "8179ddce8c359d22eae964992214f3982d7ecbbf1bc94a88fa97c1ff2d40dd53",
+	"Name": "proDuke(v0.3) 2026.04.04 00h43m24s 1osiris32 DM [P4ft(3) vs LARD(6) vs Riki-Oh(2)].dmo",
+	"Inputs": 10542,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "1OSIRIS32",
+	"MapCRC": 1002530821,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 33276,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "P4ft",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 3,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 6,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "Riki-Oh",
+			"Type": 0,
+			"Team": 1,
+			"Color": 16,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		}
+	],
+	"Tics": 3514,
+	"StartDateTime": "2026-04-04 00:43:24",
+	"EndDateTime": "2026-04-04 00:45:39",
+	"Duration": "00:02:15",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 2985,
+			"type": "chat",
+			"pid": 1,
+			"message": "SHIT"
+		},
+		{
+			"tic": 2994,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKK"
+		},
+		{
+			"tic": 3301,
+			"type": "chat",
+			"pid": 1,
+			"message": "MAN WTH"
+		}
+	],
+	"Obituaries": []
+}

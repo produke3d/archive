@@ -1,0 +1,352 @@
+{
+	"Id": "5c8ec1fc7696ccc6118a37232abf771658eafbc182b654a2a8f3e30bceb2bb76",
+	"Name": "proDuke(v0.4) 2026.08.23 21h31m40s E1L2 TDM [BLUE{REU(5)ZECHIBATA(2)} vs RED{PADER (0)LARD(1)}].dmo",
+	"Inputs": 33476,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 1,
+	"Skill": 2,
+	"Mode": 2,
+	"Map": null,
+	"MapCRC": 2725301659,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 201909244,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 5,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PADER ",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		}
+	],
+	"Tics": 8369,
+	"StartDateTime": "2026-08-23 21:31:40",
+	"EndDateTime": "2026-08-23 21:37:01",
+	"Duration": "00:05:21",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 630,
+			"type": "chat",
+			"pid": 1,
+			"message": "R3VANCHE LA"
+		},
+		{
+			"tic": 643,
+			"type": "chat",
+			"pid": 3,
+			"message": "EITA"
+		},
+		{
+			"tic": 733,
+			"type": "chat",
+			"pid": 1,
+			"message": "SEMPRE REVANCHE"
+		},
+		{
+			"tic": 775,
+			"type": "chat",
+			"pid": 3,
+			"message": "K VIEW BUGADO"
+		},
+		{
+			"tic": 936,
+			"type": "chat",
+			"pid": 0,
+			"message": "AQUI TA FUNFANDO"
+		},
+		{
+			"tic": 1038,
+			"type": "chat",
+			"pid": 0,
+			"message": "BUGADO P[Q?"
+		},
+		{
+			"tic": 1046,
+			"type": "chat",
+			"pid": 2,
+			"message": "AQUI TB"
+		},
+		{
+			"tic": 1130,
+			"type": "chat",
+			"pid": 3,
+			"message": "JA ENTENDI O BUG"
+		},
+		{
+			"tic": 1255,
+			"type": "chat",
+			"pid": 3,
+			"message": "DPS TE MOSTRO HELL"
+		},
+		{
+			"tic": 1330,
+			"type": "chat",
+			"pid": 0,
+			"message": "EITA"
+		},
+		{
+			"tic": 1454,
+			"type": "chat",
+			"pid": 3,
+			"message": "DETALHEZINHO SOJH"
+		},
+		{
+			"tic": 2920,
+			"type": "rts",
+			"pid": 2,
+			"message": "LuvaPedreiro_1.rts:0x3882cd0e:-1"
+		},
+		{
+			"tic": 3237,
+			"type": "chat",
+			"pid": 1,
+			"message": "MAPA CHATO "
+		},
+		{
+			"tic": 3336,
+			"type": "chat",
+			"pid": 0,
+			"message": "PARA"
+		},
+		{
+			"tic": 3386,
+			"type": "chat",
+			"pid": 0,
+			"message": "\\ESSE EH TOP"
+		},
+		{
+			"tic": 3451,
+			"type": "chat",
+			"pid": 3,
+			"message": "AH PADER MAPA"
+		},
+		{
+			"tic": 4735,
+			"type": "rts",
+			"pid": 2,
+			"message": "LuvaPedreiro_1.rts:0x3882cd0e:0"
+		},
+		{
+			"tic": 4784,
+			"type": "chat",
+			"pid": 1,
+			"message": "TA LOCO"
+		},
+		{
+			"tic": 4901,
+			"type": "chat",
+			"pid": 1,
+			"message": "OVO PEGA CAFE "
+		},
+		{
+			"tic": 4975,
+			"type": "chat",
+			"pid": 1,
+			"message": "VAO JOGANDO"
+		},
+		{
+			"tic": 5101,
+			"type": "chat",
+			"pid": 0,
+			"message": "TA LOKO"
+		},
+		{
+			"tic": 5104,
+			"type": "chat",
+			"pid": 2,
+			"message": "EITA"
+		},
+		{
+			"tic": 5418,
+			"type": "chat",
+			"pid": 2,
+			"message": "PEDER SAYAJIN"
+		},
+		{
+			"tic": 5701,
+			"type": "rts",
+			"pid": 2,
+			"message": "goku_1.rts:0x65a4ac9e:6"
+		},
+		{
+			"tic": 6279,
+			"type": "rts",
+			"pid": 2,
+			"message": "goku_1.rts:0x65a4ac9e:2"
+		},
+		{
+			"tic": 7558,
+			"type": "chat",
+			"pid": 0,
+			"message": "2X1 SUX"
+		},
+		{
+			"tic": 7694,
+			"type": "chat",
+			"pid": 3,
+			"message": "EH"
+		},
+		{
+			"tic": 7875,
+			"type": "chat",
+			"pid": 2,
+			"message": "ESCOLHE AI PADER"
+		},
+		{
+			"tic": 7875,
+			"type": "chat",
+			"pid": 3,
+			"message": "VAMO FFFA ENQUANTO ELE N VOLTA"
+		},
+		{
+			"tic": 7972,
+			"type": "chat",
+			"pid": 0,
+			"message": "TA"
+		},
+		{
+			"tic": 8012,
+			"type": "chat",
+			"pid": 2,
+			"message": "ISSO"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 462,
+			"pid": 1,
+			"kid": 0,
+			"type": 2,
+			"frozen": 0,
+			"sect": 122,
+			"x": 1957,
+			"y": 31383,
+			"z": -1185
+		},
+		{
+			"tic": 2100,
+			"pid": 1,
+			"kid": 0,
+			"type": 3,
+			"frozen": 0,
+			"sect": 192,
+			"x": -14721,
+			"y": 24330,
+			"z": -62976
+		},
+		{
+			"tic": 2377,
+			"pid": 2,
+			"kid": 3,
+			"type": 2,
+			"frozen": 0,
+			"sect": 257,
+			"x": -5234,
+			"y": 27612,
+			"z": -20481
+		},
+		{
+			"tic": 2467,
+			"pid": 3,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 246,
+			"x": -3547,
+			"y": 28069,
+			"z": -20481
+		},
+		{
+			"tic": 2665,
+			"pid": 1,
+			"kid": 2,
+			"type": 5,
+			"frozen": 0,
+			"sect": 18,
+			"x": -4570,
+			"y": 2651,
+			"z": -1120
+		},
+		{
+			"tic": 3051,
+			"pid": 1,
+			"kid": 0,
+			"type": 3,
+			"frozen": 0,
+			"sect": 239,
+			"x": 10923,
+			"y": 34651,
+			"z": -9888
+		},
+		{
+			"tic": 4653,
+			"pid": 1,
+			"kid": 2,
+			"type": 5,
+			"frozen": 0,
+			"sect": 182,
+			"x": -3001,
+			"y": 36725,
+			"z": -12289
+		},
+		{
+			"tic": 7403,
+			"pid": 3,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 186,
+			"x": -24743,
+			"y": 29967,
+			"z": -74800
+		}
+	]
+}

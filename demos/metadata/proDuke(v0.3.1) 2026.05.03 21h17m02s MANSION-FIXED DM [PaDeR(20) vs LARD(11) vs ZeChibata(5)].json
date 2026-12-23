@@ -1,0 +1,187 @@
+{
+	"Id": "871609269e86ab8eed29e0cc8a1a60e1948086ddc3ab8f779c30ebc493c24f9a",
+	"Name": "proDuke(v0.3.1) 2026.05.03 21h17m02s MANSION-FIXED DM [PaDeR(20) vs LARD(11) vs ZeChibata(5)].dmo",
+	"Inputs": 48099,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 11,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 5,
+			"Winner": false
+		}
+	],
+	"Tics": 16033,
+	"StartDateTime": "2026-05-03 21:17:02",
+	"EndDateTime": "2026-05-03 21:27:18",
+	"Duration": "00:10:16",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 6864,
+			"type": "macro",
+			"pid": 1,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 6867,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 6869,
+			"type": "macro",
+			"pid": 1,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 6871,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 6874,
+			"type": "macro",
+			"pid": 1,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 6875,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 6877,
+			"type": "macro",
+			"pid": 1,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 6879,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 6881,
+			"type": "macro",
+			"pid": 1,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 6883,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 6885,
+			"type": "macro",
+			"pid": 1,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 6887,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 6889,
+			"type": "macro",
+			"pid": 1,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 6892,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 6893,
+			"type": "macro",
+			"pid": 1,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 6895,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 6899,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 6900,
+			"type": "macro",
+			"pid": 1,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 6903,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 6904,
+			"type": "macro",
+			"pid": 1,
+			"message": "CACETINHO MAN: POH PARA"
+		}
+	],
+	"Obituaries": []
+}

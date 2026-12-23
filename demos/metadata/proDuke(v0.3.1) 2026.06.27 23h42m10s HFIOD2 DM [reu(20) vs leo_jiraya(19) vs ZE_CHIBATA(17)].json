@@ -1,0 +1,145 @@
+{
+	"Id": "cef63eaea49b10567c8fd6551955c223a05498e6cf39ae53a273c34d4245cd3a",
+	"Name": "proDuke(v0.3.1) 2026.06.27 23h42m10s HFIOD2 DM [reu(20) vs leo_jiraya(19) vs ZE_CHIBATA(17)].dmo",
+	"Inputs": 33006,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 3,
+	"Mode": 0,
+	"Map": "HFIOD2",
+	"MapCRC": 3450001864,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 0,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "leo_jiraya",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 19,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 17,
+			"Winner": false
+		}
+	],
+	"Tics": 11002,
+	"StartDateTime": "2026-06-27 23:42:10",
+	"EndDateTime": "2026-06-27 23:49:13",
+	"Duration": "00:07:03",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 35,
+			"type": "chat",
+			"pid": 2,
+			"message": "REVANCHE"
+		},
+		{
+			"tic": 5713,
+			"type": "chat",
+			"pid": 1,
+			"message": "1 DE HETAL"
+		},
+		{
+			"tic": 5786,
+			"type": "chat",
+			"pid": 1,
+			"message": "HEALTH"
+		},
+		{
+			"tic": 5878,
+			"type": "chat",
+			"pid": 2,
+			"message": "EIT"
+		},
+		{
+			"tic": 10497,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKK"
+		},
+		{
+			"tic": 10549,
+			"type": "chat",
+			"pid": 1,
+			"message": "LL"
+		},
+		{
+			"tic": 10565,
+			"type": "chat",
+			"pid": 0,
+			"message": "QUASE"
+		},
+		{
+			"tic": 10608,
+			"type": "chat",
+			"pid": 0,
+			"message": "DISPUTED"
+		},
+		{
+			"tic": 10613,
+			"type": "chat",
+			"pid": 2,
+			"message": "DISPUTED"
+		},
+		{
+			"tic": 10624,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKK"
+		},
+		{
+			"tic": 10834,
+			"type": "chat",
+			"pid": 2,
+			"message": "AGUENTA MAIS UMA?"
+		},
+		{
+			"tic": 10919,
+			"type": "chat",
+			"pid": 0,
+			"message": "EU S"
+		},
+		{
+			"tic": 10952,
+			"type": "chat",
+			"pid": 1,
+			"message": "SIM"
+		}
+	],
+	"Obituaries": []
+}

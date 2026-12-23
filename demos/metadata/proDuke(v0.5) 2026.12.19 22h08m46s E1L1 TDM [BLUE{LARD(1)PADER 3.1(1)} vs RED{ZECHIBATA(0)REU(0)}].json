@@ -1,0 +1,224 @@
+{
+	"Id": "148e30f7fdf9ec992d1be33b8ce28df1d7171920ab2971f0be9d6b866d6c13ff",
+	"Name": "proDuke(v0.5) 2026.12.19 22h08m46s E1L1 TDM [BLUE{LARD(1)PADER 3.1(1)} vs RED{ZECHIBATA(0)REU(0)}].dmo",
+	"Inputs": 14614,
+	"Version": 152,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 1,
+	"Mode": 2,
+	"Map": null,
+	"MapCRC": 924532373,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 558076,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "PADER 3.1",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 3664,
+	"StartDateTime": "2026-12-19 22:08:46",
+	"EndDateTime": "2026-12-19 22:11:06",
+	"Duration": "00:02:20",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 563,
+			"type": "chat",
+			"pid": 1,
+			"message": "UE, TA VERMELHO"
+		},
+		{
+			"tic": 687,
+			"type": "chat",
+			"pid": 1,
+			"message": "BOLINHA NO PADER E REU"
+		},
+		{
+			"tic": 687,
+			"type": "chat",
+			"pid": 3,
+			"message": "EH"
+		},
+		{
+			"tic": 908,
+			"type": "chat",
+			"pid": 3,
+			"message": "ACHO Q EH BUG"
+		},
+		{
+			"tic": 958,
+			"type": "chat",
+			"pid": 3,
+			"message": "DO MASTER SLAVE"
+		},
+		{
+			"tic": 1007,
+			"type": "chat",
+			"pid": 3,
+			"message": "KJKKKK"
+		},
+		{
+			"tic": 1035,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH"
+		},
+		{
+			"tic": 1080,
+			"type": "chat",
+			"pid": 1,
+			"message": "AH E"
+		},
+		{
+			"tic": 1082,
+			"type": "chat",
+			"pid": 0,
+			"message": "IGNOREM"
+		},
+		{
+			"tic": 1249,
+			"type": "chat",
+			"pid": 1,
+			"message": "MAS TA FUNFANDO"
+		},
+		{
+			"tic": 2243,
+			"type": "rts",
+			"pid": 1,
+			"message": "padero_1.rts:0xdb7852c3:-1"
+		},
+		{
+			"tic": 3134,
+			"type": "rts",
+			"pid": 1,
+			"message": "padero_1.rts:0xdb7852c3:-1"
+		},
+		{
+			"tic": 3236,
+			"type": "chat",
+			"pid": 0,
+			"message": "TA BEM LAG AQUI"
+		},
+		{
+			"tic": 3329,
+			"type": "chat",
+			"pid": 3,
+			"message": "EH AQ TBM"
+		},
+		{
+			"tic": 3357,
+			"type": "chat",
+			"pid": 3,
+			"message": "TA SUX"
+		},
+		{
+			"tic": 3521,
+			"type": "chat",
+			"pid": 0,
+			"message": "VAMO TENTAR SEM MASTER SLAVE"
+		},
+		{
+			"tic": 3583,
+			"type": "chat",
+			"pid": 3,
+			"message": "TA"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 2779,
+			"pid": 3,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 23,
+			"x": 24276,
+			"y": 58079,
+			"z": -42265
+		},
+		{
+			"tic": 3095,
+			"pid": 0,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 48,
+			"x": 25709,
+			"y": 48600,
+			"z": -25783
+		},
+		{
+			"tic": 3095,
+			"pid": 1,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 47,
+			"x": 26130,
+			"y": 48365,
+			"z": -27886
+		},
+		{
+			"tic": 3518,
+			"pid": 1,
+			"kid": 2,
+			"type": 3,
+			"frozen": 0,
+			"sect": 305,
+			"x": 8408,
+			"y": 41056,
+			"z": -1193
+		}
+	]
+}

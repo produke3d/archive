@@ -1,0 +1,121 @@
+{
+	"Id": "c80a19918fb1490f21fd322206d764a663176888186c1633b3a13c4d410450a2",
+	"Name": "proDuke(v0.3) 2025.12.27 21h59m27s e1l2 DM [PaDer(0) vs LARD(2) vs ZECHIBATA(0)].dmo",
+	"Inputs": 9061,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 1,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2725301659,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 3109,
+	"StartDateTime": "2025-12-27 21:59:27",
+	"EndDateTime": "2025-12-27 22:01:26",
+	"Duration": "00:01:59",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 1485,
+			"type": "chat",
+			"pid": 0,
+			"message": "MERDA COM COM TILES DO LARD"
+		},
+		{
+			"tic": 1790,
+			"type": "chat",
+			"pid": 0,
+			"message": "QUAL E O TILES DAS ARMAS MESMO"
+		},
+		{
+			"tic": 2061,
+			"type": "chat",
+			"pid": 2,
+			"message": "TILES DO LARD EH EXCELENTE"
+		},
+		{
+			"tic": 2244,
+			"type": "chat",
+			"pid": 0,
+			"message": "EU SEI MAS"
+		},
+		{
+			"tic": 2401,
+			"type": "chat",
+			"pid": 0,
+			"message": "SOU ACOSTUMADO COM O MEU"
+		},
+		{
+			"tic": 2689,
+			"type": "chat",
+			"pid": 0,
+			"message": "TO ME PERDENDO NA ARMA PRA SAI"
+		},
+		{
+			"tic": 2790,
+			"type": "chat",
+			"pid": 2,
+			"message": "OK ENTAO MUDA"
+		},
+		{
+			"tic": 2986,
+			"type": "chat",
+			"pid": 0,
+			"message": "QUAL E N LEMBRO"
+		},
+		{
+			"tic": 3106,
+			"type": "chat",
+			"pid": 0,
+			"message": "SO QUERO FICA COM A MIRA"
+		}
+	],
+	"Obituaries": []
+}

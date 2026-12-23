@@ -1,0 +1,931 @@
+{
+	"Id": "dd363a9e7c9cbbdc98ab93071298b04395c2a12e4a35e4c941c6aa99a37db550",
+	"Name": "proDuke(v0.4) 2026.09.26 01h30m19s ROCH3 SURV [LARD(30) vs ESQUILO(16) vs ZECHIBATA(30) vs REU(47)].dmo",
+	"Inputs": 102804,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 4,
+	"Mode": 6,
+	"Map": "ROCH3",
+	"MapCRC": 3695253560,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 3,
+	"NetFlagsA": 275778313,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 0,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 30,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ESQUILO",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 16,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 30,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 47,
+			"Winner": false
+		}
+	],
+	"Tics": 25700,
+	"StartDateTime": "2026-09-26 01:30:19",
+	"EndDateTime": "2026-09-26 01:46:47",
+	"Duration": "00:16:28",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 3514,
+			"type": "chat",
+			"pid": 2,
+			"message": "CARALHO, O RELOGIO FUNCIONANDO"
+		},
+		{
+			"tic": 3557,
+			"type": "chat",
+			"pid": 2,
+			"message": "PERFEITO"
+		},
+		{
+			"tic": 3947,
+			"type": "chat",
+			"pid": 3,
+			"message": "XITADO"
+		},
+		{
+			"tic": 4129,
+			"type": "chat",
+			"pid": 0,
+			"message": "2 ROTATE"
+		},
+		{
+			"tic": 4241,
+			"type": "chat",
+			"pid": 0,
+			"message": "NEM TAO XIT ASSSIM"
+		},
+		{
+			"tic": 4358,
+			"type": "chat",
+			"pid": 3,
+			"message": "EH KKKK"
+		},
+		{
+			"tic": 4390,
+			"type": "chat",
+			"pid": 0,
+			"message": "TEM UM RELOGIO ZE"
+		},
+		{
+			"tic": 4453,
+			"type": "chat",
+			"pid": 0,
+			"message": "DO LEBUILD"
+		},
+		{
+			"tic": 4507,
+			"type": "chat",
+			"pid": 0,
+			"message": "ESSE SIM"
+		},
+		{
+			"tic": 4553,
+			"type": "chat",
+			"pid": 0,
+			"message": "XIT MASTER"
+		},
+		{
+			"tic": 4679,
+			"type": "chat",
+			"pid": 0,
+			"message": "DPS TE MOSTRO"
+		},
+		{
+			"tic": 4771,
+			"type": "chat",
+			"pid": 2,
+			"message": "MASSA"
+		},
+		{
+			"tic": 5020,
+			"type": "chat",
+			"pid": 0,
+			"message": "SIGAM O REU"
+		},
+		{
+			"tic": 5146,
+			"type": "chat",
+			"pid": 0,
+			"message": "PQ EU TBM N LEMBRO PORRA NJENH"
+		},
+		{
+			"tic": 5184,
+			"type": "chat",
+			"pid": 0,
+			"message": "NENHUMA"
+		},
+		{
+			"tic": 5238,
+			"type": "chat",
+			"pid": 0,
+			"message": "DESSES ROCH"
+		},
+		{
+			"tic": 5269,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 5357,
+			"type": "chat",
+			"pid": 2,
+			"message": "NEM O REU"
+		},
+		{
+			"tic": 5587,
+			"type": "chat",
+			"pid": 3,
+			"message": "\\AHH LEMBREI"
+		},
+		{
+			"tic": 5602,
+			"type": "chat",
+			"pid": 3,
+			"message": "AQ"
+		},
+		{
+			"tic": 6079,
+			"type": "chat",
+			"pid": 3,
+			"message": "CORTINA"
+		},
+		{
+			"tic": 6107,
+			"type": "chat",
+			"pid": 3,
+			"message": "Q DAHORA"
+		},
+		{
+			"tic": 6262,
+			"type": "chat",
+			"pid": 2,
+			"message": "SIM"
+		},
+		{
+			"tic": 6365,
+			"type": "chat",
+			"pid": 3,
+			"message": "\\AQ"
+		},
+		{
+			"tic": 6401,
+			"type": "chat",
+			"pid": 3,
+			"message": "VENHAM"
+		},
+		{
+			"tic": 7714,
+			"type": "chat",
+			"pid": 3,
+			"message": "PTUZ"
+		},
+		{
+			"tic": 7810,
+			"type": "chat",
+			"pid": 3,
+			"message": "PUTZ"
+		},
+		{
+			"tic": 9151,
+			"type": "chat",
+			"pid": 0,
+			"message": "AQUI"
+		},
+		{
+			"tic": 9203,
+			"type": "chat",
+			"pid": 0,
+			"message": "REUS"
+		},
+		{
+			"tic": 10014,
+			"type": "chat",
+			"pid": 3,
+			"message": "CARAIO"
+		},
+		{
+			"tic": 10034,
+			"type": "chat",
+			"pid": 3,
+			"message": "2X"
+		},
+		{
+			"tic": 10063,
+			"type": "chat",
+			"pid": 3,
+			"message": "HAHAHA"
+		},
+		{
+			"tic": 10067,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 10117,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 10207,
+			"type": "chat",
+			"pid": 2,
+			"message": "MNAL"
+		},
+		{
+			"tic": 10275,
+			"type": "chat",
+			"pid": 2,
+			"message": "TA FODA"
+		},
+		{
+			"tic": 10327,
+			"type": "chat",
+			"pid": 2,
+			"message": "TUDO APERTADO"
+		},
+		{
+			"tic": 11305,
+			"type": "chat",
+			"pid": 0,
+			"message": "ACHARAM O RED?"
+		},
+		{
+			"tic": 11532,
+			"type": "chat",
+			"pid": 3,
+			"message": "NO"
+		},
+		{
+			"tic": 11569,
+			"type": "chat",
+			"pid": 3,
+			"message": "NAO"
+		},
+		{
+			"tic": 12243,
+			"type": "chat",
+			"pid": 0,
+			"message": "ACHEI A PORTA RED"
+		},
+		{
+			"tic": 12291,
+			"type": "chat",
+			"pid": 0,
+			"message": "CARTAO NAO"
+		},
+		{
+			"tic": 12596,
+			"type": "chat",
+			"pid": 2,
+			"message": "ESSES RADIOS"
+		},
+		{
+			"tic": 12661,
+			"type": "chat",
+			"pid": 2,
+			"message": "WALKTALKIE"
+		},
+		{
+			"tic": 12713,
+			"type": "chat",
+			"pid": 2,
+			"message": "ABREM PORTAS"
+		},
+		{
+			"tic": 12745,
+			"type": "chat",
+			"pid": 3,
+			"message": "AQ"
+		},
+		{
+			"tic": 12768,
+			"type": "chat",
+			"pid": 2,
+			"message": "NA FRENTE DELES"
+		},
+		{
+			"tic": 13915,
+			"type": "chat",
+			"pid": 3,
+			"message": "EH ALI"
+		},
+		{
+			"tic": 14000,
+			"type": "chat",
+			"pid": 3,
+			"message": "NO TELHADO"
+		},
+		{
+			"tic": 14328,
+			"type": "chat",
+			"pid": 3,
+			"message": "AE"
+		},
+		{
+			"tic": 14372,
+			"type": "chat",
+			"pid": 3,
+			"message": "ACHOU RED"
+		},
+		{
+			"tic": 14401,
+			"type": "chat",
+			"pid": 0,
+			"message": "NOSSA"
+		},
+		{
+			"tic": 14473,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKJKKK"
+		},
+		{
+			"tic": 14638,
+			"type": "chat",
+			"pid": 0,
+			"message": "PORTA RED AQUI"
+		},
+		{
+			"tic": 15092,
+			"type": "chat",
+			"pid": 0,
+			"message": "TEM OUTRA RED"
+		},
+		{
+			"tic": 15440,
+			"type": "chat",
+			"pid": 3,
+			"message": "SUX"
+		},
+		{
+			"tic": 15454,
+			"type": "chat",
+			"pid": 0,
+			"message": "AHA ABRIU AS DUAS"
+		},
+		{
+			"tic": 15984,
+			"type": "chat",
+			"pid": 2,
+			"message": "MAQUETE MASSA"
+		},
+		{
+			"tic": 16470,
+			"type": "chat",
+			"pid": 0,
+			"message": "RAFA"
+		},
+		{
+			"tic": 16528,
+			"type": "chat",
+			"pid": 0,
+			"message": "CUIDADO"
+		},
+		{
+			"tic": 16650,
+			"type": "chat",
+			"pid": 0,
+			"message": "TEM DANO DE QUEDA"
+		},
+		{
+			"tic": 17728,
+			"type": "chat",
+			"pid": 2,
+			"message": "MAL"
+		},
+		{
+			"tic": 17816,
+			"type": "chat",
+			"pid": 3,
+			"message": "CABOU-SE KKK"
+		},
+		{
+			"tic": 17885,
+			"type": "chat",
+			"pid": 3,
+			"message": "NO LIVES"
+		},
+		{
+			"tic": 17951,
+			"type": "chat",
+			"pid": 3,
+			"message": "TERMIONEM"
+		},
+		{
+			"tic": 18060,
+			"type": "chat",
+			"pid": 0,
+			"message": "REU MORREU KKK"
+		},
+		{
+			"tic": 18186,
+			"type": "chat",
+			"pid": 3,
+			"message": "ASSASSINATED"
+		},
+		{
+			"tic": 18239,
+			"type": "chat",
+			"pid": 3,
+			"message": "BY ZE"
+		},
+		{
+			"tic": 18358,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKK"
+		},
+		{
+			"tic": 18533,
+			"type": "chat",
+			"pid": 0,
+			"message": "PEGARAM O AMARELO JA?"
+		},
+		{
+			"tic": 18761,
+			"type": "chat",
+			"pid": 3,
+			"message": "TEM Q IR ATE O FIM ALI"
+		},
+		{
+			"tic": 18805,
+			"type": "chat",
+			"pid": 3,
+			"message": "AU MESMN"
+		},
+		{
+			"tic": 18834,
+			"type": "chat",
+			"pid": 3,
+			"message": "VOILTA"
+		},
+		{
+			"tic": 18860,
+			"type": "chat",
+			"pid": 3,
+			"message": "DRAL"
+		},
+		{
+			"tic": 18921,
+			"type": "chat",
+			"pid": 3,
+			"message": "NA FRENTE DO CARRO"
+		},
+		{
+			"tic": 18946,
+			"type": "chat",
+			"pid": 3,
+			"message": "CINZA"
+		},
+		{
+			"tic": 19092,
+			"type": "chat",
+			"pid": 3,
+			"message": "NBA FRTENTE"
+		},
+		{
+			"tic": 19147,
+			"type": "chat",
+			"pid": 3,
+			"message": "DO CARRO CINZA"
+		},
+		{
+			"tic": 19171,
+			"type": "chat",
+			"pid": 3,
+			"message": "VOTLA"
+		},
+		{
+			"tic": 19278,
+			"type": "chat",
+			"pid": 3,
+			"message": "ALI"
+		},
+		{
+			"tic": 19307,
+			"type": "chat",
+			"pid": 3,
+			"message": "NO ZE"
+		},
+		{
+			"tic": 19337,
+			"type": "chat",
+			"pid": 3,
+			"message": "AE"
+		},
+		{
+			"tic": 19482,
+			"type": "chat",
+			"pid": 3,
+			"message": "AE"
+		},
+		{
+			"tic": 19560,
+			"type": "chat",
+			"pid": 3,
+			"message": "ELEVATOPR"
+		},
+		{
+			"tic": 20162,
+			"type": "chat",
+			"pid": 2,
+			"message": "ESQUILO COM 1 LIF"
+		},
+		{
+			"tic": 20386,
+			"type": "chat",
+			"pid": 0,
+			"message": "AQUI RAFA"
+		},
+		{
+			"tic": 20663,
+			"type": "chat",
+			"pid": 3,
+			"message": "VC ROUBOU A VIDA DELE KKK"
+		},
+		{
+			"tic": 20731,
+			"type": "chat",
+			"pid": 3,
+			"message": "ALI DRAL"
+		},
+		{
+			"tic": 20757,
+			"type": "chat",
+			"pid": 0,
+			"message": "ACHEI Q"
+		},
+		{
+			"tic": 20778,
+			"type": "chat",
+			"pid": 3,
+			"message": "PO"
+		},
+		{
+			"tic": 20818,
+			"type": "chat",
+			"pid": 0,
+			"message": "FICAVA"
+		},
+		{
+			"tic": 20835,
+			"type": "chat",
+			"pid": 3,
+			"message": "OI BOTAO ALI"
+		},
+		{
+			"tic": 20865,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKKK"
+		},
+		{
+			"tic": 20877,
+			"type": "chat",
+			"pid": 3,
+			"message": "KKKK"
+		},
+		{
+			"tic": 20921,
+			"type": "chat",
+			"pid": 3,
+			"message": "CE PASSOU RETO"
+		},
+		{
+			"tic": 21007,
+			"type": "chat",
+			"pid": 3,
+			"message": "APERTA AI ESQUILO"
+		},
+		{
+			"tic": 21024,
+			"type": "chat",
+			"pid": 0,
+			"message": "O BOTAO JA APERTARAM,"
+		},
+		{
+			"tic": 21100,
+			"type": "chat",
+			"pid": 3,
+			"message": "AH JA?"
+		},
+		{
+			"tic": 21104,
+			"type": "chat",
+			"pid": 0,
+			"message": "NAO?"
+		},
+		{
+			"tic": 21167,
+			"type": "chat",
+			"pid": 2,
+			"message": "APERTEI"
+		},
+		{
+			"tic": 21198,
+			"type": "chat",
+			"pid": 0,
+			"message": "TA VERDE"
+		},
+		{
+			"tic": 21266,
+			"type": "chat",
+			"pid": 2,
+			"message": "ONDE ABRE"
+		},
+		{
+			"tic": 21386,
+			"type": "chat",
+			"pid": 3,
+			"message": "ENTAO EH AI"
+		},
+		{
+			"tic": 21511,
+			"type": "chat",
+			"pid": 3,
+			"message": "RETO AI"
+		},
+		{
+			"tic": 21550,
+			"type": "chat",
+			"pid": 3,
+			"message": "AE"
+		},
+		{
+			"tic": 22256,
+			"type": "chat",
+			"pid": 3,
+			"message": "PRODUKE TA ROX EM SURVIVASL"
+		},
+		{
+			"tic": 22292,
+			"type": "chat",
+			"pid": 3,
+			"message": "CARAIO"
+		},
+		{
+			"tic": 22397,
+			"type": "chat",
+			"pid": 0,
+			"message": "SIM KKK"
+		},
+		{
+			"tic": 22534,
+			"type": "chat",
+			"pid": 3,
+			"message": "\\CE FALOU"
+		},
+		{
+			"tic": 22564,
+			"type": "chat",
+			"pid": 3,
+			"message": "PRA ELE"
+		},
+		{
+			"tic": 22626,
+			"type": "chat",
+			"pid": 3,
+			"message": "Q EH O NOSSO PROJETO NE"
+		},
+		{
+			"tic": 22689,
+			"type": "chat",
+			"pid": 0,
+			"message": "SIM"
+		},
+		{
+			"tic": 22728,
+			"type": "chat",
+			"pid": 3,
+			"message": "KJKKKKKKKKKKKKK"
+		},
+		{
+			"tic": 22801,
+			"type": "chat",
+			"pid": 3,
+			"message": "AUTO PIPE"
+		},
+		{
+			"tic": 23747,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKK MORRI"
+		},
+		{
+			"tic": 23766,
+			"type": "chat",
+			"pid": 3,
+			"message": "ZE DEAD"
+		},
+		{
+			"tic": 24293,
+			"type": "chat",
+			"pid": 3,
+			"message": "AGORA EH SOH EXITAR"
+		},
+		{
+			"tic": 24356,
+			"type": "chat",
+			"pid": 3,
+			"message": "LA NO RELOGIO"
+		},
+		{
+			"tic": 24388,
+			"type": "chat",
+			"pid": 3,
+			"message": "EU ACHO0"
+		},
+		{
+			"tic": 25544,
+			"type": "chat",
+			"pid": 3,
+			"message": "OS NUMEROS DE DANO"
+		},
+		{
+			"tic": 25582,
+			"type": "chat",
+			"pid": 3,
+			"message": "ROX P[ACA"
+		},
+		{
+			"tic": 25633,
+			"type": "chat",
+			"pid": 3,
+			"message": "NO SURVIVAL"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 7657,
+			"pid": 3,
+			"kid": 3,
+			"type": 5,
+			"frozen": 0,
+			"sect": 626,
+			"x": -10852,
+			"y": 51928,
+			"z": -17409
+		},
+		{
+			"tic": 9958,
+			"pid": 0,
+			"kid": 3,
+			"type": 3,
+			"frozen": 0,
+			"sect": 968,
+			"x": -33261,
+			"y": 47036,
+			"z": -52907
+		},
+		{
+			"tic": 10146,
+			"pid": 3,
+			"kid": 2,
+			"type": 3,
+			"frozen": 0,
+			"sect": 715,
+			"x": -33120,
+			"y": 46320,
+			"z": -49393
+		},
+		{
+			"tic": 10820,
+			"pid": 2,
+			"kid": 2,
+			"type": 110,
+			"frozen": 0,
+			"sect": 781,
+			"x": -32046,
+			"y": 45577,
+			"z": -22598
+		},
+		{
+			"tic": 15371,
+			"pid": 3,
+			"kid": 3,
+			"type": 8,
+			"frozen": 0,
+			"sect": 535,
+			"x": -18234,
+			"y": 47043,
+			"z": -40961
+		},
+		{
+			"tic": 17640,
+			"pid": 3,
+			"kid": 2,
+			"type": 5,
+			"frozen": 0,
+			"sect": 914,
+			"x": -2662,
+			"y": 41271,
+			"z": -47260
+		},
+		{
+			"tic": 17708,
+			"pid": 2,
+			"kid": 2,
+			"type": 108,
+			"frozen": 0,
+			"sect": 914,
+			"x": -571,
+			"y": 41051,
+			"z": -51804
+		},
+		{
+			"tic": 21877,
+			"pid": 0,
+			"kid": 0,
+			"type": 120,
+			"frozen": 0,
+			"sect": 231,
+			"x": -20904,
+			"y": 30516,
+			"z": -26800
+		},
+		{
+			"tic": 22544,
+			"pid": 1,
+			"kid": 1,
+			"type": 120,
+			"frozen": 0,
+			"sect": 796,
+			"x": -20972,
+			"y": 35804,
+			"z": -20718
+		},
+		{
+			"tic": 22551,
+			"pid": 2,
+			"kid": 1,
+			"type": 13,
+			"frozen": 0,
+			"sect": 797,
+			"x": -20133,
+			"y": 35465,
+			"z": -22750
+		},
+		{
+			"tic": 23655,
+			"pid": 2,
+			"kid": 2,
+			"type": 101,
+			"frozen": 0,
+			"sect": 173,
+			"x": -26131,
+			"y": 29722,
+			"z": -28651
+		}
+	]
+}

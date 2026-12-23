@@ -1,0 +1,161 @@
+{
+	"Id": "7b41b5a95011b6e50db5fded208cb76aa6ded5127319034ebd7368c9eccd6e46",
+	"Name": "proDuke(v0.3) 2026.01.02 20h40m03s mansion-fixed DM [ZECHIBATA(3) vs LARD(2) vs PaDer(4) vs reu(5)].dmo",
+	"Inputs": 22064,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 3,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 4,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 5,
+			"Winner": false
+		}
+	],
+	"Tics": 5516,
+	"StartDateTime": "2026-01-02 20:40:03",
+	"EndDateTime": "2026-01-02 20:43:35",
+	"Duration": "00:03:32",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 233,
+			"type": "chat",
+			"pid": 0,
+			"message": "FODEU, PADERO FULL PISTOLA AGO"
+		},
+		{
+			"tic": 276,
+			"type": "chat",
+			"pid": 0,
+			"message": "AGORA KKK"
+		},
+		{
+			"tic": 965,
+			"type": "chat",
+			"pid": 3,
+			"message": "KKKK"
+		},
+		{
+			"tic": 4563,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHÙ\u0011"
+		},
+		{
+			"tic": 4569,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHÞ\u0011"
+		},
+		{
+			"tic": 4574,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHq\u0013"
+		},
+		{
+			"tic": 4977,
+			"type": "chat",
+			"pid": 3,
+			"message": "TESTE"
+		},
+		{
+			"tic": 5033,
+			"type": "chat",
+			"pid": 0,
+			"message": "TESTE"
+		},
+		{
+			"tic": 5069,
+			"type": "chat",
+			"pid": 1,
+			"message": "EITA"
+		},
+		{
+			"tic": 5169,
+			"type": "chat",
+			"pid": 3,
+			"message": "BOM"
+		},
+		{
+			"tic": 5213,
+			"type": "chat",
+			"pid": 1,
+			"message": "PADER LAGOU"
+		},
+		{
+			"tic": 5264,
+			"type": "chat",
+			"pid": 2,
+			"message": "Q MERDA"
+		},
+		{
+			"tic": 5285,
+			"type": "chat",
+			"pid": 3,
+			"message": "ESSE OUTFOI DE LAG"
+		},
+		{
+			"tic": 5364,
+			"type": "chat",
+			"pid": 1,
+			"message": "S"
+		}
+	],
+	"Obituaries": []
+}

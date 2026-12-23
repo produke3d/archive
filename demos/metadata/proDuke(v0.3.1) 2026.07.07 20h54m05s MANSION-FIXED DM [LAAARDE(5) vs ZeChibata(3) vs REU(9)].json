@@ -1,0 +1,157 @@
+{
+	"Id": "d1f233309aaaf398af13a25d93989db5e110d808af0fbf4617c20c0af042d284",
+	"Name": "proDuke(v0.3.1) 2026.07.07 20h54m05s MANSION-FIXED DM [LAAARDE(5) vs ZeChibata(3) vs REU(9)].dmo",
+	"Inputs": 32034,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 3,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 17404,
+	"NetFlagsB": 0,
+	"NetFlagsC": 1,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LAAARDE",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 5,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 3,
+			"Spectator": 0,
+			"Score": 3,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 9,
+			"Winner": false
+		}
+	],
+	"Tics": 12507,
+	"StartDateTime": "2026-07-07 20:54:05",
+	"EndDateTime": "2026-07-07 21:02:06",
+	"Duration": "00:08:01",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 285,
+			"type": "chat",
+			"pid": 1,
+			"message": "ESQUENTING 5%"
+		},
+		{
+			"tic": 3882,
+			"type": "chat",
+			"pid": 1,
+			"message": "NAO SOU RAPIDO"
+		},
+		{
+			"tic": 3908,
+			"type": "chat",
+			"pid": 1,
+			"message": "PENA"
+		},
+		{
+			"tic": 5591,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKKKK DROGA"
+		},
+		{
+			"tic": 6823,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKKK"
+		},
+		{
+			"tic": 8554,
+			"type": "chat",
+			"pid": 2,
+			"message": "JA CHEOGU O RANGO"
+		},
+		{
+			"tic": 8667,
+			"type": "chat",
+			"pid": 0,
+			"message": "KLLRL"
+		},
+		{
+			"tic": 8724,
+			"type": "chat",
+			"pid": 0,
+			"message": "A JATO"
+		},
+		{
+			"tic": 9053,
+			"type": "chat",
+			"pid": 1,
+			"message": "COME ENTAO?"
+		},
+		{
+			"tic": 9104,
+			"type": "chat",
+			"pid": 1,
+			"message": "E NOS ESPERA?"
+		},
+		{
+			"tic": 9214,
+			"type": "chat",
+			"pid": 0,
+			"message": "TBM VOU COMER"
+		},
+		{
+			"tic": 9518,
+			"type": "chat",
+			"pid": 0,
+			"message": "VOLTAMOS DPS ENTAO"
+		},
+		{
+			"tic": 9681,
+			"type": "chat",
+			"pid": 1,
+			"message": "OK"
+		},
+		{
+			"tic": 12191,
+			"type": "chat",
+			"pid": 2,
+			"message": "AE AE"
+		},
+		{
+			"tic": 12297,
+			"type": "chat",
+			"pid": 2,
+			"message": "GO"
+		}
+	],
+	"Obituaries": []
+}

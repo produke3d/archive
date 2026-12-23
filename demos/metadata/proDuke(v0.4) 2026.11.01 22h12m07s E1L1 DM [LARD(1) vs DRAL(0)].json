@@ -1,0 +1,68 @@
+{
+	"Id": "db304776d961b510ff0deb13491efb365311e062c051f4e20eed60baaca07ff8",
+	"Name": "proDuke(v0.4) 2026.11.01 22h12m07s E1L1 DM [LARD(1) vs DRAL(0)].dmo",
+	"Inputs": 1186,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 5,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 58236,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "DRAL",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 592,
+	"StartDateTime": "2026-11-01 22:12:07",
+	"EndDateTime": "2026-11-01 22:12:29",
+	"Duration": "00:00:22",
+	"Finished": false,
+	"Chat": [],
+	"Obituaries": [
+		{
+			"tic": 517,
+			"pid": 1,
+			"kid": 0,
+			"type": 3,
+			"frozen": 0,
+			"sect": 310,
+			"x": 30555,
+			"y": 40953,
+			"z": -1189
+		}
+	]
+}

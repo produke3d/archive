@@ -1,0 +1,107 @@
+{
+	"Id": "e759a0f4bbfc54fdd59d55e75e734a24cace1e94228d9d63014b7fc7b256002d",
+	"Name": "proDuke(v0.3) 2026.02.04 18h38m15s mansion-fixed DM [reu_oldpc(0) vs lard(2) vs lard_note(0) vs REU(0)].dmo",
+	"Inputs": 6275,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 58364,
+	"NetFlagsB": 0,
+	"NetFlagsC": 1,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "reu_oldpc",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "lard",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "lard_note",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 7,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 1580,
+	"StartDateTime": "2026-02-04 18:38:15",
+	"EndDateTime": "2026-02-04 18:39:15",
+	"Duration": "00:01:00",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 801,
+			"type": "chat",
+			"pid": 3,
+			"message": "EH Q MERDA"
+		},
+		{
+			"tic": 1283,
+			"type": "chat",
+			"pid": 1,
+			"message": "TENTA"
+		},
+		{
+			"tic": 1365,
+			"type": "chat",
+			"pid": 1,
+			"message": "SUICIDIO"
+		},
+		{
+			"tic": 1467,
+			"type": "chat",
+			"pid": 1,
+			"message": "KA NA PRIMEIRA"
+		},
+		{
+			"tic": 1539,
+			"type": "chat",
+			"pid": 3,
+			"message": "TA"
+		}
+	],
+	"Obituaries": []
+}

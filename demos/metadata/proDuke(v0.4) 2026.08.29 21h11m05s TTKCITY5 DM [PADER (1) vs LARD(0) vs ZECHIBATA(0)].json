@@ -1,0 +1,115 @@
+{
+	"Id": "e77cc2dfaf4e28882290769c5aa3ac07cc44770c8a952c09f4b13eebe6ba94e4",
+	"Name": "proDuke(v0.4) 2026.08.29 21h11m05s TTKCITY5 DM [PADER (1) vs LARD(0) vs ZECHIBATA(0)].dmo",
+	"Inputs": 4944,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "TTKCITY5",
+	"MapCRC": 3882486359,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PADER ",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 1648,
+	"StartDateTime": "2026-08-29 21:11:05",
+	"EndDateTime": "2026-08-29 21:12:08",
+	"Duration": "00:01:03",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 449,
+			"type": "chat",
+			"pid": 1,
+			"message": "TA DE BRINCADEIRA PADER"
+		},
+		{
+			"tic": 577,
+			"type": "chat",
+			"pid": 1,
+			"message": "VAI CHUPAR UM OVO"
+		},
+		{
+			"tic": 649,
+			"type": "chat",
+			"pid": 2,
+			"message": "ESSA EH BEM MAIOR"
+		},
+		{
+			"tic": 743,
+			"type": "chat",
+			"pid": 0,
+			"message": "N CONHECO CHTEI"
+		},
+		{
+			"tic": 909,
+			"type": "chat",
+			"pid": 1,
+			"message": "TROCA"
+		},
+		{
+			"tic": 931,
+			"type": "chat",
+			"pid": 2,
+			"message": "POE HOTEL HELL ENTAO"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 345,
+			"pid": 2,
+			"kid": 0,
+			"type": 7,
+			"frozen": 0,
+			"sect": 311,
+			"x": 4563,
+			"y": 16260,
+			"z": 10236
+		}
+	]
+}

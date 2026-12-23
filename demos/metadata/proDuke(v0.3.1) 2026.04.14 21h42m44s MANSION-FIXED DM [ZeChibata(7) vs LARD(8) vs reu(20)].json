@@ -1,0 +1,247 @@
+{
+	"Id": "beb1f01cd57e2c6bdc330692295d4777fa0a390fa179ba43e5ad489cc29f1db7",
+	"Name": "proDuke(v0.3.1) 2026.04.14 21h42m44s MANSION-FIXED DM [ZeChibata(7) vs LARD(8) vs reu(20)].dmo",
+	"Inputs": 66840,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 50172,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 7,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 8,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 4,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		}
+	],
+	"Tics": 22280,
+	"StartDateTime": "2026-04-14 21:42:44",
+	"EndDateTime": "2026-04-14 21:57:00",
+	"Duration": "00:14:16",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 235,
+			"type": "chat",
+			"pid": 1,
+			"message": "ME DA SOH 1 SEG"
+		},
+		{
+			"tic": 294,
+			"type": "chat",
+			"pid": 2,
+			"message": "TA"
+		},
+		{
+			"tic": 1201,
+			"type": "chat",
+			"pid": 1,
+			"message": "AE GOL"
+		},
+		{
+			"tic": 1226,
+			"type": "chat",
+			"pid": 1,
+			"message": "3"
+		},
+		{
+			"tic": 1249,
+			"type": "chat",
+			"pid": 1,
+			"message": "2"
+		},
+		{
+			"tic": 1283,
+			"type": "chat",
+			"pid": 1,
+			"message": ""
+		},
+		{
+			"tic": 1305,
+			"type": "chat",
+			"pid": 1,
+			"message": "1"
+		},
+		{
+			"tic": 2926,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 2938,
+			"type": "chat",
+			"pid": 2,
+			"message": "\\KKKKKKKK"
+		},
+		{
+			"tic": 9998,
+			"type": "chat",
+			"pid": 1,
+			"message": "SERA Q FAZ SENTIDO"
+		},
+		{
+			"tic": 10123,
+			"type": "chat",
+			"pid": 1,
+			"message": "UMA PLAYER IOPTION"
+		},
+		{
+			"tic": 10170,
+			"type": "chat",
+			"pid": 1,
+			"message": "PRA"
+		},
+		{
+			"tic": 10278,
+			"type": "chat",
+			"pid": 1,
+			"message": "PREVINIR TROCAR PRA ARMA"
+		},
+		{
+			"tic": 10318,
+			"type": "chat",
+			"pid": 1,
+			"message": "VAZIA"
+		},
+		{
+			"tic": 10344,
+			"type": "chat",
+			"pid": 1,
+			"message": "?"
+		},
+		{
+			"tic": 10629,
+			"type": "chat",
+			"pid": 2,
+			"message": "COMO ASSIM"
+		},
+		{
+			"tic": 10765,
+			"type": "chat",
+			"pid": 1,
+			"message": "TIPO"
+		},
+		{
+			"tic": 10909,
+			"type": "chat",
+			"pid": 1,
+			"message": "VVC APERTAR O BOTAO DA ARMA"
+		},
+		{
+			"tic": 10964,
+			"type": "chat",
+			"pid": 1,
+			"message": "COM 0 AMMO"
+		},
+		{
+			"tic": 11036,
+			"type": "chat",
+			"pid": 1,
+			"message": "E N TROCAR"
+		},
+		{
+			"tic": 11161,
+			"type": "chat",
+			"pid": 2,
+			"message": "EDUKE TEM ESSA OPTION"
+		},
+		{
+			"tic": 11275,
+			"type": "chat",
+			"pid": 1,
+			"message": "HMMMM"
+		},
+		{
+			"tic": 11384,
+			"type": "chat",
+			"pid": 1,
+			"message": "ACHO BOM ROUBARMOS"
+		},
+		{
+			"tic": 11415,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKK"
+		},
+		{
+			"tic": 21737,
+			"type": "chat",
+			"pid": 0,
+			"message": "TODAS AS PARTIAS"
+		},
+		{
+			"tic": 21875,
+			"type": "chat",
+			"pid": 0,
+			"message": "COM FRAG OFF KKKK"
+		},
+		{
+			"tic": 21946,
+			"type": "chat",
+			"pid": 0,
+			"message": "TOU JOGNDO POR JOGAR"
+		},
+		{
+			"tic": 21963,
+			"type": "chat",
+			"pid": 1,
+			"message": "KK"
+		},
+		{
+			"tic": 22120,
+			"type": "chat",
+			"pid": 0,
+			"message": "CURTINDO O PROCESSO"
+		},
+		{
+			"tic": 22185,
+			"type": "chat",
+			"pid": 0,
+			"message": "APRENDENDO A DEFENDER"
+		}
+	],
+	"Obituaries": []
+}

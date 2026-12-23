@@ -1,0 +1,299 @@
+{
+	"Id": "7d4f87d38ab508ca8d700edc3cfe9294f26267c9a17240f32bfe783656ad9004",
+	"Name": "proDuke(v0.4) 2026.09.19 18h33m07s GODZILLA DM [LARD(1) vs REU(1) vs ZECHIBATA(1)] (GRANDE DEMAIS).dmo",
+	"Inputs": 19517,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "GODZILLA",
+	"MapCRC": 1433200120,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 58364,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		}
+	],
+	"Tics": 6529,
+	"StartDateTime": "2026-09-19 18:33:07",
+	"EndDateTime": "2026-09-19 18:37:18",
+	"Duration": "00:04:11",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 492,
+			"type": "rts",
+			"pid": 2,
+			"message": "valbaizon_2.rts:0xb87610cb:-1"
+		},
+		{
+			"tic": 651,
+			"type": "rts",
+			"pid": 2,
+			"message": "valbaizon_2.rts:0xb87610cb:0"
+		},
+		{
+			"tic": 812,
+			"type": "rts",
+			"pid": 2,
+			"message": "valbaizon_2.rts:0xb87610cb:1"
+		},
+		{
+			"tic": 1356,
+			"type": "chat",
+			"pid": 0,
+			"message": "TALVEZ ESSE SEJA MT GRANDE"
+		},
+		{
+			"tic": 1428,
+			"type": "chat",
+			"pid": 2,
+			"message": "SIM"
+		},
+		{
+			"tic": 1486,
+			"type": "chat",
+			"pid": 2,
+			"message": "ACHEO BEM COMPLEXA"
+		},
+		{
+			"tic": 1686,
+			"type": "rts",
+			"pid": 2,
+			"message": "valbaizon_2.rts:0xb87610cb:3"
+		},
+		{
+			"tic": 2033,
+			"type": "macro",
+			"pid": 2,
+			"message": "HAHHAHAAHAHAAHAHAHAHAHHAHAAAH!!!!"
+		},
+		{
+			"tic": 2985,
+			"type": "rts",
+			"pid": 2,
+			"message": "valbaizon_2.rts:0xb87610cb:5"
+		},
+		{
+			"tic": 3980,
+			"type": "chat",
+			"pid": 1,
+			"message": "CARAIO"
+		},
+		{
+			"tic": 4165,
+			"type": "chat",
+			"pid": 1,
+			"message": "AQUELE PREDIO CAIDO COM"
+		},
+		{
+			"tic": 4226,
+			"type": "chat",
+			"pid": 1,
+			"message": "SHOTGUN EM BAIXO"
+		},
+		{
+			"tic": 4294,
+			"type": "chat",
+			"pid": 1,
+			"message": "EH ARMADILHA KKKKK"
+		},
+		{
+			"tic": 5580,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKK PQP"
+		},
+		{
+			"tic": 5969,
+			"type": "chat",
+			"pid": 1,
+			"message": "ESSE MAPA"
+		},
+		{
+			"tic": 6034,
+			"type": "chat",
+			"pid": 1,
+			"message": "NAO EH FEITO PRA DM NAO"
+		},
+		{
+			"tic": 6110,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH"
+		},
+		{
+			"tic": 6135,
+			"type": "chat",
+			"pid": 1,
+			"message": "VC NASCE PRESO"
+		},
+		{
+			"tic": 6169,
+			"type": "chat",
+			"pid": 2,
+			"message": "EH GIGANTESCA"
+		},
+		{
+			"tic": 6169,
+			"type": "chat",
+			"pid": 1,
+			"message": "NOS LOCAIS"
+		},
+		{
+			"tic": 6193,
+			"type": "chat",
+			"pid": 0,
+			"message": "PARECE DE COOP"
+		},
+		{
+			"tic": 6406,
+			"type": "chat",
+			"pid": 0,
+			"message": "BOM VAMO OUTRO"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 352,
+			"pid": 2,
+			"kid": 0,
+			"type": 6,
+			"frozen": 0,
+			"sect": 291,
+			"x": 21337,
+			"y": -3985,
+			"z": -4261
+		},
+		{
+			"tic": 678,
+			"pid": 0,
+			"kid": 1,
+			"type": 2,
+			"frozen": 0,
+			"sect": 280,
+			"x": 19303,
+			"y": -9027,
+			"z": -5632
+		},
+		{
+			"tic": 1982,
+			"pid": 2,
+			"kid": 1,
+			"type": 3,
+			"frozen": 0,
+			"sect": 976,
+			"x": 18039,
+			"y": -13896,
+			"z": 1023
+		},
+		{
+			"tic": 2736,
+			"pid": 1,
+			"kid": 1,
+			"type": 43,
+			"frozen": 0,
+			"sect": 606,
+			"x": 28499,
+			"y": -25435,
+			"z": -4352
+		},
+		{
+			"tic": 3920,
+			"pid": 1,
+			"kid": 1,
+			"type": 42,
+			"frozen": 0,
+			"sect": 0,
+			"x": 11783,
+			"y": 6500,
+			"z": -239
+		},
+		{
+			"tic": 4485,
+			"pid": 0,
+			"kid": 1,
+			"type": 5,
+			"frozen": 0,
+			"sect": 206,
+			"x": 44928,
+			"y": -16091,
+			"z": -13406
+		},
+		{
+			"tic": 4613,
+			"pid": 1,
+			"kid": 2,
+			"type": 5,
+			"frozen": 0,
+			"sect": 235,
+			"x": 42587,
+			"y": -17047,
+			"z": -4257
+		},
+		{
+			"tic": 4805,
+			"pid": 1,
+			"kid": 0,
+			"type": 4,
+			"frozen": 0,
+			"sect": 291,
+			"x": 20455,
+			"y": -3164,
+			"z": -8840
+		},
+		{
+			"tic": 5473,
+			"pid": 0,
+			"kid": 0,
+			"type": 42,
+			"frozen": 0,
+			"sect": 0,
+			"x": 11838,
+			"y": 6846,
+			"z": 4096
+		}
+	]
+}

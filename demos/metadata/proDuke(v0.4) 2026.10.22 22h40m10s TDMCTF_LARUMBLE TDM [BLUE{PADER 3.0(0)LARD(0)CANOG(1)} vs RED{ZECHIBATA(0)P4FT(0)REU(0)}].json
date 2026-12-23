@@ -1,0 +1,229 @@
+{
+	"Id": "1420aa3d9f1284578a398632893dd23a5c52bc0851efdb276beeeb99970cdac0",
+	"Name": "proDuke(v0.4) 2026.10.22 22h40m10s TDMCTF_LARUMBLE TDM [BLUE{PADER 3.0(0)LARD(0)CANOG(1)} vs RED{ZECHIBATA(0)P4FT(0)REU(0)}].dmo",
+	"Inputs": 10416,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 2,
+	"Map": "TDMCTF_LARUMBLE",
+	"MapCRC": 2484557209,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 201884668,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PADER 3.0",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 3,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "P4FT",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 4,
+			"Name": "CANOG",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 5,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 3,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 1736,
+	"StartDateTime": "2026-10-22 22:40:10",
+	"EndDateTime": "2026-10-22 22:41:16",
+	"Duration": "00:01:06",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 86,
+			"type": "chat",
+			"pid": 0,
+			"message": ""
+		},
+		{
+			"tic": 184,
+			"type": "chat",
+			"pid": 4,
+			"message": "TROCA MAPA"
+		},
+		{
+			"tic": 256,
+			"type": "rts",
+			"pid": 2,
+			"message": "LuvaPedreiro_1.rts:0x3882cd0e:-1"
+		},
+		{
+			"tic": 302,
+			"type": "chat",
+			"pid": 0,
+			"message": "E TROCA"
+		},
+		{
+			"tic": 400,
+			"type": "chat",
+			"pid": 5,
+			"message": "ESCOLHE AI"
+		},
+		{
+			"tic": 579,
+			"type": "chat",
+			"pid": 2,
+			"message": "RED?"
+		},
+		{
+			"tic": 622,
+			"type": "chat",
+			"pid": 1,
+			"message": "HOLLY DUPLA DPS"
+		},
+		{
+			"tic": 708,
+			"type": "chat",
+			"pid": 0,
+			"message": " HJOLLY"
+		},
+		{
+			"tic": 812,
+			"type": "chat",
+			"pid": 2,
+			"message": "OOK"
+		},
+		{
+			"tic": 945,
+			"type": "chat",
+			"pid": 5,
+			"message": "NN?"
+		},
+		{
+			"tic": 1064,
+			"type": "chat",
+			"pid": 0,
+			"message": "PRA Q"
+		},
+		{
+			"tic": 1253,
+			"type": "chat",
+			"pid": 2,
+			"message": "MAIS UMA AQUI"
+		},
+		{
+			"tic": 1265,
+			"type": "chat",
+			"pid": 5,
+			"message": "EH N RPECISA"
+		},
+		{
+			"tic": 1326,
+			"type": "chat",
+			"pid": 2,
+			"message": "DAI HOLLY"
+		},
+		{
+			"tic": 1336,
+			"type": "chat",
+			"pid": 0,
+			"message": "N MUDA AQUI"
+		},
+		{
+			"tic": 1343,
+			"type": "chat",
+			"pid": 5,
+			"message": "DA PRA TROCAR POR AQ"
+		},
+		{
+			"tic": 1362,
+			"type": "chat",
+			"pid": 2,
+			"message": "DUPLA"
+		},
+		{
+			"tic": 1527,
+			"type": "chat",
+			"pid": 1,
+			"message": "N SEI SE TODOS TEM"
+		},
+		{
+			"tic": 1608,
+			"type": "chat",
+			"pid": 2,
+			"message": "SE TODOS TIVEREM O MAPA"
+		},
+		{
+			"tic": 1688,
+			"type": "chat",
+			"pid": 2,
+			"message": "NAO PRECISA SR."
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 446,
+			"pid": 2,
+			"kid": 4,
+			"type": 3,
+			"frozen": 0,
+			"sect": 177,
+			"x": 55384,
+			"y": -36961,
+			"z": 144225
+		}
+	]
+}

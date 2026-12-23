@@ -1,0 +1,341 @@
+{
+	"Id": "fe0509a34bb9efb9d5299bf51f021cc911e9d4b1b163bd963de27f2cfcacbaec",
+	"Name": "proDuke(v0.3) 2026.01.09 22h03m29s e4l11 TDM [BLUE{LARD(12)PaDer(8)} vs RED{ZECHIBATA(2)reu(16)}].dmo",
+	"Inputs": 118700,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 3,
+	"Level": 10,
+	"Skill": 0,
+	"Mode": 2,
+	"Map": null,
+	"MapCRC": 3848014213,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 201884668,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 12,
+			"Winner": true
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 8,
+			"Winner": true
+		},
+		{
+			"Id": 3,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 16,
+			"Winner": false
+		}
+	],
+	"Tics": 29675,
+	"StartDateTime": "2026-01-09 22:03:29",
+	"EndDateTime": "2026-01-09 22:22:30",
+	"Duration": "00:19:01",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 771,
+			"type": "chat",
+			"pid": 1,
+			"message": "EU SOU FRACO AINDA"
+		},
+		{
+			"tic": 803,
+			"type": "chat",
+			"pid": 1,
+			"message": "EM REACAO"
+		},
+		{
+			"tic": 825,
+			"type": "chat",
+			"pid": 1,
+			"message": "MAS OK"
+		},
+		{
+			"tic": 1031,
+			"type": "chat",
+			"pid": 1,
+			"message": "VOU SEMPRE TENTA MELHORAR"
+		},
+		{
+			"tic": 1081,
+			"type": "chat",
+			"pid": 1,
+			"message": "ESSA MERD KKK"
+		},
+		{
+			"tic": 1178,
+			"type": "chat",
+			"pid": 0,
+			"message": "VC EH SAFAAAAADO"
+		},
+		{
+			"tic": 1309,
+			"type": "chat",
+			"pid": 0,
+			"message": "IA ME EMBOSCAR"
+		},
+		{
+			"tic": 1357,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 1358,
+			"type": "chat",
+			"pid": 1,
+			"message": "UE EU TENHO Q LUGAR"
+		},
+		{
+			"tic": 1387,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKK"
+		},
+		{
+			"tic": 1426,
+			"type": "chat",
+			"pid": 1,
+			"message": "LUTAR"
+		},
+		{
+			"tic": 1563,
+			"type": "chat",
+			"pid": 1,
+			"message": "PQ VC TB FAZ ISSO"
+		},
+		{
+			"tic": 1663,
+			"type": "chat",
+			"pid": 0,
+			"message": "S"
+		},
+		{
+			"tic": 1710,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKKK"
+		},
+		{
+			"tic": 1731,
+			"type": "chat",
+			"pid": 1,
+			"message": "KK"
+		},
+		{
+			"tic": 3633,
+			"type": "chat",
+			"pid": 0,
+			"message": "[UTA MERDA"
+		},
+		{
+			"tic": 8250,
+			"type": "chat",
+			"pid": 1,
+			"message": "MNTO BOM"
+		},
+		{
+			"tic": 8344,
+			"type": "chat",
+			"pid": 1,
+			"message": "NN INDEPENDENTE DO JOGO"
+		},
+		{
+			"tic": 8458,
+			"type": "chat",
+			"pid": 1,
+			"message": "REU RECONECTOU NN MAS"
+		},
+		{
+			"tic": 8494,
+			"type": "chat",
+			"pid": 1,
+			"message": "JOGO SEGUE"
+		},
+		{
+			"tic": 8923,
+			"type": "private",
+			"pid": 0,
+			"message": "2:PADER BOTEI LASER NA"
+		},
+		{
+			"tic": 9000,
+			"type": "private",
+			"pid": 0,
+			"message": "2:NAVE"
+		},
+		{
+			"tic": 9080,
+			"type": "private",
+			"pid": 0,
+			"message": "2:NAO ENTRA"
+		},
+		{
+			"tic": 10702,
+			"type": "chat",
+			"pid": 3,
+			"message": "\\CARAI"
+		},
+		{
+			"tic": 10774,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 15734,
+			"type": "chat",
+			"pid": 0,
+			"message": "CARALHO"
+		},
+		{
+			"tic": 15917,
+			"type": "chat",
+			"pid": 3,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 19558,
+			"type": "chat",
+			"pid": 3,
+			"message": "PQP"
+		},
+		{
+			"tic": 21244,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHÿR"
+		},
+		{
+			"tic": 21247,
+			"type": "chat",
+			"pid": 3,
+			"message": "CARAI"
+		},
+		{
+			"tic": 26999,
+			"type": "chat",
+			"pid": 3,
+			"message": "AHHH"
+		},
+		{
+			"tic": 27023,
+			"type": "chat",
+			"pid": 3,
+			"message": "ERREI"
+		},
+		{
+			"tic": 28781,
+			"type": "chat",
+			"pid": 2,
+			"message": "PORRA"
+		},
+		{
+			"tic": 28894,
+			"type": "chat",
+			"pid": 3,
+			"message": "AHHHH NAO"
+		},
+		{
+			"tic": 28974,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKK ONDE FOI"
+		},
+		{
+			"tic": 29095,
+			"type": "chat",
+			"pid": 1,
+			"message": "PADER JOGANDO SUPE BEM "
+		},
+		{
+			"tic": 29115,
+			"type": "chat",
+			"pid": 0,
+			"message": "NO ATOMIC?"
+		},
+		{
+			"tic": 29119,
+			"type": "chat",
+			"pid": 3,
+			"message": "ATOMIC "
+		},
+		{
+			"tic": 29171,
+			"type": "chat",
+			"pid": 1,
+			"message": "PQ EU SO CONSEGUI 2"
+		},
+		{
+			"tic": 29190,
+			"type": "chat",
+			"pid": 0,
+			"message": "\\KKKKK"
+		},
+		{
+			"tic": 29225,
+			"type": "chat",
+			"pid": 3,
+			"message": "LSITRA AMARELA"
+		},
+		{
+			"tic": 29394,
+			"type": "chat",
+			"pid": 2,
+			"message": "MAPA APERTADO N GOSTO"
+		},
+		{
+			"tic": 29548,
+			"type": "chat",
+			"pid": 3,
+			"message": "ESOLEH AI PADER"
+		},
+		{
+			"tic": 29655,
+			"type": "chat",
+			"pid": 3,
+			"message": "ESCOLHE"
+		}
+	],
+	"Obituaries": []
+}

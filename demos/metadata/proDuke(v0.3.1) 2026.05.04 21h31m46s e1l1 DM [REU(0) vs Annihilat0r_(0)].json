@@ -1,0 +1,165 @@
+{
+	"Id": "ac5289995a440c44e52061037f3cc37de3f37da2c0841aad930db9b6caa14c25",
+	"Name": "proDuke(v0.3.1) 2026.05.04 21h31m46s e1l1 DM [REU(0) vs Annihilat0r_(0)].dmo",
+	"Inputs": 4484,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 0,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 4,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "Annihilat0r_",
+			"Type": 0,
+			"Team": 0,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 2242,
+	"StartDateTime": "2026-05-04 21:31:46",
+	"EndDateTime": "2026-05-04 21:33:12",
+	"Duration": "00:01:26",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 84,
+			"type": "chat",
+			"pid": 0,
+			"message": "ROXX"
+		},
+		{
+			"tic": 89,
+			"type": "chat",
+			"pid": 1,
+			"message": " AI"
+		},
+		{
+			"tic": 291,
+			"type": "chat",
+			"pid": 0,
+			"message": "KRL"
+		},
+		{
+			"tic": 326,
+			"type": "chat",
+			"pid": 0,
+			"message": "DAHORA"
+		},
+		{
+			"tic": 422,
+			"type": "chat",
+			"pid": 0,
+			"message": "INDEPENDENCIA DO NN"
+		},
+		{
+			"tic": 770,
+			"type": "chat",
+			"pid": 0,
+			"message": "DA HORA"
+		},
+		{
+			"tic": 976,
+			"type": "chat",
+			"pid": 1,
+			"message": "SO O LANCE"
+		},
+		{
+			"tic": 1024,
+			"type": "chat",
+			"pid": 1,
+			"message": "DO FIRE"
+		},
+		{
+			"tic": 1143,
+			"type": "chat",
+			"pid": 1,
+			"message": "FIREWALL"
+		},
+		{
+			"tic": 1244,
+			"type": "chat",
+			"pid": 0,
+			"message": "SIM"
+		},
+		{
+			"tic": 1374,
+			"type": "chat",
+			"pid": 0,
+			"message": "TIVE A IMPRESSAO"
+		},
+		{
+			"tic": 1462,
+			"type": "chat",
+			"pid": 0,
+			"message": "Q DEI YES"
+		},
+		{
+			"tic": 1523,
+			"type": "chat",
+			"pid": 0,
+			"message": "QND ELE FALOU"
+		},
+		{
+			"tic": 1559,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAS SEI LA"
+		},
+		{
+			"tic": 1906,
+			"type": "chat",
+			"pid": 0,
+			"message": "TA DAHORA"
+		},
+		{
+			"tic": 1931,
+			"type": "chat",
+			"pid": 0,
+			"message": "MANO"
+		},
+		{
+			"tic": 1979,
+			"type": "chat",
+			"pid": 1,
+			"message": "QUER IR X1 ATE 10"
+		},
+		{
+			"tic": 2117,
+			"type": "chat",
+			"pid": 0,
+			"message": "TA"
+		}
+	],
+	"Obituaries": []
+}

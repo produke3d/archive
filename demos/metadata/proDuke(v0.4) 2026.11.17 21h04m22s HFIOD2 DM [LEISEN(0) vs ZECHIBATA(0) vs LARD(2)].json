@@ -1,0 +1,96 @@
+{
+	"Id": "43a9429557bb920373e3ac4f4be7930858cad915426c12fa181a85e9ac33888f",
+	"Name": "proDuke(v0.4) 2026.11.17 21h04m22s HFIOD2 DM [LEISEN(0) vs ZECHIBATA(0) vs LARD(2)].dmo",
+	"Inputs": 2817,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 1,
+	"Mode": 0,
+	"Map": "HFIOD2",
+	"MapCRC": 3450001864,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 58364,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LEISEN",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		}
+	],
+	"Tics": 938,
+	"StartDateTime": "2026-11-17 21:04:22",
+	"EndDateTime": "2026-11-17 21:04:58",
+	"Duration": "00:00:36",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 881,
+			"type": "chat",
+			"pid": 1,
+			"message": "REU"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 443,
+			"pid": 0,
+			"kid": 2,
+			"type": 5,
+			"frozen": 0,
+			"sect": 234,
+			"x": 10912,
+			"y": -87,
+			"z": -33864
+		},
+		{
+			"tic": 491,
+			"pid": 1,
+			"kid": 2,
+			"type": 5,
+			"frozen": 0,
+			"sect": 399,
+			"x": 9932,
+			"y": 2366,
+			"z": -33921
+		}
+	]
+}

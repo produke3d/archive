@@ -1,0 +1,69 @@
+{
+	"Id": "2023aa69d667643a2e4706d2251e8adb56f8909f1e6b647e847322551a650368",
+	"Name": "proDuke(v0.3) 2026.04.03 23h44m01s IOD-DANZIG DM [Riki-Oh(14) vs LARD(20)].dmo",
+	"Inputs": 32332,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "IOD-DANZIG",
+	"MapCRC": 3161973307,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 33276,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "Riki-Oh",
+			"Type": 0,
+			"Team": 1,
+			"Color": 16,
+			"Spectator": 0,
+			"Score": 14,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		}
+	],
+	"Tics": 16165,
+	"StartDateTime": "2026-04-03 23:44:01",
+	"EndDateTime": "2026-04-03 23:54:22",
+	"Duration": "00:10:21",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 16063,
+			"type": "chat",
+			"pid": 1,
+			"message": "GG"
+		},
+		{
+			"tic": 16137,
+			"type": "chat",
+			"pid": 0,
+			"message": "GG"
+		}
+	],
+	"Obituaries": []
+}

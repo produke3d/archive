@@ -1,0 +1,89 @@
+{
+	"Id": "6171eb519a3926602cae038c574cf434db64788920d256de970e6fd40aac440d",
+	"Name": "proDuke(v0.3) 2026.02.03 23h14m09s ICE-WAR DM [REU(0) vs LARD(0) vs ZeChibata(0) vs PaDer(0)].dmo",
+	"Inputs": 1024,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "ICE-WAR",
+	"MapCRC": 2965435096,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 58364,
+	"NetFlagsB": 0,
+	"NetFlagsC": 1,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 256,
+	"StartDateTime": "2026-02-03 23:14:09",
+	"EndDateTime": "2026-02-03 23:14:18",
+	"Duration": "00:00:09",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 88,
+			"type": "chat",
+			"pid": 0,
+			"message": "AHHH SUX"
+		},
+		{
+			"tic": 198,
+			"type": "chat",
+			"pid": 0,
+			"message": "TA, GO LA ENTAO"
+		}
+	],
+	"Obituaries": []
+}

@@ -1,0 +1,73 @@
+{
+	"Id": "b74a50ff442652ffb7fc23cae3484e65a28637c68b6e73ea1aee53ff219107ad",
+	"Name": "proDuke(v0.4) 2026.09.21 20h45m07s E1L2 DM [ZECHIBATA(0) vs REU(0) vs LARD(0)].dmo",
+	"Inputs": 483,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 1,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2725301659,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 508,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 3,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 161,
+	"StartDateTime": "2026-09-21 20:45:07",
+	"EndDateTime": "2026-09-21 20:45:13",
+	"Duration": "00:00:06",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 161,
+			"type": "rts",
+			"pid": 0,
+			"message": "fabio_1.rts:0x03e62f2e:-1"
+		}
+	],
+	"Obituaries": []
+}

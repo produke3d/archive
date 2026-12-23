@@ -1,0 +1,155 @@
+{
+	"Id": "5923fcd20d9d7c7b3f7b445e15529d71c168c5b98b8e1ebea5702ff694282957",
+	"Name": "proDuke(v0.3.1) 2026.06.27 15h55m06s e1l1 DM [UnDeR(4) vs ZE_CHIBATA(3) vs LARD(1) vs reu(6)].dmo",
+	"Inputs": 21636,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 3,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 0,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "UnDeR",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 4,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 3,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "reuhilat0r",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 5409,
+	"StartDateTime": "2026-06-27 15:55:06",
+	"EndDateTime": "2026-06-27 15:58:34",
+	"Duration": "00:03:28",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 379,
+			"type": "chat",
+			"pid": 1,
+			"message": "BORA UM ESQUENTA AQUI?"
+		},
+		{
+			"tic": 1226,
+			"type": "macro",
+			"pid": 0,
+			"message": "Ha ha ha...Wasted!"
+		},
+		{
+			"tic": 1230,
+			"type": "macro",
+			"pid": 0,
+			"message": "Ha ha ha...Wasted!"
+		},
+		{
+			"tic": 1946,
+			"type": "chat",
+			"pid": 3,
+			"message": "KKKKKKK"
+		},
+		{
+			"tic": 3344,
+			"type": "chat",
+			"pid": 2,
+			"message": "TAVA M,ANDO AUDIO PRA "
+		},
+		{
+			"tic": 3370,
+			"type": "chat",
+			"pid": 2,
+			"message": "PADER"
+		},
+		{
+			"tic": 3500,
+			"type": "chat",
+			"pid": 2,
+			"message": "VAMO HOLLY MSM?"
+		},
+		{
+			"tic": 3771,
+			"type": "chat",
+			"pid": 1,
+			"message": "TANTO FAZ"
+		},
+		{
+			"tic": 4803,
+			"type": "chat",
+			"pid": 2,
+			"message": "TODOS CONTRA REU"
+		},
+		{
+			"tic": 4891,
+			"type": "macro",
+			"pid": 1,
+			"message": "HAHHAHAAHAHAAHAHAHAHAHHAHAAAH!!q\u0013"
+		},
+		{
+			"tic": 4977,
+			"type": "macro",
+			"pid": 0,
+			"message": "Ha ha ha...Wasted!"
+		},
+		{
+			"tic": 4981,
+			"type": "macro",
+			"pid": 0,
+			"message": "Ha ha ha...Wasted!"
+		},
+		{
+			"tic": 4995,
+			"type": "chat",
+			"pid": 3,
+			"message": "TOPO"
+		}
+	],
+	"Obituaries": []
+}

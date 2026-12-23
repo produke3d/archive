@@ -1,0 +1,171 @@
+{
+	"Id": "b40380b89d842553e5eddb7d499efbcb3bb7fa90d1dc1d6b30e7cae5692bafe6",
+	"Name": "proDuke(v0.3) 2026.01.29 21h01m14s tdmctf_hollywood DM [ZECHIBATA(0) vs reu(0)].dmo",
+	"Inputs": 4385,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "TDMCTF_HOLLYWOOD",
+	"MapCRC": 3141075630,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 2221,
+	"StartDateTime": "2026-01-29 21:01:14",
+	"EndDateTime": "2026-01-29 21:02:39",
+	"Duration": "00:01:25",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 38,
+			"type": "chat",
+			"pid": 0,
+			"message": "OK TEST"
+		},
+		{
+			"tic": 434,
+			"type": "chat",
+			"pid": 1,
+			"message": "OLHA"
+		},
+		{
+			"tic": 473,
+			"type": "chat",
+			"pid": 1,
+			"message": "TA LISO"
+		},
+		{
+			"tic": 611,
+			"type": "chat",
+			"pid": 0,
+			"message": "BOM"
+		},
+		{
+			"tic": 712,
+			"type": "chat",
+			"pid": 0,
+			"message": "PODEMOS ENTAO JOGAR PARA VER"
+		},
+		{
+			"tic": 827,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAS AQUI PING IGUAL AO SEU"
+		},
+		{
+			"tic": 902,
+			"type": "chat",
+			"pid": 0,
+			"message": "50, 40..."
+		},
+		{
+			"tic": 1101,
+			"type": "chat",
+			"pid": 1,
+			"message": "SURVIVAL?"
+		},
+		{
+			"tic": 1265,
+			"type": "chat",
+			"pid": 0,
+			"message": "PODEMOS VER QUEM VAI MAIS"
+		},
+		{
+			"tic": 1365,
+			"type": "chat",
+			"pid": 0,
+			"message": "NAO TOU MTO A FIM DE COOP HOJE"
+		},
+		{
+			"tic": 1442,
+			"type": "chat",
+			"pid": 0,
+			"message": "QUERIA AQUELES FFA RAPIDOS"
+		},
+		{
+			"tic": 1514,
+			"type": "chat",
+			"pid": 0,
+			"message": "SE POSSIVEL CLARO"
+		},
+		{
+			"tic": 1749,
+			"type": "chat",
+			"pid": 1,
+			"message": "POSSO, SOH Q TERIA Q TER +"
+		},
+		{
+			"tic": 1836,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH Q DEVO DORMIR MAIS CEDO"
+		},
+		{
+			"tic": 1865,
+			"type": "chat",
+			"pid": 1,
+			"message": "A NAO SER Q QUEIRA X1"
+		},
+		{
+			"tic": 1938,
+			"type": "chat",
+			"pid": 0,
+			"message": "SIM VAMOS VER NO GRUPO"
+		},
+		{
+			"tic": 2033,
+			"type": "chat",
+			"pid": 0,
+			"message": "X1 NAO KKKKK"
+		},
+		{
+			"tic": 2109,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKKKK"
+		},
+		{
+			"tic": 2178,
+			"type": "chat",
+			"pid": 0,
+			"message": "AINDA NAO"
+		}
+	],
+	"Obituaries": []
+}

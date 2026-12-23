@@ -1,0 +1,95 @@
+{
+	"Id": "10ad26496df4d36ff0f000f718b62d047863800de378a9cb9696a0efdff96e60",
+	"Name": "proDuke(v0.5) 2026.11.02 16h27m20s HFIOD2 DM [PADER 3.0(0) vs REU(0) vs ZECHIBATA(0) vs LARD(0)].dmo",
+	"Inputs": 1064,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "HFIOD2",
+	"MapCRC": 3450001864,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 508,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PADER 3.0",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 3,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 265,
+	"StartDateTime": "2026-11-02 16:27:20",
+	"EndDateTime": "2026-11-02 16:27:30",
+	"Duration": "00:00:10",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 75,
+			"type": "chat",
+			"pid": 2,
+			"message": "VAI PADER, ESC"
+		},
+		{
+			"tic": 125,
+			"type": "chat",
+			"pid": 2,
+			"message": "SPECTATE GAME"
+		},
+		{
+			"tic": 127,
+			"type": "chat",
+			"pid": 0,
+			"message": "CADE TILES"
+		}
+	],
+	"Obituaries": []
+}

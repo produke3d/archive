@@ -1,0 +1,56 @@
+{
+	"Id": "81d1a73b077efb3c9b309ca91a3b6331fc481babce877e25e99e64c4c40ae407",
+	"Name": "proDuke(v0.3.1) 2026.06.28 21h07m34s e1l1 DM [ZE_CHIBATA(0) vs PadeR(0)].dmo",
+	"Inputs": 244,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 3,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 0,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 3,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PadeR",
+			"Type": 0,
+			"Team": 3,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 122,
+	"StartDateTime": "2026-06-28 21:07:34",
+	"EndDateTime": "2026-06-28 21:07:38",
+	"Duration": "00:00:04",
+	"Finished": false,
+	"Chat": [],
+	"Obituaries": []
+}

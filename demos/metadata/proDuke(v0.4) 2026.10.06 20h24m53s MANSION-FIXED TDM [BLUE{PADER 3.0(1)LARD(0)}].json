@@ -1,0 +1,109 @@
+{
+	"Id": "811750c060493a1d904f410c5b209f13a10b093245b371cb528e00669f29bd80",
+	"Name": "proDuke(v0.4) 2026.10.06 20h24m53s MANSION-FIXED TDM [BLUE{PADER 3.0(1)LARD(0)}].dmo",
+	"Inputs": 2464,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 2,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 201884668,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PADER 3.0",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 4,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 842,
+	"StartDateTime": "2026-10-06 20:24:53",
+	"EndDateTime": "2026-10-06 20:25:25",
+	"Duration": "00:00:32",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 109,
+			"type": "chat",
+			"pid": 2,
+			"message": "ESPERAR 10 SEG"
+		},
+		{
+			"tic": 239,
+			"type": "chat",
+			"pid": 0,
+			"message": "SO SE TENTO REENICIAR"
+		},
+		{
+			"tic": 622,
+			"type": "chat",
+			"pid": 0,
+			"message": "DEN OVO"
+		},
+		{
+			"tic": 727,
+			"type": "chat",
+			"pid": 1,
+			"message": "BOM GG"
+		},
+		{
+			"tic": 749,
+			"type": "chat",
+			"pid": 0,
+			"message": "VOPU REENICIAR"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 526,
+			"pid": 1,
+			"kid": 0,
+			"type": 3,
+			"frozen": 0,
+			"sect": 62,
+			"x": 5169,
+			"y": -2139,
+			"z": -20497
+		}
+	]
+}

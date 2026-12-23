@@ -1,0 +1,153 @@
+{
+	"Id": "3fd62d51fc7602ddd83e25ccd25c1adc62a042e4060415e1a12a8cb168869d6a",
+	"Name": "proDuke(v0.4) 2026.06.26 16h55m15s HFIOD2 DM [ZE_CHIBATA(0) vs reu(0)].dmo",
+	"Inputs": 1560,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 3,
+	"Mode": 0,
+	"Map": "HFIOD2",
+	"MapCRC": 3450001864,
+	"ScoreLimit": 10,
+	"TimeLimit": 10,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 0,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 780,
+	"StartDateTime": "2026-06-26 16:55:15",
+	"EndDateTime": "2026-06-26 16:55:45",
+	"Duration": "00:00:30",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 130,
+			"type": "chat",
+			"pid": 1,
+			"message": "VO MANDAR UM BOLSONARO"
+		},
+		{
+			"tic": 174,
+			"type": "chat",
+			"pid": 0,
+			"message": "OK"
+		},
+		{
+			"tic": 244,
+			"type": "rts",
+			"pid": 1,
+			"message": "bolsonaro_0.rts:0x57ca5e20:3"
+		},
+		{
+			"tic": 334,
+			"type": "chat",
+			"pid": 1,
+			"message": "OUVIU AI?"
+		},
+		{
+			"tic": 347,
+			"type": "chat",
+			"pid": 0,
+			"message": "NAO TRAVOU NADA"
+		},
+		{
+			"tic": 369,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKK"
+		},
+		{
+			"tic": 408,
+			"type": "chat",
+			"pid": 0,
+			"message": "CANALHAS!"
+		},
+		{
+			"tic": 413,
+			"type": "rts",
+			"pid": 1,
+			"message": "bolsonaro_0.rts:0x57ca5e20:3"
+		},
+		{
+			"tic": 452,
+			"type": "rts",
+			"pid": 1,
+			"message": "bolsonaro_0.rts:0x57ca5e20:3"
+		},
+		{
+			"tic": 471,
+			"type": "rts",
+			"pid": 1,
+			"message": "bolsonaro_0.rts:0x57ca5e20:3"
+		},
+		{
+			"tic": 502,
+			"type": "rts",
+			"pid": 1,
+			"message": "bolsonaro_0.rts:0x57ca5e20:2"
+		},
+		{
+			"tic": 570,
+			"type": "rts",
+			"pid": 1,
+			"message": "bolsonaro_0.rts:0x57ca5e20:1"
+		},
+		{
+			"tic": 625,
+			"type": "rts",
+			"pid": 1,
+			"message": "bolsonaro_0.rts:0x57ca5e20:0"
+		},
+		{
+			"tic": 675,
+			"type": "rts",
+			"pid": 1,
+			"message": "bolsonaro_0.rts:0x57ca5e20:-1"
+		},
+		{
+			"tic": 725,
+			"type": "rts",
+			"pid": 1,
+			"message": "bolsonaro_0.rts:0x57ca5e20:4"
+		},
+		{
+			"tic": 778,
+			"type": "rts",
+			"pid": 0,
+			"message": "goku_0.rts:0xb8d463b3:-1"
+		}
+	],
+	"Obituaries": []
+}

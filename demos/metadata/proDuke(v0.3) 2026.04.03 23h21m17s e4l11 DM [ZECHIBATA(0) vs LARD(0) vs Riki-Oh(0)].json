@@ -1,0 +1,73 @@
+{
+	"Id": "6585b52c6112c4fc8873598ee5abd5575d72e6813cef405e9d934ce36eafe57d",
+	"Name": "proDuke(v0.3) 2026.04.03 23h21m17s e4l11 DM [ZECHIBATA(0) vs LARD(0) vs Riki-Oh(0)].dmo",
+	"Inputs": 450,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 3,
+	"Level": 10,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 3848014213,
+	"ScoreLimit": 10,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 559100,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "Riki-Oh",
+			"Type": 0,
+			"Team": 1,
+			"Color": 16,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 150,
+	"StartDateTime": "2026-04-03 23:21:17",
+	"EndDateTime": "2026-04-03 23:21:22",
+	"Duration": "00:00:05",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 114,
+			"type": "chat",
+			"pid": 0,
+			"message": "PROBLEM IS SUBMARINE CABLE"
+		}
+	],
+	"Obituaries": []
+}

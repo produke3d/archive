@@ -1,0 +1,215 @@
+{
+	"Id": "1b7eec98e3d2d3a5fa27e3c6ee77cdb57ddea59519d4bef7422171c55e48dbad",
+	"Name": "proDuke(v0.3) 2026.02.05 22h49m09s tdmctf_hollywood TDM [BLUE{ZeChibata(3)reu(1)} vs RED{LARD(1)PaDer(0)}].dmo",
+	"Inputs": 19196,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 2,
+	"Map": "TDMCTF_HOLLYWOOD",
+	"MapCRC": 3141075630,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 201884668,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 3,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		}
+	],
+	"Tics": 4799,
+	"StartDateTime": "2026-02-05 22:49:09",
+	"EndDateTime": "2026-02-05 22:52:13",
+	"Duration": "00:03:04",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 1245,
+			"type": "chat",
+			"pid": 2,
+			"message": "PORRA ZE"
+		},
+		{
+			"tic": 1275,
+			"type": "chat",
+			"pid": 2,
+			"message": ""
+		},
+		{
+			"tic": 1455,
+			"type": "macro",
+			"pid": 1,
+			"message": "LARD: Se nao tiver TRIPs eu naoj\n"
+		},
+		{
+			"tic": 2666,
+			"type": "chat",
+			"pid": 2,
+			"message": "PORRA HJ N TO PRO JOGO JA VI "
+		},
+		{
+			"tic": 2698,
+			"type": "chat",
+			"pid": 2,
+			"message": "TD"
+		},
+		{
+			"tic": 3114,
+			"type": "chat",
+			"pid": 2,
+			"message": "VOU SAIR PERDI ATE TESAO"
+		},
+		{
+			"tic": 3246,
+			"type": "chat",
+			"pid": 1,
+			"message": "EITA PADER"
+		},
+		{
+			"tic": 3446,
+			"type": "chat",
+			"pid": 0,
+			"message": "AI EH FODA"
+		},
+		{
+			"tic": 3651,
+			"type": "chat",
+			"pid": 1,
+			"message": "BORA MANSION"
+		},
+		{
+			"tic": 3747,
+			"type": "chat",
+			"pid": 2,
+			"message": "ZE ESTOU IGUAL VC NA VIDA REAL"
+		},
+		{
+			"tic": 3904,
+			"type": "chat",
+			"pid": 1,
+			"message": "CARA"
+		},
+		{
+			"tic": 3972,
+			"type": "chat",
+			"pid": 3,
+			"message": "KKKKKKKKK"
+		},
+		{
+			"tic": 3994,
+			"type": "chat",
+			"pid": 1,
+			"message": "AS VEZES A GENTE"
+		},
+		{
+			"tic": 4028,
+			"type": "chat",
+			"pid": 1,
+			"message": "COMECA MAL"
+		},
+		{
+			"tic": 4098,
+			"type": "chat",
+			"pid": 1,
+			"message": "DAI AJEITA COM O TEMPO"
+		},
+		{
+			"tic": 4150,
+			"type": "chat",
+			"pid": 1,
+			"message": "RESPIRA UM POUCO"
+		},
+		{
+			"tic": 4208,
+			"type": "chat",
+			"pid": 1,
+			"message": "OU JOGA MIS TARDE"
+		},
+		{
+			"tic": 4278,
+			"type": "chat",
+			"pid": 1,
+			"message": "OU VAMOS OUTRA FASE"
+		},
+		{
+			"tic": 4509,
+			"type": "macro",
+			"pid": 1,
+			"message": "HAHHAHAAHAHAAHAHAHAHAHHAHAAAH!!£\u0011"
+		},
+		{
+			"tic": 4515,
+			"type": "macro",
+			"pid": 1,
+			"message": "HAHHAHAAHAHAAHAHAHAHAHHAHAAAH!!§\u0011"
+		},
+		{
+			"tic": 4519,
+			"type": "macro",
+			"pid": 1,
+			"message": "HAHHAHAAHAHAAHAHAHAHAHHAHAAAH!!¬\u0011"
+		},
+		{
+			"tic": 4524,
+			"type": "macro",
+			"pid": 1,
+			"message": "HAHHAHAAHAHAAHAHAHAHAHHAHAAAH!!³\u0011"
+		},
+		{
+			"tic": 4531,
+			"type": "macro",
+			"pid": 1,
+			"message": "HAHHAHAAHAHAAHAHAHAHAHHAHAAAH!!!!"
+		}
+	],
+	"Obituaries": []
+}

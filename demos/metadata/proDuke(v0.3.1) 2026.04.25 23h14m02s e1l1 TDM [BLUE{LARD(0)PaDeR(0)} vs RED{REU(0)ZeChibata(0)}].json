@@ -1,0 +1,197 @@
+{
+	"Id": "037bfd4b22968a8e9ec4c3a97f41a864900501a11c596e09f91cf468490a31e2",
+	"Name": "proDuke(v0.3.1) 2026.04.25 23h14m02s e1l1 TDM [BLUE{LARD(0)PaDeR(0)} vs RED{REU(0)ZeChibata(0)}].dmo",
+	"Inputs": 5764,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 2,
+	"Mode": 2,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 2147324,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 1441,
+	"StartDateTime": "2026-04-25 23:14:02",
+	"EndDateTime": "2026-04-25 23:14:57",
+	"Duration": "00:00:55",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 65,
+			"type": "chat",
+			"pid": 3,
+			"message": "VALENDO"
+		},
+		{
+			"tic": 168,
+			"type": "chat",
+			"pid": 2,
+			"message": "Q TA ACONTENCENDO"
+		},
+		{
+			"tic": 237,
+			"type": "chat",
+			"pid": 2,
+			"message": "TA LOCO"
+		},
+		{
+			"tic": 279,
+			"type": "chat",
+			"pid": 3,
+			"message": "VAMOS UMA NA NORMALK"
+		},
+		{
+			"tic": 392,
+			"type": "chat",
+			"pid": 3,
+			"message": "E UMA NA DUPLA HOLLY"
+		},
+		{
+			"tic": 393,
+			"type": "chat",
+			"pid": 0,
+			"message": "SO LER PADER"
+		},
+		{
+			"tic": 404,
+			"type": "chat",
+			"pid": 2,
+			"message": "PARA GENTE]\\"
+		},
+		{
+			"tic": 421,
+			"type": "chat",
+			"pid": 0,
+			"message": "GO"
+		},
+		{
+			"tic": 602,
+			"type": "chat",
+			"pid": 2,
+			"message": "Q LE O Q"
+		},
+		{
+			"tic": 672,
+			"type": "chat",
+			"pid": 0,
+			"message": "O CHAT"
+		},
+		{
+			"tic": 685,
+			"type": "chat",
+			"pid": 1,
+			"message": "G OG OGO GO"
+		},
+		{
+			"tic": 709,
+			"type": "chat",
+			"pid": 0,
+			"message": "GOGOGO"
+		},
+		{
+			"tic": 778,
+			"type": "chat",
+			"pid": 3,
+			"message": "EH Q ESTAVAMOS DECIDINDO"
+		},
+		{
+			"tic": 822,
+			"type": "chat",
+			"pid": 2,
+			"message": "MUDA 5 VEZES E TENHJO Q LER"
+		},
+		{
+			"tic": 860,
+			"type": "chat",
+			"pid": 3,
+			"message": "VAI SER HOLLY NORAL"
+		},
+		{
+			"tic": 934,
+			"type": "chat",
+			"pid": 3,
+			"message": "DEPOIS DUPLA HOLLY"
+		},
+		{
+			"tic": 1009,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH O MINIMO"
+		},
+		{
+			"tic": 1146,
+			"type": "chat",
+			"pid": 1,
+			"message": "GOL"
+		},
+		{
+			"tic": 1229,
+			"type": "chat",
+			"pid": 2,
+			"message": "QUERO JOGA N QUERO LE"
+		},
+		{
+			"tic": 1354,
+			"type": "chat",
+			"pid": 2,
+			"message": "SE QUERO LE VOU LER LIVRO"
+		}
+	],
+	"Obituaries": []
+}

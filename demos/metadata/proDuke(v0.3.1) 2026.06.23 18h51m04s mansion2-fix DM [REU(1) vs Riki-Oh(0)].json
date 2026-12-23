@@ -1,0 +1,79 @@
+{
+	"Id": "9b92ce0dd8bb32d315ad38cf703be553248b6fd8a39a99a5b8ea8c702b094297",
+	"Name": "proDuke(v0.3.1) 2026.06.23 18h51m04s mansion2-fix DM [REU(1) vs Riki-Oh(0)].dmo",
+	"Inputs": 44130,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MANSION2-FIX",
+	"MapCRC": 2858509641,
+	"ScoreLimit": 10,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "Riki-Oh",
+			"Type": 0,
+			"Team": 1,
+			"Color": 16,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": -68,
+			"Name": "\u0006\u0003\u001a2ü?#\"'ì\u0004\n\f\u00108",
+			"Type": 7,
+			"Team": -16,
+			"Color": 32,
+			"Spectator": 5,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 971,
+	"StartDateTime": "2026-06-23 18:51:04",
+	"EndDateTime": "2026-06-23 18:51:41",
+	"Duration": "00:00:37",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 568,
+			"type": "chat",
+			"pid": 1,
+			"message": "IM OUTSIDE"
+		},
+		{
+			"tic": 617,
+			"type": "chat",
+			"pid": 1,
+			"message": "KILL ME"
+		}
+	],
+	"Obituaries": []
+}

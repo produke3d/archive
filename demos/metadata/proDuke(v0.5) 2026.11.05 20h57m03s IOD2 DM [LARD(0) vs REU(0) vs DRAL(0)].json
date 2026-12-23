@@ -1,0 +1,127 @@
+{
+	"Id": "9093429c42176aa1787bdff0d8d5e13aa711ae4f0fd4a3e4785ca91cc9f42bc4",
+	"Name": "proDuke(v0.5) 2026.11.05 20h57m03s IOD2 DM [LARD(0) vs REU(0) vs DRAL(0)].dmo",
+	"Inputs": 2943,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "IOD2",
+	"MapCRC": 2973208575,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 115580,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 641,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 3,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "DRAL",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 981,
+	"StartDateTime": "2026-11-05 20:57:03",
+	"EndDateTime": "2026-11-05 20:57:40",
+	"Duration": "00:00:37",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 174,
+			"type": "chat",
+			"pid": 1,
+			"message": "BOM"
+		},
+		{
+			"tic": 264,
+			"type": "chat",
+			"pid": 1,
+			"message": "A ORDEM ALI TA CORRETA"
+		},
+		{
+			"tic": 343,
+			"type": "chat",
+			"pid": 1,
+			"message": "0 1 2"
+		},
+		{
+			"tic": 370,
+			"type": "chat",
+			"pid": 1,
+			"message": "BLZ"
+		},
+		{
+			"tic": 444,
+			"type": "chat",
+			"pid": 1,
+			"message": "PQ EHG A PRIMEIRA"
+		},
+		{
+			"tic": 471,
+			"type": "chat",
+			"pid": 1,
+			"message": "APRTIDA"
+		},
+		{
+			"tic": 619,
+			"type": "chat",
+			"pid": 1,
+			"message": "ENTAO EH A ORDEM PADRAO"
+		},
+		{
+			"tic": 642,
+			"type": "chat",
+			"pid": 1,
+			"message": "AGORA"
+		},
+		{
+			"tic": 704,
+			"type": "chat",
+			"pid": 1,
+			"message": "VOU COMECAR UMA NOVA"
+		},
+		{
+			"tic": 757,
+			"type": "chat",
+			"pid": 1,
+			"message": "VM VER SE MUDA"
+		}
+	],
+	"Obituaries": []
+}

@@ -1,0 +1,81 @@
+{
+	"Id": "58ea99d1e4a2cc8d74f4f02729704eac717c0a4882db7ff8c255a0c28772615c",
+	"Name": "proDuke(v0.3.1) 2026.04.11 15h51m32s iod2 DM [Riki-Oh(10) vs ZECHIBATA(0)].dmo",
+	"Inputs": 16920,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "IOD2",
+	"MapCRC": 2973208575,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "Riki-Oh",
+			"Type": 0,
+			"Team": 1,
+			"Color": 16,
+			"Spectator": 0,
+			"Score": 10,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 8460,
+	"StartDateTime": "2026-04-11 15:51:32",
+	"EndDateTime": "2026-04-11 15:56:57",
+	"Duration": "00:05:25",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 8217,
+			"type": "chat",
+			"pid": 1,
+			"message": "OK 10"
+		},
+		{
+			"tic": 8285,
+			"type": "chat",
+			"pid": 1,
+			"message": "YOU WON"
+		},
+		{
+			"tic": 8330,
+			"type": "chat",
+			"pid": 1,
+			"message": "NAOTHER LEVEL"
+		},
+		{
+			"tic": 8376,
+			"type": "chat",
+			"pid": 0,
+			"message": "AIGHT"
+		}
+	],
+	"Obituaries": []
+}

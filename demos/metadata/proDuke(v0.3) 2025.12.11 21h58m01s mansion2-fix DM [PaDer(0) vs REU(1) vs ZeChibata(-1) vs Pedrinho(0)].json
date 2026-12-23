@@ -1,0 +1,155 @@
+{
+	"Id": "73a3772cb5a93de6f9dad328467e8eae3cff462471b36ff122e123c516a846b9",
+	"Name": "proDuke(v0.3) 2025.12.11 21h58m01s mansion2-fix DM [PaDer(0) vs REU(1) vs ZeChibata(-1) vs Pedrinho(0)].dmo",
+	"Inputs": 6680,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "MANSION2-FIX",
+	"MapCRC": 2858509641,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 484348,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 7,
+			"Color": 14,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": -1,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "Pedrinho",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 1670,
+	"StartDateTime": "2025-12-11 21:58:01",
+	"EndDateTime": "2025-12-11 21:59:05",
+	"Duration": "00:01:04",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 937,
+			"type": "chat",
+			"pid": 3,
+			"message": "PQP"
+		},
+		{
+			"tic": 957,
+			"type": "chat",
+			"pid": 1,
+			"message": "MAS Q PORRA"
+		},
+		{
+			"tic": 961,
+			"type": "chat",
+			"pid": 0,
+			"message": "ETA"
+		},
+		{
+			"tic": 1071,
+			"type": "chat",
+			"pid": 1,
+			"message": "PQ ISSO"
+		},
+		{
+			"tic": 1134,
+			"type": "chat",
+			"pid": 3,
+			"message": "NEM TA COM A FLAG"
+		},
+		{
+			"tic": 1138,
+			"type": "chat",
+			"pid": 2,
+			"message": "EH NA PRIMEIRA MORTE"
+		},
+		{
+			"tic": 1192,
+			"type": "chat",
+			"pid": 0,
+			"message": "RESPAW"
+		},
+		{
+			"tic": 1221,
+			"type": "chat",
+			"pid": 2,
+			"message": "IRA O FORCE RESAPWN"
+		},
+		{
+			"tic": 1259,
+			"type": "chat",
+			"pid": 2,
+			"message": "TIRA"
+		},
+		{
+			"tic": 1298,
+			"type": "chat",
+			"pid": 2,
+			"message": "EITA"
+		},
+		{
+			"tic": 1431,
+			"type": "chat",
+			"pid": 0,
+			"message": "TIRA "
+		},
+		{
+			"tic": 1468,
+			"type": "chat",
+			"pid": 3,
+			"message": "VO TIRAR"
+		},
+		{
+			"tic": 1569,
+			"type": "chat",
+			"pid": 0,
+			"message": ""
+		}
+	],
+	"Obituaries": []
+}

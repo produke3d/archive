@@ -1,0 +1,107 @@
+{
+	"Id": "1b7569bd0b34125f1e946d65eb616e01f68d10473235b340c5395b87c58cbb08",
+	"Name": "proDuke(v0.3.1) 2026.06.08 21h41m48s MANSION-FIXED DM [LARD(0) vs PaDeR(0) vs reu(0) vs ZECHIBATA(0)].dmo",
+	"Inputs": 2668,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 50172,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 667,
+	"StartDateTime": "2026-06-08 21:41:48",
+	"EndDateTime": "2026-06-08 21:42:13",
+	"Duration": "00:00:25",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 252,
+			"type": "chat",
+			"pid": 1,
+			"message": "CHEGA DESSA MERDA SO BO "
+		},
+		{
+			"tic": 343,
+			"type": "macro",
+			"pid": 3,
+			"message": "HAHHAHAAHAHAAHAHAHAHAHHAHAAAH!!d\u0001"
+		},
+		{
+			"tic": 356,
+			"type": "chat",
+			"pid": 1,
+			"message": "FFA SUX DEMAIS"
+		},
+		{
+			"tic": 380,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKKKKKKKK"
+		},
+		{
+			"tic": 431,
+			"type": "chat",
+			"pid": 2,
+			"message": "VAMO 2X2"
+		}
+	],
+	"Obituaries": []
+}

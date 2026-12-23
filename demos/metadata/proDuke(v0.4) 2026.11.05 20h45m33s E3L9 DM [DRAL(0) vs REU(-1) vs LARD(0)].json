@@ -1,0 +1,163 @@
+{
+	"Id": "7b79dce3c06f35b2e196524be695732e76602b20d36a8f28ab4351779c2eeeaa",
+	"Name": "proDuke(v0.4) 2026.11.05 20h45m33s E3L9 DM [DRAL(0) vs REU(-1) vs LARD(0)].dmo",
+	"Inputs": 5352,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 2,
+	"Level": 8,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2985045209,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 115580,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 641,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "DRAL",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": -1,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 2145,
+	"StartDateTime": "2026-11-05 20:45:33",
+	"EndDateTime": "2026-11-05 20:46:55",
+	"Duration": "00:01:22",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 133,
+			"type": "chat",
+			"pid": 1,
+			"message": "TEM QSER GRAND KKK"
+		},
+		{
+			"tic": 246,
+			"type": "chat",
+			"pid": 2,
+			"message": "EH KKK"
+		},
+		{
+			"tic": 499,
+			"type": "chat",
+			"pid": 1,
+			"message": "BLZ TO COM 50"
+		},
+		{
+			"tic": 567,
+			"type": "chat",
+			"pid": 2,
+			"message": "VO ATIRAR NO DRAL E QUITAR"
+		},
+		{
+			"tic": 685,
+			"type": "chat",
+			"pid": 1,
+			"message": "ATIRA EM MIM"
+		},
+		{
+			"tic": 823,
+			"type": "chat",
+			"pid": 1,
+			"message": "VAI DO OUTRO LADO E ATIRA"
+		},
+		{
+			"tic": 1294,
+			"type": "chat",
+			"pid": 0,
+			"message": "-1"
+		},
+		{
+			"tic": 1330,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKK"
+		},
+		{
+			"tic": 1405,
+			"type": "chat",
+			"pid": 1,
+			"message": "E A RPG"
+		},
+		{
+			"tic": 1449,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKK"
+		},
+		{
+			"tic": 1508,
+			"type": "chat",
+			"pid": 1,
+			"message": "Q NUNCA APARECE"
+		},
+		{
+			"tic": 1532,
+			"type": "chat",
+			"pid": 1,
+			"message": "FODA"
+		},
+		{
+			"tic": 1711,
+			"type": "chat",
+			"pid": 0,
+			"message": "CARAIO"
+		},
+		{
+			"tic": 2098,
+			"type": "chat",
+			"pid": 1,
+			"message": "EH N SEI"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 1217,
+			"pid": 1,
+			"kid": 1,
+			"type": 88,
+			"frozen": 0,
+			"sect": 12,
+			"x": -4955,
+			"y": 33943,
+			"z": -1185
+		}
+	]
+}

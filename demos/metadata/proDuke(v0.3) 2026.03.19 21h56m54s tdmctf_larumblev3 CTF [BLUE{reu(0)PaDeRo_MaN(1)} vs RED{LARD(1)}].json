@@ -1,0 +1,301 @@
+{
+	"Id": "98b0ba979f01a5810cd21d7ab70eb436bd8bced549133754b384fc03480d87c3",
+	"Name": "proDuke(v0.3) 2026.03.19 21h56m54s tdmctf_larumblev3 CTF [BLUE{reu(0)PaDeRo_MaN(1)} vs RED{LARD(1)}].dmo",
+	"Inputs": 21927,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 3,
+	"Map": "TDMCTF_LARUMBLEV3",
+	"MapCRC": 880318076,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 8389628,
+	"NetFlagsB": 2,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PaDeRo_MaN",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		}
+	],
+	"Tics": 7309,
+	"StartDateTime": "2026-03-19 21:56:54",
+	"EndDateTime": "2026-03-19 22:01:35",
+	"Duration": "00:04:41",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 190,
+			"type": "chat",
+			"pid": 0,
+			"message": "VOLTANDO OQ EU IA DIZENDO"
+		},
+		{
+			"tic": 253,
+			"type": "chat",
+			"pid": 0,
+			"message": "ESSE AQUI"
+		},
+		{
+			"tic": 310,
+			"type": "chat",
+			"pid": 0,
+			"message": "A FLAG TA NO TELAO"
+		},
+		{
+			"tic": 476,
+			"type": "chat",
+			"pid": 0,
+			"message": "SE NAO BLOQUEAR"
+		},
+		{
+			"tic": 519,
+			"type": "chat",
+			"pid": 0,
+			"message": "O USO DE JET"
+		},
+		{
+			"tic": 659,
+			"type": "chat",
+			"pid": 0,
+			"message": "SERIA FODA"
+		},
+		{
+			"tic": 769,
+			"type": "chat",
+			"pid": 0,
+			"message": "PQ SERIA SOHJ VOAR"
+		},
+		{
+			"tic": 827,
+			"type": "chat",
+			"pid": 0,
+			"message": "DE UM LADO PRO OUTRO"
+		},
+		{
+			"tic": 921,
+			"type": "chat",
+			"pid": 0,
+			"message": "ENTAO"
+		},
+		{
+			"tic": 971,
+			"type": "chat",
+			"pid": 0,
+			"message": "TEM 2 OPCOES"
+		},
+		{
+			"tic": 1127,
+			"type": "chat",
+			"pid": 0,
+			"message": "1 - USA ESSA FLAG"
+		},
+		{
+			"tic": 1256,
+			"type": "chat",
+			"pid": 0,
+			"message": "Q AO MENOS PRA ENTREGAR"
+		},
+		{
+			"tic": 1281,
+			"type": "chat",
+			"pid": 0,
+			"message": "A FLAG"
+		},
+		{
+			"tic": 1318,
+			"type": "chat",
+			"pid": 0,
+			"message": "NAO TEM JET"
+		},
+		{
+			"tic": 1345,
+			"type": "chat",
+			"pid": 0,
+			"message": "OU"
+		},
+		{
+			"tic": 1452,
+			"type": "chat",
+			"pid": 0,
+			"message": "2- TIRAR O JET DO MAP"
+		},
+		{
+			"tic": 1585,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAS LA RUMBLE"
+		},
+		{
+			"tic": 1621,
+			"type": "chat",
+			"pid": 0,
+			"message": "SEM JET"
+		},
+		{
+			"tic": 1677,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH ESQUISITO"
+		},
+		{
+			"tic": 1740,
+			"type": "chat",
+			"pid": 2,
+			"message": "S"
+		},
+		{
+			"tic": 2067,
+			"type": "chat",
+			"pid": 0,
+			"message": "ENBFIM"
+		},
+		{
+			"tic": 2167,
+			"type": "chat",
+			"pid": 0,
+			"message": "TALVEZ NEM SEJA UM MAPA BOM"
+		},
+		{
+			"tic": 2197,
+			"type": "chat",
+			"pid": 0,
+			"message": "DE CTF"
+		},
+		{
+			"tic": 2248,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAS EH A VIDA"
+		},
+		{
+			"tic": 3717,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH+\u0012"
+		},
+		{
+			"tic": 4651,
+			"type": "chat",
+			"pid": 0,
+			"message": "A OUTLIEN TA BUGADA"
+		},
+		{
+			"tic": 4682,
+			"type": "chat",
+			"pid": 0,
+			"message": "FODA"
+		},
+		{
+			"tic": 4737,
+			"type": "chat",
+			"pid": 2,
+			"message": "EH"
+		},
+		{
+			"tic": 4916,
+			"type": "chat",
+			"pid": 2,
+			"message": "MAS TA FIXED NA VERSAO NOVA"
+		},
+		{
+			"tic": 4939,
+			"type": "chat",
+			"pid": 0,
+			"message": "Q BOM Q NAO LANCEI KKKKKKKK"
+		},
+		{
+			"tic": 4943,
+			"type": "chat",
+			"pid": 2,
+			"message": "ALIAS"
+		},
+		{
+			"tic": 5054,
+			"type": "chat",
+			"pid": 2,
+			"message": "MANDAMO ERRADO PRO PAFT"
+		},
+		{
+			"tic": 5118,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKK"
+		},
+		{
+			"tic": 5359,
+			"type": "chat",
+			"pid": 0,
+			"message": "TRABALHO INFINITO"
+		},
+		{
+			"tic": 5378,
+			"type": "chat",
+			"pid": 0,
+			"message": "FODA"
+		},
+		{
+			"tic": 5897,
+			"type": "chat",
+			"pid": 2,
+			"message": "BOM VAMO UM FFA"
+		},
+		{
+			"tic": 6003,
+			"type": "chat",
+			"pid": 0,
+			"message": "TA"
+		},
+		{
+			"tic": 6044,
+			"type": "chat",
+			"pid": 1,
+			"message": "SIM VAMO JOGA"
+		},
+		{
+			"tic": 6434,
+			"type": "chat",
+			"pid": 0,
+			"message": "MUDA AI"
+		}
+	],
+	"Obituaries": []
+}

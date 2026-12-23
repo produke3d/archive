@@ -1,0 +1,107 @@
+{
+	"Id": "e44c9f642465af0790f523160067b3001df43e7612f61a0a108099131dfd6c6a",
+	"Name": "proDuke(v0.3.1) 2026.06.07 21h49m51s tdmctf_mansion CTF [BLUE{ZeChibata(0)REU(0)}].dmo",
+	"Inputs": 3567,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 3,
+	"Map": "TDMCTF_MANSION",
+	"MapCRC": 64486710,
+	"ScoreLimit": 5,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 33788,
+	"NetFlagsB": 4,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 998,
+	"StartDateTime": "2026-06-07 21:49:51",
+	"EndDateTime": "2026-06-07 21:50:29",
+	"Duration": "00:00:38",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 315,
+			"type": "chat",
+			"pid": 2,
+			"message": "PRA TDM AQUI EH RUIM"
+		},
+		{
+			"tic": 410,
+			"type": "chat",
+			"pid": 2,
+			"message": "AH FOI CTF MSM"
+		},
+		{
+			"tic": 423,
+			"type": "chat",
+			"pid": 3,
+			"message": "PERAI"
+		},
+		{
+			"tic": 546,
+			"type": "chat",
+			"pid": 3,
+			"message": "ESQUECI 1 COISA"
+		},
+		{
+			"tic": 805,
+			"type": "chat",
+			"pid": 2,
+			"message": "TA ARRUMAE"
+		}
+	],
+	"Obituaries": []
+}

@@ -1,0 +1,157 @@
+{
+	"Id": "0de64cb85f33075e141049f5692693c79c1e8f1868b93ead56a0a2a364bc769b",
+	"Name": "proDuke(v0.3) 2026.03.11 21h26m48s tdmctf_ssl2 TLMS [BLUE{REU(-X-)}].dmo",
+	"Inputs": 8338,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 8,
+	"Map": "TDMCTF_SSL2",
+	"MapCRC": 4157264310,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 3,
+	"NetFlagsA": 201884668,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "lard",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": -1,
+			"Winner": false
+		}
+	],
+	"Tics": 2864,
+	"StartDateTime": "2026-03-11 21:26:48",
+	"EndDateTime": "2026-03-11 21:28:38",
+	"Duration": "00:01:50",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 54,
+			"type": "chat",
+			"pid": 2,
+			"message": "DESALINHOU"
+		},
+		{
+			"tic": 90,
+			"type": "chat",
+			"pid": 2,
+			"message": "O TEXTO"
+		},
+		{
+			"tic": 123,
+			"type": "chat",
+			"pid": 2,
+			"message": "ESQUISITO"
+		},
+		{
+			"tic": 153,
+			"type": "chat",
+			"pid": 1,
+			"message": "ONDE"
+		},
+		{
+			"tic": 173,
+			"type": "chat",
+			"pid": 2,
+			"message": "DO BLUE WINS"
+		},
+		{
+			"tic": 261,
+			"type": "chat",
+			"pid": 1,
+			"message": "N VI"
+		},
+		{
+			"tic": 360,
+			"type": "chat",
+			"pid": 2,
+			"message": "AQUI APARECEU ZUADO"
+		},
+		{
+			"tic": 976,
+			"type": "chat",
+			"pid": 0,
+			"message": "DEPENDE DA RESOLUCAO TALVEZ"
+		},
+		{
+			"tic": 2227,
+			"type": "chat",
+			"pid": 2,
+			"message": "Q MERDA"
+		},
+		{
+			"tic": 2261,
+			"type": "chat",
+			"pid": 2,
+			"message": "TA TORTO"
+		},
+		{
+			"tic": 2284,
+			"type": "chat",
+			"pid": 1,
+			"message": "AQUI TA CERTO"
+		},
+		{
+			"tic": 2329,
+			"type": "chat",
+			"pid": 2,
+			"message": "DESALINHADO"
+		},
+		{
+			"tic": 2432,
+			"type": "chat",
+			"pid": 1,
+			"message": "PRINTA AI"
+		},
+		{
+			"tic": 2468,
+			"type": "chat",
+			"pid": 2,
+			"message": "NAO SEI PQ"
+		},
+		{
+			"tic": 2660,
+			"type": "chat",
+			"pid": 1,
+			"message": "VO MANDAR NO ZAP"
+		}
+	],
+	"Obituaries": []
+}

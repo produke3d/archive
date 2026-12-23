@@ -1,0 +1,89 @@
+{
+	"Id": "d40de182265a8367aa3e579d769a8071750fcb75b51d217ecc02b53ab2ab3c1d",
+	"Name": "proDuke(v0.3) 2025.10.27 23h07m50s e1l1 DM [Pedrinho(0) vs reu(0) vs ZECHIBATA(0) vs Annihilat0r(0) vs].dmo",
+	"Inputs": 1884,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 4227858452,
+	"ScoreLimit": 19,
+	"TimeLimit": 14,
+	"ExtraLives": 0,
+	"NetFlagsA": 1,
+	"NetFlagsB": 0,
+	"NetFlagsC": 1,
+	"WeapFlags": 1,
+	"InvFlags": 0,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "Pedrinho",
+			"Type": 0,
+			"Team": 5,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 7,
+			"Color": 14,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 7,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "Annihilat0r",
+			"Type": 0,
+			"Team": 4,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 470,
+	"StartDateTime": "2025-10-27 23:07:50",
+	"EndDateTime": "2025-10-27 23:08:08",
+	"Duration": "00:00:18",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 151,
+			"type": "chat",
+			"pid": 2,
+			"message": "SO PQ EU TAV GANHANDO"
+		},
+		{
+			"tic": 179,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKK"
+		}
+	],
+	"Obituaries": []
+}

@@ -1,0 +1,201 @@
+{
+	"Id": "9deab10d2bce088c4d6d046d68c6b39f9265c28d814c892471a0cb54c8112d01",
+	"Name": "proDuke(v0.4) 2026.12.19 13h11m57s MANSION-FIXED DM [^_UNDER_^(0) vs LARD(3) vs REU(6)].dmo",
+	"Inputs": 16518,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 1,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 33788,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "^|UNDER|^",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 3,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 6,
+			"Winner": false
+		}
+	],
+	"Tics": 5506,
+	"StartDateTime": "2026-12-19 13:11:57",
+	"EndDateTime": "2026-12-19 13:15:28",
+	"Duration": "00:03:31",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 5506,
+			"type": "chat",
+			"pid": 1,
+			"message": "PUTA MERDA"
+		},
+		{
+			"tic": 5506,
+			"type": "chat",
+			"pid": 1,
+			"message": "TA MFODA"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 678,
+			"pid": 0,
+			"kid": 2,
+			"type": 3,
+			"frozen": 0,
+			"sect": 72,
+			"x": -3165,
+			"y": 3014,
+			"z": -1194
+		},
+		{
+			"tic": 717,
+			"pid": 0,
+			"kid": 1,
+			"type": 9,
+			"frozen": 0,
+			"sect": 226,
+			"x": 13618,
+			"y": 10943,
+			"z": -1216
+		},
+		{
+			"tic": 1908,
+			"pid": 0,
+			"kid": 2,
+			"type": 3,
+			"frozen": 0,
+			"sect": 72,
+			"x": 2406,
+			"y": 4714,
+			"z": -8370
+		},
+		{
+			"tic": 2131,
+			"pid": 1,
+			"kid": 2,
+			"type": 3,
+			"frozen": 0,
+			"sect": 72,
+			"x": 4108,
+			"y": -3596,
+			"z": 512
+		},
+		{
+			"tic": 3532,
+			"pid": 2,
+			"kid": 1,
+			"type": 9,
+			"frozen": 0,
+			"sect": 165,
+			"x": -6968,
+			"y": -835,
+			"z": -29774
+		},
+		{
+			"tic": 3974,
+			"pid": 0,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 234,
+			"x": 5815,
+			"y": -3885,
+			"z": -35261
+		},
+		{
+			"tic": 3974,
+			"pid": 1,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 68,
+			"x": 5742,
+			"y": -3464,
+			"z": -34923
+		},
+		{
+			"tic": 4259,
+			"pid": 2,
+			"kid": 1,
+			"type": 5,
+			"frozen": 0,
+			"sect": 234,
+			"x": 5630,
+			"y": -4230,
+			"z": -33264
+		},
+		{
+			"tic": 4389,
+			"pid": 1,
+			"kid": 2,
+			"type": 2,
+			"frozen": 0,
+			"sect": 151,
+			"x": 7003,
+			"y": -9235,
+			"z": -35323
+		},
+		{
+			"tic": 4899,
+			"pid": 1,
+			"kid": 2,
+			"type": 5,
+			"frozen": 0,
+			"sect": 151,
+			"x": 7003,
+			"y": -7964,
+			"z": -34977
+		},
+		{
+			"tic": 5157,
+			"pid": 0,
+			"kid": 2,
+			"type": 6,
+			"frozen": 0,
+			"sect": 165,
+			"x": -9078,
+			"y": -2362,
+			"z": -34998
+		}
+	]
+}

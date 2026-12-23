@@ -1,0 +1,133 @@
+{
+	"Id": "6f429ea5b716ff47da7691a7de355ae3fe5d84b6236df00648981450b8852178",
+	"Name": "proDuke(v0.3) 2025.12.08 21h37m01s mansion2-fix DM [ZECHIBATA(0)].dmo",
+	"Inputs": 3635,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "MANSION2-FIX",
+	"MapCRC": 2858509641,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "Pedrinho",
+			"Type": 0,
+			"Team": 3,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 1285,
+	"StartDateTime": "2025-12-08 21:37:01",
+	"EndDateTime": "2025-12-08 21:37:50",
+	"Duration": "00:00:49",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 58,
+			"type": "chat",
+			"pid": 0,
+			"message": "HMMMMMM"
+		},
+		{
+			"tic": 59,
+			"type": "chat",
+			"pid": 1,
+			"message": "FOI!!!!"
+		},
+		{
+			"tic": 163,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH ALGUM BUG DO NN"
+		},
+		{
+			"tic": 243,
+			"type": "chat",
+			"pid": 2,
+			"message": "Q Q TU TA FAZENDO"
+		},
+		{
+			"tic": 343,
+			"type": "chat",
+			"pid": 0,
+			"message": "EU TIREI O IPV6"
+		},
+		{
+			"tic": 451,
+			"type": "chat",
+			"pid": 0,
+			"message": "TAMO TUNELADO AGORA"
+		},
+		{
+			"tic": 577,
+			"type": "chat",
+			"pid": 0,
+			"message": "DEVE TER ALGUMA MERDA"
+		},
+		{
+			"tic": 695,
+			"type": "chat",
+			"pid": 0,
+			"message": "NA HORA Q ELE GERA O NETLIST"
+		},
+		{
+			"tic": 788,
+			"type": "chat",
+			"pid": 0,
+			"message": "Q SACO"
+		},
+		{
+			"tic": 922,
+			"type": "chat",
+			"pid": 0,
+			"message": "BOM ANOTEI AQUI"
+		},
+		{
+			"tic": 1020,
+			"type": "chat",
+			"pid": 0,
+			"message": "VAMO CHAMA O XITA"
+		}
+	],
+	"Obituaries": []
+}

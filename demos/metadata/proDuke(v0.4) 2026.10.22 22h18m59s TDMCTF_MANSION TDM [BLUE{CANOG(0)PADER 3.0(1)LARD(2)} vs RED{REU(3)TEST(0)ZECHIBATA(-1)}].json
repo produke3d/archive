@@ -1,0 +1,393 @@
+{
+	"Id": "52c0493855444f0ed21397a6835f101e81e223c991e0116baa4b74ee31e5babb",
+	"Name": "proDuke(v0.4) 2026.10.22 22h18m59s TDMCTF_MANSION TDM [BLUE{CANOG(0)PADER 3.0(1)LARD(2)} vs RED{REU(3)TEST(0)ZECHIBATA(-1)}].dmo",
+	"Inputs": 36168,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 2,
+	"Map": "TDMCTF_MANSION",
+	"MapCRC": 64486710,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 201884668,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 3,
+			"Spectator": 0,
+			"Score": 3,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "CANOG",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "TEST",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": -1,
+			"Winner": false
+		},
+		{
+			"Id": 4,
+			"Name": "PADER 3.0",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 5,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 3,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		}
+	],
+	"Tics": 6028,
+	"StartDateTime": "2026-10-22 22:18:59",
+	"EndDateTime": "2026-10-22 22:22:50",
+	"Duration": "00:03:51",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 55,
+			"type": "chat",
+			"pid": 3,
+			"message": "ALRIGHT"
+		},
+		{
+			"tic": 4762,
+			"type": "rts",
+			"pid": 3,
+			"message": "gargalhadas_1.rts:0x6111e794:1"
+		},
+		{
+			"tic": 5941,
+			"type": "rts",
+			"pid": 4,
+			"message": "padero_1.rts:0xdb7852c3:-1"
+		},
+		{
+			"tic": 5941,
+			"type": "chat",
+			"pid": 5,
+			"message": "CANOG RED"
+		},
+		{
+			"tic": 6028,
+			"type": "rts",
+			"pid": 4,
+			"message": "padero_1.rts:0xdb7852c3:6"
+		},
+		{
+			"tic": 6028,
+			"type": "chat",
+			"pid": 3,
+			"message": "LARD RED"
+		},
+		{
+			"tic": 6028,
+			"type": "rts",
+			"pid": 4,
+			"message": "padero_1.rts:0xdb7852c3:6"
+		},
+		{
+			"tic": 6028,
+			"type": "rts",
+			"pid": 4,
+			"message": "padero_1.rts:0xdb7852c3:6"
+		},
+		{
+			"tic": 6028,
+			"type": "rts",
+			"pid": 4,
+			"message": "padero_1.rts:0xdb7852c3:6"
+		},
+		{
+			"tic": 6028,
+			"type": "rts",
+			"pid": 4,
+			"message": "padero_1.rts:0xdb7852c3:6"
+		},
+		{
+			"tic": 6028,
+			"type": "rts",
+			"pid": 4,
+			"message": "padero_1.rts:0xdb7852c3:5"
+		},
+		{
+			"tic": 6028,
+			"type": "chat",
+			"pid": 0,
+			"message": "LARD REDZOU"
+		},
+		{
+			"tic": 6028,
+			"type": "chat",
+			"pid": 3,
+			"message": "AGORA TODOS RED"
+		},
+		{
+			"tic": 6028,
+			"type": "chat",
+			"pid": 5,
+			"message": "ALL RED"
+		},
+		{
+			"tic": 6028,
+			"type": "chat",
+			"pid": 4,
+			"message": "TRAVO"
+		},
+		{
+			"tic": 6028,
+			"type": "chat",
+			"pid": 0,
+			"message": "TEST"
+		},
+		{
+			"tic": 6028,
+			"type": "chat",
+			"pid": 1,
+			"message": "TRAVO"
+		},
+		{
+			"tic": 6028,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH JA ERA"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 475,
+			"pid": 0,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 241,
+			"x": 7608,
+			"y": -7010,
+			"z": -48640
+		},
+		{
+			"tic": 475,
+			"pid": 4,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 241,
+			"x": 8662,
+			"y": -7169,
+			"z": -35243
+		},
+		{
+			"tic": 814,
+			"pid": 0,
+			"kid": 3,
+			"type": 5,
+			"frozen": 0,
+			"sect": 477,
+			"x": -1731,
+			"y": 50814,
+			"z": -34953
+		},
+		{
+			"tic": 814,
+			"pid": 3,
+			"kid": 3,
+			"type": 5,
+			"frozen": 0,
+			"sect": 486,
+			"x": -2011,
+			"y": 51235,
+			"z": -36096
+		},
+		{
+			"tic": 1414,
+			"pid": 2,
+			"kid": 4,
+			"type": 3,
+			"frozen": 0,
+			"sect": 96,
+			"x": 5158,
+			"y": -10135,
+			"z": -46476
+		},
+		{
+			"tic": 1432,
+			"pid": 0,
+			"kid": 5,
+			"type": 5,
+			"frozen": 0,
+			"sect": 256,
+			"x": 8162,
+			"y": 49008,
+			"z": -43878
+		},
+		{
+			"tic": 1687,
+			"pid": 2,
+			"kid": 5,
+			"type": 5,
+			"frozen": 0,
+			"sect": 426,
+			"x": 18463,
+			"y": 52861,
+			"z": -47162
+		},
+		{
+			"tic": 2309,
+			"pid": 4,
+			"kid": 3,
+			"type": 5,
+			"frozen": 0,
+			"sect": 172,
+			"x": -11010,
+			"y": -8729,
+			"z": -37739
+		},
+		{
+			"tic": 2613,
+			"pid": 3,
+			"kid": 1,
+			"type": 5,
+			"frozen": 0,
+			"sect": 151,
+			"x": 6785,
+			"y": -9136,
+			"z": -35246
+		},
+		{
+			"tic": 2766,
+			"pid": 3,
+			"kid": 1,
+			"type": 5,
+			"frozen": 0,
+			"sect": 230,
+			"x": 8774,
+			"y": -5106,
+			"z": -34888
+		},
+		{
+			"tic": 2966,
+			"pid": 1,
+			"kid": 0,
+			"type": 3,
+			"frozen": 0,
+			"sect": 230,
+			"x": 5893,
+			"y": -5970,
+			"z": -39956
+		},
+		{
+			"tic": 4639,
+			"pid": 5,
+			"kid": 1,
+			"type": 3,
+			"frozen": 0,
+			"sect": 458,
+			"x": 6951,
+			"y": 30308,
+			"z": -4096
+		},
+		{
+			"tic": 4695,
+			"pid": 1,
+			"kid": 0,
+			"type": 3,
+			"frozen": 0,
+			"sect": 501,
+			"x": 9235,
+			"y": 25703,
+			"z": 8009
+		},
+		{
+			"tic": 5090,
+			"pid": 1,
+			"kid": 1,
+			"type": 5,
+			"frozen": 0,
+			"sect": 405,
+			"x": 1301,
+			"y": 52740,
+			"z": -35306
+		},
+		{
+			"tic": 5307,
+			"pid": 1,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 252,
+			"x": 15365,
+			"y": 16101,
+			"z": 47616
+		},
+		{
+			"tic": 5620,
+			"pid": 2,
+			"kid": 5,
+			"type": 5,
+			"frozen": 0,
+			"sect": 497,
+			"x": -9518,
+			"y": 29441,
+			"z": 41320
+		},
+		{
+			"tic": 5620,
+			"pid": 5,
+			"kid": 5,
+			"type": 5,
+			"frozen": 0,
+			"sect": 497,
+			"x": -10405,
+			"y": 30323,
+			"z": 47872
+		}
+	]
+}

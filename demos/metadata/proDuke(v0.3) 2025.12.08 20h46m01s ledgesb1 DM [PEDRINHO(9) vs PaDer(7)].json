@@ -1,0 +1,193 @@
+{
+	"Id": "b63b7fba753cccc0a9cbddc3bbce92a8f4f3fdcfcfa5cdd9ed44452aa25310be",
+	"Name": "proDuke(v0.3) 2025.12.08 20h46m01s ledgesb1 DM [PEDRINHO(9) vs PaDer(7)].dmo",
+	"Inputs": 28265,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "LEDGESB1",
+	"MapCRC": 3168191348,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PEDRINHO",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 9,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 7,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 2,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 9443,
+	"StartDateTime": "2025-12-08 20:46:01",
+	"EndDateTime": "2025-12-08 20:52:04",
+	"Duration": "00:06:03",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 382,
+			"type": "chat",
+			"pid": 1,
+			"message": "ESSE ATE Q VAI"
+		},
+		{
+			"tic": 529,
+			"type": "chat",
+			"pid": 2,
+			"message": "OK BORA ESSE"
+		},
+		{
+			"tic": 3718,
+			"type": "chat",
+			"pid": 0,
+			"message": "XI"
+		},
+		{
+			"tic": 3891,
+			"type": "chat",
+			"pid": 1,
+			"message": "LARD CAIU E LAG"
+		},
+		{
+			"tic": 3972,
+			"type": "chat",
+			"pid": 0,
+			"message": "ZE FICOU RED"
+		},
+		{
+			"tic": 4069,
+			"type": "chat",
+			"pid": 2,
+			"message": "TO UAQUI"
+		},
+		{
+			"tic": 4258,
+			"type": "chat",
+			"pid": 1,
+			"message": "GO"
+		},
+		{
+			"tic": 4786,
+			"type": "chat",
+			"pid": 1,
+			"message": "VIXE Q LAGADO"
+		},
+		{
+			"tic": 5194,
+			"type": "chat",
+			"pid": 1,
+			"message": "TAVA CAINDO E LARD MATO NO CAM"
+		},
+		{
+			"tic": 6765,
+			"type": "chat",
+			"pid": 0,
+			"message": "ZE RED"
+		},
+		{
+			"tic": 7453,
+			"type": "chat",
+			"pid": 2,
+			"message": "AQUI PLC 100%"
+		},
+		{
+			"tic": 7836,
+			"type": "chat",
+			"pid": 0,
+			"message": "ALGUEM DEU ALT TAB?"
+		},
+		{
+			"tic": 7874,
+			"type": "chat",
+			"pid": 1,
+			"message": "SEMPRE Q VCS SE PEGAM"
+		},
+		{
+			"tic": 7880,
+			"type": "chat",
+			"pid": 1,
+			"message": "N"
+		},
+		{
+			"tic": 7978,
+			"type": "chat",
+			"pid": 2,
+			"message": "EU NAO"
+		},
+		{
+			"tic": 8076,
+			"type": "chat",
+			"pid": 1,
+			"message": "GO"
+		},
+		{
+			"tic": 8399,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH CAGOU DE VEZ"
+		},
+		{
+			"tic": 8478,
+			"type": "chat",
+			"pid": 2,
+			"message": "HORARIO RUIM PODE SER"
+		},
+		{
+			"tic": 8862,
+			"type": "chat",
+			"pid": 1,
+			"message": ""
+		},
+		{
+			"tic": 9079,
+			"type": "chat",
+			"pid": 1,
+			"message": "VOLTA PRA VE LA"
+		},
+		{
+			"tic": 9192,
+			"type": "chat",
+			"pid": 1,
+			"message": "QUEM TEM LAG"
+		}
+	],
+	"Obituaries": []
+}

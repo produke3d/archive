@@ -1,0 +1,73 @@
+{
+	"Id": "55899967df6e83786fefafd8b7669c028e0f5be06cf56811281bfac7362c31c9",
+	"Name": "proDuke(v0.4) 2026.08.29 15h57m14s MAZE4 DM [ZECHIBATA(0) vs LARD(0) vs REU(0)].dmo",
+	"Inputs": 210,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MAZE4",
+	"MapCRC": 183702118,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 58364,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 4,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 70,
+	"StartDateTime": "2026-08-29 15:57:14",
+	"EndDateTime": "2026-08-29 15:57:16",
+	"Duration": "00:00:02",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 56,
+			"type": "chat",
+			"pid": 1,
+			"message": "OUTRO KKKK"
+		}
+	],
+	"Obituaries": []
+}

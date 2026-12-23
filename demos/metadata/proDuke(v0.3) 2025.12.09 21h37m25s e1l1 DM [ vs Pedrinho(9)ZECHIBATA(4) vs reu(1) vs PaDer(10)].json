@@ -1,0 +1,557 @@
+{
+	"Id": "912ce4d37c890aabdfcb3823136b7005b46889538883e61c35d861b373c1e4c4",
+	"Name": "proDuke(v0.3) 2025.12.09 21h37m25s e1l1 DM [ vs Pedrinho(9)ZECHIBATA(4) vs reu(1) vs PaDer(10)].dmo",
+	"Inputs": 75934,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 10,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 254972,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "Pedrinho",
+			"Type": 0,
+			"Team": 7,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 9,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 4,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 4,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 7,
+			"Color": 14,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 4,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 10,
+			"Winner": true
+		}
+	],
+	"Tics": 19067,
+	"StartDateTime": "2025-12-09 21:37:25",
+	"EndDateTime": "2025-12-09 21:49:38",
+	"Duration": "00:12:13",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 2066,
+			"type": "macro",
+			"pid": 3,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH\n\t"
+		},
+		{
+			"tic": 2314,
+			"type": "chat",
+			"pid": 3,
+			"message": "CARA "
+		},
+		{
+			"tic": 2470,
+			"type": "chat",
+			"pid": 3,
+			"message": " "
+		},
+		{
+			"tic": 2641,
+			"type": "chat",
+			"pid": 3,
+			"message": ""
+		},
+		{
+			"tic": 3015,
+			"type": "chat",
+			"pid": 1,
+			"message": "KK"
+		},
+		{
+			"tic": 4027,
+			"type": "chat",
+			"pid": 0,
+			"message": "KRL"
+		},
+		{
+			"tic": 4085,
+			"type": "chat",
+			"pid": 2,
+			"message": "VO TER Q DAR UMA SAIDA"
+		},
+		{
+			"tic": 4133,
+			"type": "chat",
+			"pid": 0,
+			"message": "ONDE Q VC MORREU ZE"
+		},
+		{
+			"tic": 4172,
+			"type": "chat",
+			"pid": 2,
+			"message": "NAO VOU SAIR AQUI PRA"
+		},
+		{
+			"tic": 4226,
+			"type": "chat",
+			"pid": 2,
+			"message": "NAO DAR OUT"
+		},
+		{
+			"tic": 4384,
+			"type": "chat",
+			"pid": 1,
+			"message": "TEM Q VE RNA DEMO"
+		},
+		{
+			"tic": 4411,
+			"type": "chat",
+			"pid": 2,
+			"message": "SE QUISEREM PODEM ME KIKA"
+		},
+		{
+			"tic": 4459,
+			"type": "chat",
+			"pid": 2,
+			"message": "DPS VENHO"
+		},
+		{
+			"tic": 4584,
+			"type": "chat",
+			"pid": 0,
+			"message": "OK"
+		},
+		{
+			"tic": 4610,
+			"type": "chat",
+			"pid": 1,
+			"message": "FICA ESCONDIDO AI"
+		},
+		{
+			"tic": 6094,
+			"type": "chat",
+			"pid": 0,
+			"message": "CUCUCUC"
+		},
+		{
+			"tic": 11553,
+			"type": "chat",
+			"pid": 0,
+			"message": "PADER MATANDO O REU"
+		},
+		{
+			"tic": 11613,
+			"type": "chat",
+			"pid": 0,
+			"message": "QUE VERGONHA"
+		},
+		{
+			"tic": 11671,
+			"type": "chat",
+			"pid": 0,
+			"message": "PARECE PETISTA"
+		},
+		{
+			"tic": 17819,
+			"type": "macro",
+			"pid": 3,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH E"
+		},
+		{
+			"tic": 17824,
+			"type": "macro",
+			"pid": 3,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH©E"
+		},
+		{
+			"tic": 17833,
+			"type": "macro",
+			"pid": 3,
+			"message": "HAHAHA VC E FRACO..."
+		},
+		{
+			"tic": 17839,
+			"type": "macro",
+			"pid": 3,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 17843,
+			"type": "macro",
+			"pid": 3,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 17848,
+			"type": "macro",
+			"pid": 3,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 17848,
+			"type": "macro",
+			"pid": 3,
+			"message": "VOU ARRANCAR SUAS TRIPA"
+		},
+		{
+			"tic": 17853,
+			"type": "macro",
+			"pid": 3,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 17857,
+			"type": "macro",
+			"pid": 3,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 17862,
+			"type": "macro",
+			"pid": 3,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 17866,
+			"type": "macro",
+			"pid": 3,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 17870,
+			"type": "macro",
+			"pid": 3,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 17874,
+			"type": "macro",
+			"pid": 3,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 17879,
+			"type": "macro",
+			"pid": 3,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 17883,
+			"type": "macro",
+			"pid": 3,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 17888,
+			"type": "macro",
+			"pid": 3,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 17892,
+			"type": "macro",
+			"pid": 3,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 17897,
+			"type": "macro",
+			"pid": 3,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 17902,
+			"type": "macro",
+			"pid": 3,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 17906,
+			"type": "macro",
+			"pid": 3,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 17912,
+			"type": "macro",
+			"pid": 3,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 17917,
+			"type": "macro",
+			"pid": 3,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 17922,
+			"type": "macro",
+			"pid": 3,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 17926,
+			"type": "macro",
+			"pid": 3,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 17931,
+			"type": "macro",
+			"pid": 3,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 17936,
+			"type": "macro",
+			"pid": 3,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 17941,
+			"type": "macro",
+			"pid": 3,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 17946,
+			"type": "macro",
+			"pid": 3,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 17951,
+			"type": "macro",
+			"pid": 3,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 17955,
+			"type": "macro",
+			"pid": 3,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 17960,
+			"type": "macro",
+			"pid": 3,
+			"message": "VOU ARRANCAR SUAS TRIPA"
+		},
+		{
+			"tic": 17966,
+			"type": "macro",
+			"pid": 3,
+			"message": "VOU ARRANCAR SUAS TRIPA"
+		},
+		{
+			"tic": 17970,
+			"type": "macro",
+			"pid": 3,
+			"message": "VOU ARRANCAR SUAS TRIPA"
+		},
+		{
+			"tic": 17980,
+			"type": "macro",
+			"pid": 3,
+			"message": "VOU ARRANCAR SUAS TRIPA"
+		},
+		{
+			"tic": 17983,
+			"type": "macro",
+			"pid": 3,
+			"message": "HAHAHA VC E FRACO..."
+		},
+		{
+			"tic": 17984,
+			"type": "macro",
+			"pid": 3,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHFF"
+		},
+		{
+			"tic": 17990,
+			"type": "macro",
+			"pid": 3,
+			"message": "HAHAHA VC E FRACO..."
+		},
+		{
+			"tic": 17994,
+			"type": "macro",
+			"pid": 3,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHbF"
+		},
+		{
+			"tic": 18018,
+			"type": "macro",
+			"pid": 3,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 18021,
+			"type": "macro",
+			"pid": 3,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 18026,
+			"type": "macro",
+			"pid": 3,
+			"message": "SE LASCOUUUUU KKKKKKKK"
+		},
+		{
+			"tic": 18032,
+			"type": "macro",
+			"pid": 3,
+			"message": "SE LASCOUUUUU KKKKKKKK"
+		},
+		{
+			"tic": 18037,
+			"type": "macro",
+			"pid": 3,
+			"message": "SE LASCOUUUUU KKKKKKKK"
+		},
+		{
+			"tic": 18042,
+			"type": "macro",
+			"pid": 3,
+			"message": "SE LASCOUUUUU KKKKKKKK"
+		},
+		{
+			"tic": 18047,
+			"type": "macro",
+			"pid": 3,
+			"message": "SE LASCOUUUUU KKKKKKKK"
+		},
+		{
+			"tic": 18052,
+			"type": "macro",
+			"pid": 3,
+			"message": "SE LASCOUUUUU KKKKKKKK"
+		},
+		{
+			"tic": 18057,
+			"type": "macro",
+			"pid": 3,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 18063,
+			"type": "macro",
+			"pid": 3,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 18068,
+			"type": "macro",
+			"pid": 3,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 18106,
+			"type": "chat",
+			"pid": 0,
+			"message": "VC PEGOU KILL NO REU"
+		},
+		{
+			"tic": 18163,
+			"type": "chat",
+			"pid": 3,
+			"message": "CUJCUCUCU"
+		},
+		{
+			"tic": 18191,
+			"type": "chat",
+			"pid": 0,
+			"message": "SEU PETISTA"
+		},
+		{
+			"tic": 18279,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 18307,
+			"type": "chat",
+			"pid": 3,
+			"message": "PORQ NM FEZ"
+		},
+		{
+			"tic": 18342,
+			"type": "chat",
+			"pid": 3,
+			"message": ""
+		},
+		{
+			"tic": 18362,
+			"type": "chat",
+			"pid": 0,
+			"message": "SERVO DE MAMMON"
+		},
+		{
+			"tic": 18530,
+			"type": "chat",
+			"pid": 0,
+			"message": "VC SERVE A MAMMON"
+		},
+		{
+			"tic": 18535,
+			"type": "chat",
+			"pid": 3,
+			"message": "EU N "
+		},
+		{
+			"tic": 18669,
+			"type": "chat",
+			"pid": 0,
+			"message": "CUCUCUCUCUC"
+		},
+		{
+			"tic": 18690,
+			"type": "chat",
+			"pid": 3,
+			"message": "SERVO DE JESUS CRISTO"
+		},
+		{
+			"tic": 18822,
+			"type": "macro",
+			"pid": 1,
+			"message": "LARD: Se nao tiver TRIPs eu nao vo"
+		}
+	],
+	"Obituaries": []
+}

@@ -1,0 +1,145 @@
+{
+	"Id": "d3c7cf775b2d64a813f2e04e82f8129c94858c32929b73e538fd2d6480f26774",
+	"Name": "proDuke(v0.3.1) 2026.06.10 21h28m41s MANSION-FIXED DM [ZE_CHIBATA(8) vs PaDeR(20) vs LARD(16)].dmo",
+	"Inputs": 43545,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 8,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 16,
+			"Winner": false
+		}
+	],
+	"Tics": 14515,
+	"StartDateTime": "2026-06-10 21:28:41",
+	"EndDateTime": "2026-06-10 21:37:59",
+	"Duration": "00:09:18",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 146,
+			"type": "chat",
+			"pid": 0,
+			"message": "DEU LAGAO"
+		},
+		{
+			"tic": 9773,
+			"type": "macro",
+			"pid": 2,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 9776,
+			"type": "macro",
+			"pid": 2,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 9780,
+			"type": "macro",
+			"pid": 2,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 9783,
+			"type": "macro",
+			"pid": 2,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 9789,
+			"type": "macro",
+			"pid": 2,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 9791,
+			"type": "macro",
+			"pid": 2,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 9794,
+			"type": "macro",
+			"pid": 2,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 9900,
+			"type": "chat",
+			"pid": 1,
+			"message": "N ENTENDI ND"
+		},
+		{
+			"tic": 10004,
+			"type": "macro",
+			"pid": 0,
+			"message": "HAHHAHAAHAHAAHAHAHAHAHHAHAAAH!!`'"
+		},
+		{
+			"tic": 10080,
+			"type": "chat",
+			"pid": 2,
+			"message": "ATIREI RPG PRA FORA"
+		},
+		{
+			"tic": 10114,
+			"type": "chat",
+			"pid": 2,
+			"message": "DA AGUA"
+		},
+		{
+			"tic": 10145,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKK"
+		}
+	],
+	"Obituaries": []
+}

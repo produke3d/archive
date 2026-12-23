@@ -1,0 +1,79 @@
+{
+	"Id": "3643a8d68e2c7b94e9cddfa057714b0f1776f0b86b379e952a08fb09f9afa8e5",
+	"Name": "proDuke(v0.3) 2026.01.04 21h34m14s 1osiris32 DM [LARD(12) vs ZECHIBATA(4) vs PaDer(6)].dmo",
+	"Inputs": 16297,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "1OSIRIS32",
+	"MapCRC": 1002530821,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 12,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 4,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 6,
+			"Winner": false
+		}
+	],
+	"Tics": 5453,
+	"StartDateTime": "2026-01-04 21:34:14",
+	"EndDateTime": "2026-01-04 21:37:43",
+	"Duration": "00:03:29",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 5139,
+			"type": "chat",
+			"pid": 1,
+			"message": "RB"
+		},
+		{
+			"tic": 5338,
+			"type": "chat",
+			"pid": 0,
+			"message": "BORA PEGA ELE"
+		}
+	],
+	"Obituaries": []
+}

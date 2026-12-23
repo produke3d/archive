@@ -1,0 +1,85 @@
+{
+	"Id": "ea75eec26d42cf656ad69aafcaf19ca776deb7cbda457a5cb4cf684ecb7cd336",
+	"Name": "proDuke(v0.4) 2026.08.29 21h06m38s E1L2 DM [PADER (0) vs LARD(0) vs ZECHIBATA(0)].dmo",
+	"Inputs": 2928,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 1,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2725301659,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PADER ",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 976,
+	"StartDateTime": "2026-08-29 21:06:38",
+	"EndDateTime": "2026-08-29 21:07:15",
+	"Duration": "00:00:37",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 215,
+			"type": "chat",
+			"pid": 0,
+			"message": "VAI OUTRO ESSE MUITO GRANDE"
+		},
+		{
+			"tic": 358,
+			"type": "chat",
+			"pid": 1,
+			"message": "OK"
+		},
+		{
+			"tic": 436,
+			"type": "chat",
+			"pid": 1,
+			"message": "XO VER AQUI"
+		}
+	],
+	"Obituaries": []
+}

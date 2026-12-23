@@ -1,0 +1,126 @@
+{
+	"Id": "8c25a41c1c62f50973fa2e31eed21f4a760b20b1f97a8d7a6e5cd7ce4680152a",
+	"Name": "proDuke(v0.4) 2026.10.27 21h09m30s MANSION-FIXED DM [ZECHIBATA(0) vs CANOG(1) vs LARD(1)].dmo",
+	"Inputs": 3612,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 115708,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "CANOG",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 3,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		}
+	],
+	"Tics": 1204,
+	"StartDateTime": "2026-10-27 21:09:30",
+	"EndDateTime": "2026-10-27 21:10:16",
+	"Duration": "00:00:46",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 440,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKK SUPERLULA"
+		},
+		{
+			"tic": 565,
+			"type": "chat",
+			"pid": 0,
+			"message": "DEIXA ELE CHORANDO LA"
+		},
+		{
+			"tic": 595,
+			"type": "chat",
+			"pid": 2,
+			"message": "HUNTER ENXENDO O SACO"
+		},
+		{
+			"tic": 613,
+			"type": "chat",
+			"pid": 0,
+			"message": "SO QUER ATENCAO"
+		},
+		{
+			"tic": 1109,
+			"type": "chat",
+			"pid": 1,
+			"message": "VAI LOBBY?"
+		},
+		{
+			"tic": 1204,
+			"type": "chat",
+			"pid": 2,
+			"message": "NAO"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 375,
+			"pid": 1,
+			"kid": 2,
+			"type": 3,
+			"frozen": 0,
+			"sect": 234,
+			"x": -9807,
+			"y": -5915,
+			"z": -32822
+		},
+		{
+			"tic": 902,
+			"pid": 2,
+			"kid": 1,
+			"type": 5,
+			"frozen": 0,
+			"sect": 165,
+			"x": -6053,
+			"y": -1417,
+			"z": -34998
+		}
+	]
+}

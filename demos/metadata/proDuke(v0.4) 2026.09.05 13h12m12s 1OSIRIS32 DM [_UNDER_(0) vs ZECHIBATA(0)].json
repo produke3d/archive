@@ -1,0 +1,99 @@
+{
+	"Id": "02cef3ee04501fd3b1481695ffc8adf14effa3707b314753ca3a35406959a6e6",
+	"Name": "proDuke(v0.4) 2026.09.05 13h12m12s 1OSIRIS32 DM [_UNDER_(0) vs ZECHIBATA(0)].dmo",
+	"Inputs": 2076,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "1OSIRIS32",
+	"MapCRC": 1002530821,
+	"ScoreLimit": 30,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 32,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 0,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "_UNDER_",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 1038,
+	"StartDateTime": "2026-09-05 13:12:12",
+	"EndDateTime": "2026-09-05 13:12:51",
+	"Duration": "00:00:39",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 163,
+			"type": "chat",
+			"pid": 1,
+			"message": "VE SE FOI"
+		},
+		{
+			"tic": 247,
+			"type": "chat",
+			"pid": 1,
+			"message": "QQ COISA EH NO SEU JS"
+		},
+		{
+			"tic": 338,
+			"type": "chat",
+			"pid": 0,
+			"message": "NAPO"
+		},
+		{
+			"tic": 384,
+			"type": "chat",
+			"pid": 1,
+			"message": "LA DO NN"
+		},
+		{
+			"tic": 439,
+			"type": "chat",
+			"pid": 0,
+			"message": "NAO"
+		},
+		{
+			"tic": 592,
+			"type": "chat",
+			"pid": 0,
+			"message": "ONDEW FICA"
+		},
+		{
+			"tic": 820,
+			"type": "chat",
+			"pid": 1,
+			"message": "OERA AI"
+		}
+	],
+	"Obituaries": []
+}

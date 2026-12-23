@@ -1,0 +1,145 @@
+{
+	"Id": "6c59944e94cc90ef9f419d41b2932972926b05d22b5f5a8d9ebbf9ceec3e8866",
+	"Name": "proDuke(v0.3.1) 2026.07.06 22h18m37s MAZE4 DM [ZE_CHIBATA(11) vs reu(20) vs LAAARDE(19)].dmo",
+	"Inputs": 54150,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 3,
+	"Mode": 0,
+	"Map": "MAZE4",
+	"MapCRC": 183702118,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 1,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 11,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 2,
+			"Name": "LAAARDE",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 19,
+			"Winner": false
+		}
+	],
+	"Tics": 18050,
+	"StartDateTime": "2026-07-06 22:18:37",
+	"EndDateTime": "2026-07-06 22:30:11",
+	"Duration": "00:11:34",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 2059,
+			"type": "chat",
+			"pid": 1,
+			"message": "K"
+		},
+		{
+			"tic": 2079,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 2093,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKK"
+		},
+		{
+			"tic": 5329,
+			"type": "chat",
+			"pid": 2,
+			"message": "O SMALLDUKE FICA PRA SEMPRE?"
+		},
+		{
+			"tic": 5456,
+			"type": "chat",
+			"pid": 1,
+			"message": "SIM"
+		},
+		{
+			"tic": 5489,
+			"type": "chat",
+			"pid": 2,
+			"message": "OU SE EU CRESCER ELE CRESCER?"
+		},
+		{
+			"tic": 5527,
+			"type": "chat",
+			"pid": 2,
+			"message": "ROX"
+		},
+		{
+			"tic": 5564,
+			"type": "chat",
+			"pid": 2,
+			"message": "KLKKKK"
+		},
+		{
+			"tic": 17179,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKK VIREI AINDA"
+		},
+		{
+			"tic": 17456,
+			"type": "chat",
+			"pid": 1,
+			"message": "REBALACNED ROXX"
+		},
+		{
+			"tic": 17589,
+			"type": "chat",
+			"pid": 2,
+			"message": "HOLODUKE COMEDIA"
+		},
+		{
+			"tic": 17624,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKK"
+		},
+		{
+			"tic": 17663,
+			"type": "chat",
+			"pid": 1,
+			"message": "EH"
+		}
+	],
+	"Obituaries": []
+}

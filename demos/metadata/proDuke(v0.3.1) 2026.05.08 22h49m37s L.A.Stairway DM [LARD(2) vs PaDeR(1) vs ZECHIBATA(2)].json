@@ -1,0 +1,91 @@
+{
+	"Id": "c0d442c0fbc3dda8695f4df01757f8e6d239c2f8966faf393f64169cf9df4cce",
+	"Name": "proDuke(v0.3.1) 2026.05.08 22h49m37s L.A.Stairway DM [LARD(2) vs PaDeR(1) vs ZECHIBATA(2)].dmo",
+	"Inputs": 9699,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "L.A.STAIRWAY",
+	"MapCRC": 1635563449,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 32,
+	"WeapFlags": 1,
+	"InvFlags": 17,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 3,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		}
+	],
+	"Tics": 3233,
+	"StartDateTime": "2026-05-08 22:49:37",
+	"EndDateTime": "2026-05-08 22:51:41",
+	"Duration": "00:02:04",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 2847,
+			"type": "chat",
+			"pid": 1,
+			"message": "ESSE EH O PROBLEMA"
+		},
+		{
+			"tic": 2942,
+			"type": "chat",
+			"pid": 1,
+			"message": "TEM QUE TIRAR PISTOL"
+		},
+		{
+			"tic": 2995,
+			"type": "chat",
+			"pid": 1,
+			"message": "VAMO VE COMO FICA"
+		},
+		{
+			"tic": 3149,
+			"type": "chat",
+			"pid": 2,
+			"message": "SIM "
+		}
+	],
+	"Obituaries": []
+}

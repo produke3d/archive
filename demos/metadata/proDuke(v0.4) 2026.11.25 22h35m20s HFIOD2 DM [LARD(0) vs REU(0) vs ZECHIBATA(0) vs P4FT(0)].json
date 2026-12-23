@@ -1,0 +1,125 @@
+{
+	"Id": "d329438319a1a8fb583041603cf6d378c9c575d6e6498ab82f627b809b86615e",
+	"Name": "proDuke(v0.4) 2026.11.25 22h35m20s HFIOD2 DM [LARD(0) vs REU(0) vs ZECHIBATA(0) vs P4FT(0)].dmo",
+	"Inputs": 2173,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 1,
+	"Mode": 0,
+	"Map": "HFIOD2",
+	"MapCRC": 3450001864,
+	"ScoreLimit": 20,
+	"TimeLimit": 20,
+	"ExtraLives": 0,
+	"NetFlagsA": 58364,
+	"NetFlagsB": 1,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 6,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "P4FT",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 558,
+	"StartDateTime": "2026-11-25 22:35:20",
+	"EndDateTime": "2026-11-25 22:35:41",
+	"Duration": "00:00:21",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 95,
+			"type": "chat",
+			"pid": 1,
+			"message": "NO WERE ON V0.4"
+		},
+		{
+			"tic": 124,
+			"type": "chat",
+			"pid": 0,
+			"message": "NA WE WERE JUST"
+		},
+		{
+			"tic": 173,
+			"type": "chat",
+			"pid": 0,
+			"message": "PLAYING"
+		},
+		{
+			"tic": 228,
+			"type": "chat",
+			"pid": 1,
+			"message": "CAN YOU SEND US"
+		},
+		{
+			"tic": 289,
+			"type": "chat",
+			"pid": 1,
+			"message": "YOUR CFG PAFT"
+		},
+		{
+			"tic": 413,
+			"type": "chat",
+			"pid": 1,
+			"message": "MAYBE THJERES A BUG"
+		},
+		{
+			"tic": 418,
+			"type": "chat",
+			"pid": 0,
+			"message": "MIOGHT BE A BUG"
+		},
+		{
+			"tic": 437,
+			"type": "chat",
+			"pid": 3,
+			"message": "OF COURSE"
+		}
+	],
+	"Obituaries": []
+}

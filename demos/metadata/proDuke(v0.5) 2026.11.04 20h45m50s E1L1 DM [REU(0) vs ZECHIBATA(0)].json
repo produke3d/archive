@@ -1,0 +1,93 @@
+{
+	"Id": "0dbe25fc67edd0d926e4b2afa50f03b34acfe4da3dd7d60d30407b277fa5ca8e",
+	"Name": "proDuke(v0.5) 2026.11.04 20h45m50s E1L1 DM [REU(0) vs ZECHIBATA(0)].dmo",
+	"Inputs": 1090,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 508,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 544,
+	"StartDateTime": "2026-11-04 20:45:50",
+	"EndDateTime": "2026-11-04 20:46:10",
+	"Duration": "00:00:20",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 73,
+			"type": "chat",
+			"pid": 1,
+			"message": "VC TEM Q NASCER"
+		},
+		{
+			"tic": 117,
+			"type": "chat",
+			"pid": 1,
+			"message": " NO BANHEIRO"
+		},
+		{
+			"tic": 256,
+			"type": "chat",
+			"pid": 0,
+			"message": "ISSO SOH VAI MUDAR"
+		},
+		{
+			"tic": 376,
+			"type": "chat",
+			"pid": 1,
+			"message": "ENTENDI. MUDO AGORA"
+		},
+		{
+			"tic": 387,
+			"type": "chat",
+			"pid": 0,
+			"message": "SE REINICIARMOS O EXECUTAVEL"
+		},
+		{
+			"tic": 424,
+			"type": "chat",
+			"pid": 1,
+			"message": "SPEC?"
+		}
+	],
+	"Obituaries": []
+}

@@ -1,0 +1,243 @@
+{
+	"Id": "e74f5cf7846d7dcf9ae2f37f8e55e978537047af69d10772cf818fd53908e966",
+	"Name": "proDuke(v0.3.1) 2026.07.09 11h37m18s IOD2 DM [UnDeR(20) vs ZE_CHIBATA(18)].dmo",
+	"Inputs": 28742,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 3,
+	"Mode": 0,
+	"Map": "IOD2",
+	"MapCRC": 2973208575,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 1,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "UnDeR",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 1,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 18,
+			"Winner": false
+		}
+	],
+	"Tics": 14370,
+	"StartDateTime": "2026-07-09 11:37:18",
+	"EndDateTime": "2026-07-09 11:46:30",
+	"Duration": "00:09:12",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 235,
+			"type": "chat",
+			"pid": 1,
+			"message": "NUNCA FUI TOP DOS TOPS NA"
+		},
+		{
+			"tic": 284,
+			"type": "chat",
+			"pid": 1,
+			"message": "HOLLY"
+		},
+		{
+			"tic": 328,
+			"type": "chat",
+			"pid": 1,
+			"message": "MAS GOSTO DELA"
+		},
+		{
+			"tic": 365,
+			"type": "chat",
+			"pid": 1,
+			"message": "VAMOS NESSA"
+		},
+		{
+			"tic": 376,
+			"type": "chat",
+			"pid": 0,
+			"message": "NEM EU"
+		},
+		{
+			"tic": 413,
+			"type": "chat",
+			"pid": 1,
+			"message": "DAI CANSED"
+		},
+		{
+			"tic": 449,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKK"
+		},
+		{
+			"tic": 1633,
+			"type": "chat",
+			"pid": 1,
+			"message": "NAO TEM COMO RECLAAMAR DA CONE"
+		},
+		{
+			"tic": 1667,
+			"type": "chat",
+			"pid": 1,
+			"message": "CONEXAO"
+		},
+		{
+			"tic": 1696,
+			"type": "chat",
+			"pid": 1,
+			"message": "TA LISO"
+		},
+		{
+			"tic": 6420,
+			"type": "chat",
+			"pid": 1,
+			"message": "EUTA"
+		},
+		{
+			"tic": 6432,
+			"type": "chat",
+			"pid": 0,
+			"message": "NOSSA"
+		},
+		{
+			"tic": 6503,
+			"type": "chat",
+			"pid": 0,
+			"message": "CAGFADA"
+		},
+		{
+			"tic": 6554,
+			"type": "chat",
+			"pid": 1,
+			"message": "SIM"
+		},
+		{
+			"tic": 13341,
+			"type": "chat",
+			"pid": 1,
+			"message": "BOA"
+		},
+		{
+			"tic": 13346,
+			"type": "chat",
+			"pid": 0,
+			"message": "NOSSQA"
+		},
+		{
+			"tic": 13364,
+			"type": "chat",
+			"pid": 1,
+			"message": "GG"
+		},
+		{
+			"tic": 13417,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKK"
+		},
+		{
+			"tic": 13515,
+			"type": "chat",
+			"pid": 1,
+			"message": "NEN SEI O  PLACAR"
+		},
+		{
+			"tic": 13543,
+			"type": "chat",
+			"pid": 0,
+			"message": "Q Q SIGNIFICA GG"
+		},
+		{
+			"tic": 13575,
+			"type": "chat",
+			"pid": 1,
+			"message": "PQ JOGO SEM FRAGBAR"
+		},
+		{
+			"tic": 13704,
+			"type": "chat",
+			"pid": 1,
+			"message": "GG E GOOD GAME"
+		},
+		{
+			"tic": 13784,
+			"type": "chat",
+			"pid": 0,
+			"message": "HUM"
+		},
+		{
+			"tic": 13790,
+			"type": "chat",
+			"pid": 1,
+			"message": "GRINGO FALA MTO"
+		},
+		{
+			"tic": 13926,
+			"type": "chat",
+			"pid": 1,
+			"message": "TIPO `POXA, FOI BOA`"
+		},
+		{
+			"tic": 14040,
+			"type": "chat",
+			"pid": 1,
+			"message": "OU `GRATIDAO`"
+		},
+		{
+			"tic": 14090,
+			"type": "chat",
+			"pid": 0,
+			"message": "LEGAL"
+		},
+		{
+			"tic": 14207,
+			"type": "chat",
+			"pid": 1,
+			"message": "GG EH TIPO GOOD GAME, VALEU KR"
+		},
+		{
+			"tic": 14241,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKK"
+		},
+		{
+			"tic": 14293,
+			"type": "chat",
+			"pid": 1,
+			"message": "ATE MAIS"
+		},
+		{
+			"tic": 14339,
+			"type": "chat",
+			"pid": 0,
+			"message": "AHAH"
+		}
+	],
+	"Obituaries": []
+}

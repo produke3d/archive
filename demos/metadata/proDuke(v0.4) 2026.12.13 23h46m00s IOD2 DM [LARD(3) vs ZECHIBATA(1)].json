@@ -1,0 +1,370 @@
+{
+	"Id": "fdb0c6151bf395dd90a1ffe43581728bc0940609c5bcd02f1ce1a4aed4a82c11",
+	"Name": "proDuke(v0.4) 2026.12.13 23h46m00s IOD2 DM [LARD(3) vs ZECHIBATA(1)].dmo",
+	"Inputs": 12551,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 1,
+	"Mode": 0,
+	"Map": "IOD2",
+	"MapCRC": 2973208575,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 33788,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 16,
+			"Spectator": 0,
+			"Score": 3,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		}
+	],
+	"Tics": 6309,
+	"StartDateTime": "2026-12-13 23:46:00",
+	"EndDateTime": "2026-12-13 23:50:02",
+	"Duration": "00:04:02",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 167,
+			"type": "chat",
+			"pid": 1,
+			"message": "SERA Q TA"
+		},
+		{
+			"tic": 304,
+			"type": "chat",
+			"pid": 1,
+			"message": "8MS KK"
+		},
+		{
+			"tic": 321,
+			"type": "rts",
+			"pid": 1,
+			"message": "padero_1.rts:0xdb7852c3:-1"
+		},
+		{
+			"tic": 363,
+			"type": "chat",
+			"pid": 0,
+			"message": "VAMO JOGAR UMA ATE O FIM"
+		},
+		{
+			"tic": 372,
+			"type": "chat",
+			"pid": 0,
+			"message": ""
+		},
+		{
+			"tic": 437,
+			"type": "chat",
+			"pid": 1,
+			"message": "OK"
+		},
+		{
+			"tic": 476,
+			"type": "chat",
+			"pid": 0,
+			"message": "PRA VER SE TA LISO"
+		},
+		{
+			"tic": 2120,
+			"type": "chat",
+			"pid": 0,
+			"message": "EITA"
+		},
+		{
+			"tic": 2179,
+			"type": "chat",
+			"pid": 1,
+			"message": "FOI AQUI"
+		},
+		{
+			"tic": 2199,
+			"type": "chat",
+			"pid": 0,
+			"message": "LAGOU"
+		},
+		{
+			"tic": 2240,
+			"type": "chat",
+			"pid": 1,
+			"message": "HD"
+		},
+		{
+			"tic": 2749,
+			"type": "chat",
+			"pid": 0,
+			"message": "HD?"
+		},
+		{
+			"tic": 2806,
+			"type": "chat",
+			"pid": 1,
+			"message": "SIM"
+		},
+		{
+			"tic": 2893,
+			"type": "chat",
+			"pid": 1,
+			"message": "TOU COMPACTANDO COM COMAPCT"
+		},
+		{
+			"tic": 2926,
+			"type": "chat",
+			"pid": 1,
+			"message": "COMPACT"
+		},
+		{
+			"tic": 2931,
+			"type": "chat",
+			"pid": 1,
+			"message": ""
+		},
+		{
+			"tic": 3043,
+			"type": "chat",
+			"pid": 1,
+			"message": "O DUKE FICA NO HDD"
+		},
+		{
+			"tic": 3133,
+			"type": "chat",
+			"pid": 1,
+			"message": "E NAO "
+		},
+		{
+			"tic": 3153,
+			"type": "chat",
+			"pid": 1,
+			"message": "SSD"
+		},
+		{
+			"tic": 3235,
+			"type": "chat",
+			"pid": 1,
+			"message": "EH ALG DE HD"
+		},
+		{
+			"tic": 3442,
+			"type": "chat",
+			"pid": 0,
+			"message": "TA LAGANDO BASTANTE"
+		},
+		{
+			"tic": 4014,
+			"type": "rts",
+			"pid": 1,
+			"message": "padero_1.rts:0xdb7852c3:0"
+		},
+		{
+			"tic": 4448,
+			"type": "rts",
+			"pid": 0,
+			"message": "nhonho_1.rts:0xccd88546:3"
+		},
+		{
+			"tic": 4661,
+			"type": "chat",
+			"pid": 0,
+			"message": "LAGOU DNV"
+		},
+		{
+			"tic": 4943,
+			"type": "chat",
+			"pid": 1,
+			"message": "EH O HD"
+		},
+		{
+			"tic": 5156,
+			"type": "chat",
+			"pid": 0,
+			"message": "N VAI DAR PRA TESTAR"
+		},
+		{
+			"tic": 5313,
+			"type": "chat",
+			"pid": 0,
+			"message": "ENQUANTO ESTIVER RODANDO ESSE"
+		},
+		{
+			"tic": 5375,
+			"type": "chat",
+			"pid": 0,
+			"message": "NGC AI ENTAOI"
+		},
+		{
+			"tic": 5465,
+			"type": "chat",
+			"pid": 1,
+			"message": "SIM"
+		},
+		{
+			"tic": 5695,
+			"type": "chat",
+			"pid": 1,
+			"message": "QUERIA VER"
+		},
+		{
+			"tic": 5704,
+			"type": "chat",
+			"pid": 0,
+			"message": "DEMORA MT?"
+		},
+		{
+			"tic": 5736,
+			"type": "chat",
+			"pid": 1,
+			"message": "O PING LA"
+		},
+		{
+			"tic": 5782,
+			"type": "chat",
+			"pid": 1,
+			"message": "DO NUKEMNET"
+		},
+		{
+			"tic": 5786,
+			"type": "chat",
+			"pid": 1,
+			"message": ""
+		},
+		{
+			"tic": 5888,
+			"type": "chat",
+			"pid": 1,
+			"message": "CARA, ACHO QUE 15MIN"
+		},
+		{
+			"tic": 6096,
+			"type": "chat",
+			"pid": 0,
+			"message": "DAQUI A POUCO ME CHAMA"
+		},
+		{
+			"tic": 6107,
+			"type": "chat",
+			"pid": 0,
+			"message": ""
+		},
+		{
+			"tic": 6146,
+			"type": "chat",
+			"pid": 0,
+			"message": "DNV ENTAO"
+		},
+		{
+			"tic": 6146,
+			"type": "chat",
+			"pid": 0,
+			"message": ""
+		},
+		{
+			"tic": 6197,
+			"type": "chat",
+			"pid": 1,
+			"message": "OK"
+		},
+		{
+			"tic": 6214,
+			"type": "chat",
+			"pid": 0,
+			"message": "AI TESTAMOS"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 889,
+			"pid": 1,
+			"kid": 0,
+			"type": 3,
+			"frozen": 0,
+			"sect": 44,
+			"x": 635,
+			"y": -8610,
+			"z": -9342
+		},
+		{
+			"tic": 1017,
+			"pid": 1,
+			"kid": 0,
+			"type": 3,
+			"frozen": 0,
+			"sect": 0,
+			"x": 1710,
+			"y": -2488,
+			"z": -9342
+		},
+		{
+			"tic": 2673,
+			"pid": 1,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 59,
+			"x": 6068,
+			"y": 4700,
+			"z": -10698
+		},
+		{
+			"tic": 2759,
+			"pid": 0,
+			"kid": 1,
+			"type": 2,
+			"frozen": 0,
+			"sect": 0,
+			"x": 551,
+			"y": -3741,
+			"z": -9287
+		},
+		{
+			"tic": 3927,
+			"pid": 0,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 44,
+			"x": -964,
+			"y": -9573,
+			"z": -9286
+		},
+		{
+			"tic": 3927,
+			"pid": 1,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 44,
+			"x": -820,
+			"y": -9091,
+			"z": -9343
+		}
+	]
+}

@@ -1,0 +1,985 @@
+{
+	"Id": "8307d86607072ae8b16408679530c61713d1f2de8e2ea1224a3e4f3d13fdd715",
+	"Name": "proDuke(v0.3.1) 2026.05.08 22h37m01s MAZE4 DM [LARD(10) vs PaDeR(7) vs ZECHIBATA(20)].dmo",
+	"Inputs": 59139,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MAZE4",
+	"MapCRC": 183702118,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 32,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 10,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 7,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 3,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		}
+	],
+	"Tics": 19713,
+	"StartDateTime": "2026-05-08 22:37:01",
+	"EndDateTime": "2026-05-08 22:49:39",
+	"Duration": "00:12:38",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 1681,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH\u0017"
+		},
+		{
+			"tic": 6035,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH\u0017"
+		},
+		{
+			"tic": 6041,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHr="
+		},
+		{
+			"tic": 15730,
+			"type": "macro",
+			"pid": 1,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 15730,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 15732,
+			"type": "macro",
+			"pid": 1,
+			"message": "Lucky Son of a Bitch."
+		},
+		{
+			"tic": 15733,
+			"type": "macro",
+			"pid": 1,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 15736,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 15737,
+			"type": "macro",
+			"pid": 1,
+			"message": "Lucky Son of a Bitch."
+		},
+		{
+			"tic": 15739,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 15740,
+			"type": "macro",
+			"pid": 1,
+			"message": "Lucky Son of a Bitch."
+		},
+		{
+			"tic": 15743,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 15917,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH3>"
+		},
+		{
+			"tic": 15923,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH8>"
+		},
+		{
+			"tic": 15928,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH<>"
+		},
+		{
+			"tic": 15932,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH@>"
+		},
+		{
+			"tic": 15936,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHF>"
+		},
+		{
+			"tic": 15942,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHJ>"
+		},
+		{
+			"tic": 15946,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHN>"
+		},
+		{
+			"tic": 15950,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHS>"
+		},
+		{
+			"tic": 15955,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHW>"
+		},
+		{
+			"tic": 15959,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH]>"
+		},
+		{
+			"tic": 15965,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHb>"
+		},
+		{
+			"tic": 15970,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHg>"
+		},
+		{
+			"tic": 15975,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHu>"
+		},
+		{
+			"tic": 15989,
+			"type": "macro",
+			"pid": 2,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 15994,
+			"type": "macro",
+			"pid": 2,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 15998,
+			"type": "macro",
+			"pid": 2,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 16003,
+			"type": "macro",
+			"pid": 2,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 16007,
+			"type": "macro",
+			"pid": 2,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 16011,
+			"type": "macro",
+			"pid": 2,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 16016,
+			"type": "macro",
+			"pid": 2,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 16017,
+			"type": "macro",
+			"pid": 2,
+			"message": "VOU TE PEGAR !"
+		},
+		{
+			"tic": 16020,
+			"type": "macro",
+			"pid": 2,
+			"message": "VOU TE PEGAR !"
+		},
+		{
+			"tic": 16023,
+			"type": "macro",
+			"pid": 2,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 16025,
+			"type": "macro",
+			"pid": 2,
+			"message": "VOU TE PEGAR !"
+		},
+		{
+			"tic": 16028,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH>"
+		},
+		{
+			"tic": 16028,
+			"type": "macro",
+			"pid": 2,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 16030,
+			"type": "macro",
+			"pid": 2,
+			"message": "VOU TE PEGAR !"
+		},
+		{
+			"tic": 16034,
+			"type": "macro",
+			"pid": 2,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 16034,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH¤>"
+		},
+		{
+			"tic": 16036,
+			"type": "macro",
+			"pid": 2,
+			"message": "VOU TE PEGAR !"
+		},
+		{
+			"tic": 16038,
+			"type": "macro",
+			"pid": 2,
+			"message": "HAHAHA VC E FRACO..."
+		},
+		{
+			"tic": 16039,
+			"type": "macro",
+			"pid": 2,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 16040,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHª>"
+		},
+		{
+			"tic": 16042,
+			"type": "macro",
+			"pid": 2,
+			"message": "VOU TE PEGAR !"
+		},
+		{
+			"tic": 16044,
+			"type": "macro",
+			"pid": 2,
+			"message": "HAHAHA VC E FRACO..."
+		},
+		{
+			"tic": 16045,
+			"type": "macro",
+			"pid": 2,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 16047,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH¯>"
+		},
+		{
+			"tic": 16047,
+			"type": "macro",
+			"pid": 2,
+			"message": "VOU TE PEGAR !"
+		},
+		{
+			"tic": 16049,
+			"type": "macro",
+			"pid": 2,
+			"message": "HAHAHA VC E FRACO..."
+		},
+		{
+			"tic": 16050,
+			"type": "macro",
+			"pid": 2,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 16053,
+			"type": "macro",
+			"pid": 2,
+			"message": "VOU TE PEGAR !"
+		},
+		{
+			"tic": 16056,
+			"type": "macro",
+			"pid": 2,
+			"message": "HAHAHA VC E FRACO..."
+		},
+		{
+			"tic": 16056,
+			"type": "macro",
+			"pid": 2,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 16058,
+			"type": "macro",
+			"pid": 2,
+			"message": "VOU TE PEGAR !"
+		},
+		{
+			"tic": 16059,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH½>"
+		},
+		{
+			"tic": 16061,
+			"type": "macro",
+			"pid": 2,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 16062,
+			"type": "macro",
+			"pid": 2,
+			"message": "HAHAHA VC E FRACO..."
+		},
+		{
+			"tic": 16064,
+			"type": "macro",
+			"pid": 2,
+			"message": "VOU TE PEGAR !"
+		},
+		{
+			"tic": 16065,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHÃ>"
+		},
+		{
+			"tic": 16067,
+			"type": "macro",
+			"pid": 2,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 16068,
+			"type": "macro",
+			"pid": 2,
+			"message": "HAHAHA VC E FRACO..."
+		},
+		{
+			"tic": 16069,
+			"type": "macro",
+			"pid": 2,
+			"message": "VOU TE PEGAR !"
+		},
+		{
+			"tic": 16072,
+			"type": "macro",
+			"pid": 2,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 16073,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHË>"
+		},
+		{
+			"tic": 16075,
+			"type": "macro",
+			"pid": 2,
+			"message": "VOU TE PEGAR !"
+		},
+		{
+			"tic": 16077,
+			"type": "macro",
+			"pid": 2,
+			"message": "HAHAHA VC E FRACO..."
+		},
+		{
+			"tic": 16078,
+			"type": "macro",
+			"pid": 2,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 16079,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHÑ>"
+		},
+		{
+			"tic": 16081,
+			"type": "macro",
+			"pid": 2,
+			"message": "VOU TE PEGAR !"
+		},
+		{
+			"tic": 16082,
+			"type": "macro",
+			"pid": 2,
+			"message": "HAHAHA VC E FRACO..."
+		},
+		{
+			"tic": 16084,
+			"type": "macro",
+			"pid": 2,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 16086,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH×>"
+		},
+		{
+			"tic": 16087,
+			"type": "macro",
+			"pid": 2,
+			"message": "VOU TE PEGAR !"
+		},
+		{
+			"tic": 16089,
+			"type": "macro",
+			"pid": 2,
+			"message": "HAHAHA VC E FRACO..."
+		},
+		{
+			"tic": 16091,
+			"type": "macro",
+			"pid": 2,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 16093,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHÝ>"
+		},
+		{
+			"tic": 16093,
+			"type": "macro",
+			"pid": 2,
+			"message": "VOU TE PEGAR !"
+		},
+		{
+			"tic": 16095,
+			"type": "macro",
+			"pid": 2,
+			"message": "HAHAHA VC E FRACO..."
+		},
+		{
+			"tic": 16096,
+			"type": "macro",
+			"pid": 2,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 16099,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHã>"
+		},
+		{
+			"tic": 16099,
+			"type": "macro",
+			"pid": 2,
+			"message": "VOU TE PEGAR !"
+		},
+		{
+			"tic": 16101,
+			"type": "macro",
+			"pid": 2,
+			"message": "HAHAHA VC E FRACO..."
+		},
+		{
+			"tic": 16102,
+			"type": "macro",
+			"pid": 2,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 16105,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHé>"
+		},
+		{
+			"tic": 16105,
+			"type": "macro",
+			"pid": 2,
+			"message": "VOU TE PEGAR !"
+		},
+		{
+			"tic": 16108,
+			"type": "macro",
+			"pid": 2,
+			"message": "HAHAHA VC E FRACO..."
+		},
+		{
+			"tic": 16108,
+			"type": "macro",
+			"pid": 2,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 16111,
+			"type": "macro",
+			"pid": 2,
+			"message": "VOU TE PEGAR !"
+		},
+		{
+			"tic": 16112,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHò>"
+		},
+		{
+			"tic": 16114,
+			"type": "macro",
+			"pid": 2,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 16115,
+			"type": "macro",
+			"pid": 2,
+			"message": "HAHAHA VC E FRACO..."
+		},
+		{
+			"tic": 16117,
+			"type": "macro",
+			"pid": 2,
+			"message": "VOU TE PEGAR !"
+		},
+		{
+			"tic": 16119,
+			"type": "macro",
+			"pid": 2,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 16120,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHú>"
+		},
+		{
+			"tic": 16122,
+			"type": "macro",
+			"pid": 2,
+			"message": "VOU TE PEGAR !"
+		},
+		{
+			"tic": 16122,
+			"type": "macro",
+			"pid": 2,
+			"message": "HAHAHA VC E FRACO..."
+		},
+		{
+			"tic": 16125,
+			"type": "macro",
+			"pid": 2,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 16126,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH"
+		},
+		{
+			"tic": 16128,
+			"type": "macro",
+			"pid": 2,
+			"message": "VOU TE PEGAR !"
+		},
+		{
+			"tic": 16129,
+			"type": "macro",
+			"pid": 2,
+			"message": "HAHAHA VC E FRACO..."
+		},
+		{
+			"tic": 16132,
+			"type": "macro",
+			"pid": 2,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 16133,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH\u0007?"
+		},
+		{
+			"tic": 16135,
+			"type": "macro",
+			"pid": 2,
+			"message": "VOU TE PEGAR !"
+		},
+		{
+			"tic": 16136,
+			"type": "macro",
+			"pid": 2,
+			"message": "HAHAHA VC E FRACO..."
+		},
+		{
+			"tic": 16138,
+			"type": "macro",
+			"pid": 2,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 16140,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH\r?"
+		},
+		{
+			"tic": 16141,
+			"type": "macro",
+			"pid": 2,
+			"message": "VOU TE PEGAR !"
+		},
+		{
+			"tic": 16142,
+			"type": "macro",
+			"pid": 2,
+			"message": "HAHAHA VC E FRACO..."
+		},
+		{
+			"tic": 16144,
+			"type": "macro",
+			"pid": 2,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 16146,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH\u0013?"
+		},
+		{
+			"tic": 16147,
+			"type": "macro",
+			"pid": 2,
+			"message": "VOU TE PEGAR !"
+		},
+		{
+			"tic": 16149,
+			"type": "macro",
+			"pid": 2,
+			"message": "HAHAHA VC E FRACO..."
+		},
+		{
+			"tic": 16150,
+			"type": "macro",
+			"pid": 2,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 16153,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH\u0019?"
+		},
+		{
+			"tic": 16153,
+			"type": "macro",
+			"pid": 2,
+			"message": "VOU TE PEGAR !"
+		},
+		{
+			"tic": 16156,
+			"type": "macro",
+			"pid": 2,
+			"message": "HAHAHA VC E FRACO..."
+		},
+		{
+			"tic": 16156,
+			"type": "macro",
+			"pid": 2,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 16159,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH\u001f?"
+		},
+		{
+			"tic": 16159,
+			"type": "macro",
+			"pid": 2,
+			"message": "VOU TE PEGAR !"
+		},
+		{
+			"tic": 16162,
+			"type": "macro",
+			"pid": 2,
+			"message": "HAHAHA VC E FRACO..."
+		},
+		{
+			"tic": 16162,
+			"type": "macro",
+			"pid": 2,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 16165,
+			"type": "macro",
+			"pid": 2,
+			"message": "VOU TE PEGAR !"
+		},
+		{
+			"tic": 16166,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH(?"
+		},
+		{
+			"tic": 16168,
+			"type": "macro",
+			"pid": 2,
+			"message": "HAHAHA VC E FRACO..."
+		},
+		{
+			"tic": 16169,
+			"type": "macro",
+			"pid": 2,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 16171,
+			"type": "macro",
+			"pid": 2,
+			"message": "VOU TE PEGAR !"
+		},
+		{
+			"tic": 16173,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH.?"
+		},
+		{
+			"tic": 16174,
+			"type": "macro",
+			"pid": 2,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 16174,
+			"type": "macro",
+			"pid": 2,
+			"message": "HAHAHA VC E FRACO..."
+		},
+		{
+			"tic": 16178,
+			"type": "macro",
+			"pid": 2,
+			"message": "VOU TE PEGAR !"
+		},
+		{
+			"tic": 16178,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH4?"
+		},
+		{
+			"tic": 16180,
+			"type": "macro",
+			"pid": 2,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 16181,
+			"type": "macro",
+			"pid": 2,
+			"message": "HAHAHA VC E FRACO..."
+		},
+		{
+			"tic": 16183,
+			"type": "macro",
+			"pid": 2,
+			"message": "VOU TE PEGAR !"
+		},
+		{
+			"tic": 16186,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH:?"
+		},
+		{
+			"tic": 16186,
+			"type": "macro",
+			"pid": 2,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 16188,
+			"type": "macro",
+			"pid": 2,
+			"message": "HAHAHA VC E FRACO..."
+		},
+		{
+			"tic": 16189,
+			"type": "macro",
+			"pid": 2,
+			"message": "VOU TE PEGAR !"
+		},
+		{
+			"tic": 16192,
+			"type": "macro",
+			"pid": 2,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 16192,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHC?"
+		},
+		{
+			"tic": 16195,
+			"type": "macro",
+			"pid": 2,
+			"message": "VOU TE PEGAR !"
+		},
+		{
+			"tic": 16198,
+			"type": "macro",
+			"pid": 2,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 16199,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHO?"
+		},
+		{
+			"tic": 16207,
+			"type": "macro",
+			"pid": 2,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 16212,
+			"type": "macro",
+			"pid": 2,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 16217,
+			"type": "macro",
+			"pid": 2,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 16305,
+			"type": "chat",
+			"pid": 2,
+			"message": "Q MASSA ESSA"
+		},
+		{
+			"tic": 16374,
+			"type": "chat",
+			"pid": 2,
+			"message": "AS"
+		},
+		{
+			"tic": 19396,
+			"type": "chat",
+			"pid": 2,
+			"message": "AE ZE"
+		},
+		{
+			"tic": 19524,
+			"type": "chat",
+			"pid": 3,
+			"message": "KKKKKK VCS DEIXARAM"
+		},
+		{
+			"tic": 19531,
+			"type": "chat",
+			"pid": 1,
+			"message": "PADER EM ULTIMO"
+		}
+	],
+	"Obituaries": []
+}

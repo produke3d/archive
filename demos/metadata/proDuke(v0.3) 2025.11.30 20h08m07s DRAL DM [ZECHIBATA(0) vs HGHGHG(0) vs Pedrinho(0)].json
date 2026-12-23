@@ -1,0 +1,97 @@
+{
+	"Id": "6eec145574b0a7384cbd9e168eb32d798bc693d57c45ea5a3bd20e469ba40ef0",
+	"Name": "proDuke(v0.3) 2025.11.30 20h08m07s DRAL DM [ZECHIBATA(0) vs HGHGHG(0) vs Pedrinho(0)].dmo",
+	"Inputs": 1863,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "DRAL",
+	"MapCRC": 3469524822,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 4,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "HGHGHG",
+			"Type": 0,
+			"Team": 3,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "Pedrinho",
+			"Type": 0,
+			"Team": 3,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 621,
+	"StartDateTime": "2025-11-30 20:08:07",
+	"EndDateTime": "2025-11-30 20:08:30",
+	"Duration": "00:00:23",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 97,
+			"type": "chat",
+			"pid": 0,
+			"message": "BUFO"
+		},
+		{
+			"tic": 97,
+			"type": "chat",
+			"pid": 2,
+			"message": "BAH"
+		},
+		{
+			"tic": 323,
+			"type": "chat",
+			"pid": 2,
+			"message": "HAGEN CAGOU"
+		},
+		{
+			"tic": 458,
+			"type": "chat",
+			"pid": 0,
+			"message": "ELE NAO TEM"
+		},
+		{
+			"tic": 621,
+			"type": "chat",
+			"pid": 0,
+			"message": "BORA OUTRA, ACHO Q"
+		}
+	],
+	"Obituaries": []
+}

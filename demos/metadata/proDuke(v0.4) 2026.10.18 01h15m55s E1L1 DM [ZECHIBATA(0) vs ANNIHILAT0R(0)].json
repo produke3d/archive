@@ -1,0 +1,105 @@
+{
+	"Id": "1aab891ebf9aa228ca71fad5d6e649e3089454730f3ef12c10114cc3eea2d187",
+	"Name": "proDuke(v0.4) 2026.10.18 01h15m55s E1L1 DM [ZECHIBATA(0) vs ANNIHILAT0R(0)].dmo",
+	"Inputs": 1012,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 3,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 10,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ANNIHILAT0R",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 535,
+	"StartDateTime": "2026-10-18 01:15:55",
+	"EndDateTime": "2026-10-18 01:16:15",
+	"Duration": "00:00:20",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 73,
+			"type": "chat",
+			"pid": 1,
+			"message": "BLZ"
+		},
+		{
+			"tic": 151,
+			"type": "chat",
+			"pid": 0,
+			"message": "AEEE"
+		},
+		{
+			"tic": 165,
+			"type": "chat",
+			"pid": 1,
+			"message": "TA INDO"
+		},
+		{
+			"tic": 231,
+			"type": "chat",
+			"pid": 0,
+			"message": "ERA VM"
+		},
+		{
+			"tic": 282,
+			"type": "chat",
+			"pid": 1,
+			"message": "AGORA VAMOS PARA O CMD"
+		},
+		{
+			"tic": 342,
+			"type": "chat",
+			"pid": 0,
+			"message": "VAOS PRO CMDLAUNCHER"
+		},
+		{
+			"tic": 368,
+			"type": "chat",
+			"pid": 0,
+			"message": "OK"
+		},
+		{
+			"tic": 403,
+			"type": "rts",
+			"pid": 0,
+			"message": "padero_1.rts:0xdb7852c3:-1"
+		}
+	],
+	"Obituaries": []
+}

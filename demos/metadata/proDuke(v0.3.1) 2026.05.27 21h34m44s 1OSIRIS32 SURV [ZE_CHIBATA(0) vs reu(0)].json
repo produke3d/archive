@@ -1,0 +1,81 @@
+{
+	"Id": "6867e4cf811e40bc43b53bd183446a0a6e8bb9899601952334ede0183763e6d9",
+	"Name": "proDuke(v0.3.1) 2026.05.27 21h34m44s 1OSIRIS32 SURV [ZE_CHIBATA(0) vs reu(0)].dmo",
+	"Inputs": 2180,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 4,
+	"Mode": 6,
+	"Map": "1OSIRIS32",
+	"MapCRC": 1002530821,
+	"ScoreLimit": 0,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 268471049,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 0,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 3,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 1090,
+	"StartDateTime": "2026-05-27 21:34:44",
+	"EndDateTime": "2026-05-27 21:35:25",
+	"Duration": "00:00:41",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 343,
+			"type": "macro",
+			"pid": 0,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 379,
+			"type": "macro",
+			"pid": 0,
+			"message": "RB: So vou se for EPISODIO 4!"
+		},
+		{
+			"tic": 452,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: Tiles pra que?"
+		},
+		{
+			"tic": 603,
+			"type": "chat",
+			"pid": 1,
+			"message": "TA MODO ERRADO"
+		}
+	],
+	"Obituaries": []
+}

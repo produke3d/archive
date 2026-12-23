@@ -1,0 +1,685 @@
+{
+	"Id": "2668ba42291dbf679c96dc0308e54296119e4fc4b72aea50d31318fdc17578df",
+	"Name": "proDuke(v0.3) 2025.12.08 22h40m49s observat DM [PEDRINHO(17) vs PaDer(14) vs ZeChibata(12)].dmo",
+	"Inputs": 138834,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "OBSERVAT",
+	"MapCRC": 4094571797,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PEDRINHO",
+			"Type": 0,
+			"Team": 3,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 17,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 14,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 12,
+			"Winner": false
+		}
+	],
+	"Tics": 46278,
+	"StartDateTime": "2025-12-08 22:40:49",
+	"EndDateTime": "2025-12-08 23:10:28",
+	"Duration": "00:29:39",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 58,
+			"type": "chat",
+			"pid": 2,
+			"message": "AGORA FOI"
+		},
+		{
+			"tic": 2064,
+			"type": "chat",
+			"pid": 0,
+			"message": "KRL"
+		},
+		{
+			"tic": 2170,
+			"type": "chat",
+			"pid": 0,
+			"message": "O CARA MISTUROU"
+		},
+		{
+			"tic": 2242,
+			"type": "chat",
+			"pid": 0,
+			"message": "VARIOS MAPAS"
+		},
+		{
+			"tic": 2291,
+			"type": "chat",
+			"pid": 0,
+			"message": "DO EP2"
+		},
+		{
+			"tic": 2359,
+			"type": "chat",
+			"pid": 0,
+			"message": "Q LOUCO"
+		},
+		{
+			"tic": 2492,
+			"type": "chat",
+			"pid": 2,
+			"message": "SIM"
+		},
+		{
+			"tic": 3897,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH?\u000f"
+		},
+		{
+			"tic": 3903,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHD\u000f"
+		},
+		{
+			"tic": 3908,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHH\u000f"
+		},
+		{
+			"tic": 3912,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHd\u000f"
+		},
+		{
+			"tic": 3940,
+			"type": "chat",
+			"pid": 2,
+			"message": "TOIMA KK"
+		},
+		{
+			"tic": 4029,
+			"type": "chat",
+			"pid": 1,
+			"message": "BOA ESSA"
+		},
+		{
+			"tic": 7813,
+			"type": "chat",
+			"pid": 0,
+			"message": "FDM"
+		},
+		{
+			"tic": 7879,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKKKKKKK"
+		},
+		{
+			"tic": 8075,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH\u001f"
+		},
+		{
+			"tic": 8080,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH\u001f"
+		},
+		{
+			"tic": 8084,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH\u001f"
+		},
+		{
+			"tic": 8088,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH¡\u001f"
+		},
+		{
+			"tic": 8097,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHª\u001f"
+		},
+		{
+			"tic": 8106,
+			"type": "macro",
+			"pid": 1,
+			"message": "HAHAHA VC E FRACO..."
+		},
+		{
+			"tic": 10229,
+			"type": "chat",
+			"pid": 1,
+			"message": "TOMA"
+		},
+		{
+			"tic": 13730,
+			"type": "chat",
+			"pid": 0,
+			"message": "SAFADINHO"
+		},
+		{
+			"tic": 13762,
+			"type": "chat",
+			"pid": 0,
+			"message": "DE MAIS"
+		},
+		{
+			"tic": 14243,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH§7"
+		},
+		{
+			"tic": 14247,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH\u001f="
+		},
+		{
+			"tic": 15647,
+			"type": "macro",
+			"pid": 1,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 15661,
+			"type": "macro",
+			"pid": 1,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 15672,
+			"type": "macro",
+			"pid": 1,
+			"message": "SE LASCOUUUUU KKKKKKKK"
+		},
+		{
+			"tic": 15683,
+			"type": "macro",
+			"pid": 1,
+			"message": "SE LASCOUUUUU KKKKKKKK"
+		},
+		{
+			"tic": 15694,
+			"type": "macro",
+			"pid": 1,
+			"message": "SE LASCOUUUUU KKKKKKKK"
+		},
+		{
+			"tic": 15703,
+			"type": "macro",
+			"pid": 1,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 15711,
+			"type": "macro",
+			"pid": 1,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 15717,
+			"type": "macro",
+			"pid": 1,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 15723,
+			"type": "macro",
+			"pid": 1,
+			"message": "VOU ARRANCAR SUAS TRIPA"
+		},
+		{
+			"tic": 15729,
+			"type": "macro",
+			"pid": 1,
+			"message": "VOU ARRANCAR SUAS TRIPA"
+		},
+		{
+			"tic": 15734,
+			"type": "macro",
+			"pid": 1,
+			"message": "VOU ARRANCAR SUAS TRIPA"
+		},
+		{
+			"tic": 15745,
+			"type": "macro",
+			"pid": 1,
+			"message": "VOU ARRANCAR SUAS TRIPA"
+		},
+		{
+			"tic": 15750,
+			"type": "macro",
+			"pid": 1,
+			"message": "VOU ARRANCAR SUAS TRIPA"
+		},
+		{
+			"tic": 15754,
+			"type": "macro",
+			"pid": 1,
+			"message": "VOU ARRANCAR SUAS TRIPA"
+		},
+		{
+			"tic": 18904,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 18909,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 18914,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 18918,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 18922,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 18925,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 18930,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 18936,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 19331,
+			"type": "chat",
+			"pid": 0,
+			"message": "COOOOORRE"
+		},
+		{
+			"tic": 19760,
+			"type": "chat",
+			"pid": 0,
+			"message": "COORRRE JAGUARA"
+		},
+		{
+			"tic": 19992,
+			"type": "chat",
+			"pid": 1,
+			"message": "N SEI ONDE SAI"
+		},
+		{
+			"tic": 20216,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKKKK"
+		},
+		{
+			"tic": 20354,
+			"type": "macro",
+			"pid": 2,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 20847,
+			"type": "chat",
+			"pid": 1,
+			"message": "SO ASSIM SAI NA CARA"
+		},
+		{
+			"tic": 23012,
+			"type": "chat",
+			"pid": 0,
+			"message": "SAFADINHO MASTER"
+		},
+		{
+			"tic": 23111,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: Como ousa?"
+		},
+		{
+			"tic": 34596,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH\u0012"
+		},
+		{
+			"tic": 36626,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 36631,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 36636,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 36640,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 36645,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 36650,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 36654,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 36660,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 36664,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 36669,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 36673,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 36683,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 36687,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 36692,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 36696,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 36798,
+			"type": "chat",
+			"pid": 1,
+			"message": "CULPA DO ZE"
+		},
+		{
+			"tic": 37517,
+			"type": "chat",
+			"pid": 1,
+			"message": "DE NOVO DO ZE"
+		},
+		{
+			"tic": 37559,
+			"type": "chat",
+			"pid": 1,
+			"message": ""
+		},
+		{
+			"tic": 37679,
+			"type": "chat",
+			"pid": 1,
+			"message": ""
+		},
+		{
+			"tic": 39583,
+			"type": "chat",
+			"pid": 2,
+			"message": "PDER ACMPERANDO 2 ATOMI8CDW"
+		},
+		{
+			"tic": 39627,
+			"type": "chat",
+			"pid": 2,
+			"message": "ATOMICS"
+		},
+		{
+			"tic": 39824,
+			"type": "chat",
+			"pid": 0,
+			"message": "SAFADO"
+		},
+		{
+			"tic": 41801,
+			"type": "chat",
+			"pid": 1,
+			"message": "PORRA ZE"
+		},
+		{
+			"tic": 41921,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: Como ousa?"
+		},
+		{
+			"tic": 42195,
+			"type": "macro",
+			"pid": 1,
+			"message": "VOU TE PEGAR !"
+		},
+		{
+			"tic": 42398,
+			"type": "macro",
+			"pid": 1,
+			"message": "SE LASCOUUUUU KKKKKKKK"
+		},
+		{
+			"tic": 42443,
+			"type": "macro",
+			"pid": 1,
+			"message": "VOU ARRANCAR SUAS TRIPA"
+		},
+		{
+			"tic": 42460,
+			"type": "macro",
+			"pid": 1,
+			"message": "VOU ARRANCAR SUAS TRIPA"
+		},
+		{
+			"tic": 42466,
+			"type": "macro",
+			"pid": 1,
+			"message": "VOU ARRANCAR SUAS TRIPA"
+		},
+		{
+			"tic": 42471,
+			"type": "macro",
+			"pid": 1,
+			"message": "VOU ARRANCAR SUAS TRIPA"
+		},
+		{
+			"tic": 42476,
+			"type": "macro",
+			"pid": 1,
+			"message": "VOU ARRANCAR SUAS TRIPA"
+		},
+		{
+			"tic": 42480,
+			"type": "macro",
+			"pid": 1,
+			"message": "VOU ARRANCAR SUAS TRIPA"
+		},
+		{
+			"tic": 42485,
+			"type": "macro",
+			"pid": 1,
+			"message": "VOU ARRANCAR SUAS TRIPA"
+		},
+		{
+			"tic": 42490,
+			"type": "macro",
+			"pid": 1,
+			"message": "VOU ARRANCAR SUAS TRIPA"
+		},
+		{
+			"tic": 42495,
+			"type": "macro",
+			"pid": 1,
+			"message": "VOU ARRANCAR SUAS TRIPA"
+		},
+		{
+			"tic": 45458,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 45463,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 45467,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 45641,
+			"type": "chat",
+			"pid": 1,
+			"message": "VC N MORRE"
+		},
+		{
+			"tic": 45761,
+			"type": "chat",
+			"pid": 1,
+			"message": "DA DE XITER"
+		},
+		{
+			"tic": 45888,
+			"type": "chat",
+			"pid": 0,
+			"message": "SOU SERVO DE MAMMON"
+		},
+		{
+			"tic": 46061,
+			"type": "macro",
+			"pid": 2,
+			"message": "HAHHAHAAHAHAAHAHAHAHAHHAHAAAH!!´"
+		},
+		{
+			"tic": 46214,
+			"type": "macro",
+			"pid": 2,
+			"message": "LARD: www.hduke.com.br"
+		},
+		{
+			"tic": 46274,
+			"type": "macro",
+			"pid": 2,
+			"message": "CHEETAH: Essa fase nao!! Vou quÆ´"
+		},
+		{
+			"tic": 46278,
+			"type": "chat",
+			"pid": 0,
+			"message": "PQP"
+		},
+		{
+			"tic": 46278,
+			"type": "chat",
+			"pid": 1,
+			"message": "ETA"
+		}
+	],
+	"Obituaries": []
+}

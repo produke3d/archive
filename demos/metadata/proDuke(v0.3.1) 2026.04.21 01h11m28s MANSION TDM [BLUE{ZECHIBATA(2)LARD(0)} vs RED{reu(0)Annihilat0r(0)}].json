@@ -1,0 +1,119 @@
+{
+	"Id": "f18952d4d5f2b3fabe6a7d79e03a6c5ab93a622a8306e0562c2a875700e41d29",
+	"Name": "proDuke(v0.3.1) 2026.04.21 01h11m28s MANSION TDM [BLUE{ZECHIBATA(2)LARD(0)} vs RED{reu(0)Annihilat0r(0)}].dmo",
+	"Inputs": 4224,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 2,
+	"Map": "MANSION",
+	"MapCRC": 731151533,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 204006396,
+	"NetFlagsB": 0,
+	"NetFlagsC": 1,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "Annihilat0r",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 1056,
+	"StartDateTime": "2026-04-21 01:11:28",
+	"EndDateTime": "2026-04-21 01:12:08",
+	"Duration": "00:00:40",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 84,
+			"type": "chat",
+			"pid": 3,
+			"message": "HMMMM"
+		},
+		{
+			"tic": 199,
+			"type": "chat",
+			"pid": 0,
+			"message": "NO ZIP NAO VEM"
+		},
+		{
+			"tic": 399,
+			"type": "chat",
+			"pid": 0,
+			"message": "Q MANSIO NEH ESSA"
+		},
+		{
+			"tic": 443,
+			"type": "chat",
+			"pid": 0,
+			"message": "SEM AGUA"
+		},
+		{
+			"tic": 596,
+			"type": "chat",
+			"pid": 3,
+			"message": "VERSAO VELHA"
+		},
+		{
+			"tic": 864,
+			"type": "chat",
+			"pid": 0,
+			"message": "VM U MDIFERENTE"
+		},
+		{
+			"tic": 945,
+			"type": "chat",
+			"pid": 0,
+			"message": "N GUENTO MAIS ISSO AQUI"
+		}
+	],
+	"Obituaries": []
+}

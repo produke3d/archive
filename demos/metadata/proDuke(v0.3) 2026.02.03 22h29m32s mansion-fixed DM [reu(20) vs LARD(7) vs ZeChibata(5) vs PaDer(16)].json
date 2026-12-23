@@ -1,0 +1,275 @@
+{
+	"Id": "b48de0b2eb44b0b29b1ae4a38c58161ab7ff6b67e1165b3b2db9bab923de1f0c",
+	"Name": "proDuke(v0.3) 2026.02.03 22h29m32s mansion-fixed DM [reu(20) vs LARD(7) vs ZeChibata(5) vs PaDer(16)].dmo",
+	"Inputs": 53808,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 58364,
+	"NetFlagsB": 0,
+	"NetFlagsC": 1,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 7,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 5,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 16,
+			"Winner": false
+		}
+	],
+	"Tics": 13452,
+	"StartDateTime": "2026-02-03 22:29:32",
+	"EndDateTime": "2026-02-03 22:38:09",
+	"Duration": "00:08:37",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 78,
+			"type": "macro",
+			"pid": 1,
+			"message": "CACETINHO MAN| POH PARA"
+		},
+		{
+			"tic": 84,
+			"type": "macro",
+			"pid": 1,
+			"message": "CACETINHO MAN| POH PARA"
+		},
+		{
+			"tic": 88,
+			"type": "macro",
+			"pid": 1,
+			"message": "CACETINHO MAN| POH PARA"
+		},
+		{
+			"tic": 1158,
+			"type": "private",
+			"pid": 0,
+			"message": "2:PENSEI AUQI, SERA Q O OUT"
+		},
+		{
+			"tic": 1384,
+			"type": "private",
+			"pid": 0,
+			"message": "2:EH DO SPAWN FARTHEST?"
+		},
+		{
+			"tic": 1582,
+			"type": "private",
+			"pid": 0,
+			"message": "2:NAO NE?"
+		},
+		{
+			"tic": 1664,
+			"type": "private",
+			"pid": 2,
+			"message": "0:HHMMM NAO SEI"
+		},
+		{
+			"tic": 1798,
+			"type": "private",
+			"pid": 2,
+			"message": "0:NAO SEI"
+		},
+		{
+			"tic": 2026,
+			"type": "chat",
+			"pid": 2,
+			"message": "TINHA TB Q VER O MOVE"
+		},
+		{
+			"tic": 2086,
+			"type": "chat",
+			"pid": 2,
+			"message": "FIFOSIZ"
+		},
+		{
+			"tic": 2137,
+			"type": "chat",
+			"pid": 2,
+			"message": "POE 384"
+		},
+		{
+			"tic": 2212,
+			"type": "chat",
+			"pid": 0,
+			"message": "POD CRE"
+		},
+		{
+			"tic": 3174,
+			"type": "chat",
+			"pid": 2,
+			"message": "MILAGRE"
+		},
+		{
+			"tic": 6534,
+			"type": "chat",
+			"pid": 0,
+			"message": "\\NOSSA"
+		},
+		{
+			"tic": 6960,
+			"type": "macro",
+			"pid": 3,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH5\u001b"
+		},
+		{
+			"tic": 6965,
+			"type": "macro",
+			"pid": 3,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH?\u001b"
+		},
+		{
+			"tic": 6975,
+			"type": "macro",
+			"pid": 3,
+			"message": "SE LASCOUUUUU KKKKKKKK"
+		},
+		{
+			"tic": 7152,
+			"type": "macro",
+			"pid": 3,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHõ\u001b"
+		},
+		{
+			"tic": 7157,
+			"type": "macro",
+			"pid": 3,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHù\u001b"
+		},
+		{
+			"tic": 7161,
+			"type": "macro",
+			"pid": 3,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH\u0001\u001c"
+		},
+		{
+			"tic": 7169,
+			"type": "macro",
+			"pid": 3,
+			"message": "SE LASCOUUUUU KKKKKKKK"
+		},
+		{
+			"tic": 7174,
+			"type": "macro",
+			"pid": 3,
+			"message": "SE LASCOUUUUU KKKKKKKK"
+		},
+		{
+			"tic": 7179,
+			"type": "macro",
+			"pid": 3,
+			"message": "SE LASCOUUUUU KKKKKKKK"
+		},
+		{
+			"tic": 7183,
+			"type": "macro",
+			"pid": 3,
+			"message": "SE LASCOUUUUU KKKKKKKK"
+		},
+		{
+			"tic": 7188,
+			"type": "macro",
+			"pid": 3,
+			"message": "SE LASCOUUUUU KKKKKKKK"
+		},
+		{
+			"tic": 7193,
+			"type": "macro",
+			"pid": 3,
+			"message": "SE LASCOUUUUU KKKKKKKK"
+		},
+		{
+			"tic": 7204,
+			"type": "macro",
+			"pid": 3,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 7213,
+			"type": "macro",
+			"pid": 3,
+			"message": "SE LASCOUUUUU KKKKKKKK"
+		},
+		{
+			"tic": 7804,
+			"type": "macro",
+			"pid": 3,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH#("
+		},
+		{
+			"tic": 10275,
+			"type": "macro",
+			"pid": 3,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH(("
+		},
+		{
+			"tic": 10280,
+			"type": "macro",
+			"pid": 3,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHt,"
+		},
+		{
+			"tic": 11380,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKK"
+		},
+		{
+			"tic": 12028,
+			"type": "macro",
+			"pid": 3,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH"
+		}
+	],
+	"Obituaries": []
+}

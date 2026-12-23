@@ -1,0 +1,325 @@
+{
+	"Id": "ad8836e6d1a32d480c58def05c572813e9f577b0a2eceb2760c7185e75ba5bf4",
+	"Name": "proDuke(v0.3) 2026.02.01 23h10m50s e3l4 DM [LARD(16) vs PaDer(20) vs reu(16)].dmo",
+	"Inputs": 79965,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 2,
+	"Level": 3,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 84795113,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 16,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 2,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 16,
+			"Winner": false
+		}
+	],
+	"Tics": 26655,
+	"StartDateTime": "2026-02-01 23:10:50",
+	"EndDateTime": "2026-02-01 23:27:55",
+	"Duration": "00:17:05",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 1074,
+			"type": "chat",
+			"pid": 2,
+			"message": "ACHO Q ACHEI UM BUG"
+		},
+		{
+			"tic": 1247,
+			"type": "chat",
+			"pid": 2,
+			"message": "A SHRINKER FICOU BUGADA"
+		},
+		{
+			"tic": 1310,
+			"type": "chat",
+			"pid": 2,
+			"message": "E NAO ATIRAVA"
+		},
+		{
+			"tic": 1462,
+			"type": "chat",
+			"pid": 0,
+			"message": "EITA"
+		},
+		{
+			"tic": 1530,
+			"type": "chat",
+			"pid": 2,
+			"message": "EU TOU COM O BY BREFERENCE"
+		},
+		{
+			"tic": 1624,
+			"type": "chat",
+			"pid": 2,
+			"message": "TRALVEZ TENHA ALGO A VER"
+		},
+		{
+			"tic": 1658,
+			"type": "chat",
+			"pid": 2,
+			"message": "SUXXX"
+		},
+		{
+			"tic": 2801,
+			"type": "chat",
+			"pid": 2,
+			"message": "ANOTEI"
+		},
+		{
+			"tic": 2882,
+			"type": "chat",
+			"pid": 2,
+			"message": "AMANHA VEJO"
+		},
+		{
+			"tic": 5365,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH#/"
+		},
+		{
+			"tic": 12067,
+			"type": "chat",
+			"pid": 1,
+			"message": "PORRA HELL SACANAGEM ANTES"
+		},
+		{
+			"tic": 12121,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKK"
+		},
+		{
+			"tic": 12350,
+			"type": "chat",
+			"pid": 1,
+			"message": "NO LASER "
+		},
+		{
+			"tic": 12373,
+			"type": "chat",
+			"pid": 1,
+			"message": ""
+		},
+		{
+			"tic": 12435,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 13866,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH/6"
+		},
+		{
+			"tic": 13871,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHo6"
+		},
+		{
+			"tic": 13935,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKK CARAI"
+		},
+		{
+			"tic": 13963,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH6"
+		},
+		{
+			"tic": 13969,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH6"
+		},
+		{
+			"tic": 13973,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHQJ"
+		},
+		{
+			"tic": 19025,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHUJ"
+		},
+		{
+			"tic": 19029,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHxJ"
+		},
+		{
+			"tic": 19064,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 19069,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 19073,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 19077,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 19082,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 20536,
+			"type": "chat",
+			"pid": 1,
+			"message": ""
+		},
+		{
+			"tic": 25220,
+			"type": "chat",
+			"pid": 2,
+			"message": "FODA"
+		},
+		{
+			"tic": 25242,
+			"type": "chat",
+			"pid": 1,
+			"message": "MAIS CREDO"
+		},
+		{
+			"tic": 25254,
+			"type": "chat",
+			"pid": 2,
+			"message": "GG"
+		},
+		{
+			"tic": 25262,
+			"type": "chat",
+			"pid": 1,
+			"message": ""
+		},
+		{
+			"tic": 25445,
+			"type": "chat",
+			"pid": 0,
+			"message": "TEM Q DEIXAR PADER GANHAR"
+		},
+		{
+			"tic": 25539,
+			"type": "chat",
+			"pid": 0,
+			"message": "SE N ME ACUSA DE CHEATS NE"
+		},
+		{
+			"tic": 25611,
+			"type": "chat",
+			"pid": 1,
+			"message": "DEIXA SEI KKKK"
+		},
+		{
+			"tic": 25615,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 25638,
+			"type": "chat",
+			"pid": 1,
+			"message": ""
+		},
+		{
+			"tic": 25926,
+			"type": "chat",
+			"pid": 1,
+			"message": "PADER QT MAIS JOGA MELHOR FICO"
+		},
+		{
+			"tic": 25970,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAIS UMA?"
+		},
+		{
+			"tic": 26119,
+			"type": "chat",
+			"pid": 1,
+			"message": "N COMO UNS AI Q FICA NA MESMA"
+		},
+		{
+			"tic": 26128,
+			"type": "chat",
+			"pid": 2,
+			"message": "TA"
+		},
+		{
+			"tic": 26166,
+			"type": "chat",
+			"pid": 2,
+			"message": "+ 1"
+		}
+	],
+	"Obituaries": []
+}

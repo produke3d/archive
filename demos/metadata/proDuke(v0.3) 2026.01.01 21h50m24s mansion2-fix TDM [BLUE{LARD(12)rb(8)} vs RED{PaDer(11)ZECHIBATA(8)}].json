@@ -1,0 +1,227 @@
+{
+	"Id": "cc715ee0b6fa1540574d5cba60970d6d405c6b21d5d03549db2082c26ccaf327",
+	"Name": "proDuke(v0.3) 2026.01.01 21h50m24s mansion2-fix TDM [BLUE{LARD(12)rb(8)} vs RED{PaDer(11)ZECHIBATA(8)}].dmo",
+	"Inputs": 84072,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 2,
+	"Map": "MANSION2-FIX",
+	"MapCRC": 2858509641,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 201884668,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 11,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 8,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 12,
+			"Winner": true
+		},
+		{
+			"Id": 3,
+			"Name": "rb",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 8,
+			"Winner": true
+		}
+	],
+	"Tics": 21018,
+	"StartDateTime": "2026-01-01 21:50:24",
+	"EndDateTime": "2026-01-01 22:03:52",
+	"Duration": "00:13:28",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 60,
+			"type": "chat",
+			"pid": 1,
+			"message": "MATA OS AZUIS PADER"
+		},
+		{
+			"tic": 201,
+			"type": "chat",
+			"pid": 0,
+			"message": "BLZ"
+		},
+		{
+			"tic": 2692,
+			"type": "chat",
+			"pid": 1,
+			"message": "MAL"
+		},
+		{
+			"tic": 2724,
+			"type": "chat",
+			"pid": 0,
+			"message": "VIXE"
+		},
+		{
+			"tic": 2995,
+			"type": "chat",
+			"pid": 1,
+			"message": "CINGUED"
+		},
+		{
+			"tic": 3061,
+			"type": "chat",
+			"pid": 1,
+			"message": "VINGUED"
+		},
+		{
+			"tic": 6591,
+			"type": "chat",
+			"pid": 0,
+			"message": "Q IOSSO"
+		},
+		{
+			"tic": 6728,
+			"type": "chat",
+			"pid": 0,
+			"message": ""
+		},
+		{
+			"tic": 9366,
+			"type": "chat",
+			"pid": 0,
+			"message": "PUTA MERDA ATIREI AGUA PRA "
+		},
+		{
+			"tic": 9465,
+			"type": "chat",
+			"pid": 0,
+			"message": "BAIXO E MNORRI"
+		},
+		{
+			"tic": 9704,
+			"type": "chat",
+			"pid": 2,
+			"message": "EH ASSIM MESMO"
+		},
+		{
+			"tic": 9824,
+			"type": "chat",
+			"pid": 2,
+			"message": "BUG DO DOS"
+		},
+		{
+			"tic": 13691,
+			"type": "chat",
+			"pid": 2,
+			"message": "O ZE"
+		},
+		{
+			"tic": 13777,
+			"type": "chat",
+			"pid": 2,
+			"message": "TA IGUALZINHO HAULER"
+		},
+		{
+			"tic": 14778,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHuO"
+		},
+		{
+			"tic": 20341,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 20382,
+			"type": "chat",
+			"pid": 3,
+			"message": "HAHAHAGHAH"
+		},
+		{
+			"tic": 20424,
+			"type": "chat",
+			"pid": 2,
+			"message": "GG"
+		},
+		{
+			"tic": 20464,
+			"type": "chat",
+			"pid": 1,
+			"message": "JOGUEI MTO BEM"
+		},
+		{
+			"tic": 20520,
+			"type": "chat",
+			"pid": 0,
+			"message": "MILAGRES ACONTECE"
+		},
+		{
+			"tic": 20669,
+			"type": "chat",
+			"pid": 2,
+			"message": "PRECISO LEVAR A MINA EM CASA"
+		},
+		{
+			"tic": 20745,
+			"type": "chat",
+			"pid": 0,
+			"message": "OTRTA NESSA"
+		},
+		{
+			"tic": 20826,
+			"type": "chat",
+			"pid": 0,
+			"message": "MELHOR DE 3"
+		},
+		{
+			"tic": 20836,
+			"type": "chat",
+			"pid": 1,
+			"message": "OK"
+		},
+		{
+			"tic": 21018,
+			"type": "chat",
+			"pid": 2,
+			"message": "EU PRECISO LEVAR ELA EM CASA"
+		}
+	],
+	"Obituaries": []
+}

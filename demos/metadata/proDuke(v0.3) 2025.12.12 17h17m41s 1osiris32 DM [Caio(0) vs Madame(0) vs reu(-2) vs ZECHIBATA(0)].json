@@ -1,0 +1,76 @@
+{
+	"Id": "ef2503412e1191f9493cbd5d311bcad16693d99fc8a494bbe8ea5ba8b6eea7d8",
+	"Name": "proDuke(v0.3) 2025.12.12 17h17m41s 1osiris32 DM [Caio(0) vs Madame(0) vs reu(-2) vs ZECHIBATA(0)].dmo",
+	"Inputs": 2004,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "1OSIRIS32",
+	"MapCRC": 1002530821,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "Caio",
+			"Type": 0,
+			"Team": 4,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "Madame",
+			"Type": 0,
+			"Team": 4,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 4,
+			"Color": 14,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 4,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 501,
+	"StartDateTime": "2025-12-12 17:17:41",
+	"EndDateTime": "2025-12-12 17:18:00",
+	"Duration": "00:00:19",
+	"Finished": false,
+	"Chat": [],
+	"Obituaries": []
+}

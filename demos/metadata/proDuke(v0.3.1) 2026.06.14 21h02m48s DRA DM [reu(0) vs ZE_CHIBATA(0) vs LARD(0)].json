@@ -1,0 +1,66 @@
+{
+	"Id": "f4a32490845c23030fac7a7b68160a2bca35a84d250895963bab39c070dfce7e",
+	"Name": "proDuke(v0.3.1) 2026.06.14 21h02m48s DRA DM [reu(0) vs ZE_CHIBATA(0) vs LARD(0)].dmo",
+	"Inputs": 153,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "DRA",
+	"MapCRC": 3704144697,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 51,
+	"StartDateTime": "2026-06-14 21:02:48",
+	"EndDateTime": "2026-06-14 21:02:49",
+	"Duration": "00:00:01",
+	"Finished": false,
+	"Chat": [],
+	"Obituaries": []
+}

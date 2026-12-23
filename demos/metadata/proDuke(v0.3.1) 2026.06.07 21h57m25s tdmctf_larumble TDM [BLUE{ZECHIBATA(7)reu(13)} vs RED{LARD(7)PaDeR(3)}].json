@@ -1,0 +1,215 @@
+{
+	"Id": "ce5583913a323c5fba2f618d307a24e75dc35a5322d6051204532b32518ba81a",
+	"Name": "proDuke(v0.3.1) 2026.06.07 21h57m25s tdmctf_larumble TDM [BLUE{ZECHIBATA(7)reu(13)} vs RED{LARD(7)PaDeR(3)}].dmo",
+	"Inputs": 79580,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 2,
+	"Map": "TDMCTF_LARUMBLE",
+	"MapCRC": 2484557209,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 210273276,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 7,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 3,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 19895,
+	"StartDateTime": "2026-06-07 21:57:25",
+	"EndDateTime": "2026-06-07 22:10:10",
+	"Duration": "00:12:45",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 3076,
+			"type": "chat",
+			"pid": 3,
+			"message": "CANSOU ZE?"
+		},
+		{
+			"tic": 3241,
+			"type": "chat",
+			"pid": 2,
+			"message": "NAO"
+		},
+		{
+			"tic": 3326,
+			"type": "chat",
+			"pid": 2,
+			"message": "MUDANDO KEYS"
+		},
+		{
+			"tic": 6289,
+			"type": "rts",
+			"pid": 2,
+			"message": "DUKE.RTS:0"
+		},
+		{
+			"tic": 12643,
+			"type": "chat",
+			"pid": 1,
+			"message": "Q MERDA TAVA OS DOIS"
+		},
+		{
+			"tic": 17643,
+			"type": "chat",
+			"pid": 0,
+			"message": "PQP"
+		},
+		{
+			"tic": 17817,
+			"type": "chat",
+			"pid": 0,
+			"message": "ACERTEI MESMO COM HEATSIIIIIIN"
+		},
+		{
+			"tic": 18314,
+			"type": "chat",
+			"pid": 3,
+			"message": "ESSE MAP TA DOIDO"
+		},
+		{
+			"tic": 18345,
+			"type": "chat",
+			"pid": 3,
+			"message": "E AI"
+		},
+		{
+			"tic": 18378,
+			"type": "chat",
+			"pid": 1,
+			"message": "FUI FEIO NESSA"
+		},
+		{
+			"tic": 18387,
+			"type": "chat",
+			"pid": 3,
+			"message": "AGR QUAL"
+		},
+		{
+			"tic": 18485,
+			"type": "chat",
+			"pid": 2,
+			"message": "ATE Q NAO FUI RUIM"
+		},
+		{
+			"tic": 18802,
+			"type": "chat",
+			"pid": 3,
+			"message": "ESSE MAP TEM ITEM A VOTNAD"
+		},
+		{
+			"tic": 18854,
+			"type": "chat",
+			"pid": 2,
+			"message": "REVANCHE"
+		},
+		{
+			"tic": 18968,
+			"type": "chat",
+			"pid": 3,
+			"message": "TEM Q CORRER PEGAR JET"
+		},
+		{
+			"tic": 19025,
+			"type": "chat",
+			"pid": 0,
+			"message": "AQUI DNV?"
+		},
+		{
+			"tic": 19126,
+			"type": "chat",
+			"pid": 2,
+			"message": "PODE SER"
+		},
+		{
+			"tic": 19152,
+			"type": "chat",
+			"pid": 3,
+			"message": "VCS Q SABEM"
+		},
+		{
+			"tic": 19173,
+			"type": "chat",
+			"pid": 1,
+			"message": "N"
+		},
+		{
+			"tic": 19278,
+			"type": "chat",
+			"pid": 2,
+			"message": "ESCIKGE OADER"
+		},
+		{
+			"tic": 19318,
+			"type": "chat",
+			"pid": 2,
+			"message": "ESCOLHE"
+		},
+		{
+			"tic": 19371,
+			"type": "chat",
+			"pid": 3,
+			"message": "ESCOLHE PADER"
+		},
+		{
+			"tic": 19433,
+			"type": "chat",
+			"pid": 2,
+			"message": "DUPLA HOLLY ENTAO?"
+		}
+	],
+	"Obituaries": []
+}

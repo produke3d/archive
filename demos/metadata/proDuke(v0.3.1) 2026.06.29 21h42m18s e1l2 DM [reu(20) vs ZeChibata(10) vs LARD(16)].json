@@ -1,0 +1,139 @@
+{
+	"Id": "a6f1ac95f58b949578ad7bde30459f7633be78bfc3bbbfeca3b57366b2fc40b4",
+	"Name": "proDuke(v0.3.1) 2026.06.29 21h42m18s e1l2 DM [reu(20) vs ZeChibata(10) vs LARD(16)].dmo",
+	"Inputs": 78393,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 1,
+	"Skill": 3,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2725301659,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 1,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 3,
+			"Spectator": 0,
+			"Score": 10,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 16,
+			"Winner": false
+		}
+	],
+	"Tics": 26131,
+	"StartDateTime": "2026-06-29 21:42:18",
+	"EndDateTime": "2026-06-29 21:59:03",
+	"Duration": "00:16:45",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 60,
+			"type": "chat",
+			"pid": 1,
+			"message": "QUAL NETFLAG"
+		},
+		{
+			"tic": 131,
+			"type": "chat",
+			"pid": 1,
+			"message": "DEVE SER NETFLAGA"
+		},
+		{
+			"tic": 188,
+			"type": "chat",
+			"pid": 1,
+			"message": "DPS VEJO"
+		},
+		{
+			"tic": 245,
+			"type": "chat",
+			"pid": 0,
+			"message": "INVFLAG 1"
+		},
+		{
+			"tic": 311,
+			"type": "chat",
+			"pid": 0,
+			"message": "GO"
+		},
+		{
+			"tic": 317,
+			"type": "chat",
+			"pid": 1,
+			"message": "OK"
+		},
+		{
+			"tic": 997,
+			"type": "chat",
+			"pid": 1,
+			"message": "FODA Q TAVA BEM NA PARTIDA ANT"
+		},
+		{
+			"tic": 1048,
+			"type": "chat",
+			"pid": 1,
+			"message": "ANTEIROR"
+		},
+		{
+			"tic": 1086,
+			"type": "chat",
+			"pid": 1,
+			"message": "MAS EH A VIDA"
+		},
+		{
+			"tic": 1160,
+			"type": "chat",
+			"pid": 1,
+			"message": "ME RECOMPOREI"
+		},
+		{
+			"tic": 1707,
+			"type": "chat",
+			"pid": 1,
+			"message": "PRONTO TIREI A SCOREBAR"
+		},
+		{
+			"tic": 1730,
+			"type": "chat",
+			"pid": 1,
+			"message": "GO"
+		}
+	],
+	"Obituaries": []
+}

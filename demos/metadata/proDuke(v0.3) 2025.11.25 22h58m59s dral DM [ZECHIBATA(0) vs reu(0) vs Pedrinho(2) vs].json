@@ -1,0 +1,115 @@
+{
+	"Id": "b69e5a0de9005531094412ea4431ed2dbe750cf7e6e5d3d7ba9644d6642f2434",
+	"Name": "proDuke(v0.3) 2025.11.25 22h58m59s dral DM [ZECHIBATA(0) vs reu(0) vs Pedrinho(2) vs].dmo",
+	"Inputs": 5676,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "DRAL",
+	"MapCRC": 3469524822,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 7857148,
+	"NetFlagsB": 1,
+	"NetFlagsC": 31,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 3,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 2,
+			"Color": 14,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "Pedrinho",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		}
+	],
+	"Tics": 1892,
+	"StartDateTime": "2025-11-25 22:58:59",
+	"EndDateTime": "2025-11-25 23:00:11",
+	"Duration": "00:01:12",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 142,
+			"type": "chat",
+			"pid": 1,
+			"message": "VENHAM OS 3 AQUI NO MEIO"
+		},
+		{
+			"tic": 231,
+			"type": "chat",
+			"pid": 1,
+			"message": "NA FONTE"
+		},
+		{
+			"tic": 232,
+			"type": "chat",
+			"pid": 0,
+			"message": "OK"
+		},
+		{
+			"tic": 848,
+			"type": "chat",
+			"pid": 1,
+			"message": "FDICA DO LADO DO ZE"
+		},
+		{
+			"tic": 1283,
+			"type": "chat",
+			"pid": 1,
+			"message": "BOM"
+		},
+		{
+			"tic": 1399,
+			"type": "chat",
+			"pid": 1,
+			"message": "ERA PRA TER OCORRIDO"
+		},
+		{
+			"tic": 1477,
+			"type": "chat",
+			"pid": 1,
+			"message": "XO LIGAR A FLAG"
+		},
+		{
+			"tic": 1558,
+			"type": "chat",
+			"pid": 0,
+			"message": "NAO EH MAIS NOS DOIS?"
+		}
+	],
+	"Obituaries": []
+}

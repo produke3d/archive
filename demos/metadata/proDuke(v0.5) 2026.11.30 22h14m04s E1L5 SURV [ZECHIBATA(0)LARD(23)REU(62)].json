@@ -1,0 +1,1062 @@
+{
+	"Id": "c63543f5ba632b4d1376e1a0081a18ddf2e376ce95764c879b1b3555e0b38aa9",
+	"Name": "proDuke(v0.5) 2026.11.30 22h14m04s E1L5 SURV [ZECHIBATA(0)LARD(23)REU(62)].dmo",
+	"Inputs": 72774,
+	"Version": 152,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 4,
+	"Skill": 4,
+	"Mode": 6,
+	"Map": null,
+	"MapCRC": 3851954376,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 5,
+	"NetFlagsA": 1348471561,
+	"NetFlagsB": 1,
+	"NetFlagsC": 1,
+	"WeapFlags": 1,
+	"InvFlags": 0,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 1,
+			"Spectator": 1,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 3,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 23,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 8,
+			"Spectator": 0,
+			"Score": 62,
+			"Winner": false
+		}
+	],
+	"Tics": 24257,
+	"StartDateTime": "2026-11-30 22:14:04",
+	"EndDateTime": "2026-11-30 22:29:36",
+	"Duration": "00:15:32",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 141,
+			"type": "chat",
+			"pid": 0,
+			"message": "FRAMZAN NA SALA"
+		},
+		{
+			"tic": 254,
+			"type": "chat",
+			"pid": 1,
+			"message": "DEIXA LA"
+		},
+		{
+			"tic": 767,
+			"type": "chat",
+			"pid": 2,
+			"message": "WARTPEI"
+		},
+		{
+			"tic": 838,
+			"type": "chat",
+			"pid": 2,
+			"message": "PELA GRADE KKKK"
+		},
+		{
+			"tic": 1006,
+			"type": "chat",
+			"pid": 1,
+			"message": "TA PRESO AGOIRA"
+		},
+		{
+			"tic": 1054,
+			"type": "chat",
+			"pid": 1,
+			"message": "?"
+		},
+		{
+			"tic": 1113,
+			"type": "chat",
+			"pid": 2,
+			"message": "NAO"
+		},
+		{
+			"tic": 1194,
+			"type": "chat",
+			"pid": 2,
+			"message": "CORTA CAINHO AN VDD"
+		},
+		{
+			"tic": 1300,
+			"type": "chat",
+			"pid": 0,
+			"message": "SO USAR K"
+		},
+		{
+			"tic": 1329,
+			"type": "chat",
+			"pid": 2,
+			"message": "CAMINHO"
+		},
+		{
+			"tic": 1360,
+			"type": "chat",
+			"pid": 0,
+			"message": "EU VI REU LIVRE"
+		},
+		{
+			"tic": 3106,
+			"type": "chat",
+			"pid": 2,
+			"message": "SERA Q O SPEC"
+		},
+		{
+			"tic": 3229,
+			"type": "chat",
+			"pid": 2,
+			"message": "NO COOP OU SURB"
+		},
+		{
+			"tic": 3289,
+			"type": "chat",
+			"pid": 2,
+			"message": "N DEVERIA VER"
+		},
+		{
+			"tic": 3384,
+			"type": "chat",
+			"pid": 2,
+			"message": "TODOS MONSTROS COM OUTLINES?"
+		},
+		{
+			"tic": 3500,
+			"type": "chat",
+			"pid": 1,
+			"message": "EITA"
+		},
+		{
+			"tic": 3644,
+			"type": "chat",
+			"pid": 1,
+			"message": "DA PRA FAZER"
+		},
+		{
+			"tic": 3687,
+			"type": "chat",
+			"pid": 1,
+			"message": "BEM EASY"
+		},
+		{
+			"tic": 3809,
+			"type": "chat",
+			"pid": 2,
+			"message": "SERIA ROX"
+		},
+		{
+			"tic": 3916,
+			"type": "chat",
+			"pid": 1,
+			"message": "ANOTED"
+		},
+		{
+			"tic": 4008,
+			"type": "chat",
+			"pid": 2,
+			"message": "TALVEZ ATE"
+		},
+		{
+			"tic": 4075,
+			"type": "chat",
+			"pid": 2,
+			"message": "MOSTRAR O LIFE DELES"
+		},
+		{
+			"tic": 4120,
+			"type": "chat",
+			"pid": 2,
+			"message": "EM CIMA"
+		},
+		{
+			"tic": 4235,
+			"type": "chat",
+			"pid": 2,
+			"message": "TIPO OS MARKERS"
+		},
+		{
+			"tic": 4531,
+			"type": "chat",
+			"pid": 2,
+			"message": "ACH OQ FICA ROX"
+		},
+		{
+			"tic": 4617,
+			"type": "chat",
+			"pid": 1,
+			"message": "OUTRA COISA"
+		},
+		{
+			"tic": 4721,
+			"type": "chat",
+			"pid": 0,
+			"message": "FICA INTERESSANTE SIM"
+		},
+		{
+			"tic": 4755,
+			"type": "chat",
+			"pid": 1,
+			"message": "SE ACABOU OS MONSTROS"
+		},
+		{
+			"tic": 4830,
+			"type": "chat",
+			"pid": 1,
+			"message": "E AINDA TEM SECRET"
+		},
+		{
+			"tic": 4930,
+			"type": "chat",
+			"pid": 1,
+			"message": "OIUTLINE NOS SETORES"
+		},
+		{
+			"tic": 4964,
+			"type": "chat",
+			"pid": 1,
+			"message": "SECRET"
+		},
+		{
+			"tic": 5007,
+			"type": "chat",
+			"pid": 1,
+			"message": "RESTANTE"
+		},
+		{
+			"tic": 5055,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKKKK"
+		},
+		{
+			"tic": 5127,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKKKK"
+		},
+		{
+			"tic": 5179,
+			"type": "chat",
+			"pid": 2,
+			"message": "SERIA XIT"
+		},
+		{
+			"tic": 5447,
+			"type": "chat",
+			"pid": 0,
+			"message": "UMA COISA E NOTEI"
+		},
+		{
+			"tic": 5544,
+			"type": "chat",
+			"pid": 0,
+			"message": "NO MODO MAPA"
+		},
+		{
+			"tic": 5624,
+			"type": "chat",
+			"pid": 0,
+			"message": "MOSTRA ONOME DO MAPA"
+		},
+		{
+			"tic": 5700,
+			"type": "chat",
+			"pid": 0,
+			"message": "E NO MODO SPEC"
+		},
+		{
+			"tic": 5707,
+			"type": "chat",
+			"pid": 2,
+			"message": "\\SIM"
+		},
+		{
+			"tic": 5788,
+			"type": "chat",
+			"pid": 0,
+			"message": "QUE NAO TEM MAPA?"
+		},
+		{
+			"tic": 5854,
+			"type": "chat",
+			"pid": 0,
+			"message": "COMO VER O NOME"
+		},
+		{
+			"tic": 5900,
+			"type": "chat",
+			"pid": 0,
+			"message": "DA FASE?"
+		},
+		{
+			"tic": 5985,
+			"type": "chat",
+			"pid": 2,
+			"message": "TEM MAPA"
+		},
+		{
+			"tic": 6039,
+			"type": "chat",
+			"pid": 2,
+			"message": "UE"
+		},
+		{
+			"tic": 6101,
+			"type": "chat",
+			"pid": 2,
+			"message": "SOH ATIVAR AI"
+		},
+		{
+			"tic": 6287,
+			"type": "chat",
+			"pid": 0,
+			"message": "DEVE SER MEUS"
+		},
+		{
+			"tic": 6338,
+			"type": "chat",
+			"pid": 0,
+			"message": "KEYBINDINGS"
+		},
+		{
+			"tic": 7359,
+			"type": "chat",
+			"pid": 2,
+			"message": "TRISTE"
+		},
+		{
+			"tic": 7423,
+			"type": "chat",
+			"pid": 2,
+			"message": "VACILEI"
+		},
+		{
+			"tic": 8910,
+			"type": "chat",
+			"pid": 0,
+			"message": "VI AGORA"
+		},
+		{
+			"tic": 8996,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH QUE O BACKSPACE"
+		},
+		{
+			"tic": 9079,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH HARD CODED PARA"
+		},
+		{
+			"tic": 9145,
+			"type": "chat",
+			"pid": 0,
+			"message": "MODO FREECAM"
+		},
+		{
+			"tic": 9164,
+			"type": "chat",
+			"pid": 2,
+			"message": "NAO"
+		},
+		{
+			"tic": 9207,
+			"type": "chat",
+			"pid": 2,
+			"message": "NAO EH"
+		},
+		{
+			"tic": 9287,
+			"type": "chat",
+			"pid": 1,
+			"message": "TEM KEYBINDS"
+		},
+		{
+			"tic": 9290,
+			"type": "chat",
+			"pid": 2,
+			"message": "DA PRA MUDAR"
+		},
+		{
+			"tic": 9402,
+			"type": "chat",
+			"pid": 0,
+			"message": "LA NO KEYBOARD?"
+		},
+		{
+			"tic": 9465,
+			"type": "chat",
+			"pid": 2,
+			"message": "NAO"
+		},
+		{
+			"tic": 9468,
+			"type": "chat",
+			"pid": 0,
+			"message": "PERA AI"
+		},
+		{
+			"tic": 9488,
+			"type": "chat",
+			"pid": 1,
+			"message": "NAO"
+		},
+		{
+			"tic": 9544,
+			"type": "chat",
+			"pid": 2,
+			"message": "DEMO/SPEC"
+		},
+		{
+			"tic": 9609,
+			"type": "chat",
+			"pid": 0,
+			"message": "OK"
+		},
+		{
+			"tic": 9899,
+			"type": "chat",
+			"pid": 2,
+			"message": "DMO/SPEC > FREECAM OPTIONS"
+		},
+		{
+			"tic": 9972,
+			"type": "chat",
+			"pid": 2,
+			"message": "? KEYBINDS"
+		},
+		{
+			"tic": 10000,
+			"type": "chat",
+			"pid": 0,
+			"message": "ACHEI"
+		},
+		{
+			"tic": 10109,
+			"type": "chat",
+			"pid": 0,
+			"message": "PRIMEIRA OPTIONS"
+		},
+		{
+			"tic": 10166,
+			"type": "chat",
+			"pid": 0,
+			"message": "DAS TRES."
+		},
+		{
+			"tic": 10198,
+			"type": "chat",
+			"pid": 0,
+			"message": "VLW"
+		},
+		{
+			"tic": 11371,
+			"type": "chat",
+			"pid": 0,
+			"message": "ESSA PARTE DO MAPA"
+		},
+		{
+			"tic": 11413,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH TAO DOIDA NE"
+		},
+		{
+			"tic": 11482,
+			"type": "chat",
+			"pid": 0,
+			"message": "TODA VERMELHONA"
+		},
+		{
+			"tic": 11511,
+			"type": "chat",
+			"pid": 1,
+			"message": "ESSE ERA MEU SECRET FAVORITO"
+		},
+		{
+			"tic": 11610,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKK"
+		},
+		{
+			"tic": 11694,
+			"type": "chat",
+			"pid": 2,
+			"message": "A MINA POSSUIDA"
+		},
+		{
+			"tic": 11725,
+			"type": "chat",
+			"pid": 1,
+			"message": "ACHAVA ODA"
+		},
+		{
+			"tic": 12130,
+			"type": "chat",
+			"pid": 0,
+			"message": "VCS VEEM NE"
+		},
+		{
+			"tic": 12220,
+			"type": "chat",
+			"pid": 0,
+			"message": "TUDO MEIO MAL FEITO"
+		},
+		{
+			"tic": 12293,
+			"type": "chat",
+			"pid": 0,
+			"message": "TIPO, RAMPAS"
+		},
+		{
+			"tic": 12395,
+			"type": "chat",
+			"pid": 2,
+			"message": "SIM KKK"
+		},
+		{
+			"tic": 12409,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAS NA EPOCA...."
+		},
+		{
+			"tic": 12456,
+			"type": "chat",
+			"pid": 0,
+			"message": "ERA O MAXIMO"
+		},
+		{
+			"tic": 12511,
+			"type": "chat",
+			"pid": 2,
+			"message": "PRA EPOCA ERA FODA"
+		},
+		{
+			"tic": 12570,
+			"type": "chat",
+			"pid": 1,
+			"message": "SIM"
+		},
+		{
+			"tic": 12845,
+			"type": "chat",
+			"pid": 0,
+			"message": "VOLTEM"
+		},
+		{
+			"tic": 12903,
+			"type": "chat",
+			"pid": 0,
+			"message": "TEM Q SUBIR MAIS"
+		},
+		{
+			"tic": 13099,
+			"type": "chat",
+			"pid": 2,
+			"message": "EH Q LA VOLTA PRO INICIO"
+		},
+		{
+			"tic": 13183,
+			"type": "chat",
+			"pid": 1,
+			"message": "JA FOMOS LA"
+		},
+		{
+			"tic": 13183,
+			"type": "chat",
+			"pid": 0,
+			"message": "AH EH"
+		},
+		{
+			"tic": 13240,
+			"type": "chat",
+			"pid": 2,
+			"message": "ACH OQ JA LIMPADO LA"
+		},
+		{
+			"tic": 13415,
+			"type": "chat",
+			"pid": 0,
+			"message": "JA ATIRARAM"
+		},
+		{
+			"tic": 13524,
+			"type": "chat",
+			"pid": 0,
+			"message": "NO ARCO E FLEXA"
+		},
+		{
+			"tic": 13614,
+			"type": "chat",
+			"pid": 0,
+			"message": "NO PONTO VERDE LA?"
+		},
+		{
+			"tic": 13864,
+			"type": "chat",
+			"pid": 2,
+			"message": "Q?"
+		},
+		{
+			"tic": 14193,
+			"type": "chat",
+			"pid": 0,
+			"message": "DAR UM TIRO NA CRUZ"
+		},
+		{
+			"tic": 14378,
+			"type": "chat",
+			"pid": 0,
+			"message": "TIPO ARCO E FLECHA"
+		},
+		{
+			"tic": 14485,
+			"type": "chat",
+			"pid": 0,
+			"message": "PARA ACERTAR O PONTO VERDE"
+		},
+		{
+			"tic": 14855,
+			"type": "chat",
+			"pid": 1,
+			"message": "OLHA MINHA TELA REU"
+		},
+		{
+			"tic": 15033,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKK Q BIZARRO"
+		},
+		{
+			"tic": 15085,
+			"type": "chat",
+			"pid": 2,
+			"message": "BUG DFE MAPA"
+		},
+		{
+			"tic": 15180,
+			"type": "chat",
+			"pid": 1,
+			"message": "EH"
+		},
+		{
+			"tic": 15196,
+			"type": "chat",
+			"pid": 2,
+			"message": "NAOP SABIA"
+		},
+		{
+			"tic": 16779,
+			"type": "chat",
+			"pid": 0,
+			"message": "POR ISSO GALERA"
+		},
+		{
+			"tic": 16863,
+			"type": "chat",
+			"pid": 0,
+			"message": "COM DUEK SHAREWARE"
+		},
+		{
+			"tic": 16938,
+			"type": "chat",
+			"pid": 0,
+			"message": "ERA FANATICO POR"
+		},
+		{
+			"tic": 16991,
+			"type": "chat",
+			"pid": 0,
+			"message": "HOLLY E RED"
+		},
+		{
+			"tic": 17109,
+			"type": "chat",
+			"pid": 0,
+			"message": "PQ ESSAS OUTRAS"
+		},
+		{
+			"tic": 17221,
+			"type": "chat",
+			"pid": 0,
+			"message": "PELO AMOR...."
+		},
+		{
+			"tic": 17378,
+			"type": "chat",
+			"pid": 1,
+			"message": "A KRL"
+		},
+		{
+			"tic": 17379,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKKKKKK"
+		},
+		{
+			"tic": 17538,
+			"type": "chat",
+			"pid": 1,
+			"message": "ESSA LAVA N TEM 1?"
+		},
+		{
+			"tic": 17661,
+			"type": "chat",
+			"pid": 2,
+			"message": "NAO"
+		},
+		{
+			"tic": 17677,
+			"type": "chat",
+			"pid": 1,
+			"message": "LOTAG 1"
+		},
+		{
+			"tic": 17726,
+			"type": "rts",
+			"pid": 0,
+			"message": "SilvioSantos_3.rts:0xf2f26460:-1"
+		},
+		{
+			"tic": 17736,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKKKKK"
+		},
+		{
+			"tic": 17805,
+			"type": "chat",
+			"pid": 1,
+			"message": "Q MERDA"
+		},
+		{
+			"tic": 18153,
+			"type": "chat",
+			"pid": 1,
+			"message": "PODIA TER"
+		},
+		{
+			"tic": 18243,
+			"type": "chat",
+			"pid": 1,
+			"message": "SISTEMA DIABLO LIKE"
+		},
+		{
+			"tic": 18368,
+			"type": "chat",
+			"pid": 1,
+			"message": "SUAS ARMAS CAEM NO CHAO"
+		},
+		{
+			"tic": 18454,
+			"type": "chat",
+			"pid": 1,
+			"message": "IGUAL ZEPELIN"
+		},
+		{
+			"tic": 18585,
+			"type": "chat",
+			"pid": 2,
+			"message": "IA SE XIT"
+		},
+		{
+			"tic": 18762,
+			"type": "chat",
+			"pid": 2,
+			"message": "MAS DARIA"
+		},
+		{
+			"tic": 18875,
+			"type": "chat",
+			"pid": 2,
+			"message": "FODA EH OS OUTROS"
+		},
+		{
+			"tic": 18905,
+			"type": "chat",
+			"pid": 2,
+			"message": "TE MATAR"
+		},
+		{
+			"tic": 18994,
+			"type": "chat",
+			"pid": 2,
+			"message": "RPA ROUABR TEU LOOT"
+		},
+		{
+			"tic": 19028,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 19139,
+			"type": "rts",
+			"pid": 0,
+			"message": "SilvioSantos_3.rts:0xf2f26460:0"
+		},
+		{
+			"tic": 19243,
+			"type": "chat",
+			"pid": 1,
+			"message": "GAMEPLAY ENHANCE"
+		},
+		{
+			"tic": 19284,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKK"
+		},
+		{
+			"tic": 19533,
+			"type": "rts",
+			"pid": 0,
+			"message": "SilvioSantos_3.rts:0xf2f26460:1"
+		},
+		{
+			"tic": 20693,
+			"type": "chat",
+			"pid": 0,
+			"message": "AS VIDAS EU SO VEJO"
+		},
+		{
+			"tic": 20769,
+			"type": "chat",
+			"pid": 0,
+			"message": "EM CIMA DA CABECA"
+		},
+		{
+			"tic": 20830,
+			"type": "chat",
+			"pid": 0,
+			"message": "DE VCS CORRETO?"
+		},
+		{
+			"tic": 20909,
+			"type": "chat",
+			"pid": 0,
+			"message": "QUANDO APERTO K"
+		},
+		{
+			"tic": 20984,
+			"type": "chat",
+			"pid": 2,
+			"message": "SE VC"
+		},
+		{
+			"tic": 20992,
+			"type": "chat",
+			"pid": 0,
+			"message": "MEU BONECO FICA COM +0"
+		},
+		{
+			"tic": 21078,
+			"type": "chat",
+			"pid": 2,
+			"message": "SAIR"
+		},
+		{
+			"tic": 21176,
+			"type": "chat",
+			"pid": 2,
+			"message": "DA FREECAM"
+		},
+		{
+			"tic": 21346,
+			"type": "chat",
+			"pid": 2,
+			"message": "E POR NO NOSSO K"
+		},
+		{
+			"tic": 21365,
+			"type": "chat",
+			"pid": 0,
+			"message": "AH SIM SIM"
+		},
+		{
+			"tic": 21405,
+			"type": "chat",
+			"pid": 2,
+			"message": "VAI VER NOSSAS VIDAS"
+		},
+		{
+			"tic": 21774,
+			"type": "chat",
+			"pid": 0,
+			"message": "AMBOS COM 4"
+		},
+		{
+			"tic": 21806,
+			"type": "chat",
+			"pid": 1,
+			"message": "PERAE"
+		},
+		{
+			"tic": 21859,
+			"type": "chat",
+			"pid": 1,
+			"message": "MAE CHAMANDO"
+		},
+		{
+			"tic": 22018,
+			"type": "rts",
+			"pid": 0,
+			"message": "SilvioSantos_3.rts:0xf2f26460:0"
+		},
+		{
+			"tic": 22165,
+			"type": "chat",
+			"pid": 2,
+			"message": "TO PENSANDO SE"
+		},
+		{
+			"tic": 22218,
+			"type": "chat",
+			"pid": 2,
+			"message": "N DEVIA MOSTRAR"
+		},
+		{
+			"tic": 22273,
+			"type": "chat",
+			"pid": 2,
+			"message": "UMA CAVERA"
+		},
+		{
+			"tic": 22367,
+			"type": "chat",
+			"pid": 2,
+			"message": "NO NICK DOS PLAYERS"
+		},
+		{
+			"tic": 22454,
+			"type": "chat",
+			"pid": 2,
+			"message": "Q TAO GAMEOVER"
+		},
+		{
+			"tic": 22697,
+			"type": "chat",
+			"pid": 2,
+			"message": "MA SEI LA TBM"
+		},
+		{
+			"tic": 23035,
+			"type": "chat",
+			"pid": 0,
+			"message": "TEM COISA Q EH COSMETICO"
+		},
+		{
+			"tic": 23100,
+			"type": "chat",
+			"pid": 0,
+			"message": "E DEPENDENDO, EH"
+		},
+		{
+			"tic": 23146,
+			"type": "chat",
+			"pid": 0,
+			"message": "OVERKILL"
+		},
+		{
+			"tic": 23398,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAS SE AJUDAR, TIPO NAS PROXIA"
+		},
+		{
+			"tic": 23467,
+			"type": "chat",
+			"pid": 0,
+			"message": "PARTIDAS, DAI SIM"
+		},
+		{
+			"tic": 23600,
+			"type": "chat",
+			"pid": 1,
+			"message": "FALTAM"
+		},
+		{
+			"tic": 23613,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH O TIPO DE COISA Q"
+		},
+		{
+			"tic": 23635,
+			"type": "chat",
+			"pid": 1,
+			"message": "KILLS"
+		},
+		{
+			"tic": 23673,
+			"type": "chat",
+			"pid": 0,
+			"message": "SO MTAS PARTIDAS PARA"
+		},
+		{
+			"tic": 23700,
+			"type": "chat",
+			"pid": 0,
+			"message": "DIZER"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 7296,
+			"pid": 2,
+			"kid": 2,
+			"type": 87,
+			"frozen": 0,
+			"sect": 407,
+			"x": 2521,
+			"y": 53610,
+			"z": 225791
+		},
+		{
+			"tic": 17300,
+			"pid": 1,
+			"kid": 1,
+			"type": 43,
+			"frozen": 0,
+			"sect": 372,
+			"x": 8887,
+			"y": -12778,
+			"z": 820370
+		}
+	]
+}

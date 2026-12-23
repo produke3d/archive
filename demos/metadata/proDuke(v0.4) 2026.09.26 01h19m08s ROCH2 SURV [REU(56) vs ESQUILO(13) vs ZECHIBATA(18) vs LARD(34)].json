@@ -1,0 +1,420 @@
+{
+	"Id": "ba5099085aab85e4785a7cf5caff87432259a9291a92fe82e1736435da1eb7f2",
+	"Name": "proDuke(v0.4) 2026.09.26 01h19m08s ROCH2 SURV [REU(56) vs ESQUILO(13) vs ZECHIBATA(18) vs LARD(34)].dmo",
+	"Inputs": 69528,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 4,
+	"Mode": 6,
+	"Map": "ROCH2",
+	"MapCRC": 569245710,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 3,
+	"NetFlagsA": 275778313,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 0,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 56,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ESQUILO",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 13,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 18,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 34,
+			"Winner": false
+		}
+	],
+	"Tics": 17381,
+	"StartDateTime": "2026-09-26 01:19:08",
+	"EndDateTime": "2026-09-26 01:30:16",
+	"Duration": "00:11:08",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 2012,
+			"type": "chat",
+			"pid": 3,
+			"message": "KKKK MORRI KK"
+		},
+		{
+			"tic": 2105,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKK"
+		},
+		{
+			"tic": 5122,
+			"type": "chat",
+			"pid": 3,
+			"message": "KRL MORRI PRO CARRO"
+		},
+		{
+			"tic": 5169,
+			"type": "chat",
+			"pid": 3,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 5202,
+			"type": "chat",
+			"pid": 3,
+			"message": "KKKK"
+		},
+		{
+			"tic": 5285,
+			"type": "chat",
+			"pid": 3,
+			"message": "PEGUEI O AZUL JA"
+		},
+		{
+			"tic": 5695,
+			"type": "chat",
+			"pid": 2,
+			"message": "FASE BEM FEITA MESMO"
+		},
+		{
+			"tic": 5786,
+			"type": "chat",
+			"pid": 2,
+			"message": "MESA DE SPRITE PERFEITA"
+		},
+		{
+			"tic": 6047,
+			"type": "chat",
+			"pid": 2,
+			"message": "ESQUILO MORREU PRO SLIME"
+		},
+		{
+			"tic": 6085,
+			"type": "chat",
+			"pid": 0,
+			"message": "CE NAO VIU NADA ZE"
+		},
+		{
+			"tic": 6238,
+			"type": "chat",
+			"pid": 0,
+			"message": "ROCH 5 P FRENTE"
+		},
+		{
+			"tic": 6307,
+			"type": "chat",
+			"pid": 0,
+			"message": "BGL FICA SINISTRO"
+		},
+		{
+			"tic": 6396,
+			"type": "chat",
+			"pid": 3,
+			"message": "EH"
+		},
+		{
+			"tic": 6484,
+			"type": "chat",
+			"pid": 2,
+			"message": "VAMOS VER"
+		},
+		{
+			"tic": 7419,
+			"type": "chat",
+			"pid": 0,
+			"message": "AQ"
+		},
+		{
+			"tic": 7444,
+			"type": "chat",
+			"pid": 3,
+			"message": "TO EXPLICANDOI PRA ELE"
+		},
+		{
+			"tic": 7499,
+			"type": "chat",
+			"pid": 3,
+			"message": "DO SLIME"
+		},
+		{
+			"tic": 7508,
+			"type": "chat",
+			"pid": 0,
+			"message": "RUA INICIO"
+		},
+		{
+			"tic": 7979,
+			"type": "chat",
+			"pid": 3,
+			"message": "TA SHARED"
+		},
+		{
+			"tic": 8118,
+			"type": "chat",
+			"pid": 0,
+			"message": "EU SEI"
+		},
+		{
+			"tic": 8163,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH P VCS"
+		},
+		{
+			"tic": 8213,
+			"type": "chat",
+			"pid": 0,
+			"message": "N FICA BOIANDO"
+		},
+		{
+			"tic": 8240,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKK"
+		},
+		{
+			"tic": 8312,
+			"type": "chat",
+			"pid": 3,
+			"message": "AH KK"
+		},
+		{
+			"tic": 11350,
+			"type": "chat",
+			"pid": 0,
+			"message": "NO PORNO"
+		},
+		{
+			"tic": 11395,
+			"type": "chat",
+			"pid": 0,
+			"message": "QND VC APERTA"
+		},
+		{
+			"tic": 11474,
+			"type": "chat",
+			"pid": 0,
+			"message": "ACOTNEC E ALGO"
+		},
+		{
+			"tic": 11511,
+			"type": "chat",
+			"pid": 0,
+			"message": "SO N SEI OQ"
+		},
+		{
+			"tic": 11833,
+			"type": "chat",
+			"pid": 3,
+			"message": "AQUI"
+		},
+		{
+			"tic": 11876,
+			"type": "chat",
+			"pid": 3,
+			"message": "A PORTINHA"
+		},
+		{
+			"tic": 12437,
+			"type": "chat",
+			"pid": 0,
+			"message": "AQ AGORA"
+		},
+		{
+			"tic": 12520,
+			"type": "chat",
+			"pid": 0,
+			"message": "NA DESCIDINHA"
+		},
+		{
+			"tic": 12522,
+			"type": "chat",
+			"pid": 3,
+			"message": "SOH UMA FREEZE"
+		},
+		{
+			"tic": 13087,
+			"type": "chat",
+			"pid": 3,
+			"message": "VENHAM AQUI"
+		},
+		{
+			"tic": 13156,
+			"type": "chat",
+			"pid": 3,
+			"message": "EM MIM"
+		},
+		{
+			"tic": 15377,
+			"type": "chat",
+			"pid": 0,
+			"message": "AQ AGR"
+		},
+		{
+			"tic": 15907,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKKK"
+		},
+		{
+			"tic": 15950,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKKK"
+		},
+		{
+			"tic": 15963,
+			"type": "chat",
+			"pid": 3,
+			"message": "MNOSSA"
+		},
+		{
+			"tic": 16002,
+			"type": "chat",
+			"pid": 2,
+			"message": "CARRO BEM FEITO"
+		},
+		{
+			"tic": 16009,
+			"type": "chat",
+			"pid": 3,
+			"message": "KKKKKKKK"
+		},
+		{
+			"tic": 16056,
+			"type": "chat",
+			"pid": 3,
+			"message": "KKKKKKKK"
+		},
+		{
+			"tic": 16088,
+			"type": "chat",
+			"pid": 3,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 16831,
+			"type": "chat",
+			"pid": 0,
+			"message": "FIM"
+		},
+		{
+			"tic": 17288,
+			"type": "chat",
+			"pid": 3,
+			"message": "VAMO PRO 3"
+		},
+		{
+			"tic": 17366,
+			"type": "chat",
+			"pid": 3,
+			"message": "PREPARADOS"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 1914,
+			"pid": 3,
+			"kid": 3,
+			"type": 101,
+			"frozen": 0,
+			"sect": 499,
+			"x": 1549,
+			"y": 19418,
+			"z": -44500
+		},
+		{
+			"tic": 5012,
+			"pid": 3,
+			"kid": 3,
+			"type": 42,
+			"frozen": 0,
+			"sect": 79,
+			"x": 1223,
+			"y": -8608,
+			"z": -75768
+		},
+		{
+			"tic": 5669,
+			"pid": 1,
+			"kid": 1,
+			"type": 112,
+			"frozen": 0,
+			"sect": 358,
+			"x": 730,
+			"y": -3949,
+			"z": -70147
+		},
+		{
+			"tic": 5771,
+			"pid": 0,
+			"kid": 0,
+			"type": 42,
+			"frozen": 0,
+			"sect": 79,
+			"x": 1531,
+			"y": -4424,
+			"z": -76800
+		},
+		{
+			"tic": 15847,
+			"pid": 3,
+			"kid": 3,
+			"type": 85,
+			"frozen": 0,
+			"sect": 855,
+			"x": 11585,
+			"y": 26822,
+			"z": -40101
+		},
+		{
+			"tic": 16362,
+			"pid": 1,
+			"kid": 1,
+			"type": 120,
+			"frozen": 0,
+			"sect": 354,
+			"x": 3726,
+			"y": 25595,
+			"z": -41194
+		}
+	]
+}

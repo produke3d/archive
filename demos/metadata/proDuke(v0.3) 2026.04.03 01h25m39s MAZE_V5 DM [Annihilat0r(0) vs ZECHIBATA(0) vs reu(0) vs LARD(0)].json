@@ -1,0 +1,125 @@
+{
+	"Id": "f602c38db181e6f5451f91d65b8c7b3e3f220e7b9f676655133a5c80e0d81ae3",
+	"Name": "proDuke(v0.3) 2026.04.03 01h25m39s MAZE_V5 DM [Annihilat0r(0) vs ZECHIBATA(0) vs reu(0) vs LARD(0)].dmo",
+	"Inputs": 1548,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MAZE_V5",
+	"MapCRC": 3704144697,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 508,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "Annihilat0r",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 387,
+	"StartDateTime": "2026-04-03 01:25:39",
+	"EndDateTime": "2026-04-03 01:25:53",
+	"Duration": "00:00:14",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 116,
+			"type": "chat",
+			"pid": 2,
+			"message": "ZE NO MAP"
+		},
+		{
+			"tic": 127,
+			"type": "chat",
+			"pid": 3,
+			"message": "EH ZE"
+		},
+		{
+			"tic": 278,
+			"type": "chat",
+			"pid": 3,
+			"message": "TA BUGGED TOTALIS AI"
+		},
+		{
+			"tic": 387,
+			"type": "chat",
+			"pid": 0,
+			"message": "SIM HEHEHE"
+		},
+		{
+			"tic": 387,
+			"type": "chat",
+			"pid": 2,
+			"message": "JA DESCOBNRI"
+		},
+		{
+			"tic": 387,
+			"type": "chat",
+			"pid": 1,
+			"message": "ACHA QUE EH NA CONFIG"
+		},
+		{
+			"tic": 387,
+			"type": "chat",
+			"pid": 2,
+			"message": "COMO SUBIR"
+		},
+		{
+			"tic": 387,
+			"type": "chat",
+			"pid": 1,
+			"message": "DO NN?"
+		}
+	],
+	"Obituaries": []
+}

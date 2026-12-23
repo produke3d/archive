@@ -1,0 +1,183 @@
+{
+	"Id": "236dfa3ccefd666fee5d4d91b90fe3255616bc1aefbbe0c6a2a6aa164e517992",
+	"Name": "proDuke(v0.4) 2026.10.14 23h43m37s E1L1 TDM [RED{DUKEPLAYER2(0)ZECHIBATA(0)}].dmo",
+	"Inputs": 3678,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 2,
+	"Mode": 2,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 0,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "DUKEPLAYER2",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 1838,
+	"StartDateTime": "2026-10-14 23:43:37",
+	"EndDateTime": "2026-10-14 23:44:47",
+	"Duration": "00:01:10",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 54,
+			"type": "chat",
+			"pid": 1,
+			"message": "BOA"
+		},
+		{
+			"tic": 109,
+			"type": "chat",
+			"pid": 0,
+			"message": "TA FUNCIONANDO"
+		},
+		{
+			"tic": 171,
+			"type": "chat",
+			"pid": 0,
+			"message": "ENTAO NE"
+		},
+		{
+			"tic": 274,
+			"type": "chat",
+			"pid": 0,
+			"message": "KRA"
+		},
+		{
+			"tic": 389,
+			"type": "chat",
+			"pid": 0,
+			"message": "SERA QUE O HUNTER"
+		},
+		{
+			"tic": 509,
+			"type": "chat",
+			"pid": 0,
+			"message": "TA ATACANDO VOCE"
+		},
+		{
+			"tic": 746,
+			"type": "chat",
+			"pid": 1,
+			"message": "PODE SER"
+		},
+		{
+			"tic": 885,
+			"type": "chat",
+			"pid": 0,
+			"message": "MUITO ESTRANHO"
+		},
+		{
+			"tic": 934,
+			"type": "chat",
+			"pid": 0,
+			"message": "ISSO MANO"
+		},
+		{
+			"tic": 1129,
+			"type": "chat",
+			"pid": 0,
+			"message": "NAO SEI NAO CURTO"
+		},
+		{
+			"tic": 1190,
+			"type": "chat",
+			"pid": 0,
+			"message": "JULGAR"
+		},
+		{
+			"tic": 1270,
+			"type": "chat",
+			"pid": 1,
+			"message": "NEM EU"
+		},
+		{
+			"tic": 1276,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAS EXTREMAMENTE"
+		},
+		{
+			"tic": 1337,
+			"type": "chat",
+			"pid": 1,
+			"message": "VAMOS DIZER QUE"
+		},
+		{
+			"tic": 1445,
+			"type": "chat",
+			"pid": 1,
+			"message": "ALGO ESTA BLOQEUANDO"
+		},
+		{
+			"tic": 1547,
+			"type": "chat",
+			"pid": 1,
+			"message": "E POSSO TESTAR"
+		},
+		{
+			"tic": 1567,
+			"type": "chat",
+			"pid": 0,
+			"message": "SIM"
+		},
+		{
+			"tic": 1621,
+			"type": "chat",
+			"pid": 1,
+			"message": "DESATIVANDO MEU "
+		},
+		{
+			"tic": 1676,
+			"type": "chat",
+			"pid": 1,
+			"message": "FIREWALL"
+		},
+		{
+			"tic": 1712,
+			"type": "chat",
+			"pid": 1,
+			"message": "BORA VER"
+		},
+		{
+			"tic": 1778,
+			"type": "chat",
+			"pid": 0,
+			"message": "OK"
+		}
+	],
+	"Obituaries": []
+}

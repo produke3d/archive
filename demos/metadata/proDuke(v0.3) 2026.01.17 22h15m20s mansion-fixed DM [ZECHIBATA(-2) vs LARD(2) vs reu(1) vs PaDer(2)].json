@@ -1,0 +1,107 @@
+{
+	"Id": "79ddd28bf7cc8846fd1ad0fe0ff1f751b6b8bde6b695a623361aa3284c916686",
+	"Name": "proDuke(v0.3) 2026.01.17 22h15m20s mansion-fixed DM [ZECHIBATA(-2) vs LARD(2) vs reu(1) vs PaDer(2)].dmo",
+	"Inputs": 6172,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": -2,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		}
+	],
+	"Tics": 1543,
+	"StartDateTime": "2026-01-17 22:15:20",
+	"EndDateTime": "2026-01-17 22:16:19",
+	"Duration": "00:00:59",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 440,
+			"type": "chat",
+			"pid": 1,
+			"message": "PADER QUER GANHAR A TERCEIRA"
+		},
+		{
+			"tic": 526,
+			"type": "chat",
+			"pid": 1,
+			"message": "NAO DEIXEM"
+		},
+		{
+			"tic": 567,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 1396,
+			"type": "chat",
+			"pid": 1,
+			"message": "OXE"
+		},
+		{
+			"tic": 1418,
+			"type": "chat",
+			"pid": 2,
+			"message": "SUX"
+		}
+	],
+	"Obituaries": []
+}

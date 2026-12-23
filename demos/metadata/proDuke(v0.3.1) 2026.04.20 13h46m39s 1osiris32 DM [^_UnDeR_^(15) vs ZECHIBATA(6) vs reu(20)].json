@@ -1,0 +1,121 @@
+{
+	"Id": "7411e3624cac0a625f3d5f3b75d57fb00d00891291a86b8a7aecac561c5542dc",
+	"Name": "proDuke(v0.3.1) 2026.04.20 13h46m39s 1osiris32 DM [^_UnDeR_^(15) vs ZECHIBATA(6) vs reu(20)].dmo",
+	"Inputs": 22347,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "1OSIRIS32",
+	"MapCRC": 1002530821,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "^|UnDeR|^",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 4,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 7449,
+	"StartDateTime": "2026-04-20 13:46:39",
+	"EndDateTime": "2026-04-20 13:51:25",
+	"Duration": "00:04:46",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 825,
+			"type": "chat",
+			"pid": 1,
+			"message": "PORRA SO PQ TAVA GANHANDO"
+		},
+		{
+			"tic": 896,
+			"type": "chat",
+			"pid": 1,
+			"message": "AGORA NAO GANHO MAIS"
+		},
+		{
+			"tic": 999,
+			"type": "chat",
+			"pid": 2,
+			"message": "JKKKKKKKKKKKKK"
+		},
+		{
+			"tic": 1004,
+			"type": "chat",
+			"pid": 1,
+			"message": "FICAREI COM 0 FRAG"
+		},
+		{
+			"tic": 1075,
+			"type": "chat",
+			"pid": 1,
+			"message": "(EH BRINCADEIRA"
+		},
+		{
+			"tic": 3750,
+			"type": "macro",
+			"pid": 0,
+			"message": "Ha ha ha...Wasted!"
+		},
+		{
+			"tic": 3754,
+			"type": "macro",
+			"pid": 0,
+			"message": "Ha ha ha...Wasted!"
+		},
+		{
+			"tic": 3754,
+			"type": "macro",
+			"pid": 0,
+			"message": "Damn, you're ugly."
+		},
+		{
+			"tic": 3933,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUNTER: Tiles pra que?"
+		}
+	],
+	"Obituaries": []
+}

@@ -1,0 +1,121 @@
+{
+	"Id": "9857831b60886d43e8c2efa4c8a3ada368276095dd54cceec83cb9b1caf5096a",
+	"Name": "proDuke(v0.3.1) 2026.07.07 20h48m19s TUNNELS DM [LAAARDE(-1) vs ZeChibata(1) vs REU(-1)].dmo",
+	"Inputs": 11007,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 3,
+	"Mode": 0,
+	"Map": "TUNNELS",
+	"MapCRC": 3468209796,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 17404,
+	"NetFlagsB": 0,
+	"NetFlagsC": 1,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LAAARDE",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": -1,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 3,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": -1,
+			"Winner": false
+		}
+	],
+	"Tics": 3669,
+	"StartDateTime": "2026-07-07 20:48:19",
+	"EndDateTime": "2026-07-07 20:50:40",
+	"Duration": "00:02:21",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 1201,
+			"type": "chat",
+			"pid": 0,
+			"message": "WTF KKKKK"
+		},
+		{
+			"tic": 1249,
+			"type": "macro",
+			"pid": 1,
+			"message": "HAHHAHAAHAHAAHAHAHAHAHHAHAAAH!!\u0005"
+		},
+		{
+			"tic": 1430,
+			"type": "chat",
+			"pid": 1,
+			"message": "ESSA AGUA EH FODA"
+		},
+		{
+			"tic": 2955,
+			"type": "chat",
+			"pid": 2,
+			"message": "MAP SUX"
+		},
+		{
+			"tic": 3029,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH"
+		},
+		{
+			"tic": 3058,
+			"type": "chat",
+			"pid": 1,
+			"message": "DA NAO"
+		},
+		{
+			"tic": 3121,
+			"type": "chat",
+			"pid": 1,
+			"message": "EH DO KIT DO CYCO"
+		},
+		{
+			"tic": 3193,
+			"type": "chat",
+			"pid": 1,
+			"message": "CARALHO, ELE GOSTA"
+		},
+		{
+			"tic": 3237,
+			"type": "chat",
+			"pid": 1,
+			"message": "DE MAPA ASSIM"
+		}
+	],
+	"Obituaries": []
+}

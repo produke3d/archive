@@ -1,0 +1,603 @@
+{
+	"Id": "474d6e4c76133c34d267acbe63c29eb97e378e9d1badb575cf77f701a99afd6a",
+	"Name": "proDuke(v0.3.1) 2026.04.18 20h26m49s D-CHALET DM [ZECHIBATA(0) vs LARD(0)].dmo",
+	"Inputs": 27664,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "D-CHALET",
+	"MapCRC": 1584126469,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 50172,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 13885,
+	"StartDateTime": "2026-04-18 20:26:49",
+	"EndDateTime": "2026-04-18 20:35:43",
+	"Duration": "00:08:54",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 462,
+			"type": "chat",
+			"pid": 0,
+			"message": "ELA EH MEIO CRITICAL MASS"
+		},
+		{
+			"tic": 734,
+			"type": "chat",
+			"pid": 0,
+			"message": "EU Q FIZ EM 99"
+		},
+		{
+			"tic": 791,
+			"type": "chat",
+			"pid": 1,
+			"message": "DAHORA"
+		},
+		{
+			"tic": 874,
+			"type": "chat",
+			"pid": 1,
+			"message": "CAPRICHADO"
+		},
+		{
+			"tic": 974,
+			"type": "chat",
+			"pid": 1,
+			"message": "VOU COLOCAR NA PASTA DE "
+		},
+		{
+			"tic": 992,
+			"type": "chat",
+			"pid": 0,
+			"message": "SIM"
+		},
+		{
+			"tic": 1036,
+			"type": "chat",
+			"pid": 1,
+			"message": "HOUSE MAPS"
+		},
+		{
+			"tic": 1061,
+			"type": "chat",
+			"pid": 0,
+			"message": "NASSA"
+		},
+		{
+			"tic": 1145,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAS TEMOS Q JOGAR"
+		},
+		{
+			"tic": 1198,
+			"type": "chat",
+			"pid": 0,
+			"message": "COM MULTI"
+		},
+		{
+			"tic": 1250,
+			"type": "chat",
+			"pid": 0,
+			"message": "PQ TESTEI MTO MAS"
+		},
+		{
+			"tic": 1280,
+			"type": "chat",
+			"pid": 0,
+			"message": "SO COM 2"
+		},
+		{
+			"tic": 1331,
+			"type": "chat",
+			"pid": 0,
+			"message": "TEM MTOS DUKES"
+		},
+		{
+			"tic": 1373,
+			"type": "chat",
+			"pid": 0,
+			"message": "APLAYER"
+		},
+		{
+			"tic": 1457,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAS TEM Q TESTAR"
+		},
+		{
+			"tic": 1581,
+			"type": "chat",
+			"pid": 0,
+			"message": "E VER SE ARMAS"
+		},
+		{
+			"tic": 1650,
+			"type": "chat",
+			"pid": 0,
+			"message": "ESTAO BEM BALANCEADAS"
+		},
+		{
+			"tic": 1892,
+			"type": "chat",
+			"pid": 1,
+			"message": "BONITAO O MAPA"
+		},
+		{
+			"tic": 1928,
+			"type": "chat",
+			"pid": 1,
+			"message": "GOSTEI"
+		},
+		{
+			"tic": 1989,
+			"type": "chat",
+			"pid": 0,
+			"message": "VALEU"
+		},
+		{
+			"tic": 2172,
+			"type": "chat",
+			"pid": 0,
+			"message": "KK"
+		},
+		{
+			"tic": 2177,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKKKKK"
+		},
+		{
+			"tic": 2489,
+			"type": "chat",
+			"pid": 0,
+			"message": "TEN UBTERRYPTORES"
+		},
+		{
+			"tic": 2539,
+			"type": "chat",
+			"pid": 0,
+			"message": "Q ATIVA SOUNS"
+		},
+		{
+			"tic": 2674,
+			"type": "chat",
+			"pid": 0,
+			"message": "TIPO A CHRISTUS"
+		},
+		{
+			"tic": 2880,
+			"type": "chat",
+			"pid": 0,
+			"message": "E COM SOMBRA"
+		},
+		{
+			"tic": 2919,
+			"type": "chat",
+			"pid": 0,
+			"message": "CLARO"
+		},
+		{
+			"tic": 3009,
+			"type": "chat",
+			"pid": 0,
+			"message": "TILES E VISIBILITY"
+		},
+		{
+			"tic": 3077,
+			"type": "chat",
+			"pid": 0,
+			"message": "MATA A GRANDEZA"
+		},
+		{
+			"tic": 3609,
+			"type": "chat",
+			"pid": 0,
+			"message": "DA PARA ENTRAR"
+		},
+		{
+			"tic": 3696,
+			"type": "chat",
+			"pid": 0,
+			"message": "NA MAQUINA DE LAVAR"
+		},
+		{
+			"tic": 4114,
+			"type": "chat",
+			"pid": 1,
+			"message": "EU GOSTEI"
+		},
+		{
+			"tic": 4340,
+			"type": "chat",
+			"pid": 1,
+			"message": "VAMO TESTARR COM PADER"
+		},
+		{
+			"tic": 4397,
+			"type": "chat",
+			"pid": 1,
+			"message": "ASSIM Q ELE CHEGAR"
+		},
+		{
+			"tic": 4410,
+			"type": "chat",
+			"pid": 0,
+			"message": "SIM"
+		},
+		{
+			"tic": 4505,
+			"type": "chat",
+			"pid": 0,
+			"message": "PENA Q ELA"
+		},
+		{
+			"tic": 4586,
+			"type": "chat",
+			"pid": 0,
+			"message": "TEM AREAS MTO PEQUENAS"
+		},
+		{
+			"tic": 4668,
+			"type": "chat",
+			"pid": 1,
+			"message": "EH"
+		},
+		{
+			"tic": 4734,
+			"type": "chat",
+			"pid": 1,
+			"message": "PADER VAI CHORAR"
+		},
+		{
+			"tic": 4838,
+			"type": "chat",
+			"pid": 0,
+			"message": "KK"
+		},
+		{
+			"tic": 5058,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAS VEJA Q EH REALISTA"
+		},
+		{
+			"tic": 5152,
+			"type": "chat",
+			"pid": 0,
+			"message": "TAMANHO DAS PORTAS ETC"
+		},
+		{
+			"tic": 5186,
+			"type": "chat",
+			"pid": 0,
+			"message": "AH!!!!"
+		},
+		{
+			"tic": 5261,
+			"type": "chat",
+			"pid": 0,
+			"message": "TEM O SOTAO"
+		},
+		{
+			"tic": 5261,
+			"type": "chat",
+			"pid": 1,
+			"message": "SIM"
+		},
+		{
+			"tic": 5310,
+			"type": "chat",
+			"pid": 0,
+			"message": "TENTA ACHAR"
+		},
+		{
+			"tic": 5356,
+			"type": "chat",
+			"pid": 1,
+			"message": "TA CAPRICHO TOTAL"
+		},
+		{
+			"tic": 6133,
+			"type": "chat",
+			"pid": 0,
+			"message": "EG AQYU"
+		},
+		{
+			"tic": 6205,
+			"type": "chat",
+			"pid": 0,
+			"message": "COINTINUA NO DUTO"
+		},
+		{
+			"tic": 6682,
+			"type": "chat",
+			"pid": 0,
+			"message": "OLHA"
+		},
+		{
+			"tic": 6816,
+			"type": "chat",
+			"pid": 0,
+			"message": "ESSA BRUACO ACIMA"
+		},
+		{
+			"tic": 6862,
+			"type": "chat",
+			"pid": 0,
+			"message": "TEM COMO IR"
+		},
+		{
+			"tic": 6900,
+			"type": "chat",
+			"pid": 0,
+			"message": "NO ATTIC"
+		},
+		{
+			"tic": 6934,
+			"type": "chat",
+			"pid": 0,
+			"message": "ACHO QUE EH"
+		},
+		{
+			"tic": 6981,
+			"type": "chat",
+			"pid": 0,
+			"message": "PELA GARAGEM"
+		},
+		{
+			"tic": 7254,
+			"type": "chat",
+			"pid": 0,
+			"message": "ACHEI UM BUG"
+		},
+		{
+			"tic": 7331,
+			"type": "chat",
+			"pid": 0,
+			"message": "PORTA ABRINDO ERRADO"
+		},
+		{
+			"tic": 8048,
+			"type": "chat",
+			"pid": 1,
+			"message": "TEM JET?"
+		},
+		{
+			"tic": 8207,
+			"type": "chat",
+			"pid": 0,
+			"message": "ACGI Q SIM"
+		},
+		{
+			"tic": 8686,
+			"type": "chat",
+			"pid": 0,
+			"message": "BORA TENTAR"
+		},
+		{
+			"tic": 8766,
+			"type": "chat",
+			"pid": 0,
+			"message": "ACHAR O SOTAO"
+		},
+		{
+			"tic": 8830,
+			"type": "chat",
+			"pid": 0,
+			"message": "OU ENTAO ESSE MAPA"
+		},
+		{
+			"tic": 8865,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH ANTIGO"
+		},
+		{
+			"tic": 8955,
+			"type": "chat",
+			"pid": 1,
+			"message": "OK KKK"
+		},
+		{
+			"tic": 9445,
+			"type": "chat",
+			"pid": 0,
+			"message": "ELA FOI FEITA NO BUILD"
+		},
+		{
+			"tic": 9569,
+			"type": "chat",
+			"pid": 1,
+			"message": "CARACA"
+		},
+		{
+			"tic": 9755,
+			"type": "chat",
+			"pid": 1,
+			"message": "EU NUNCA NEM USEI O BUILD"
+		},
+		{
+			"tic": 9797,
+			"type": "chat",
+			"pid": 1,
+			"message": "CRU"
+		},
+		{
+			"tic": 9890,
+			"type": "chat",
+			"pid": 0,
+			"message": "ACHEI"
+		},
+		{
+			"tic": 10100,
+			"type": "chat",
+			"pid": 0,
+			"message": "VEN PRA GARAGEM"
+		},
+		{
+			"tic": 10853,
+			"type": "chat",
+			"pid": 0,
+			"message": "KK OLHA ISSO"
+		},
+		{
+			"tic": 10961,
+			"type": "chat",
+			"pid": 1,
+			"message": "CARALHO"
+		},
+		{
+			"tic": 11252,
+			"type": "chat",
+			"pid": 0,
+			"message": "TEN SUAS TRIPS"
+		},
+		{
+			"tic": 11369,
+			"type": "chat",
+			"pid": 1,
+			"message": "VEM NA GARAGEM"
+		},
+		{
+			"tic": 11503,
+			"type": "chat",
+			"pid": 1,
+			"message": "TEM 1 CAMIBGO MAIS FACIL"
+		},
+		{
+			"tic": 11819,
+			"type": "chat",
+			"pid": 0,
+			"message": "AG VERDADE"
+		},
+		{
+			"tic": 11892,
+			"type": "chat",
+			"pid": 0,
+			"message": "A ESCADARIA"
+		},
+		{
+			"tic": 11953,
+			"type": "chat",
+			"pid": 0,
+			"message": "ESQUECI"
+		},
+		{
+			"tic": 12031,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKK"
+		},
+		{
+			"tic": 12176,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAS VEJA ISSO"
+		},
+		{
+			"tic": 12343,
+			"type": "chat",
+			"pid": 0,
+			"message": "VAI NA COZINHA"
+		},
+		{
+			"tic": 12633,
+			"type": "chat",
+			"pid": 0,
+			"message": "EU JURO Q PUS"
+		},
+		{
+			"tic": 12715,
+			"type": "chat",
+			"pid": 0,
+			"message": "O ANGULO CORREOT"
+		},
+		{
+			"tic": 12864,
+			"type": "chat",
+			"pid": 0,
+			"message": "NAS A OIRTA ABRE"
+		},
+		{
+			"tic": 12923,
+			"type": "chat",
+			"pid": 0,
+			"message": "ERRADO"
+		},
+		{
+			"tic": 13111,
+			"type": "chat",
+			"pid": 1,
+			"message": "OND"
+		},
+		{
+			"tic": 13223,
+			"type": "chat",
+			"pid": 0,
+			"message": "ATRAS DE VICE"
+		},
+		{
+			"tic": 13586,
+			"type": "chat",
+			"pid": 1,
+			"message": "EH"
+		},
+		{
+			"tic": 13640,
+			"type": "chat",
+			"pid": 1,
+			"message": "PADER"
+		},
+		{
+			"tic": 13721,
+			"type": "chat",
+			"pid": 0,
+			"message": "EU ARRUMO ISSO DPS"
+		},
+		{
+			"tic": 13796,
+			"type": "chat",
+			"pid": 0,
+			"message": "VAMOS NELA OU NOUTRA?"
+		}
+	],
+	"Obituaries": []
+}

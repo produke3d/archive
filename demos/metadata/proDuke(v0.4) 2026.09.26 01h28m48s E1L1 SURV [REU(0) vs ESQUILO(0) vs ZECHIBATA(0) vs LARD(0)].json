@@ -1,0 +1,76 @@
+{
+	"Id": "53d6dcd3fb5bb7cc85010db2f7cf785fa9a2b4a1dc4cc9d75718d5a9fde05fb8",
+	"Name": "proDuke(v0.4) 2026.09.26 01h28m48s E1L1 SURV [REU(0) vs ESQUILO(0) vs ZECHIBATA(0) vs LARD(0)].dmo",
+	"Inputs": 1008,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 4,
+	"Mode": 6,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 3,
+	"NetFlagsA": 275778313,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 0,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ESQUILO",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 252,
+	"StartDateTime": "2026-09-26 01:28:48",
+	"EndDateTime": "2026-09-26 01:28:57",
+	"Duration": "00:00:09",
+	"Finished": false,
+	"Chat": [],
+	"Obituaries": []
+}

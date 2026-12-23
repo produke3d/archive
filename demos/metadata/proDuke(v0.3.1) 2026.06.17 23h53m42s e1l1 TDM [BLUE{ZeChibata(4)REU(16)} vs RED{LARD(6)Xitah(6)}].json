@@ -1,0 +1,161 @@
+{
+	"Id": "1c750e0c0bccc0f8a4c91f3d93daa72e4c7aeb37a1237d6ed072af0d7fb50821",
+	"Name": "proDuke(v0.3.1) 2026.06.17 23h53m42s e1l1 TDM [BLUE{ZeChibata(4)REU(16)} vs RED{LARD(6)Xitah(6)}].dmo",
+	"Inputs": 85336,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 2,
+	"Mode": 2,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 203998204,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 6,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 4,
+			"Winner": true
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 16,
+			"Winner": true
+		},
+		{
+			"Id": 3,
+			"Name": "Xitah",
+			"Type": 0,
+			"Team": 2,
+			"Color": 3,
+			"Spectator": 0,
+			"Score": 6,
+			"Winner": false
+		}
+	],
+	"Tics": 21334,
+	"StartDateTime": "2026-06-17 23:53:42",
+	"EndDateTime": "2026-06-18 00:07:22",
+	"Duration": "00:13:40",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 32,
+			"type": "chat",
+			"pid": 1,
+			"message": "BOA"
+		},
+		{
+			"tic": 648,
+			"type": "macro",
+			"pid": 1,
+			"message": "LARD: Se nao tiver TRIPs euNaoVå\u0002"
+		},
+		{
+			"tic": 741,
+			"type": "macro",
+			"pid": 1,
+			"message": "RB: So vou se for EPISODIO 4!"
+		},
+		{
+			"tic": 2830,
+			"type": "chat",
+			"pid": 1,
+			"message": "HOLLY SIMPLES EH FODA"
+		},
+		{
+			"tic": 4862,
+			"type": "chat",
+			"pid": 0,
+			"message": "NOSSA"
+		},
+		{
+			"tic": 4943,
+			"type": "chat",
+			"pid": 0,
+			"message": "ATRAVESOU"
+		},
+		{
+			"tic": 5907,
+			"type": "chat",
+			"pid": 1,
+			"message": "MAL"
+		},
+		{
+			"tic": 6979,
+			"type": "macro",
+			"pid": 0,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 6985,
+			"type": "macro",
+			"pid": 0,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 6989,
+			"type": "macro",
+			"pid": 0,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 11857,
+			"type": "chat",
+			"pid": 0,
+			"message": "CAGUED"
+		},
+		{
+			"tic": 11914,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKKKKKK"
+		},
+		{
+			"tic": 21269,
+			"type": "chat",
+			"pid": 0,
+			"message": "NOSSA KKKK"
+		},
+		{
+			"tic": 21280,
+			"type": "chat",
+			"pid": 3,
+			"message": "REVNACHE HAHA"
+		}
+	],
+	"Obituaries": []
+}

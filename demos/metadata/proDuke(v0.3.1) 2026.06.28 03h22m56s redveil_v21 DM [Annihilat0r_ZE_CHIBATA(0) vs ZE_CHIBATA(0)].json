@@ -1,0 +1,693 @@
+{
+	"Id": "7957a9dd2814e480efbab7dad3e568428147ff91d5888da266c3a4ab2f9f430a",
+	"Name": "proDuke(v0.3.1) 2026.06.28 03h22m56s redveil_v21 DM [Annihilat0r_ZE_CHIBATA(0) vs ZE_CHIBATA(0)].dmo",
+	"Inputs": 27596,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "REDVEIL_V21",
+	"MapCRC": 1251762036,
+	"ScoreLimit": 0,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "Annihilat0r_",
+			"Type": 0,
+			"Team": 0,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 13798,
+	"StartDateTime": "2026-06-28 03:22:56",
+	"EndDateTime": "2026-06-28 03:31:46",
+	"Duration": "00:08:50",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 215,
+			"type": "chat",
+			"pid": 0,
+			"message": "PERA AI"
+		},
+		{
+			"tic": 411,
+			"type": "chat",
+			"pid": 1,
+			"message": "EITA UM TEMPLO"
+		},
+		{
+			"tic": 462,
+			"type": "chat",
+			"pid": 0,
+			"message": "PRONTO"
+		},
+		{
+			"tic": 469,
+			"type": "chat",
+			"pid": 1,
+			"message": "LEMBRA LO WANG"
+		},
+		{
+			"tic": 769,
+			"type": "chat",
+			"pid": 1,
+			"message": "CARALHO, DETALHADO"
+		},
+		{
+			"tic": 1276,
+			"type": "chat",
+			"pid": 0,
+			"message": "QQ ACHOU"
+		},
+		{
+			"tic": 1468,
+			"type": "chat",
+			"pid": 1,
+			"message": "MACABRO KKKK"
+		},
+		{
+			"tic": 1584,
+			"type": "chat",
+			"pid": 1,
+			"message": "MAS BEM ORIGINAL"
+		},
+		{
+			"tic": 1626,
+			"type": "chat",
+			"pid": 1,
+			"message": "DETALHES"
+		},
+		{
+			"tic": 1655,
+			"type": "chat",
+			"pid": 0,
+			"message": "FILMES DE TERROR"
+		},
+		{
+			"tic": 1687,
+			"type": "chat",
+			"pid": 1,
+			"message": "GOSTO DE DETALHES"
+		},
+		{
+			"tic": 1702,
+			"type": "chat",
+			"pid": 1,
+			"message": "SIM"
+		},
+		{
+			"tic": 1825,
+			"type": "chat",
+			"pid": 1,
+			"message": "RITUAIS"
+		},
+		{
+			"tic": 1963,
+			"type": "chat",
+			"pid": 1,
+			"message": "DA PRA POR PENTRAGRAMA"
+		},
+		{
+			"tic": 2024,
+			"type": "chat",
+			"pid": 1,
+			"message": "VIA SECTORS"
+		},
+		{
+			"tic": 2175,
+			"type": "chat",
+			"pid": 1,
+			"message": "*PENTA"
+		},
+		{
+			"tic": 2533,
+			"type": "chat",
+			"pid": 1,
+			"message": "AQUI OLHA"
+		},
+		{
+			"tic": 2641,
+			"type": "chat",
+			"pid": 1,
+			"message": "SOU DETALHISTA"
+		},
+		{
+			"tic": 2711,
+			"type": "chat",
+			"pid": 1,
+			"message": "AJEITA O OFFSET"
+		},
+		{
+			"tic": 2739,
+			"type": "chat",
+			"pid": 0,
+			"message": "AONDE"
+		},
+		{
+			"tic": 2835,
+			"type": "chat",
+			"pid": 1,
+			"message": "NO ENTRO"
+		},
+		{
+			"tic": 2892,
+			"type": "chat",
+			"pid": 1,
+			"message": "CENTRO DA SALA"
+		},
+		{
+			"tic": 2959,
+			"type": "chat",
+			"pid": 1,
+			"message": "ONDE TEM A BOLA"
+		},
+		{
+			"tic": 3054,
+			"type": "chat",
+			"pid": 1,
+			"message": "DE CRISTAL PRETA"
+		},
+		{
+			"tic": 3192,
+			"type": "chat",
+			"pid": 0,
+			"message": "UHUMMM"
+		},
+		{
+			"tic": 3213,
+			"type": "chat",
+			"pid": 1,
+			"message": "TA VENDO O MURO?"
+		},
+		{
+			"tic": 3261,
+			"type": "chat",
+			"pid": 0,
+			"message": "ENTAO EU PENSEI"
+		},
+		{
+			"tic": 3382,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAIS FIQUEI COM MEDO DE BUGAR"
+		},
+		{
+			"tic": 3558,
+			"type": "chat",
+			"pid": 1,
+			"message": "ACHO QUE EH NO TECLADO"
+		},
+		{
+			"tic": 3598,
+			"type": "chat",
+			"pid": 1,
+			"message": "NUMERICO"
+		},
+		{
+			"tic": 3659,
+			"type": "chat",
+			"pid": 1,
+			"message": "DA PRA ALINHAR"
+		},
+		{
+			"tic": 3708,
+			"type": "chat",
+			"pid": 1,
+			"message": "OFFSET"
+		},
+		{
+			"tic": 4243,
+			"type": "chat",
+			"pid": 1,
+			"message": "TEM MAIS COISAS?"
+		},
+		{
+			"tic": 4411,
+			"type": "chat",
+			"pid": 0,
+			"message": "CADE VOCE"
+		},
+		{
+			"tic": 4479,
+			"type": "chat",
+			"pid": 1,
+			"message": "OUTRO ANDAR? CALABOUCO?"
+		},
+		{
+			"tic": 4872,
+			"type": "chat",
+			"pid": 0,
+			"message": "ESSE MAPA DE SECRETS"
+		},
+		{
+			"tic": 5079,
+			"type": "chat",
+			"pid": 1,
+			"message": "EITA ACHEI O PENTRAGRAMA"
+		},
+		{
+			"tic": 5132,
+			"type": "chat",
+			"pid": 1,
+			"message": "SALA SECRETA"
+		},
+		{
+			"tic": 5758,
+			"type": "chat",
+			"pid": 0,
+			"message": "PADER NUM VAI CURTIR KKKK"
+		},
+		{
+			"tic": 5760,
+			"type": "chat",
+			"pid": 1,
+			"message": "SUMIU"
+		},
+		{
+			"tic": 5883,
+			"type": "chat",
+			"pid": 1,
+			"message": "VERDADE"
+		},
+		{
+			"tic": 6170,
+			"type": "chat",
+			"pid": 1,
+			"message": "DEOIDEIRA"
+		},
+		{
+			"tic": 6231,
+			"type": "chat",
+			"pid": 1,
+			"message": "VC ENTRA NA LAVA"
+		},
+		{
+			"tic": 6302,
+			"type": "chat",
+			"pid": 1,
+			"message": "E VE O FIRMAMENTO"
+		},
+		{
+			"tic": 6324,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKK"
+		},
+		{
+			"tic": 6480,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKK"
+		},
+		{
+			"tic": 6783,
+			"type": "chat",
+			"pid": 1,
+			"message": "TEM UNS TELEPORTS"
+		},
+		{
+			"tic": 6850,
+			"type": "chat",
+			"pid": 1,
+			"message": "NOS MUROS"
+		},
+		{
+			"tic": 6890,
+			"type": "chat",
+			"pid": 0,
+			"message": "SIM"
+		},
+		{
+			"tic": 6975,
+			"type": "chat",
+			"pid": 1,
+			"message": "RAPIDINHO O CARA SE SALVA"
+		},
+		{
+			"tic": 7009,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKK"
+		},
+		{
+			"tic": 7239,
+			"type": "chat",
+			"pid": 1,
+			"message": "CARA TA MTO BOM MESMO"
+		},
+		{
+			"tic": 7328,
+			"type": "chat",
+			"pid": 1,
+			"message": "COLUNAS, MADEIRA...."
+		},
+		{
+			"tic": 7465,
+			"type": "chat",
+			"pid": 1,
+			"message": "SE EU FOSSE ACRESCENTAR ALGO"
+		},
+		{
+			"tic": 7616,
+			"type": "chat",
+			"pid": 1,
+			"message": "SERIA ESCADAS PARA ANDAR DEBAI"
+		},
+		{
+			"tic": 7770,
+			"type": "chat",
+			"pid": 1,
+			"message": "COM AQUELE TEOR DE DESCENDO"
+		},
+		{
+			"tic": 7830,
+			"type": "chat",
+			"pid": 1,
+			"message": "CLIFFS"
+		},
+		{
+			"tic": 7960,
+			"type": "chat",
+			"pid": 1,
+			"message": "ESCUROS"
+		},
+		{
+			"tic": 8035,
+			"type": "chat",
+			"pid": 1,
+			"message": "COMO QUE O CAMINHO"
+		},
+		{
+			"tic": 8083,
+			"type": "chat",
+			"pid": 1,
+			"message": "PARA O INFERNO"
+		},
+		{
+			"tic": 8113,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 8200,
+			"type": "chat",
+			"pid": 0,
+			"message": "HAHAHA"
+		},
+		{
+			"tic": 8343,
+			"type": "chat",
+			"pid": 1,
+			"message": "OU SIMPLESMENTE ANDARES"
+		},
+		{
+			"tic": 8443,
+			"type": "chat",
+			"pid": 1,
+			"message": "CRIAR UM ANDAR DE CIMA OU DEBA"
+		},
+		{
+			"tic": 8486,
+			"type": "chat",
+			"pid": 1,
+			"message": "DEBAIXO"
+		},
+		{
+			"tic": 8809,
+			"type": "chat",
+			"pid": 1,
+			"message": "DO JEITO QUE TA, DA PARA IR X1"
+		},
+		{
+			"tic": 8817,
+			"type": "chat",
+			"pid": 0,
+			"message": "EU FIZ EM 1 DIA"
+		},
+		{
+			"tic": 8921,
+			"type": "chat",
+			"pid": 0,
+			"message": "O MAPA"
+		},
+		{
+			"tic": 8956,
+			"type": "chat",
+			"pid": 1,
+			"message": "CARALHO"
+		},
+		{
+			"tic": 9055,
+			"type": "chat",
+			"pid": 1,
+			"message": "BOA"
+		},
+		{
+			"tic": 9723,
+			"type": "chat",
+			"pid": 1,
+			"message": "EITA"
+		},
+		{
+			"tic": 9782,
+			"type": "chat",
+			"pid": 1,
+			"message": "EM INTERURPTRO"
+		},
+		{
+			"tic": 9895,
+			"type": "chat",
+			"pid": 0,
+			"message": "PESADELO DO HUNTER"
+		},
+		{
+			"tic": 9933,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKK"
+		},
+		{
+			"tic": 9986,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKK"
+		},
+		{
+			"tic": 10117,
+			"type": "chat",
+			"pid": 1,
+			"message": "MODO HUNTER"
+		},
+		{
+			"tic": 10198,
+			"type": "chat",
+			"pid": 1,
+			"message": "MODO NORMAL"
+		},
+		{
+			"tic": 10271,
+			"type": "chat",
+			"pid": 1,
+			"message": "MODO HUNTER"
+		},
+		{
+			"tic": 10274,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKK"
+		},
+		{
+			"tic": 10357,
+			"type": "chat",
+			"pid": 1,
+			"message": "MODO NORMAL"
+		},
+		{
+			"tic": 10659,
+			"type": "chat",
+			"pid": 1,
+			"message": "TOU PENASNDO AQUI"
+		},
+		{
+			"tic": 10740,
+			"type": "chat",
+			"pid": 1,
+			"message": "DE REPENTE SPRITES"
+		},
+		{
+			"tic": 10818,
+			"type": "chat",
+			"pid": 1,
+			"message": "DE LUZ BRANCA"
+		},
+		{
+			"tic": 10863,
+			"type": "chat",
+			"pid": 1,
+			"message": "NO TETO"
+		},
+		{
+			"tic": 11007,
+			"type": "chat",
+			"pid": 1,
+			"message": "PARA EXPICAR ESSA MEGA LUZ"
+		},
+		{
+			"tic": 11095,
+			"type": "chat",
+			"pid": 1,
+			"message": "OU SEI LA"
+		},
+		{
+			"tic": 11286,
+			"type": "chat",
+			"pid": 1,
+			"message": "SIM TEM NAS LATERAIS"
+		},
+		{
+			"tic": 11421,
+			"type": "chat",
+			"pid": 1,
+			"message": "MAS DE REPENTE POR AQUELE EFEI"
+		},
+		{
+			"tic": 11448,
+			"type": "chat",
+			"pid": 1,
+			"message": "SPRITE"
+		},
+		{
+			"tic": 11582,
+			"type": "chat",
+			"pid": 0,
+			"message": "SIM"
+		},
+		{
+			"tic": 11600,
+			"type": "chat",
+			"pid": 1,
+			"message": "DE LUMENS"
+		},
+		{
+			"tic": 11748,
+			"type": "chat",
+			"pid": 1,
+			"message": "PQ NO ESCURO, QUASE NAO VE ELE"
+		},
+		{
+			"tic": 11874,
+			"type": "chat",
+			"pid": 1,
+			"message": "NO CLARO, ENTENDERIA QUE A FOR"
+		},
+		{
+			"tic": 11938,
+			"type": "chat",
+			"pid": 1,
+			"message": "FORCA VEM DESSAS"
+		},
+		{
+			"tic": 11996,
+			"type": "chat",
+			"pid": 1,
+			"message": "LUZES DA PAREDE"
+		},
+		{
+			"tic": 12195,
+			"type": "chat",
+			"pid": 1,
+			"message": "ACHO QUE POR ENQUANTO EH SO IS"
+		},
+		{
+			"tic": 12200,
+			"type": "chat",
+			"pid": 1,
+			"message": ""
+		},
+		{
+			"tic": 12254,
+			"type": "chat",
+			"pid": 1,
+			"message": "ISSO"
+		},
+		{
+			"tic": 12297,
+			"type": "chat",
+			"pid": 0,
+			"message": "ENTRA NA LAREIRA"
+		},
+		{
+			"tic": 12331,
+			"type": "chat",
+			"pid": 1,
+			"message": "DE SUGESTOES"
+		},
+		{
+			"tic": 12591,
+			"type": "chat",
+			"pid": 1,
+			"message": "EITA VOLTEI AO PENTRAGRAMA"
+		},
+		{
+			"tic": 12782,
+			"type": "chat",
+			"pid": 0,
+			"message": "HAHA"
+		},
+		{
+			"tic": 13041,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKK VC SABE DOS SECRETS, CLAR"
+		},
+		{
+			"tic": 13631,
+			"type": "chat",
+			"pid": 0,
+			"message": "RESETA AI E GO"
+		},
+		{
+			"tic": 13693,
+			"type": "chat",
+			"pid": 0,
+			"message": "XD"
+		},
+		{
+			"tic": 13719,
+			"type": "chat",
+			"pid": 1,
+			"message": "OK"
+		}
+	],
+	"Obituaries": []
+}

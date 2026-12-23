@@ -1,0 +1,75 @@
+{
+	"Id": "43bb06475e9afbc1bb980e2cf7c111998c1a5b0d623d9c8f40c6ec3a9099401a",
+	"Name": "proDuke(v0.5) 2026.11.04 20h44m28s E1L1 DM [REU(0) vs ZECHIBATA(0)].dmo",
+	"Inputs": 774,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 508,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 1,
+			"Spectator": 1,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 387,
+	"StartDateTime": "2026-11-04 20:44:28",
+	"EndDateTime": "2026-11-04 20:44:42",
+	"Duration": "00:00:14",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 157,
+			"type": "chat",
+			"pid": 1,
+			"message": "CALMA"
+		},
+		{
+			"tic": 216,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH Q DAI VC JA TAVA SPEC"
+		},
+		{
+			"tic": 321,
+			"type": "chat",
+			"pid": 1,
+			"message": "POIS E"
+		}
+	],
+	"Obituaries": []
+}

@@ -1,0 +1,109 @@
+{
+	"Id": "a4cf495df376a92b0d796a86cf89802c07508f88ee74498921dc88c69da39cab",
+	"Name": "proDuke(v0.3) 2025.12.09 21h49m40s KARNAGE7 DM [ZECHIBATA(9) vs PaDer(6) vs Pedrinho(1)].dmo",
+	"Inputs": 27645,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "KARNAGE7",
+	"MapCRC": 2975596544,
+	"ScoreLimit": 10,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 254972,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 5,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 9,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 6,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "Pedrinho",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		}
+	],
+	"Tics": 9215,
+	"StartDateTime": "2025-12-09 21:49:40",
+	"EndDateTime": "2025-12-09 21:55:34",
+	"Duration": "00:05:54",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 2320,
+			"type": "chat",
+			"pid": 0,
+			"message": "SERVO DE MAMAO"
+		},
+		{
+			"tic": 3738,
+			"type": "chat",
+			"pid": 1,
+			"message": "CUCUCU"
+		},
+		{
+			"tic": 6924,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHç\u001f"
+		},
+		{
+			"tic": 8167,
+			"type": "chat",
+			"pid": 2,
+			"message": "PQP"
+		},
+		{
+			"tic": 8472,
+			"type": "chat",
+			"pid": 2,
+			"message": "FIZERAM ALGO DIFERENTE?"
+		},
+		{
+			"tic": 8663,
+			"type": "chat",
+			"pid": 1,
+			"message": "EU N"
+		},
+		{
+			"tic": 8815,
+			"type": "chat",
+			"pid": 2,
+			"message": "MAS Q MERDA"
+		}
+	],
+	"Obituaries": []
+}

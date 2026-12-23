@@ -1,0 +1,79 @@
+{
+	"Id": "974de0182f450ec6893e29e07990b4dd2b520887e5d3ac442e9d0a8a95a921f5",
+	"Name": "proDuke(v0.3.1) 2026.04.27 21h05m40s e1l1 TDM [BLUE{PaDeR(0)LARD(0)} vs BROWN{REU(1)}].dmo",
+	"Inputs": 2349,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 2,
+	"Mode": 2,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 2098172,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PaDeR_MaN",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 4,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		}
+	],
+	"Tics": 783,
+	"StartDateTime": "2026-04-27 21:05:40",
+	"EndDateTime": "2026-04-27 21:06:10",
+	"Duration": "00:00:30",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 783,
+			"type": "chat",
+			"pid": 2,
+			"message": "LAG"
+		},
+		{
+			"tic": 783,
+			"type": "chat",
+			"pid": 1,
+			"message": "PADER QUITED"
+		}
+	],
+	"Obituaries": []
+}

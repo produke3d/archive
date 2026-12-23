@@ -1,0 +1,73 @@
+{
+	"Id": "fa916d917bcf6f1b2c2374b7bf4d31eb7981110dacbd8cc702b15b50c078382e",
+	"Name": "proDuke(v0.4) 2026.08.29 15h57m32s 1OSIRIS32 DM [ZECHIBATA(0) vs LARD(0) vs REU(0)].dmo",
+	"Inputs": 600,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "1OSIRIS32",
+	"MapCRC": 1002530821,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 58364,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 4,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 200,
+	"StartDateTime": "2026-08-29 15:57:32",
+	"EndDateTime": "2026-08-29 15:57:39",
+	"Duration": "00:00:07",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 61,
+			"type": "chat",
+			"pid": 1,
+			"message": "OUTRO"
+		}
+	],
+	"Obituaries": []
+}

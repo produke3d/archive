@@ -1,0 +1,85 @@
+{
+	"Id": "8123019d4de3d6b2175ca1f594b0aa3b6eb4c364b4ed7affb0bf79de3f38a8b9",
+	"Name": "proDuke(v0.4) 2026.08.29 21h07m11s E4L5 DM [PADER (0) vs LARD(0) vs ZECHIBATA(0)].dmo",
+	"Inputs": 1209,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 3,
+	"Level": 4,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2433707549,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PADER ",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 403,
+	"StartDateTime": "2026-08-29 21:07:11",
+	"EndDateTime": "2026-08-29 21:07:26",
+	"Duration": "00:00:15",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 131,
+			"type": "chat",
+			"pid": 0,
+			"message": "MEU DEUS "
+		},
+		{
+			"tic": 259,
+			"type": "chat",
+			"pid": 0,
+			"message": "VAI CHUPA UM OVO"
+		},
+		{
+			"tic": 261,
+			"type": "chat",
+			"pid": 1,
+			"message": "TBM N?"
+		}
+	],
+	"Obituaries": []
+}

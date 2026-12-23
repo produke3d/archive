@@ -1,0 +1,106 @@
+{
+	"Id": "fed3837b023cb303ef9249a8c28ea2bd62e185bd935f60991e9ebe6849583247",
+	"Name": "proDuke(v0.4) 2026.08.05 18h41m48s E1L2 TDM [BLUE{ZECHIBATA(0)LARD(2)} vs RED{PADER (0)HOLO_ZE(0)}].dmo",
+	"Inputs": 9032,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 1,
+	"Skill": 2,
+	"Mode": 2,
+	"Map": null,
+	"MapCRC": 2725301659,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 201884668,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "PADER ",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "HOLO_ZE",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 2258,
+	"StartDateTime": "2026-08-05 18:41:48",
+	"EndDateTime": "2026-08-05 18:43:14",
+	"Duration": "00:01:26",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 1964,
+			"type": "rts",
+			"pid": 0,
+			"message": "PastorMirim_1.rts:0xff884e4f:-1"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 879,
+			"pid": 3,
+			"kid": 1,
+			"type": 4,
+			"frozen": 0,
+			"sect": 239,
+			"x": 3274,
+			"y": 29192,
+			"z": -1068
+		},
+		{
+			"tic": 940,
+			"pid": 2,
+			"kid": 1,
+			"type": 4,
+			"frozen": 0,
+			"sect": 240,
+			"x": 3975,
+			"y": 34050,
+			"z": -9908
+		}
+	]
+}

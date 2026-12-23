@@ -1,0 +1,112 @@
+{
+	"Id": "592636b306e3600a53af47df2a60babca2ec73ecebd9beb411a9e1f7c576a79e",
+	"Name": "proDuke(v0.4) 2026.11.01 22h01m34s HFIOD2 DM [LARD(5) vs DRAL(0)].dmo",
+	"Inputs": 1564,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "HFIOD2",
+	"MapCRC": 3450001864,
+	"ScoreLimit": 5,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 58364,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 5,
+			"Winner": true
+		},
+		{
+			"Id": 1,
+			"Name": "DRAL",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 840,
+	"StartDateTime": "2026-11-01 22:01:34",
+	"EndDateTime": "2026-11-01 22:02:06",
+	"Duration": "00:00:32",
+	"Finished": true,
+	"Chat": [],
+	"Obituaries": [
+		{
+			"tic": 218,
+			"pid": 1,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 139,
+			"x": 7876,
+			"y": -5797,
+			"z": -33957
+		},
+		{
+			"tic": 297,
+			"pid": 1,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 82,
+			"x": -1920,
+			"y": 2816,
+			"z": -9408
+		},
+		{
+			"tic": 436,
+			"pid": 1,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 451,
+			"x": 8576,
+			"y": 3200,
+			"z": -32960
+		},
+		{
+			"tic": 566,
+			"pid": 1,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 329,
+			"x": 14080,
+			"y": -12032,
+			"z": -33984
+		},
+		{
+			"tic": 629,
+			"pid": 1,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 329,
+			"x": 14080,
+			"y": -12032,
+			"z": -33984
+		}
+	]
+}

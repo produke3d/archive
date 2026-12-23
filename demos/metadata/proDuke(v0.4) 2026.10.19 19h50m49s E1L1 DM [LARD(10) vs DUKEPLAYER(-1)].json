@@ -1,0 +1,263 @@
+{
+	"Id": "969cfc3a51428e3d5e3c8ded36947aaa88fe586e6cf7d41d5640a8f6aba823b0",
+	"Name": "proDuke(v0.4) 2026.10.19 19h50m49s E1L1 DM [LARD(10) vs DUKEPLAYER(-1)].dmo",
+	"Inputs": 30260,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 3,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 10,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 3,
+			"Color": 3,
+			"Spectator": 0,
+			"Score": 10,
+			"Winner": true
+		},
+		{
+			"Id": 1,
+			"Name": "DUKEPLAYER",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": -1,
+			"Winner": false
+		}
+	],
+	"Tics": 15174,
+	"StartDateTime": "2026-10-19 19:50:49",
+	"EndDateTime": "2026-10-19 20:00:32",
+	"Duration": "00:09:43",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 2766,
+			"type": "chat",
+			"pid": 0,
+			"message": "NOSSA"
+		},
+		{
+			"tic": 2787,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKK"
+		},
+		{
+			"tic": 2921,
+			"type": "chat",
+			"pid": 0,
+			"message": "NUNA VI ESSE SQUISH"
+		},
+		{
+			"tic": 2954,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKK"
+		},
+		{
+			"tic": 8691,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKK"
+		},
+		{
+			"tic": 14351,
+			"type": "chat",
+			"pid": 0,
+			"message": "GG"
+		},
+		{
+			"tic": 14353,
+			"type": "chat",
+			"pid": 1,
+			"message": "HAHAHA"
+		},
+		{
+			"tic": 14381,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKK"
+		},
+		{
+			"tic": 14399,
+			"type": "chat",
+			"pid": 1,
+			"message": "GG"
+		},
+		{
+			"tic": 14501,
+			"type": "chat",
+			"pid": 1,
+			"message": "JOGANDO BEM PRA KCT"
+		},
+		{
+			"tic": 14680,
+			"type": "chat",
+			"pid": 0,
+			"message": "VC TEM Q JOGAR MAIS"
+		},
+		{
+			"tic": 14763,
+			"type": "chat",
+			"pid": 1,
+			"message": "SIM"
+		},
+		{
+			"tic": 14975,
+			"type": "chat",
+			"pid": 0,
+			"message": "GO WHATS"
+		},
+		{
+			"tic": 15020,
+			"type": "chat",
+			"pid": 1,
+			"message": "VOU VER SE CONSIGO RESOLVER"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 534,
+			"pid": 1,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 151,
+			"x": 16701,
+			"y": 61639,
+			"z": -7141
+		},
+		{
+			"tic": 2195,
+			"pid": 1,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 14,
+			"x": 23036,
+			"y": 50187,
+			"z": -15592
+		},
+		{
+			"tic": 2678,
+			"pid": 1,
+			"kid": 1,
+			"type": 42,
+			"frozen": 0,
+			"sect": -1,
+			"x": 15505,
+			"y": 60582,
+			"z": -46912
+		},
+		{
+			"tic": 5039,
+			"pid": 1,
+			"kid": 0,
+			"type": 3,
+			"frozen": 0,
+			"sect": 262,
+			"x": 14565,
+			"y": 44558,
+			"z": -1132
+		},
+		{
+			"tic": 8595,
+			"pid": 1,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 300,
+			"x": 24082,
+			"y": 43579,
+			"z": -1244
+		},
+		{
+			"tic": 8809,
+			"pid": 1,
+			"kid": 0,
+			"type": 3,
+			"frozen": 0,
+			"sect": 187,
+			"x": 5405,
+			"y": 51230,
+			"z": -55263
+		},
+		{
+			"tic": 10773,
+			"pid": 1,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 149,
+			"x": 18821,
+			"y": 59579,
+			"z": -23038
+		},
+		{
+			"tic": 11155,
+			"pid": 1,
+			"kid": 0,
+			"type": 3,
+			"frozen": 0,
+			"sect": 166,
+			"x": 6565,
+			"y": 61771,
+			"z": -48064
+		},
+		{
+			"tic": 12705,
+			"pid": 1,
+			"kid": 0,
+			"type": 3,
+			"frozen": 0,
+			"sect": 174,
+			"x": 23131,
+			"y": 49248,
+			"z": -50219
+		},
+		{
+			"tic": 13302,
+			"pid": 1,
+			"kid": 0,
+			"type": 3,
+			"frozen": 0,
+			"sect": 260,
+			"x": 17622,
+			"y": 44986,
+			"z": 4095
+		},
+		{
+			"tic": 14262,
+			"pid": 1,
+			"kid": 0,
+			"type": 3,
+			"frozen": 0,
+			"sect": 300,
+			"x": 20506,
+			"y": 45023,
+			"z": -1218
+		}
+	]
+}

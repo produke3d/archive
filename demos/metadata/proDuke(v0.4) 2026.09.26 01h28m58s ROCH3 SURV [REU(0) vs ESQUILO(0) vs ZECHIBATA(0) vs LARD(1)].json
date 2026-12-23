@@ -1,0 +1,131 @@
+{
+	"Id": "d44170829e1ba475bd6530af66857235d4c7952401ee099f30f76033d88b3847",
+	"Name": "proDuke(v0.4) 2026.09.26 01h28m58s ROCH3 SURV [REU(0) vs ESQUILO(0) vs ZECHIBATA(0) vs LARD(1)].dmo",
+	"Inputs": 2453,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 4,
+	"Mode": 6,
+	"Map": "ROCH3",
+	"MapCRC": 3695253560,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 3,
+	"NetFlagsA": 275778313,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 0,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ESQUILO",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		}
+	],
+	"Tics": 641,
+	"StartDateTime": "2026-09-26 01:28:58",
+	"EndDateTime": "2026-09-26 01:29:22",
+	"Duration": "00:00:24",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 88,
+			"type": "chat",
+			"pid": 3,
+			"message": "UE"
+		},
+		{
+			"tic": 198,
+			"type": "chat",
+			"pid": 0,
+			"message": "UE CE N TEM KKK"
+		},
+		{
+			"tic": 267,
+			"type": "chat",
+			"pid": 3,
+			"message": "AAA"
+		},
+		{
+			"tic": 314,
+			"type": "chat",
+			"pid": 0,
+			"message": "SOH VC DRAL"
+		},
+		{
+			"tic": 388,
+			"type": "chat",
+			"pid": 3,
+			"message": "PASTA DIFERENTE"
+		},
+		{
+			"tic": 423,
+			"type": "chat",
+			"pid": 3,
+			"message": "BURRICE"
+		},
+		{
+			"tic": 548,
+			"type": "chat",
+			"pid": 3,
+			"message": "1 SEG"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 44,
+			"pid": 2,
+			"kid": 2,
+			"type": 92,
+			"frozen": 0,
+			"sect": 949,
+			"x": -35493,
+			"y": 52200,
+			"z": -33957
+		}
+	]
+}

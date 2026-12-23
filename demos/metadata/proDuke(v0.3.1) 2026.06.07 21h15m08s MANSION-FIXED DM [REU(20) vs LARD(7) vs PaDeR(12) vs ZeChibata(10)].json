@@ -1,0 +1,119 @@
+{
+	"Id": "191c057d108da16b808ae54b1650f3a975441c5a5be8111b42f8c62474140d5b",
+	"Name": "proDuke(v0.3.1) 2026.06.07 21h15m08s MANSION-FIXED DM [REU(20) vs LARD(7) vs PaDeR(12) vs ZeChibata(10)].dmo",
+	"Inputs": 51468,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 50172,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 7,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 12,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 10,
+			"Winner": false
+		}
+	],
+	"Tics": 12867,
+	"StartDateTime": "2026-06-07 21:15:08",
+	"EndDateTime": "2026-06-07 21:23:22",
+	"Duration": "00:08:14",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 123,
+			"type": "chat",
+			"pid": 3,
+			"message": "ESQUENTING 20%"
+		},
+		{
+			"tic": 1501,
+			"type": "chat",
+			"pid": 0,
+			"message": "KRAI TA FODA"
+		},
+		{
+			"tic": 1550,
+			"type": "chat",
+			"pid": 0,
+			"message": "SO DANDO FRAG"
+		},
+		{
+			"tic": 3579,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHª\u000e"
+		},
+		{
+			"tic": 3754,
+			"type": "chat",
+			"pid": 0,
+			"message": "\\KKKKKK"
+		},
+		{
+			"tic": 4506,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH \u0011"
+		},
+		{
+			"tic": 4512,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH"
+		}
+	],
+	"Obituaries": []
+}

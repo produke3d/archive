@@ -1,0 +1,373 @@
+{
+	"Id": "a5e14c5deaa967502c570ad4ec55d32a3fb520d20600f58ea37a72d0579e39a3",
+	"Name": "proDuke(v0.3.1) 2026.04.28 22h16m12s mansion-fixed DM [PaDeR(11) vs reu(20) vs LARD(14)].dmo",
+	"Inputs": 76302,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 11,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 4,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 14,
+			"Winner": false
+		}
+	],
+	"Tics": 25434,
+	"StartDateTime": "2026-04-28 22:16:12",
+	"EndDateTime": "2026-04-28 22:32:30",
+	"Duration": "00:16:18",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 5730,
+			"type": "chat",
+			"pid": 0,
+			"message": "1 LIFE"
+		},
+		{
+			"tic": 7573,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH1"
+		},
+		{
+			"tic": 12688,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH1"
+		},
+		{
+			"tic": 12693,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH¹5"
+		},
+		{
+			"tic": 13753,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 13758,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 13763,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 13768,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 13779,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 13783,
+			"type": "macro",
+			"pid": 2,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 13787,
+			"type": "macro",
+			"pid": 2,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 13787,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 13792,
+			"type": "macro",
+			"pid": 2,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 13793,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 13794,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 13798,
+			"type": "macro",
+			"pid": 2,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 13799,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 13801,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 13803,
+			"type": "macro",
+			"pid": 2,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 13804,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 14749,
+			"type": "chat",
+			"pid": 1,
+			"message": "CARAI"
+		},
+		{
+			"tic": 14965,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 14969,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 14973,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 14977,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 14981,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 14985,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 14989,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 14994,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 14998,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 15002,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 15126,
+			"type": "chat",
+			"pid": 0,
+			"message": "CARALKHO Q BURRO"
+		},
+		{
+			"tic": 15657,
+			"type": "macro",
+			"pid": 0,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 18912,
+			"type": "chat",
+			"pid": 0,
+			"message": "COMO"
+		},
+		{
+			"tic": 18982,
+			"type": "chat",
+			"pid": 0,
+			"message": "MOPRRI"
+		},
+		{
+			"tic": 19064,
+			"type": "chat",
+			"pid": 0,
+			"message": "MERGULHEI"
+		},
+		{
+			"tic": 19297,
+			"type": "chat",
+			"pid": 2,
+			"message": "EH AQUELA ESQUINA ALI"
+		},
+		{
+			"tic": 19359,
+			"type": "chat",
+			"pid": 2,
+			"message": "TEM SQUISH"
+		},
+		{
+			"tic": 19443,
+			"type": "chat",
+			"pid": 2,
+			"message": "TEM Q TOMAR CUIDADO"
+		},
+		{
+			"tic": 19517,
+			"type": "chat",
+			"pid": 2,
+			"message": "DEGRAU NA PAREDE"
+		},
+		{
+			"tic": 21006,
+			"type": "chat",
+			"pid": 2,
+			"message": "QUASE"
+		},
+		{
+			"tic": 21377,
+			"type": "chat",
+			"pid": 1,
+			"message": "EHG QUASER"
+		},
+		{
+			"tic": 22417,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKK KARAI"
+		},
+		{
+			"tic": 22877,
+			"type": "chat",
+			"pid": 2,
+			"message": "ATIRA NO REU"
+		},
+		{
+			"tic": 23003,
+			"type": "chat",
+			"pid": 2,
+			"message": "CACETINHO MAN"
+		},
+		{
+			"tic": 24276,
+			"type": "chat",
+			"pid": 2,
+			"message": "GG"
+		},
+		{
+			"tic": 24400,
+			"type": "chat",
+			"pid": 2,
+			"message": "ESSA DEMO FICOU DAHORA"
+		},
+		{
+			"tic": 24427,
+			"type": "chat",
+			"pid": 1,
+			"message": "AQ PADER"
+		},
+		{
+			"tic": 24585,
+			"type": "chat",
+			"pid": 1,
+			"message": "TE MOSTRAR O SQUISH"
+		},
+		{
+			"tic": 24930,
+			"type": "chat",
+			"pid": 1,
+			"message": "VEM NO BANHERO VERMELHO"
+		},
+		{
+			"tic": 25311,
+			"type": "chat",
+			"pid": 1,
+			"message": "TEM Q TOMA CUIDADO ALI"
+		}
+	],
+	"Obituaries": []
+}

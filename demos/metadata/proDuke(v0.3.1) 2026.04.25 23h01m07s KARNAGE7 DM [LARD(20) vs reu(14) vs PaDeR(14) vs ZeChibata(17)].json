@@ -1,0 +1,125 @@
+{
+	"Id": "cf3dafb5dcd0b2f9589720648ea40673f4e3c492da99df9dea6bdc656c816bcf",
+	"Name": "proDuke(v0.3.1) 2026.04.25 23h01m07s KARNAGE7 DM [LARD(20) vs reu(14) vs PaDeR(14) vs ZeChibata(17)].dmo",
+	"Inputs": 67124,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "KARNAGE7",
+	"MapCRC": 2975596544,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 2147324,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 1,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 14,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 14,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 17,
+			"Winner": false
+		}
+	],
+	"Tics": 16781,
+	"StartDateTime": "2026-04-25 23:01:07",
+	"EndDateTime": "2026-04-25 23:11:52",
+	"Duration": "00:10:45",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 4669,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHB\u0012"
+		},
+		{
+			"tic": 4674,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH\u00057"
+		},
+		{
+			"tic": 14085,
+			"type": "chat",
+			"pid": 0,
+			"message": "REVIVE DO LADO KKKKK"
+		},
+		{
+			"tic": 14259,
+			"type": "chat",
+			"pid": 1,
+			"message": "XIT"
+		},
+		{
+			"tic": 16494,
+			"type": "chat",
+			"pid": 1,
+			"message": "GG"
+		},
+		{
+			"tic": 16534,
+			"type": "chat",
+			"pid": 0,
+			"message": "GG"
+		},
+		{
+			"tic": 16704,
+			"type": "chat",
+			"pid": 1,
+			"message": "ACHEI UM BUG"
+		},
+		{
+			"tic": 16730,
+			"type": "chat",
+			"pid": 0,
+			"message": "VAMO TDM?"
+		}
+	],
+	"Obituaries": []
+}

@@ -1,0 +1,109 @@
+{
+	"Id": "e10435ab29ea83bd7c6185c46405f605c93ff7d1300804d2c9d0d1370d861d9f",
+	"Name": "proDuke(v0.3.1) 2026.04.20 22h47m49s e1l1 DM [PaDeR(0) vs LARD(0) vs ZECHIBATA(0)].dmo",
+	"Inputs": 1668,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 203981820,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 1,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 556,
+	"StartDateTime": "2026-04-20 22:47:49",
+	"EndDateTime": "2026-04-20 22:48:10",
+	"Duration": "00:00:21",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 78,
+			"type": "chat",
+			"pid": 2,
+			"message": "CHEGA DE HOLLY"
+		},
+		{
+			"tic": 171,
+			"type": "chat",
+			"pid": 3,
+			"message": "KKKK"
+		},
+		{
+			"tic": 259,
+			"type": "chat",
+			"pid": 2,
+			"message": "VAMO RED"
+		},
+		{
+			"tic": 374,
+			"type": "chat",
+			"pid": 2,
+			"message": "OU LA"
+		},
+		{
+			"tic": 374,
+			"type": "chat",
+			"pid": 3,
+			"message": "RED PADER NAO GOSTA"
+		},
+		{
+			"tic": 417,
+			"type": "chat",
+			"pid": 3,
+			"message": "DEMORA MTO"
+		},
+		{
+			"tic": 440,
+			"type": "chat",
+			"pid": 1,
+			"message": "VAI AQUIELA"
+		}
+	],
+	"Obituaries": []
+}

@@ -1,0 +1,89 @@
+{
+	"Id": "869dcad5789d92a1ff6aa203cb5c5e418bafca2478e8c24c5c12b39d9f74cc16",
+	"Name": "proDuke(v0.5) 2026.12.19 14h23m37s MANSION-FIXED.MAP TDM [BLUE{LARD(0)^_UNDER_^(0)} vs RED{ZECHIBATA(0)REU(0)}].dmo",
+	"Inputs": 1036,
+	"Version": 152,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 1,
+	"Mode": 2,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 1280121156,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 558076,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "^|UNDER|^",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 259,
+	"StartDateTime": "2026-12-19 14:23:37",
+	"EndDateTime": "2026-12-19 14:23:46",
+	"Duration": "00:00:09",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 120,
+			"type": "chat",
+			"pid": 3,
+			"message": "VAI MAIS UMA LA"
+		},
+		{
+			"tic": 216,
+			"type": "chat",
+			"pid": 1,
+			"message": "OK"
+		}
+	],
+	"Obituaries": []
+}

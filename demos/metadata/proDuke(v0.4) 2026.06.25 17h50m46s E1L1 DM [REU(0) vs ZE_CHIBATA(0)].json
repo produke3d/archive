@@ -1,0 +1,63 @@
+{
+	"Id": "5ec0cff734394196a5d0e6b97dffae91752c1b5048282691d1c9bbfcd424a653",
+	"Name": "proDuke(v0.4) 2026.06.25 17h50m46s E1L1 DM [REU(0) vs ZE_CHIBATA(0)].dmo",
+	"Inputs": 29574,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 3,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 10,
+	"TimeLimit": 10,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 0,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 14786,
+	"StartDateTime": "2026-06-25 17:50:46",
+	"EndDateTime": "2026-06-25 18:00:14",
+	"Duration": "00:09:28",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 137,
+			"type": "rts",
+			"pid": 1,
+			"message": "DUKECG.RTS:-1"
+		}
+	],
+	"Obituaries": []
+}

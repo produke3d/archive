@@ -1,0 +1,263 @@
+{
+	"Id": "c2f26cd29671301af95227508e7c8cfe2fc76ecbddc28aa319217c45376944c5",
+	"Name": "proDuke(v0.3.1) 2026.06.27 13h21m57s MANSION-FIXED DM [ZE_CHIBATA(0) vs LARD(0) vs PaDeRO(0) vs UnDeR(0)].dmo",
+	"Inputs": 8300,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 3,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 10,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "PaDeRO",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "UnDeR",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 2075,
+	"StartDateTime": "2026-06-27 13:21:57",
+	"EndDateTime": "2026-06-27 13:23:16",
+	"Duration": "00:01:19",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 67,
+			"type": "chat",
+			"pid": 0,
+			"message": "VOU ACIONAR TDM?"
+		},
+		{
+			"tic": 89,
+			"type": "chat",
+			"pid": 1,
+			"message": "EITA"
+		},
+		{
+			"tic": 130,
+			"type": "chat",
+			"pid": 3,
+			"message": "POEM OSIRIS"
+		},
+		{
+			"tic": 136,
+			"type": "chat",
+			"pid": 2,
+			"message": "ATE 15 SUX"
+		},
+		{
+			"tic": 188,
+			"type": "chat",
+			"pid": 1,
+			"message": "TAVA 15?"
+		},
+		{
+			"tic": 236,
+			"type": "chat",
+			"pid": 3,
+			"message": "NAO AQUECI AINDA HAHA"
+		},
+		{
+			"tic": 379,
+			"type": "chat",
+			"pid": 2,
+			"message": "TA ATE 15"
+		},
+		{
+			"tic": 510,
+			"type": "chat",
+			"pid": 1,
+			"message": "AQUI TA 20"
+		},
+		{
+			"tic": 514,
+			"type": "chat",
+			"pid": 0,
+			"message": "PERA AI"
+		},
+		{
+			"tic": 701,
+			"type": "chat",
+			"pid": 2,
+			"message": "ACABOU NO 15"
+		},
+		{
+			"tic": 841,
+			"type": "chat",
+			"pid": 1,
+			"message": "EH"
+		},
+		{
+			"tic": 913,
+			"type": "chat",
+			"pid": 1,
+			"message": "ACHEI ESTRANHO"
+		},
+		{
+			"tic": 929,
+			"type": "chat",
+			"pid": 2,
+			"message": "VC FEZ 15"
+		},
+		{
+			"tic": 1008,
+			"type": "chat",
+			"pid": 1,
+			"message": "EU NEM MATEI NGM"
+		},
+		{
+			"tic": 1053,
+			"type": "chat",
+			"pid": 1,
+			"message": "E DEU WIN"
+		},
+		{
+			"tic": 1103,
+			"type": "chat",
+			"pid": 0,
+			"message": "VOU MUDAR"
+		},
+		{
+			"tic": 1135,
+			"type": "chat",
+			"pid": 0,
+			"message": "PERA"
+		},
+		{
+			"tic": 1197,
+			"type": "chat",
+			"pid": 0,
+			"message": "NO JOGO VOU POR 20"
+		},
+		{
+			"tic": 1224,
+			"type": "chat",
+			"pid": 3,
+			"message": "KK"
+		},
+		{
+			"tic": 1261,
+			"type": "chat",
+			"pid": 1,
+			"message": "SERA Q FOI BUG?"
+		},
+		{
+			"tic": 1439,
+			"type": "chat",
+			"pid": 1,
+			"message": "AQUI TA 20"
+		},
+		{
+			"tic": 1518,
+			"type": "chat",
+			"pid": 1,
+			"message": "EM CIMA DO PATO ALI"
+		},
+		{
+			"tic": 1598,
+			"type": "chat",
+			"pid": 2,
+			"message": "VC TINHA 14"
+		},
+		{
+			"tic": 1621,
+			"type": "chat",
+			"pid": 1,
+			"message": "PRA VCS TA 15?"
+		},
+		{
+			"tic": 1729,
+			"type": "chat",
+			"pid": 0,
+			"message": "TA 20 LA"
+		},
+		{
+			"tic": 1737,
+			"type": "chat",
+			"pid": 2,
+			"message": "EU VI AGORA"
+		},
+		{
+			"tic": 1849,
+			"type": "chat",
+			"pid": 0,
+			"message": "Q DOIDEIRA"
+		},
+		{
+			"tic": 1898,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAS ENFIM"
+		},
+		{
+			"tic": 1959,
+			"type": "chat",
+			"pid": 1,
+			"message": "UEH"
+		},
+		{
+			"tic": 2032,
+			"type": "chat",
+			"pid": 1,
+			"message": "DEVE SER BUG"
+		},
+		{
+			"tic": 2049,
+			"type": "chat",
+			"pid": 3,
+			"message": "BORA"
+		}
+	],
+	"Obituaries": []
+}

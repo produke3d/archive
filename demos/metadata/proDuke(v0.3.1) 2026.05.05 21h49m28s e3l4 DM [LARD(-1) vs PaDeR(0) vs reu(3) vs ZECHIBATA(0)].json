@@ -1,0 +1,113 @@
+{
+	"Id": "587965a2ef1d510964d02589ae28d1368d5439076f2573ae74516f04d4c19804",
+	"Name": "proDuke(v0.3.1) 2026.05.05 21h49m28s e3l4 DM [LARD(-1) vs PaDeR(0) vs reu(3) vs ZECHIBATA(0)].dmo",
+	"Inputs": 5434,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 2,
+	"Level": 3,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 84795113,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": -1,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 4,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 3,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 2004,
+	"StartDateTime": "2026-05-05 21:49:28",
+	"EndDateTime": "2026-05-05 21:50:45",
+	"Duration": "00:01:17",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 327,
+			"type": "chat",
+			"pid": 3,
+			"message": "AGORA AQUI VOU PERDER DE 20 A "
+		},
+		{
+			"tic": 364,
+			"type": "chat",
+			"pid": 3,
+			"message": "-20"
+		},
+		{
+			"tic": 446,
+			"type": "chat",
+			"pid": 3,
+			"message": "DESATIVEI A FRAGBAR"
+		},
+		{
+			"tic": 754,
+			"type": "chat",
+			"pid": 1,
+			"message": "AQUIO TA TREMENDO VOU REENICIA"
+		},
+		{
+			"tic": 861,
+			"type": "chat",
+			"pid": 1,
+			"message": "ANTES N TAVA"
+		},
+		{
+			"tic": 1543,
+			"type": "chat",
+			"pid": 3,
+			"message": "PADERO PUTO PQ TREMIA"
+		}
+	],
+	"Obituaries": []
+}

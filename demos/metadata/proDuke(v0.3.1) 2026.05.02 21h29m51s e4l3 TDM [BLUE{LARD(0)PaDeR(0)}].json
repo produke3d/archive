@@ -1,0 +1,447 @@
+{
+	"Id": "0b22a3098556f5a71dfadbe3ea8310cfae3eeae373a6f7aa726f78b98b0ad3b3",
+	"Name": "proDuke(v0.3.1) 2026.05.02 21h29m51s e4l3 TDM [BLUE{LARD(0)PaDeR(0)}].dmo",
+	"Inputs": 29558,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 3,
+	"Level": 2,
+	"Skill": 2,
+	"Mode": 2,
+	"Map": null,
+	"MapCRC": 20201180,
+	"ScoreLimit": 10,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 6292476,
+	"NetFlagsB": 0,
+	"NetFlagsC": 64,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 14779,
+	"StartDateTime": "2026-05-02 21:29:51",
+	"EndDateTime": "2026-05-02 21:39:19",
+	"Duration": "00:09:28",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 145,
+			"type": "chat",
+			"pid": 0,
+			"message": "ESSE TEM VARIAS COISAS"
+		},
+		{
+			"tic": 349,
+			"type": "chat",
+			"pid": 0,
+			"message": "ATOMIC AQUI"
+		},
+		{
+			"tic": 622,
+			"type": "chat",
+			"pid": 0,
+			"message": "12 AQUI"
+		},
+		{
+			"tic": 885,
+			"type": "chat",
+			"pid": 0,
+			"message": "MED AQUI"
+		},
+		{
+			"tic": 1269,
+			"type": "chat",
+			"pid": 0,
+			"message": "EXPANDER E ARMOR AQUI"
+		},
+		{
+			"tic": 1583,
+			"type": "chat",
+			"pid": 0,
+			"message": "TEM UM MONTE DE VIDA"
+		},
+		{
+			"tic": 1630,
+			"type": "chat",
+			"pid": 0,
+			"message": "PELAS CAIXAS"
+		},
+		{
+			"tic": 1794,
+			"type": "chat",
+			"pid": 0,
+			"message": "DAI AQUI"
+		},
+		{
+			"tic": 2364,
+			"type": "chat",
+			"pid": 0,
+			"message": "ATOMIC"
+		},
+		{
+			"tic": 2510,
+			"type": "chat",
+			"pid": 0,
+			"message": "E SHRINKER"
+		},
+		{
+			"tic": 2995,
+			"type": "chat",
+			"pid": 0,
+			"message": "AQUI"
+		},
+		{
+			"tic": 3046,
+			"type": "chat",
+			"pid": 0,
+			"message": "TEM UM BOTAO"
+		},
+		{
+			"tic": 3088,
+			"type": "chat",
+			"pid": 0,
+			"message": "ESCONDIDO"
+		},
+		{
+			"tic": 3206,
+			"type": "chat",
+			"pid": 0,
+			"message": "NO TETO"
+		},
+		{
+			"tic": 3852,
+			"type": "chat",
+			"pid": 0,
+			"message": "ESSSA PORTA ABRE SOH DE PISAR"
+		},
+		{
+			"tic": 4232,
+			"type": "chat",
+			"pid": 0,
+			"message": "ESSA AQUI"
+		},
+		{
+			"tic": 4295,
+			"type": "chat",
+			"pid": 0,
+			"message": "SOH SAI"
+		},
+		{
+			"tic": 4333,
+			"type": "chat",
+			"pid": 0,
+			"message": "N VOLTA"
+		},
+		{
+			"tic": 4582,
+			"type": "chat",
+			"pid": 0,
+			"message": "VEM"
+		},
+		{
+			"tic": 5299,
+			"type": "chat",
+			"pid": 0,
+			"message": "ROPIDS"
+		},
+		{
+			"tic": 5648,
+			"type": "chat",
+			"pid": 0,
+			"message": "AQIO TEM UMA PAREDE"
+		},
+		{
+			"tic": 6180,
+			"type": "chat",
+			"pid": 0,
+			"message": "RPG AQUI"
+		},
+		{
+			"tic": 6602,
+			"type": "chat",
+			"pid": 0,
+			"message": "AQUI TEM TRIP"
+		},
+		{
+			"tic": 6653,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAS SE LIGA"
+		},
+		{
+			"tic": 6746,
+			"type": "chat",
+			"pid": 0,
+			"message": "REU EH SAFADO"
+		},
+		{
+			"tic": 6876,
+			"type": "chat",
+			"pid": 0,
+			"message": "AQUI DA PRA DEIXAR "
+		},
+		{
+			"tic": 6977,
+			"type": "chat",
+			"pid": 0,
+			"message": "INVISIVEL"
+		},
+		{
+			"tic": 7211,
+			"type": "chat",
+			"pid": 0,
+			"message": "E NA ARMRO TBM"
+		},
+		{
+			"tic": 7441,
+			"type": "chat",
+			"pid": 0,
+			"message": "N TA PQ TA COM O MEU FIX LIGAD"
+		},
+		{
+			"tic": 7630,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAS ELA FICA INVISIVEL AI"
+		},
+		{
+			"tic": 7731,
+			"type": "chat",
+			"pid": 0,
+			"message": "NO ARMOR TBM"
+		},
+		{
+			"tic": 7853,
+			"type": "chat",
+			"pid": 0,
+			"message": "TEM Q TOMAR CUIDADO"
+		},
+		{
+			"tic": 8354,
+			"type": "chat",
+			"pid": 0,
+			"message": "AQUI TEM EXPANDER"
+		},
+		{
+			"tic": 8628,
+			"type": "chat",
+			"pid": 0,
+			"message": "VEM AQUI"
+		},
+		{
+			"tic": 8640,
+			"type": "chat",
+			"pid": 1,
+			"message": "ESTOU TOTALMENT PERDIDO"
+		},
+		{
+			"tic": 8658,
+			"type": "chat",
+			"pid": 1,
+			"message": ""
+		},
+		{
+			"tic": 8883,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH "
+		},
+		{
+			"tic": 9000,
+			"type": "chat",
+			"pid": 0,
+			"message": "TEM Q JOGAR VARIAS VEZES"
+		},
+		{
+			"tic": 9058,
+			"type": "chat",
+			"pid": 0,
+			"message": "PRA MEMORIZAR"
+		},
+		{
+			"tic": 9104,
+			"type": "chat",
+			"pid": 0,
+			"message": "N TEM JEITO"
+		},
+		{
+			"tic": 9238,
+			"type": "chat",
+			"pid": 0,
+			"message": "ATOMIC AQUI"
+		},
+		{
+			"tic": 9452,
+			"type": "chat",
+			"pid": 0,
+			"message": "AQUI TEM ROIDS"
+		},
+		{
+			"tic": 9693,
+			"type": "chat",
+			"pid": 0,
+			"message": "ESSA PORTA"
+		},
+		{
+			"tic": 9751,
+			"type": "chat",
+			"pid": 0,
+			"message": "ANBRE AQUI"
+		},
+		{
+			"tic": 10142,
+			"type": "chat",
+			"pid": 0,
+			"message": "TEM JET ALI"
+		},
+		{
+			"tic": 10199,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH O UNCI"
+		},
+		{
+			"tic": 10303,
+			"type": "chat",
+			"pid": 0,
+			"message": "UNICO"
+		},
+		{
+			"tic": 10436,
+			"type": "chat",
+			"pid": 0,
+			"message": "DAI"
+		},
+		{
+			"tic": 10557,
+			"type": "chat",
+			"pid": 0,
+			"message": "APERTA AQUI"
+		},
+		{
+			"tic": 10996,
+			"type": "chat",
+			"pid": 0,
+			"message": "TEM Q PISAR NO ACIDO"
+		},
+		{
+			"tic": 11028,
+			"type": "chat",
+			"pid": 0,
+			"message": "SE LIGA"
+		},
+		{
+			"tic": 11512,
+			"type": "chat",
+			"pid": 0,
+			"message": "ISSO AQUI EH UMA MERDA"
+		},
+		{
+			"tic": 12306,
+			"type": "chat",
+			"pid": 0,
+			"message": "TEM UM SECTET AQUI"
+		},
+		{
+			"tic": 12730,
+			"type": "chat",
+			"pid": 0,
+			"message": "ISSO AI N EH NADA"
+		},
+		{
+			"tic": 12772,
+			"type": "chat",
+			"pid": 0,
+			"message": "IGNORA"
+		},
+		{
+			"tic": 12833,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH DO COOP"
+		},
+		{
+			"tic": 12953,
+			"type": "chat",
+			"pid": 0,
+			"message": "VEM CA"
+		},
+		{
+			"tic": 13046,
+			"type": "chat",
+			"pid": 0,
+			"message": "AQUI TEM EMD"
+		},
+		{
+			"tic": 13106,
+			"type": "chat",
+			"pid": 0,
+			"message": "MED"
+		},
+		{
+			"tic": 13450,
+			"type": "chat",
+			"pid": 0,
+			"message": "AQUI VOLTA TUDO"
+		},
+		{
+			"tic": 13706,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH ISSO KKKKK"
+		},
+		{
+			"tic": 13964,
+			"type": "chat",
+			"pid": 1,
+			"message": "TER Q VER A DEMO"
+		},
+		{
+			"tic": 13985,
+			"type": "chat",
+			"pid": 1,
+			"message": ""
+		},
+		{
+			"tic": 14212,
+			"type": "chat",
+			"pid": 1,
+			"message": "BORA UMA MANSION "
+		},
+		{
+			"tic": 14299,
+			"type": "chat",
+			"pid": 0,
+			"message": "OK"
+		}
+	],
+	"Obituaries": []
+}

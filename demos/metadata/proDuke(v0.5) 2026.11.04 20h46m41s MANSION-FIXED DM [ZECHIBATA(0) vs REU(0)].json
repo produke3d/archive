@@ -1,0 +1,69 @@
+{
+	"Id": "8571867af93f65b111ab2157a81c2f69b5ffac0838635c0e9bbd28a744465b11",
+	"Name": "proDuke(v0.5) 2026.11.04 20h46m41s MANSION-FIXED DM [ZECHIBATA(0) vs REU(0)].dmo",
+	"Inputs": 234,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 508,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 117,
+	"StartDateTime": "2026-11-04 20:46:41",
+	"EndDateTime": "2026-11-04 20:46:45",
+	"Duration": "00:00:04",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 31,
+			"type": "chat",
+			"pid": 0,
+			"message": "HOLLY"
+		},
+		{
+			"tic": 45,
+			"type": "chat",
+			"pid": 1,
+			"message": "AE"
+		}
+	],
+	"Obituaries": []
+}

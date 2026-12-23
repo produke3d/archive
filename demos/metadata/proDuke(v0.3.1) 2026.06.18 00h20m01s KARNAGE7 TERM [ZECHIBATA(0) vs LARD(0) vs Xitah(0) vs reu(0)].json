@@ -1,0 +1,83 @@
+{
+	"Id": "6c94c2baf8dbf74952c8a9d568cb98a26b51ce45edac82dfeed1d8911e9316c1",
+	"Name": "proDuke(v0.3.1) 2026.06.18 00h20m01s KARNAGE7 TERM [ZECHIBATA(0) vs LARD(0) vs Xitah(0) vs reu(0)].dmo",
+	"Inputs": 504,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 9,
+	"Map": "KARNAGE7",
+	"MapCRC": 2975596544,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 6341628,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "Xitah",
+			"Type": 0,
+			"Team": 2,
+			"Color": 3,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 126,
+	"StartDateTime": "2026-06-18 00:20:01",
+	"EndDateTime": "2026-06-18 00:20:05",
+	"Duration": "00:00:04",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 98,
+			"type": "chat",
+			"pid": 3,
+			"message": "EITA AINDA VAO MAIS KKK"
+		}
+	],
+	"Obituaries": []
+}

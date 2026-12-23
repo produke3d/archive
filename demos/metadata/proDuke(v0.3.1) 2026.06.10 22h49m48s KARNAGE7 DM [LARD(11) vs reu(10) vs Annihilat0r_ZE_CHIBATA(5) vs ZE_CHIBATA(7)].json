@@ -1,0 +1,275 @@
+{
+	"Id": "07ba07d0c519f0e526ddce30110d9b039a66a722077b52e9189bcaa5bd4c1b37",
+	"Name": "proDuke(v0.3.1) 2026.06.10 22h49m48s KARNAGE7 DM [LARD(11) vs reu(10) vs Annihilat0r_ZE_CHIBATA(5) vs ZE_CHIBATA(7)].dmo",
+	"Inputs": 43572,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "KARNAGE7",
+	"MapCRC": 2975596544,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 11,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 10,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "Annihilat0r_",
+			"Type": 0,
+			"Team": 0,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 5,
+			"Winner": false
+		}
+	],
+	"Tics": 10893,
+	"StartDateTime": "2026-06-10 22:49:48",
+	"EndDateTime": "2026-06-10 22:56:46",
+	"Duration": "00:06:58",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 184,
+			"type": "chat",
+			"pid": 1,
+			"message": "VI UM BUG"
+		},
+		{
+			"tic": 281,
+			"type": "chat",
+			"pid": 1,
+			"message": "NICK COM UNDERLINE"
+		},
+		{
+			"tic": 402,
+			"type": "chat",
+			"pid": 1,
+			"message": "ELE NAO TRA CONTABILOIZANDO"
+		},
+		{
+			"tic": 419,
+			"type": "chat",
+			"pid": 3,
+			"message": "EITA"
+		},
+		{
+			"tic": 480,
+			"type": "chat",
+			"pid": 1,
+			"message": "NO FRAGBAR MODERN"
+		},
+		{
+			"tic": 640,
+			"type": "chat",
+			"pid": 0,
+			"message": "VDD"
+		},
+		{
+			"tic": 657,
+			"type": "chat",
+			"pid": 1,
+			"message": "DAHORA, BUG FOUND"
+		},
+		{
+			"tic": 2598,
+			"type": "chat",
+			"pid": 1,
+			"message": "MAL"
+		},
+		{
+			"tic": 2684,
+			"type": "chat",
+			"pid": 1,
+			"message": "VOU RPECISAR DAR ALT ENTER"
+		},
+		{
+			"tic": 2754,
+			"type": "chat",
+			"pid": 3,
+			"message": "TD BEM"
+		},
+		{
+			"tic": 2926,
+			"type": "chat",
+			"pid": 1,
+			"message": "TA GO"
+		},
+		{
+			"tic": 7138,
+			"type": "chat",
+			"pid": 1,
+			"message": "LARD DPS VO TE PASSA"
+		},
+		{
+			"tic": 7167,
+			"type": "chat",
+			"pid": 1,
+			"message": "1 PARADA"
+		},
+		{
+			"tic": 7243,
+			"type": "chat",
+			"pid": 1,
+			"message": "DEU UM BUG MTO DOIDO AQUI"
+		},
+		{
+			"tic": 7422,
+			"type": "chat",
+			"pid": 0,
+			"message": "OK"
+		},
+		{
+			"tic": 7479,
+			"type": "chat",
+			"pid": 0,
+			"message": "BUG DO Q?"
+		},
+		{
+			"tic": 7537,
+			"type": "chat",
+			"pid": 1,
+			"message": "OCORREU QND FUI DIGITAR"
+		},
+		{
+			"tic": 7590,
+			"type": "chat",
+			"pid": 1,
+			"message": "AS TEXTURA"
+		},
+		{
+			"tic": 7648,
+			"type": "chat",
+			"pid": 1,
+			"message": "FICOU TUDO DOIDA"
+		},
+		{
+			"tic": 7669,
+			"type": "chat",
+			"pid": 1,
+			"message": "AQ"
+		},
+		{
+			"tic": 7748,
+			"type": "chat",
+			"pid": 0,
+			"message": "EITA"
+		},
+		{
+			"tic": 8032,
+			"type": "chat",
+			"pid": 1,
+			"message": "ATE O SOM TA MEIO XIADO"
+		},
+		{
+			"tic": 8103,
+			"type": "chat",
+			"pid": 1,
+			"message": "NAO SEI SE EH DO MEU PC"
+		},
+		{
+			"tic": 8190,
+			"type": "chat",
+			"pid": 1,
+			"message": "SEI LA"
+		},
+		{
+			"tic": 8255,
+			"type": "chat",
+			"pid": 0,
+			"message": "HUNTER INVADINDO"
+		},
+		{
+			"tic": 10893,
+			"type": "chat",
+			"pid": 1,
+			"message": "\\EITA"
+		},
+		{
+			"tic": 10893,
+			"type": "chat",
+			"pid": 1,
+			"message": "DRAL CAIU"
+		},
+		{
+			"tic": 10893,
+			"type": "chat",
+			"pid": 3,
+			"message": "MOVEFIFOSIZ TENTANDO"
+		},
+		{
+			"tic": 10893,
+			"type": "chat",
+			"pid": 3,
+			"message": "AH ASSIM NAO DA"
+		},
+		{
+			"tic": 10893,
+			"type": "chat",
+			"pid": 3,
+			"message": ""
+		},
+		{
+			"tic": 10893,
+			"type": "rts",
+			"pid": 1,
+			"message": "REU.RTS:2"
+		},
+		{
+			"tic": 10893,
+			"type": "chat",
+			"pid": 3,
+			"message": "NADA SEGURA"
+		},
+		{
+			"tic": 10893,
+			"type": "rts",
+			"pid": 1,
+			"message": "REU.RTS:2"
+		}
+	],
+	"Obituaries": []
+}

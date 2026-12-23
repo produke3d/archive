@@ -1,0 +1,73 @@
+{
+	"Id": "57b13fe56a423ae82c57759ac656017df433a209ec74260995a8d651a6c22ae6",
+	"Name": "proDuke(v0.3) 2026.01.10 21h37m51s 1osiris32 DM [PaDer(20) vs ZeChibata(11) vs LARD(9)].dmo",
+	"Inputs": 31857,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "1OSIRIS32",
+	"MapCRC": 1002530821,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 1,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 2,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 11,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 9,
+			"Winner": false
+		}
+	],
+	"Tics": 10619,
+	"StartDateTime": "2026-01-10 21:37:51",
+	"EndDateTime": "2026-01-10 21:44:39",
+	"Duration": "00:06:48",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 2443,
+			"type": "chat",
+			"pid": 1,
+			"message": "EITA"
+		}
+	],
+	"Obituaries": []
+}

@@ -1,0 +1,417 @@
+{
+	"Id": "fe9160884704880babba34d0cb0f598d2b4a33914641cf6920a6d569dd42d5ab",
+	"Name": "proDuke(v0.3.1) 2026.06.08 21h14m14s iod2 DM [PaDeR(20) vs LARD(15)].dmo",
+	"Inputs": 40722,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "IOD2",
+	"MapCRC": 2973208575,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 50172,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 15,
+			"Winner": false
+		}
+	],
+	"Tics": 20367,
+	"StartDateTime": "2026-06-08 21:14:14",
+	"EndDateTime": "2026-06-08 21:27:17",
+	"Duration": "00:13:03",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 7276,
+			"type": "chat",
+			"pid": 0,
+			"message": "CARA VC JOGA ME MATOU UMAS 8 V"
+		},
+		{
+			"tic": 7452,
+			"type": "chat",
+			"pid": 0,
+			"message": "COM RPG PERDIDA"
+		},
+		{
+			"tic": 7477,
+			"type": "chat",
+			"pid": 0,
+			"message": ""
+		},
+		{
+			"tic": 7532,
+			"type": "chat",
+			"pid": 1,
+			"message": "S"
+		},
+		{
+			"tic": 7574,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 7725,
+			"type": "chat",
+			"pid": 0,
+			"message": "TA LOCO MUITA SORTE"
+		},
+		{
+			"tic": 7750,
+			"type": "chat",
+			"pid": 0,
+			"message": ""
+		},
+		{
+			"tic": 7875,
+			"type": "chat",
+			"pid": 0,
+			"message": "CARA MAS TA LISO O JOGO"
+		},
+		{
+			"tic": 7997,
+			"type": "chat",
+			"pid": 1,
+			"message": "TA LISO"
+		},
+		{
+			"tic": 8286,
+			"type": "chat",
+			"pid": 0,
+			"message": "HUNTER TA ME AVACALHANDO NO LA"
+		},
+		{
+			"tic": 8302,
+			"type": "chat",
+			"pid": 0,
+			"message": ""
+		},
+		{
+			"tic": 8397,
+			"type": "chat",
+			"pid": 0,
+			"message": "LAUCHER DELE"
+		},
+		{
+			"tic": 8574,
+			"type": "chat",
+			"pid": 1,
+			"message": "EU N CONFIO NEM UM POUCO"
+		},
+		{
+			"tic": 8670,
+			"type": "chat",
+			"pid": 1,
+			"message": "O CARA EH CHEIO DAS"
+		},
+		{
+			"tic": 8844,
+			"type": "chat",
+			"pid": 1,
+			"message": "TRAMBIQUERA"
+		},
+		{
+			"tic": 11229,
+			"type": "chat",
+			"pid": 0,
+			"message": "OLHA SO KLKKK"
+		},
+		{
+			"tic": 11258,
+			"type": "chat",
+			"pid": 0,
+			"message": ""
+		},
+		{
+			"tic": 12386,
+			"type": "chat",
+			"pid": 0,
+			"message": "A PARA"
+		},
+		{
+			"tic": 12471,
+			"type": "macro",
+			"pid": 1,
+			"message": "MALDITOS TERRABOLISTAS"
+		},
+		{
+			"tic": 12780,
+			"type": "chat",
+			"pid": 0,
+			"message": "CARALHO TINHA ESCAPADO"
+		},
+		{
+			"tic": 12963,
+			"type": "chat",
+			"pid": 0,
+			"message": "DE UMNA PERDIDA E CAI NESSA"
+		},
+		{
+			"tic": 12983,
+			"type": "chat",
+			"pid": 0,
+			"message": ""
+		},
+		{
+			"tic": 14897,
+			"type": "chat",
+			"pid": 0,
+			"message": "LKISO LISO"
+		},
+		{
+			"tic": 14945,
+			"type": "chat",
+			"pid": 0,
+			"message": "TIPO"
+		},
+		{
+			"tic": 15129,
+			"type": "chat",
+			"pid": 0,
+			"message": "COMECEI O JOGO LA"
+		},
+		{
+			"tic": 15319,
+			"type": "chat",
+			"pid": 0,
+			"message": "JUNTO COM ELES ANTES"
+		},
+		{
+			"tic": 15547,
+			"type": "chat",
+			"pid": 0,
+			"message": "E TAVA LISO "
+		},
+		{
+			"tic": 15767,
+			"type": "chat",
+			"pid": 0,
+			"message": "E DO ND COMECOU AQAUELE "
+		},
+		{
+			"tic": 15950,
+			"type": "chat",
+			"pid": 0,
+			"message": "PROBLEMA "
+		},
+		{
+			"tic": 16050,
+			"type": "chat",
+			"pid": 1,
+			"message": "TREMEDERA?"
+		},
+		{
+			"tic": 16058,
+			"type": "chat",
+			"pid": 0,
+			"message": "E ACHO Q E LA ISSO"
+		},
+		{
+			"tic": 16285,
+			"type": "chat",
+			"pid": 0,
+			"message": "N ERA AQUELE "
+		},
+		{
+			"tic": 16634,
+			"type": "chat",
+			"pid": 0,
+			"message": "ERA OUTRO TIPO DELAY EXAGERADO"
+		},
+		{
+			"tic": 16959,
+			"type": "chat",
+			"pid": 0,
+			"message": "COMO SE FOSSE LAG  XERA PAREDE"
+		},
+		{
+			"tic": 17174,
+			"type": "chat",
+			"pid": 0,
+			"message": "E AI TRAVO TUDO "
+		},
+		{
+			"tic": 17400,
+			"type": "chat",
+			"pid": 0,
+			"message": "SEI LA TA BUGADO AQUILO"
+		},
+		{
+			"tic": 17620,
+			"type": "chat",
+			"pid": 1,
+			"message": "PODE SER O HUNTER CAUSANDO LAG"
+		},
+		{
+			"tic": 17718,
+			"type": "chat",
+			"pid": 0,
+			"message": "DEPOIS ELE FALOU Q TINHA MINI"
+		},
+		{
+			"tic": 17767,
+			"type": "chat",
+			"pid": 1,
+			"message": "DE PROPOSITO"
+		},
+		{
+			"tic": 17887,
+			"type": "chat",
+			"pid": 0,
+			"message": "MINIMIZADO E VOLTA"
+		},
+		{
+			"tic": 18069,
+			"type": "chat",
+			"pid": 1,
+			"message": "MAS OH"
+		},
+		{
+			"tic": 18156,
+			"type": "chat",
+			"pid": 1,
+			"message": "VOU CAUSAR LAG"
+		},
+		{
+			"tic": 18164,
+			"type": "chat",
+			"pid": 1,
+			"message": ""
+		},
+		{
+			"tic": 18211,
+			"type": "chat",
+			"pid": 1,
+			"message": "SE LIGA"
+		},
+		{
+			"tic": 18295,
+			"type": "chat",
+			"pid": 0,
+			"message": "OK"
+		},
+		{
+			"tic": 18402,
+			"type": "chat",
+			"pid": 1,
+			"message": "VIU?"
+		},
+		{
+			"tic": 18510,
+			"type": "chat",
+			"pid": 1,
+			"message": "DE NOVO"
+		},
+		{
+			"tic": 18602,
+			"type": "chat",
+			"pid": 0,
+			"message": "FAZ DE NOVO"
+		},
+		{
+			"tic": 18623,
+			"type": "chat",
+			"pid": 0,
+			"message": "A"
+		},
+		{
+			"tic": 18800,
+			"type": "chat",
+			"pid": 1,
+			"message": "EH SOH APERTAR"
+		},
+		{
+			"tic": 18869,
+			"type": "chat",
+			"pid": 1,
+			"message": "ALT + ENTER"
+		},
+		{
+			"tic": 19180,
+			"type": "chat",
+			"pid": 1,
+			"message": "TROCAR DE TELA CHEIA"
+		},
+		{
+			"tic": 19210,
+			"type": "chat",
+			"pid": 1,
+			"message": "PRA JANELA"
+		},
+		{
+			"tic": 19268,
+			"type": "chat",
+			"pid": 1,
+			"message": "CAUSA LAG"
+		},
+		{
+			"tic": 19417,
+			"type": "chat",
+			"pid": 1,
+			"message": "PRA TODO MUNDO"
+		},
+		{
+			"tic": 19488,
+			"type": "chat",
+			"pid": 1,
+			"message": "DUKE EH ASSIM"
+		},
+		{
+			"tic": 19551,
+			"type": "chat",
+			"pid": 1,
+			"message": "UMA MERDA MESMO"
+		},
+		{
+			"tic": 19635,
+			"type": "chat",
+			"pid": 0,
+			"message": "FMAS ELE CONTINUA JOGANDO"
+		},
+		{
+			"tic": 19747,
+			"type": "chat",
+			"pid": 1,
+			"message": "SIM"
+		},
+		{
+			"tic": 20272,
+			"type": "chat",
+			"pid": 1,
+			"message": "GO WHATS"
+		}
+	],
+	"Obituaries": []
+}

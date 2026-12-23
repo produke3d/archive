@@ -1,0 +1,56 @@
+{
+	"Id": "05b089db25acacd8bff90186d786ee674272314c8b80d767fb7a752c420cd244",
+	"Name": "proDuke(v0.3) 2026.02.04 16h41m32s mansion-fixed DM [reu_oldpc(0) vs REU(1)].dmo",
+	"Inputs": 1574,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "reu_oldpc",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		}
+	],
+	"Tics": 786,
+	"StartDateTime": "2026-02-04 16:41:32",
+	"EndDateTime": "2026-02-04 16:42:02",
+	"Duration": "00:00:30",
+	"Finished": false,
+	"Chat": [],
+	"Obituaries": []
+}

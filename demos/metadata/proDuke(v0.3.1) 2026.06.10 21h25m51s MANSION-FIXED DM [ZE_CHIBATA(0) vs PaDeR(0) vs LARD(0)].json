@@ -1,0 +1,73 @@
+{
+	"Id": "df97a53ea1ddf3ed361c419020f09d32cdb001706c35e209ae304666e92a7586",
+	"Name": "proDuke(v0.3.1) 2026.06.10 21h25m51s MANSION-FIXED DM [ZE_CHIBATA(0) vs PaDeR(0) vs LARD(0)].dmo",
+	"Inputs": 708,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 0,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 236,
+	"StartDateTime": "2026-06-10 21:25:51",
+	"EndDateTime": "2026-06-10 21:26:00",
+	"Duration": "00:00:09",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 58,
+			"type": "chat",
+			"pid": 2,
+			"message": "PERAI"
+		}
+	],
+	"Obituaries": []
+}

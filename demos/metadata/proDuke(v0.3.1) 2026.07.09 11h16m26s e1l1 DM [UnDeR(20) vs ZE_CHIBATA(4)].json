@@ -1,0 +1,123 @@
+{
+	"Id": "7c3e9344363861881145e2734b457ed61b87807d05b8fa564712287f77b085d5",
+	"Name": "proDuke(v0.3.1) 2026.07.09 11h16m26s e1l1 DM [UnDeR(20) vs ZE_CHIBATA(4)].dmo",
+	"Inputs": 75094,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 3,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 1,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "UnDeR",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 1,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 4,
+			"Winner": false
+		}
+	],
+	"Tics": 37547,
+	"StartDateTime": "2026-07-09 11:16:26",
+	"EndDateTime": "2026-07-09 11:40:30",
+	"Duration": "00:24:04",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 215,
+			"type": "chat",
+			"pid": 1,
+			"message": " QUE FASE"
+		},
+		{
+			"tic": 726,
+			"type": "chat",
+			"pid": 1,
+			"message": "ESSA MESMO? "
+		},
+		{
+			"tic": 752,
+			"type": "chat",
+			"pid": 1,
+			"message": "OK KK"
+		},
+		{
+			"tic": 1321,
+			"type": "chat",
+			"pid": 1,
+			"message": "D0S DAQ VAMOS IOD"
+		},
+		{
+			"tic": 1408,
+			"type": "chat",
+			"pid": 1,
+			"message": "DPS"
+		},
+		{
+			"tic": 1642,
+			"type": "rts",
+			"pid": 1,
+			"message": "MADURO_0.RTS:-1"
+		},
+		{
+			"tic": 23912,
+			"type": "chat",
+			"pid": 1,
+			"message": "OPA"
+		},
+		{
+			"tic": 24015,
+			"type": "chat",
+			"pid": 1,
+			"message": "TA DEMORANDO NE KKK"
+		},
+		{
+			"tic": 24209,
+			"type": "chat",
+			"pid": 1,
+			"message": "DE 20 AQUI DEMORA"
+		},
+		{
+			"tic": 37463,
+			"type": "chat",
+			"pid": 1,
+			"message": "BOA"
+		},
+		{
+			"tic": 37505,
+			"type": "chat",
+			"pid": 0,
+			"message": "GNOSSA]"
+		}
+	],
+	"Obituaries": []
+}

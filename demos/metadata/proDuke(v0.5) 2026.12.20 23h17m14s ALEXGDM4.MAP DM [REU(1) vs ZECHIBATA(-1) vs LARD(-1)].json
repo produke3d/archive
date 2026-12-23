@@ -1,0 +1,779 @@
+{
+	"Id": "0111c45090030ca12dba28843406025aa29512da423f524243e83ed3415bc331",
+	"Name": "proDuke(v0.5) 2026.12.20 23h17m14s ALEXGDM4.MAP DM [REU(1) vs ZECHIBATA(-1) vs LARD(-1)].dmo",
+	"Inputs": 32631,
+	"Version": 152,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 1,
+	"Mode": 0,
+	"Map": "ALEXGDM4",
+	"MapCRC": 285792397,
+	"ScoreLimit": 10,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 33788,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 9,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": -1,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": -1,
+			"Winner": false
+		}
+	],
+	"Tics": 10877,
+	"StartDateTime": "2026-12-20 23:17:14",
+	"EndDateTime": "2026-12-20 23:24:12",
+	"Duration": "00:06:58",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 337,
+			"type": "chat",
+			"pid": 1,
+			"message": "OLHA SO"
+		},
+		{
+			"tic": 383,
+			"type": "chat",
+			"pid": 1,
+			"message": "SE NAO TRAVAR"
+		},
+		{
+			"tic": 453,
+			"type": "chat",
+			"pid": 1,
+			"message": "SEM ZE RED ETC"
+		},
+		{
+			"tic": 521,
+			"type": "chat",
+			"pid": 1,
+			"message": "SABEOS QUE EH PADER"
+		},
+		{
+			"tic": 574,
+			"type": "chat",
+			"pid": 1,
+			"message": "FAZENDO `ALGO`"
+		},
+		{
+			"tic": 717,
+			"type": "chat",
+			"pid": 2,
+			"message": "POISE"
+		},
+		{
+			"tic": 1192,
+			"type": "chat",
+			"pid": 2,
+			"message": "MAPA DOIDO"
+		},
+		{
+			"tic": 1228,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKK"
+		},
+		{
+			"tic": 1405,
+			"type": "chat",
+			"pid": 1,
+			"message": "RTAS FECHADAS"
+		},
+		{
+			"tic": 2235,
+			"type": "chat",
+			"pid": 0,
+			"message": "SE CAIR EM BAIXO E SOFREVIVER"
+		},
+		{
+			"tic": 2292,
+			"type": "chat",
+			"pid": 0,
+			"message": "VC FICA PRESO KKK"
+		},
+		{
+			"tic": 2312,
+			"type": "chat",
+			"pid": 1,
+			"message": "CARAIO, PORTAS INUTEIS"
+		},
+		{
+			"tic": 3389,
+			"type": "chat",
+			"pid": 2,
+			"message": "LAGZAO"
+		},
+		{
+			"tic": 3389,
+			"type": "chat",
+			"pid": 1,
+			"message": "ESGOTADO TEMPO LIMITE"
+		},
+		{
+			"tic": 3424,
+			"type": "chat",
+			"pid": 1,
+			"message": "NADA AI NE"
+		},
+		{
+			"tic": 3495,
+			"type": "chat",
+			"pid": 0,
+			"message": "LAGGED"
+		},
+		{
+			"tic": 3761,
+			"type": "chat",
+			"pid": 2,
+			"message": "AGORA DEU LAG DORTE"
+		},
+		{
+			"tic": 3807,
+			"type": "chat",
+			"pid": 2,
+			"message": "FORTE"
+		},
+		{
+			"tic": 3875,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH"
+		},
+		{
+			"tic": 3875,
+			"type": "chat",
+			"pid": 1,
+			"message": "SIM"
+		},
+		{
+			"tic": 3961,
+			"type": "chat",
+			"pid": 1,
+			"message": "VOU TIRAR PRINT"
+		},
+		{
+			"tic": 3962,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH N TEM JEITO"
+		},
+		{
+			"tic": 4161,
+			"type": "chat",
+			"pid": 0,
+			"message": "POR MAIS BOA Q SEJA"
+		},
+		{
+			"tic": 4245,
+			"type": "chat",
+			"pid": 0,
+			"message": "AINDA NUNCA SERA"
+		},
+		{
+			"tic": 4315,
+			"type": "chat",
+			"pid": 0,
+			"message": "COMO CABEADA"
+		},
+		{
+			"tic": 4767,
+			"type": "chat",
+			"pid": 2,
+			"message": "EH ZE"
+		},
+		{
+			"tic": 4859,
+			"type": "chat",
+			"pid": 2,
+			"message": "ESSES TIMEOUT AI"
+		},
+		{
+			"tic": 4977,
+			"type": "chat",
+			"pid": 2,
+			"message": "SAO O PROBLERMA"
+		},
+		{
+			"tic": 5045,
+			"type": "chat",
+			"pid": 2,
+			"message": "CERTEZA"
+		},
+		{
+			"tic": 5081,
+			"type": "chat",
+			"pid": 1,
+			"message": "LEMBRA Q EU FALEI"
+		},
+		{
+			"tic": 5159,
+			"type": "chat",
+			"pid": 1,
+			"message": "Q O CABO EHTERNET"
+		},
+		{
+			"tic": 5219,
+			"type": "chat",
+			"pid": 2,
+			"message": "NAO EH NORMAL TER TANTO"
+		},
+		{
+			"tic": 5221,
+			"type": "chat",
+			"pid": 1,
+			"message": "TA ESTRANHO?"
+		},
+		{
+			"tic": 5334,
+			"type": "chat",
+			"pid": 1,
+			"message": "EU VOU FAZER ALGO"
+		},
+		{
+			"tic": 5383,
+			"type": "chat",
+			"pid": 1,
+			"message": "AMANHA"
+		},
+		{
+			"tic": 5412,
+			"type": "chat",
+			"pid": 1,
+			"message": "COM ELE"
+		},
+		{
+			"tic": 5451,
+			"type": "chat",
+			"pid": 1,
+			"message": "E TESTAMOS"
+		},
+		{
+			"tic": 5818,
+			"type": "chat",
+			"pid": 0,
+			"message": "EU APSSAVA UMA FIBRA"
+		},
+		{
+			"tic": 5913,
+			"type": "chat",
+			"pid": 0,
+			"message": "DE UM LADO ATE O OUTRO KKKK"
+		},
+		{
+			"tic": 6063,
+			"type": "chat",
+			"pid": 1,
+			"message": "E FODA-SE NE"
+		},
+		{
+			"tic": 6090,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKK"
+		},
+		{
+			"tic": 6155,
+			"type": "chat",
+			"pid": 1,
+			"message": "CAR"
+		},
+		{
+			"tic": 6165,
+			"type": "chat",
+			"pid": 0,
+			"message": "SIM KKKK"
+		},
+		{
+			"tic": 6313,
+			"type": "chat",
+			"pid": 1,
+			"message": "EH SO VOLTAR COMO ESTAVA"
+		},
+		{
+			"tic": 6384,
+			"type": "chat",
+			"pid": 1,
+			"message": "MIMO COM WIFI CHINES"
+		},
+		{
+			"tic": 6486,
+			"type": "chat",
+			"pid": 1,
+			"message": "EU TENHO SO QUE"
+		},
+		{
+			"tic": 6539,
+			"type": "chat",
+			"pid": 1,
+			"message": "AVERIGUAR"
+		},
+		{
+			"tic": 6595,
+			"type": "chat",
+			"pid": 1,
+			"message": "FICAR TESTANDO"
+		},
+		{
+			"tic": 6702,
+			"type": "chat",
+			"pid": 1,
+			"message": "E MELHORANDO A REDE"
+		},
+		{
+			"tic": 6758,
+			"type": "chat",
+			"pid": 1,
+			"message": "VISADA ETC"
+		},
+		{
+			"tic": 6802,
+			"type": "chat",
+			"pid": 1,
+			"message": "ATE ACABAR"
+		},
+		{
+			"tic": 6904,
+			"type": "chat",
+			"pid": 2,
+			"message": "SEM WIFI ZE"
+		},
+		{
+			"tic": 6905,
+			"type": "chat",
+			"pid": 1,
+			"message": "OS TEMPOS ESGOTADOS"
+		},
+		{
+			"tic": 6965,
+			"type": "chat",
+			"pid": 1,
+			"message": "JA Q VI Q NAO PODE"
+		},
+		{
+			"tic": 7111,
+			"type": "chat",
+			"pid": 1,
+			"message": "CARA, A GENTE JA JOGOU"
+		},
+		{
+			"tic": 7112,
+			"type": "chat",
+			"pid": 2,
+			"message": "TENTAR EVITAR WIRELESS "
+		},
+		{
+			"tic": 7173,
+			"type": "chat",
+			"pid": 1,
+			"message": "COM WIFI CHINES"
+		},
+		{
+			"tic": 7217,
+			"type": "chat",
+			"pid": 1,
+			"message": "EU SEI"
+		},
+		{
+			"tic": 7270,
+			"type": "chat",
+			"pid": 1,
+			"message": "MAS JA CONSEGUI "
+		},
+		{
+			"tic": 7338,
+			"type": "chat",
+			"pid": 1,
+			"message": "JOGAR SEM OUT"
+		},
+		{
+			"tic": 7374,
+			"type": "players",
+			"pid": 1,
+			"message": "NENHUM"
+		},
+		{
+			"tic": 7427,
+			"type": "chat",
+			"pid": 1,
+			"message": "POR MESES"
+		},
+		{
+			"tic": 7535,
+			"type": "chat",
+			"pid": 1,
+			"message": "FOI DEPOIS DO RAIO"
+		},
+		{
+			"tic": 7677,
+			"type": "chat",
+			"pid": 1,
+			"message": "TENHO  Q INVESTIGAR"
+		},
+		{
+			"tic": 7952,
+			"type": "chat",
+			"pid": 2,
+			"message": "ESSES TIMEOUT JA SAO UM"
+		},
+		{
+			"tic": 8011,
+			"type": "chat",
+			"pid": 2,
+			"message": "OTYIMO TESTE"
+		},
+		{
+			"tic": 8087,
+			"type": "chat",
+			"pid": 1,
+			"message": "DE QQ FORMA, TESTED"
+		},
+		{
+			"tic": 8112,
+			"type": "chat",
+			"pid": 1,
+			"message": "SIM"
+		},
+		{
+			"tic": 8171,
+			"type": "chat",
+			"pid": 1,
+			"message": "NAO PODE TE-LOS"
+		},
+		{
+			"tic": 8237,
+			"type": "chat",
+			"pid": 1,
+			"message": "AINDA MAISSEQUENCIAIS"
+		},
+		{
+			"tic": 8343,
+			"type": "chat",
+			"pid": 1,
+			"message": "UM SO AIIIINDA VAI"
+		},
+		{
+			"tic": 8426,
+			"type": "chat",
+			"pid": 1,
+			"message": "HA ALGORITMOS"
+		},
+		{
+			"tic": 8478,
+			"type": "chat",
+			"pid": 1,
+			"message": "DE HUFFMAN LA"
+		},
+		{
+			"tic": 8546,
+			"type": "chat",
+			"pid": 1,
+			"message": "Q RECUPERA"
+		},
+		{
+			"tic": 8611,
+			"type": "chat",
+			"pid": 1,
+			"message": "MAS DOIS SEQUENCIAIS"
+		},
+		{
+			"tic": 8657,
+			"type": "chat",
+			"pid": 1,
+			"message": "REALMENTE CAGA"
+		},
+		{
+			"tic": 8828,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAS N TEM MILAGRE"
+		},
+		{
+			"tic": 8892,
+			"type": "chat",
+			"pid": 0,
+			"message": "PRA PACOTE PERDIDO"
+		},
+		{
+			"tic": 9857,
+			"type": "chat",
+			"pid": 2,
+			"message": "COMO COLOCA SINAL DE IGUAL"
+		},
+		{
+			"tic": 9890,
+			"type": "private",
+			"pid": 0,
+			"message": "2:KRA VM TESTAR KKKKK"
+		},
+		{
+			"tic": 10097,
+			"type": "private",
+			"pid": 0,
+			"message": "2:JOGAR AQ EH EPRDA D TEMPO"
+		},
+		{
+			"tic": 10331,
+			"type": "chat",
+			"pid": 2,
+			"message": "ZE"
+		},
+		{
+			"tic": 10340,
+			"type": "chat",
+			"pid": 1,
+			"message": "NAO DA"
+		},
+		{
+			"tic": 10379,
+			"type": "chat",
+			"pid": 1,
+			"message": "JA TESTEI"
+		},
+		{
+			"tic": 10523,
+			"type": "chat",
+			"pid": 1,
+			"message": "ERA PARA SO CLICAR"
+		},
+		{
+			"tic": 10610,
+			"type": "chat",
+			"pid": 1,
+			"message": "NO IGUAL"
+		},
+		{
+			"tic": 10659,
+			"type": "chat",
+			"pid": 1,
+			"message": "MAS TA COMO SE"
+		},
+		{
+			"tic": 10663,
+			"type": "chat",
+			"pid": 2,
+			"message": "VAMO UMA SAIDERA"
+		},
+		{
+			"tic": 10693,
+			"type": "chat",
+			"pid": 2,
+			"message": "IOD"
+		},
+		{
+			"tic": 10709,
+			"type": "chat",
+			"pid": 1,
+			"message": "IVESSE SHIFT"
+		},
+		{
+			"tic": 10750,
+			"type": "chat",
+			"pid": 1,
+			"message": "BORA"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 339,
+			"pid": 1,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 7,
+			"x": 2981,
+			"y": 51547,
+			"z": -528549
+		},
+		{
+			"tic": 1085,
+			"pid": 2,
+			"kid": 0,
+			"type": 3,
+			"frozen": 0,
+			"sect": 25,
+			"x": 11642,
+			"y": 18536,
+			"z": -535061
+		},
+		{
+			"tic": 2551,
+			"pid": 0,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 78,
+			"x": -5211,
+			"y": -4206,
+			"z": -1094
+		},
+		{
+			"tic": 2753,
+			"pid": 1,
+			"kid": 1,
+			"type": 43,
+			"frozen": 0,
+			"sect": 78,
+			"x": -6308,
+			"y": 24378,
+			"z": -1280
+		},
+		{
+			"tic": 2847,
+			"pid": 2,
+			"kid": 2,
+			"type": 43,
+			"frozen": 0,
+			"sect": 78,
+			"x": -14171,
+			"y": -6235,
+			"z": -1280
+		},
+		{
+			"tic": 2903,
+			"pid": 0,
+			"kid": 1,
+			"type": 2,
+			"frozen": 0,
+			"sect": 17,
+			"x": 12222,
+			"y": 44826,
+			"z": -523265
+		},
+		{
+			"tic": 3396,
+			"pid": 0,
+			"kid": 0,
+			"type": 43,
+			"frozen": 0,
+			"sect": 78,
+			"x": 22361,
+			"y": 38064,
+			"z": -1280
+		},
+		{
+			"tic": 3754,
+			"pid": 2,
+			"kid": 2,
+			"type": 43,
+			"frozen": 0,
+			"sect": 78,
+			"x": 4486,
+			"y": 46680,
+			"z": -1280
+		},
+		{
+			"tic": 5902,
+			"pid": 1,
+			"kid": 1,
+			"type": 9,
+			"frozen": 0,
+			"sect": 25,
+			"x": 16643,
+			"y": 35437,
+			"z": -541920
+		},
+		{
+			"tic": 7163,
+			"pid": 2,
+			"kid": 0,
+			"type": 6,
+			"frozen": 0,
+			"sect": 25,
+			"x": 9463,
+			"y": 18272,
+			"z": -531517
+		},
+		{
+			"tic": 7413,
+			"pid": 0,
+			"kid": 2,
+			"type": 9,
+			"frozen": 0,
+			"sect": 73,
+			"x": -7589,
+			"y": -5170,
+			"z": -528545
+		},
+		{
+			"tic": 8375,
+			"pid": 0,
+			"kid": 2,
+			"type": 5,
+			"frozen": 0,
+			"sect": 76,
+			"x": 421,
+			"y": 8057,
+			"z": -524774
+		},
+		{
+			"tic": 8375,
+			"pid": 2,
+			"kid": 2,
+			"type": 5,
+			"frozen": 0,
+			"sect": 76,
+			"x": 421,
+			"y": 8647,
+			"z": -525472
+		},
+		{
+			"tic": 9265,
+			"pid": 0,
+			"kid": 1,
+			"type": 5,
+			"frozen": 0,
+			"sect": 17,
+			"x": 5797,
+			"y": 47486,
+			"z": -527132
+		},
+		{
+			"tic": 9265,
+			"pid": 1,
+			"kid": 1,
+			"type": 5,
+			"frozen": 0,
+			"sect": 17,
+			"x": 7515,
+			"y": 48653,
+			"z": -528548
+		}
+	]
+}

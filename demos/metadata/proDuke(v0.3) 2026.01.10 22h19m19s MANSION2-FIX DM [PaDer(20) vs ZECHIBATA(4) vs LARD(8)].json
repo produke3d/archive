@@ -1,0 +1,121 @@
+{
+	"Id": "68165b6aefa443965ec7295fc6c384b302a2f686a8b4730b5cfa0d399d1e6bea",
+	"Name": "proDuke(v0.3) 2026.01.10 22h19m19s MANSION2-FIX DM [PaDer(20) vs ZECHIBATA(4) vs LARD(8)].dmo",
+	"Inputs": 45174,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "MANSION2-FIX",
+	"MapCRC": 2858509641,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 4,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 8,
+			"Winner": false
+		}
+	],
+	"Tics": 15058,
+	"StartDateTime": "2026-01-10 22:19:19",
+	"EndDateTime": "2026-01-10 22:28:58",
+	"Duration": "00:09:39",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 2349,
+			"type": "chat",
+			"pid": 1,
+			"message": "MORRO 10 MA MATO 1"
+		},
+		{
+			"tic": 2381,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 5375,
+			"type": "chat",
+			"pid": 1,
+			"message": "LARD ENCHENDO DE TRIP"
+		},
+		{
+			"tic": 14787,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHÈ9"
+		},
+		{
+			"tic": 14792,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHÍ9"
+		},
+		{
+			"tic": 14797,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHÒ9"
+		},
+		{
+			"tic": 14802,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHl:"
+		},
+		{
+			"tic": 14956,
+			"type": "chat",
+			"pid": 0,
+			"message": "PADER N E SO HOLLY"
+		},
+		{
+			"tic": 15005,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAIS"
+		}
+	],
+	"Obituaries": []
+}

@@ -1,0 +1,73 @@
+{
+	"Id": "f1aa94a7128dd522552af37e245fa15101b5f4fb7f284fb83a2607b84dd0a78f",
+	"Name": "proDuke(v0.4) 2026.10.08 22h30m12s DRAL DM [LARD(0) vs REU(0) vs ZECHIBATA(0)].dmo",
+	"Inputs": 858,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "DRAL",
+	"MapCRC": 3469524822,
+	"ScoreLimit": 10,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 58364,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 286,
+	"StartDateTime": "2026-10-08 22:30:12",
+	"EndDateTime": "2026-10-08 22:30:23",
+	"Duration": "00:00:11",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 123,
+			"type": "chat",
+			"pid": 0,
+			"message": "XO POR 20"
+		}
+	],
+	"Obituaries": []
+}

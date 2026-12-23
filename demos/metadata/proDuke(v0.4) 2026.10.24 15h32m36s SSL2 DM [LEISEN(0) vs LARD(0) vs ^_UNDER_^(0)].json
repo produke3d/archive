@@ -1,0 +1,73 @@
+{
+	"Id": "d1dadf8e01c8280766d93e57e3b24aa8235d606cefed0d408f9484f95789633d",
+	"Name": "proDuke(v0.4) 2026.10.24 15h32m36s SSL2 DM [LEISEN(0) vs LARD(0) vs ^_UNDER_^(0)].dmo",
+	"Inputs": 741,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "SSL2",
+	"MapCRC": 3380941664,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LEISEN",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 3,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "^|UNDER|^",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 265,
+	"StartDateTime": "2026-10-24 15:32:36",
+	"EndDateTime": "2026-10-24 15:32:46",
+	"Duration": "00:00:10",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 94,
+			"type": "chat",
+			"pid": 1,
+			"message": "LEISEN TA SEM"
+		}
+	],
+	"Obituaries": []
+}

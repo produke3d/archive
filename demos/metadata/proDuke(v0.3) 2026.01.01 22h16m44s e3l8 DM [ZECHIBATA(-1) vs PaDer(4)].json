@@ -1,0 +1,123 @@
+{
+	"Id": "ca97faa5ec9677fc901d92b5110e10f940d6a0aa6b39117482595db3ce548a5d",
+	"Name": "proDuke(v0.3) 2026.01.01 22h16m44s e3l8 DM [ZECHIBATA(-1) vs PaDer(4)].dmo",
+	"Inputs": 26566,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 2,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2049927706,
+	"ScoreLimit": 10,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": -1,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 4,
+			"Winner": false
+		}
+	],
+	"Tics": 13282,
+	"StartDateTime": "2026-01-01 22:16:44",
+	"EndDateTime": "2026-01-01 22:25:14",
+	"Duration": "00:08:30",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 2420,
+			"type": "chat",
+			"pid": 0,
+			"message": "EITA"
+		},
+		{
+			"tic": 2854,
+			"type": "chat",
+			"pid": 0,
+			"message": "ESTABILIZAR"
+		},
+		{
+			"tic": 3119,
+			"type": "chat",
+			"pid": 1,
+			"message": "GO"
+		},
+		{
+			"tic": 6041,
+			"type": "chat",
+			"pid": 0,
+			"message": "KK FODA"
+		},
+		{
+			"tic": 6330,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHá2"
+		},
+		{
+			"tic": 13025,
+			"type": "chat",
+			"pid": 0,
+			"message": "LARD CHEGOU"
+		},
+		{
+			"tic": 13116,
+			"type": "chat",
+			"pid": 1,
+			"message": "BORA"
+		},
+		{
+			"tic": 13136,
+			"type": "chat",
+			"pid": 1,
+			"message": ""
+		},
+		{
+			"tic": 13149,
+			"type": "chat",
+			"pid": 0,
+			"message": "BORA, ESSA VC VENCEU KK"
+		},
+		{
+			"tic": 13258,
+			"type": "chat",
+			"pid": 1,
+			"message": "D3E4 BOA"
+		},
+		{
+			"tic": 13282,
+			"type": "chat",
+			"pid": 1,
+			"message": ""
+		}
+	],
+	"Obituaries": []
+}

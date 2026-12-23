@@ -1,0 +1,153 @@
+{
+	"Id": "ef52b2802dce6c7ee401ed78b5226dd4b0ae16e1c0b1dcd7561790743eaefd86",
+	"Name": "proDuke(v0.3) 2025.12.21 01h49m37s IOD2 TDM [BLUE{DRAL(0)Storm(0)LARD(0)} vs RED{ZECHIBATA(-2)reu(0)}].dmo",
+	"Inputs": 8090,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 2,
+	"Map": "IOD2",
+	"MapCRC": 2973208575,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 201884668,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 2047,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": -2,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "DRAL",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "Storm",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 4,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 1618,
+	"StartDateTime": "2025-12-21 01:49:37",
+	"EndDateTime": "2025-12-21 01:50:39",
+	"Duration": "00:01:02",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 276,
+			"type": "chat",
+			"pid": 0,
+			"message": "UE"
+		},
+		{
+			"tic": 422,
+			"type": "chat",
+			"pid": 1,
+			"message": "TA BEM BUGASDO"
+		},
+		{
+			"tic": 520,
+			"type": "chat",
+			"pid": 1,
+			"message": "FICA PISCANDO"
+		},
+		{
+			"tic": 664,
+			"type": "chat",
+			"pid": 1,
+			"message": "QUANDO DIGITA ELE PARA"
+		},
+		{
+			"tic": 709,
+			"type": "chat",
+			"pid": 1,
+			"message": "DE PISCA"
+		},
+		{
+			"tic": 749,
+			"type": "chat",
+			"pid": 1,
+			"message": "KRL"
+		},
+		{
+			"tic": 814,
+			"type": "chat",
+			"pid": 1,
+			"message": "OUTRO BUG"
+		},
+		{
+			"tic": 1074,
+			"type": "chat",
+			"pid": 4,
+			"message": "MEUS NOTE TA SEM O MAPA"
+		},
+		{
+			"tic": 1212,
+			"type": "chat",
+			"pid": 0,
+			"message": "O DRAL E STORM DIFERENTES"
+		},
+		{
+			"tic": 1298,
+			"type": "chat",
+			"pid": 0,
+			"message": "ENTENDI"
+		},
+		{
+			"tic": 1341,
+			"type": "chat",
+			"pid": 0,
+			"message": "PERA AI"
+		}
+	],
+	"Obituaries": []
+}

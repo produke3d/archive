@@ -1,0 +1,115 @@
+{
+	"Id": "4fee19495b7479b0545bf21b4ce033f69563baa29d5954645d7319c441eb6b30",
+	"Name": "proDuke(v0.3.1) 2026.06.14 21h16m00s MANSION-FIXED DM [reu(20) vs ZE_CHIBATA(9) vs LARD(17)].dmo",
+	"Inputs": 58560,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 9,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 17,
+			"Winner": false
+		}
+	],
+	"Tics": 19520,
+	"StartDateTime": "2026-06-14 21:16:00",
+	"EndDateTime": "2026-06-14 21:28:30",
+	"Duration": "00:12:30",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 10472,
+			"type": "chat",
+			"pid": 0,
+			"message": "KLKKKKKK"
+		},
+		{
+			"tic": 10505,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKKKKKKK"
+		},
+		{
+			"tic": 11840,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKKKK"
+		},
+		{
+			"tic": 11983,
+			"type": "chat",
+			"pid": 1,
+			"message": "TOU MTO LENTO AINDA"
+		},
+		{
+			"tic": 12423,
+			"type": "chat",
+			"pid": 1,
+			"message": "HAUELREI"
+		},
+		{
+			"tic": 19443,
+			"type": "chat",
+			"pid": 2,
+			"message": "GG"
+		},
+		{
+			"tic": 19482,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKK"
+		},
+		{
+			"tic": 19504,
+			"type": "chat",
+			"pid": 0,
+			"message": "\\GG"
+		}
+	],
+	"Obituaries": []
+}

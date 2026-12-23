@@ -1,0 +1,137 @@
+{
+	"Id": "69619a4056bd9daad6f2d773a713f08b99051ed35bef7d4a2eef78e69f52152a",
+	"Name": "proDuke(v0.4) 2026.08.25 23h43m32s RICOCHET TDM [BLUE{ZECHIBATA(0)LARD(0)LARDWAIFU(0)} vs BROWN{REU(0)}].dmo",
+	"Inputs": 3728,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 2,
+	"Map": "RICOCHET",
+	"MapCRC": 2351049020,
+	"ScoreLimit": 17,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 208192508,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 4,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "LARDWAIFU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 932,
+	"StartDateTime": "2026-08-25 23:43:32",
+	"EndDateTime": "2026-08-25 23:44:07",
+	"Duration": "00:00:35",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 207,
+			"type": "chat",
+			"pid": 2,
+			"message": "ABRIU AI?"
+		},
+		{
+			"tic": 281,
+			"type": "chat",
+			"pid": 1,
+			"message": "TS"
+		},
+		{
+			"tic": 298,
+			"type": "chat",
+			"pid": 1,
+			"message": "S"
+		},
+		{
+			"tic": 592,
+			"type": "chat",
+			"pid": 2,
+			"message": "PERA"
+		},
+		{
+			"tic": 676,
+			"type": "chat",
+			"pid": 1,
+			"message": "Q FOI"
+		},
+		{
+			"tic": 748,
+			"type": "chat",
+			"pid": 2,
+			"message": "FRAG LIMIT"
+		},
+		{
+			"tic": 795,
+			"type": "chat",
+			"pid": 2,
+			"message": "17"
+		},
+		{
+			"tic": 823,
+			"type": "chat",
+			"pid": 2,
+			"message": "WTF"
+		},
+		{
+			"tic": 840,
+			"type": "chat",
+			"pid": 1,
+			"message": "AHH KKKKK"
+		},
+		{
+			"tic": 886,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKKKKK"
+		}
+	],
+	"Obituaries": []
+}

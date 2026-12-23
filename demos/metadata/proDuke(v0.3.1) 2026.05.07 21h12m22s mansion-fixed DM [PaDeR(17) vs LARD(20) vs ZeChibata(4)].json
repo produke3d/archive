@@ -1,0 +1,157 @@
+{
+	"Id": "87d4bfe49438c73f284ce98cbfa2c72e543b3fb33cc38d03bc66db4287952ab2",
+	"Name": "proDuke(v0.3.1) 2026.05.07 21h12m22s mansion-fixed DM [PaDeR(17) vs LARD(20) vs ZeChibata(4)].dmo",
+	"Inputs": 39021,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 58364,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 17,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 2,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 4,
+			"Winner": false
+		}
+	],
+	"Tics": 13007,
+	"StartDateTime": "2026-05-07 21:12:22",
+	"EndDateTime": "2026-05-07 21:20:42",
+	"Duration": "00:08:20",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 3436,
+			"type": "chat",
+			"pid": 1,
+			"message": "ZE RED"
+		},
+		{
+			"tic": 3564,
+			"type": "chat",
+			"pid": 2,
+			"message": "SERA Q DE NOVO VAI PERDER"
+		},
+		{
+			"tic": 3636,
+			"type": "chat",
+			"pid": 2,
+			"message": "IPV6?"
+		},
+		{
+			"tic": 3707,
+			"type": "chat",
+			"pid": 2,
+			"message": "NN CHATO JA"
+		},
+		{
+			"tic": 3956,
+			"type": "chat",
+			"pid": 1,
+			"message": "ACHO Q NEM EH NN"
+		},
+		{
+			"tic": 4109,
+			"type": "chat",
+			"pid": 1,
+			"message": "PQ N ESTAMOS USANDO TUNELAMENT"
+		},
+		{
+			"tic": 4232,
+			"type": "chat",
+			"pid": 1,
+			"message": "TA DIRECT"
+		},
+		{
+			"tic": 4469,
+			"type": "chat",
+			"pid": 2,
+			"message": "ENTENDI"
+		},
+		{
+			"tic": 4506,
+			"type": "chat",
+			"pid": 1,
+			"message": "SE FECHAR NN O JOGO VAI CONTIN"
+		},
+		{
+			"tic": 4568,
+			"type": "chat",
+			"pid": 2,
+			"message": "PODE SER AQUELE CASO"
+		},
+		{
+			"tic": 4632,
+			"type": "chat",
+			"pid": 2,
+			"message": "DE MESMO USANDO MIMO"
+		},
+		{
+			"tic": 4736,
+			"type": "chat",
+			"pid": 2,
+			"message": "ELE EM CERTAS NOITES"
+		},
+		{
+			"tic": 4846,
+			"type": "chat",
+			"pid": 2,
+			"message": "FICA DANDO SPIKE MESMO"
+		},
+		{
+			"tic": 5497,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH\u0019"
+		},
+		{
+			"tic": 6528,
+			"type": "chat",
+			"pid": 2,
+			"message": "REPSEITEM MEU PRIMEIRO OPONTO"
+		}
+	],
+	"Obituaries": []
+}

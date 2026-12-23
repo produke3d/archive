@@ -1,0 +1,169 @@
+{
+	"Id": "5405bf6a659b0ccc55f3db7b6ffc347e06434bfdf1f3dbb4c1985db55daf1363",
+	"Name": "proDuke(v0.3) 2025.12.24 21h15m11s mansion2-fix TDM [BLUE{LARD(20)} vs RED{rb(9)ZeChibata(6)}].dmo",
+	"Inputs": 107472,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 2,
+	"Map": "MANSION2-FIX",
+	"MapCRC": 2858509641,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 201884668,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "rb",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 9,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 2,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 2,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 6,
+			"Winner": false
+		}
+	],
+	"Tics": 35824,
+	"StartDateTime": "2025-12-24 21:15:11",
+	"EndDateTime": "2025-12-24 21:38:08",
+	"Duration": "00:22:57",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 148,
+			"type": "chat",
+			"pid": 2,
+			"message": "AGORA VALENDO SERIO"
+		},
+		{
+			"tic": 178,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKK"
+		},
+		{
+			"tic": 5431,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKKKKKK"
+		},
+		{
+			"tic": 11313,
+			"type": "chat",
+			"pid": 2,
+			"message": "MAL"
+		},
+		{
+			"tic": 11805,
+			"type": "chat",
+			"pid": 2,
+			"message": "TA DANADO"
+		},
+		{
+			"tic": 13605,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 13609,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 13613,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 32828,
+			"type": "chat",
+			"pid": 2,
+			"message": "MAL"
+		},
+		{
+			"tic": 32874,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 32879,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 32883,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 35560,
+			"type": "chat",
+			"pid": 1,
+			"message": "GG"
+		},
+		{
+			"tic": 35571,
+			"type": "chat",
+			"pid": 2,
+			"message": "COM BRAVURA VIU"
+		},
+		{
+			"tic": 35750,
+			"type": "chat",
+			"pid": 2,
+			"message": "PQ LARD JOGOU DEMAIS"
+		},
+		{
+			"tic": 35769,
+			"type": "chat",
+			"pid": 1,
+			"message": "DEMO ROX"
+		},
+		{
+			"tic": 35824,
+			"type": "chat",
+			"pid": 2,
+			"message": "IMPOSSIBLE?BURGUER?"
+		}
+	],
+	"Obituaries": []
+}

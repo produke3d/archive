@@ -1,0 +1,79 @@
+{
+	"Id": "f22383a0e8a184ff6f447451a1666617912503d1abb7e041d0fe313cb7f264d9",
+	"Name": "proDuke(v0.3) 2026.02.22 21h24m03s MANSION2-FIX DM [Pader(0) vs ZECHIBATA(0) vs Xitah(0)].dmo",
+	"Inputs": 446,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "MANSION2-FIX",
+	"MapCRC": 2858509641,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 32,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 0,
+	"SessionFlags": 24,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "Pader",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "Xitah",
+			"Type": 0,
+			"Team": 1,
+			"Color": 3,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 173,
+	"StartDateTime": "2026-02-22 21:24:03",
+	"EndDateTime": "2026-02-22 21:24:09",
+	"Duration": "00:00:06",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 88,
+			"type": "chat",
+			"pid": 0,
+			"message": "NOSSA"
+		},
+		{
+			"tic": 88,
+			"type": "chat",
+			"pid": 1,
+			"message": "POXA PADER"
+		}
+	],
+	"Obituaries": []
+}

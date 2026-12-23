@@ -1,0 +1,107 @@
+{
+	"Id": "2016a4f3f92932a66f07492b9fd559adb36cbc36852d3e8fef442f3a9545a2bf",
+	"Name": "proDuke(v0.3.1) 2026.06.10 22h39m45s ECLIPSE69 DM [LARD(10) vs REU(20) vs Annihilat0r_ZE_CHIBATA(2) vs ZE_CHIBATA(7)].dmo",
+	"Inputs": 37268,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "ECLIPSE69",
+	"MapCRC": 1485604142,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 10,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 2,
+			"Name": "Annihilat0r_",
+			"Type": 0,
+			"Team": 0,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		}
+	],
+	"Tics": 9317,
+	"StartDateTime": "2026-06-10 22:39:45",
+	"EndDateTime": "2026-06-10 22:45:43",
+	"Duration": "00:05:58",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 5451,
+			"type": "chat",
+			"pid": 0,
+			"message": "VAO JOGANDO, JA VOLTO 2 MIN"
+		},
+		{
+			"tic": 7004,
+			"type": "chat",
+			"pid": 2,
+			"message": "REU TA SANGUE NOS ZOIO"
+		},
+		{
+			"tic": 7089,
+			"type": "chat",
+			"pid": 3,
+			"message": "SIM"
+		},
+		{
+			"tic": 7179,
+			"type": "chat",
+			"pid": 3,
+			"message": "ENCAPETED"
+		},
+		{
+			"tic": 9178,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKK"
+		}
+	],
+	"Obituaries": []
+}

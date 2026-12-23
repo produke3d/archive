@@ -1,0 +1,149 @@
+{
+	"Id": "d807ac57088f2cfe97ae82d6ab1914efd635bd98e528042032c0f751bb113435",
+	"Name": "proDuke(v0.3.1) 2026.06.27 13h26m04s 1OSIRIS32 DM [ZE_CHIBATA(20) vs LARD(17) vs PaDeRO(12) vs UnDeR(12)].dmo",
+	"Inputs": 32180,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 3,
+	"Mode": 0,
+	"Map": "1OSIRIS32",
+	"MapCRC": 1002530821,
+	"ScoreLimit": 20,
+	"TimeLimit": 10,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 17,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "PaDeRO",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 12,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "UnDeR",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 12,
+			"Winner": false
+		}
+	],
+	"Tics": 8045,
+	"StartDateTime": "2026-06-27 13:26:04",
+	"EndDateTime": "2026-06-27 13:31:13",
+	"Duration": "00:05:09",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 1450,
+			"type": "chat",
+			"pid": 0,
+			"message": "TA FRENETICO ISSO AQUI"
+		},
+		{
+			"tic": 7199,
+			"type": "chat",
+			"pid": 2,
+			"message": "BOA ZE"
+		},
+		{
+			"tic": 7201,
+			"type": "chat",
+			"pid": 3,
+			"message": "OIA"
+		},
+		{
+			"tic": 7353,
+			"type": "chat",
+			"pid": 0,
+			"message": "TME TREMENDO AQUI"
+		},
+		{
+			"tic": 7390,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 7440,
+			"type": "chat",
+			"pid": 0,
+			"message": "VCS JOGAM MTO"
+		},
+		{
+			"tic": 7493,
+			"type": "chat",
+			"pid": 0,
+			"message": "TDM?"
+		},
+		{
+			"tic": 7621,
+			"type": "chat",
+			"pid": 2,
+			"message": "BNORA"
+		},
+		{
+			"tic": 7649,
+			"type": "chat",
+			"pid": 1,
+			"message": "BORA"
+		},
+		{
+			"tic": 7720,
+			"type": "chat",
+			"pid": 3,
+			"message": "VWSI"
+		},
+		{
+			"tic": 7800,
+			"type": "chat",
+			"pid": 3,
+			"message": "VAI NESSA"
+		},
+		{
+			"tic": 7843,
+			"type": "chat",
+			"pid": 3,
+			"message": "TDM"
+		}
+	],
+	"Obituaries": []
+}

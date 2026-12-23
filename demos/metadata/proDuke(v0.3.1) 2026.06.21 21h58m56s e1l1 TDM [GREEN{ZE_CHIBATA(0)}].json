@@ -1,0 +1,213 @@
+{
+	"Id": "33d726b80039f8096caa65fa75041124c308f948eba95dd0a9e3acd01cd24f77",
+	"Name": "proDuke(v0.3.1) 2026.06.21 21h58m56s e1l1 TDM [GREEN{ZE_CHIBATA(0)}].dmo",
+	"Inputs": 5016,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 2,
+	"Mode": 2,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 5,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "Annihilat0r_",
+			"Type": 0,
+			"Team": 0,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 3,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 2507,
+	"StartDateTime": "2026-06-21 21:58:56",
+	"EndDateTime": "2026-06-21 22:00:32",
+	"Duration": "00:01:36",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 165,
+			"type": "chat",
+			"pid": 1,
+			"message": "AGPRA TOU VERDE"
+		},
+		{
+			"tic": 216,
+			"type": "chat",
+			"pid": 1,
+			"message": "MAS VOCE BRANCO"
+		},
+		{
+			"tic": 322,
+			"type": "chat",
+			"pid": 0,
+			"message": "CARA"
+		},
+		{
+			"tic": 444,
+			"type": "chat",
+			"pid": 0,
+			"message": "EU SOU SEMPRE O BRANCO"
+		},
+		{
+			"tic": 618,
+			"type": "chat",
+			"pid": 0,
+			"message": "Q DOIDEIRA"
+		},
+		{
+			"tic": 677,
+			"type": "chat",
+			"pid": 0,
+			"message": "MANO"
+		},
+		{
+			"tic": 720,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKK"
+		},
+		{
+			"tic": 1370,
+			"type": "chat",
+			"pid": 1,
+			"message": "SIM"
+		},
+		{
+			"tic": 1506,
+			"type": "chat",
+			"pid": 1,
+			"message": "EH ALGO ESPIRITUAL"
+		},
+		{
+			"tic": 1602,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 1648,
+			"type": "chat",
+			"pid": 0,
+			"message": "SO PODE KKKKK"
+		},
+		{
+			"tic": 1801,
+			"type": "chat",
+			"pid": 1,
+			"message": "QUER JOGAR A VERSAO"
+		},
+		{
+			"tic": 1843,
+			"type": "chat",
+			"pid": 1,
+			"message": "RTS?"
+		},
+		{
+			"tic": 1920,
+			"type": "chat",
+			"pid": 1,
+			"message": "SO PARA TESTAR?"
+		},
+		{
+			"tic": 1959,
+			"type": "chat",
+			"pid": 0,
+			"message": "COMO FAZ"
+		},
+		{
+			"tic": 2003,
+			"type": "chat",
+			"pid": 1,
+			"message": "SO COPIAR E COLAR"
+		},
+		{
+			"tic": 2113,
+			"type": "chat",
+			"pid": 1,
+			"message": "A MESMA PASTA PRODUKE"
+		},
+		{
+			"tic": 2165,
+			"type": "chat",
+			"pid": 1,
+			"message": "DAI TE MANDO"
+		},
+		{
+			"tic": 2231,
+			"type": "chat",
+			"pid": 1,
+			"message": "3 ARQUIVOS"
+		},
+		{
+			"tic": 2297,
+			"type": "chat",
+			"pid": 0,
+			"message": "BLZ"
+		},
+		{
+			"tic": 2320,
+			"type": "chat",
+			"pid": 1,
+			"message": "PRODUKE.EXE"
+		},
+		{
+			"tic": 2359,
+			"type": "chat",
+			"pid": 0,
+			"message": "MANDA LA"
+		},
+		{
+			"tic": 2377,
+			"type": "chat",
+			"pid": 1,
+			"message": "PRODUKE.GRP"
+		},
+		{
+			"tic": 2433,
+			"type": "chat",
+			"pid": 1,
+			"message": "E AS RTS"
+		},
+		{
+			"tic": 2444,
+			"type": "chat",
+			"pid": 1,
+			"message": ""
+		},
+		{
+			"tic": 2470,
+			"type": "chat",
+			"pid": 1,
+			"message": "OK"
+		}
+	],
+	"Obituaries": []
+}

@@ -1,0 +1,111 @@
+{
+	"Id": "4b01d8da0a61aeb65fa82442569cf27995a008391de0c83a7bb9f9e0011cb3ef",
+	"Name": "proDuke(v0.5) 2026.11.29 13h18m44s E3L1 SURV [REU(0)ZECHIBATA(0)].dmo",
+	"Inputs": 1452,
+	"Version": 152,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 2,
+	"Level": 0,
+	"Skill": 3,
+	"Mode": 6,
+	"Map": null,
+	"MapCRC": 401099626,
+	"ScoreLimit": 20,
+	"TimeLimit": 30,
+	"ExtraLives": 3,
+	"NetFlagsA": 268438281,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 0,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 8,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 726,
+	"StartDateTime": "2026-11-29 13:18:44",
+	"EndDateTime": "2026-11-29 13:19:11",
+	"Duration": "00:00:27",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 240,
+			"type": "chat",
+			"pid": 1,
+			"message": "UM DUKE NASCE EM CIMA"
+		},
+		{
+			"tic": 330,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH"
+		},
+		{
+			"tic": 332,
+			"type": "chat",
+			"pid": 1,
+			"message": "DO OUTRO, MAS TA DE BOA"
+		},
+		{
+			"tic": 369,
+			"type": "chat",
+			"pid": 1,
+			"message": "PQ NAO MATA"
+		},
+		{
+			"tic": 382,
+			"type": "chat",
+			"pid": 0,
+			"message": "ACHGEI ESQUISITO"
+		},
+		{
+			"tic": 515,
+			"type": "chat",
+			"pid": 0,
+			"message": "NAO ERA PS ER ASSIM NAO"
+		},
+		{
+			"tic": 558,
+			"type": "chat",
+			"pid": 0,
+			"message": "XO TESTAR"
+		},
+		{
+			"tic": 559,
+			"type": "chat",
+			"pid": 1,
+			"message": "LEI FISIA"
+		},
+		{
+			"tic": 625,
+			"type": "chat",
+			"pid": 1,
+			"message": "FISICA"
+		}
+	],
+	"Obituaries": []
+}

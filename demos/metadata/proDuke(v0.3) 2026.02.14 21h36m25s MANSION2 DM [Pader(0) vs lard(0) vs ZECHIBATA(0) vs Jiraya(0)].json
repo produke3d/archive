@@ -1,0 +1,89 @@
+{
+	"Id": "5c04ac956e58f8ff01703811f1244574f7c0187c1b89008331eec96f521f08c9",
+	"Name": "proDuke(v0.3) 2026.02.14 21h36m25s MANSION2 DM [Pader(0) vs lard(0) vs ZECHIBATA(0) vs Jiraya(0)].dmo",
+	"Inputs": 1356,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "MANSION2",
+	"MapCRC": 1678880359,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 58364,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "Pader",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "lard",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "Jiraya",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 339,
+	"StartDateTime": "2026-02-14 21:36:25",
+	"EndDateTime": "2026-02-14 21:36:38",
+	"Duration": "00:00:13",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 72,
+			"type": "chat",
+			"pid": 3,
+			"message": "OUTRO MAPA"
+		},
+		{
+			"tic": 97,
+			"type": "chat",
+			"pid": 3,
+			"message": "KK"
+		}
+	],
+	"Obituaries": []
+}

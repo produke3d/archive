@@ -1,0 +1,119 @@
+{
+	"Id": "4168e451ec8f20d93a08aa2116ef7bc34bfd119ea679a1d3e4cfd05a02bfed2a",
+	"Name": "proDuke(v0.3) 2026.01.04 22h41m30s e1l1 TDM [BLUE{PaDer(0)Maduro(0)} vs RED{ZECHIBATA(0)rb(0)}].dmo",
+	"Inputs": 2932,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 0,
+	"Mode": 2,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 201884668,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "Maduro",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "rb",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 733,
+	"StartDateTime": "2026-01-04 22:41:30",
+	"EndDateTime": "2026-01-04 22:41:58",
+	"Duration": "00:00:28",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 115,
+			"type": "chat",
+			"pid": 3,
+			"message": "ZE E PADER"
+		},
+		{
+			"tic": 224,
+			"type": "chat",
+			"pid": 1,
+			"message": "OK"
+		},
+		{
+			"tic": 328,
+			"type": "chat",
+			"pid": 2,
+			"message": "OK VOU MUDAR COR"
+		},
+		{
+			"tic": 420,
+			"type": "chat",
+			"pid": 1,
+			"message": "ZE GO BLUE"
+		},
+		{
+			"tic": 466,
+			"type": "chat",
+			"pid": 1,
+			"message": "EU VOU RED"
+		},
+		{
+			"tic": 581,
+			"type": "chat",
+			"pid": 2,
+			"message": "MADURO, POE RED"
+		},
+		{
+			"tic": 712,
+			"type": "chat",
+			"pid": 1,
+			"message": "PRONTO"
+		}
+	],
+	"Obituaries": []
+}

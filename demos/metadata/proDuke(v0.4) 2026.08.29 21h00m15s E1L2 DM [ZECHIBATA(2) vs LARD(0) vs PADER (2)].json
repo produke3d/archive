@@ -1,0 +1,410 @@
+{
+	"Id": "1c07ac78af937bd27f84611641096be4ee6c85312f70baf2b662482f547edce2",
+	"Name": "proDuke(v0.4) 2026.08.29 21h00m15s E1L2 DM [ZECHIBATA(2) vs LARD(0) vs PADER (2)].dmo",
+	"Inputs": 20796,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 1,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2725301659,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 201909244,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "PADER ",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		}
+	],
+	"Tics": 6932,
+	"StartDateTime": "2026-08-29 21:00:15",
+	"EndDateTime": "2026-08-29 21:04:41",
+	"Duration": "00:04:26",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 1870,
+			"type": "chat",
+			"pid": 3,
+			"message": "KKJKKK"
+		},
+		{
+			"tic": 1932,
+			"type": "chat",
+			"pid": 2,
+			"message": "Q FOI"
+		},
+		{
+			"tic": 2072,
+			"type": "chat",
+			"pid": 3,
+			"message": "ACHEI Q ERA TDM AGORA Q VI"
+		},
+		{
+			"tic": 2163,
+			"type": "chat",
+			"pid": 2,
+			"message": "FFA"
+		},
+		{
+			"tic": 2273,
+			"type": "chat",
+			"pid": 3,
+			"message": "DEIXEI DE MATA LARD LKKKKK"
+		},
+		{
+			"tic": 2300,
+			"type": "rts",
+			"pid": 2,
+			"message": "riba_1.rts:0x91f9bd7e:6"
+		},
+		{
+			"tic": 2335,
+			"type": "chat",
+			"pid": 3,
+			"message": "SIM VI AGORA"
+		},
+		{
+			"tic": 2603,
+			"type": "chat",
+			"pid": 2,
+			"message": "EITA"
+		},
+		{
+			"tic": 2891,
+			"type": "chat",
+			"pid": 2,
+			"message": "VC TAVA AGACHADO NA AGUA PADER"
+		},
+		{
+			"tic": 2919,
+			"type": "chat",
+			"pid": 2,
+			"message": "?"
+		},
+		{
+			"tic": 3152,
+			"type": "chat",
+			"pid": 2,
+			"message": "EITA"
+		},
+		{
+			"tic": 3234,
+			"type": "chat",
+			"pid": 2,
+			"message": "BUGZAO DETECTED"
+		},
+		{
+			"tic": 3418,
+			"type": "chat",
+			"pid": 2,
+			"message": "VCS TAO INVISIVEIS"
+		},
+		{
+			"tic": 3518,
+			"type": "chat",
+			"pid": 2,
+			"message": "NOSSA"
+		},
+		{
+			"tic": 3614,
+			"type": "chat",
+			"pid": 1,
+			"message": "VIX"
+		},
+		{
+			"tic": 3660,
+			"type": "chat",
+			"pid": 3,
+			"message": "COMO ASSIM"
+		},
+		{
+			"tic": 3772,
+			"type": "chat",
+			"pid": 2,
+			"message": "BUG TOTAL"
+		},
+		{
+			"tic": 3899,
+			"type": "chat",
+			"pid": 2,
+			"message": "VEM GERAL AQUI NA RUA"
+		},
+		{
+			"tic": 4113,
+			"type": "chat",
+			"pid": 1,
+			"message": "EH Q REU SAIU"
+		},
+		{
+			"tic": 4247,
+			"type": "chat",
+			"pid": 1,
+			"message": "E VC COPECOU NOVA PARTIDA"
+		},
+		{
+			"tic": 4280,
+			"type": "chat",
+			"pid": 2,
+			"message": "ALA"
+		},
+		{
+			"tic": 4337,
+			"type": "chat",
+			"pid": 1,
+			"message": "TOU NA RUA"
+		},
+		{
+			"tic": 4361,
+			"type": "chat",
+			"pid": 2,
+			"message": "TA INVISIVEL"
+		},
+		{
+			"tic": 4540,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKK"
+		},
+		{
+			"tic": 4582,
+			"type": "chat",
+			"pid": 2,
+			"message": "BUG TOTAL"
+		},
+		{
+			"tic": 4719,
+			"type": "chat",
+			"pid": 3,
+			"message": "FILKMA "
+		},
+		{
+			"tic": 4858,
+			"type": "chat",
+			"pid": 1,
+			"message": "PODE SER PQ SLOT"
+		},
+		{
+			"tic": 4871,
+			"type": "chat",
+			"pid": 2,
+			"message": "VEM NO JET"
+		},
+		{
+			"tic": 4913,
+			"type": "chat",
+			"pid": 2,
+			"message": "DA RUA"
+		},
+		{
+			"tic": 4917,
+			"type": "chat",
+			"pid": 1,
+			"message": "DE REU TA PRETO"
+		},
+		{
+			"tic": 4972,
+			"type": "chat",
+			"pid": 2,
+			"message": "PADER"
+		},
+		{
+			"tic": 5133,
+			"type": "chat",
+			"pid": 2,
+			"message": "FICA AI"
+		},
+		{
+			"tic": 5188,
+			"type": "chat",
+			"pid": 2,
+			"message": "NO JET"
+		},
+		{
+			"tic": 5251,
+			"type": "chat",
+			"pid": 2,
+			"message": "VOU GRAVAR PADER"
+		},
+		{
+			"tic": 5387,
+			"type": "chat",
+			"pid": 1,
+			"message": "TOU AQUI TB"
+		},
+		{
+			"tic": 5555,
+			"type": "chat",
+			"pid": 1,
+			"message": "NA LATA"
+		},
+		{
+			"tic": 6071,
+			"type": "chat",
+			"pid": 2,
+			"message": "GRAVEI"
+		},
+		{
+			"tic": 6139,
+			"type": "chat",
+			"pid": 2,
+			"message": "MANDEI LA NO WHATS"
+		},
+		{
+			"tic": 6180,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 6577,
+			"type": "chat",
+			"pid": 2,
+			"message": "VAMO REINICIAR"
+		},
+		{
+			"tic": 6637,
+			"type": "chat",
+			"pid": 1,
+			"message": "OK"
+		},
+		{
+			"tic": 6713,
+			"type": "chat",
+			"pid": 2,
+			"message": "TEST"
+		},
+		{
+			"tic": 6738,
+			"type": "chat",
+			"pid": 1,
+			"message": "SE CONTINUAR DANDO PAU"
+		},
+		{
+			"tic": 6830,
+			"type": "chat",
+			"pid": 1,
+			"message": "TEM Q FICA RO SLOT1"
+		},
+		{
+			"tic": 6865,
+			"type": "chat",
+			"pid": 1,
+			"message": "USADO"
+		},
+		{
+			"tic": 6906,
+			"type": "chat",
+			"pid": 1,
+			"message": " ENAO PRETO"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 1276,
+			"pid": 1,
+			"kid": 3,
+			"type": 3,
+			"frozen": 0,
+			"sect": 128,
+			"x": 15799,
+			"y": 39589,
+			"z": 36863
+		},
+		{
+			"tic": 2502,
+			"pid": 3,
+			"kid": 3,
+			"type": 5,
+			"frozen": 0,
+			"sect": 249,
+			"x": 8921,
+			"y": 40795,
+			"z": 33922
+		},
+		{
+			"tic": 3137,
+			"pid": 2,
+			"kid": 1,
+			"type": 3,
+			"frozen": 0,
+			"sect": 215,
+			"x": 3848,
+			"y": 40283,
+			"z": 6729
+		},
+		{
+			"tic": 3294,
+			"pid": 3,
+			"kid": 1,
+			"type": 3,
+			"frozen": 0,
+			"sect": 134,
+			"x": 8107,
+			"y": 39953,
+			"z": 33989
+		},
+		{
+			"tic": 4428,
+			"pid": 1,
+			"kid": 3,
+			"type": 3,
+			"frozen": 0,
+			"sect": 239,
+			"x": 4288,
+			"y": 20392,
+			"z": -402
+		},
+		{
+			"tic": 5845,
+			"pid": 2,
+			"kid": 3,
+			"type": 1,
+			"frozen": 0,
+			"sect": 178,
+			"x": -8420,
+			"y": 20571,
+			"z": -33982
+		}
+	]
+}

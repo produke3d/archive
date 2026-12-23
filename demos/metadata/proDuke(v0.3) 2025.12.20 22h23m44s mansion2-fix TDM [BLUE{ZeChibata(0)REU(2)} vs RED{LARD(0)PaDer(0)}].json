@@ -1,0 +1,215 @@
+{
+	"Id": "dc77e463f6666b9e2221242f877dfc1fe284281745755b394dbe83f426d157fc",
+	"Name": "proDuke(v0.3) 2025.12.20 22h23m44s mansion2-fix TDM [BLUE{ZeChibata(0)REU(2)} vs RED{LARD(0)PaDer(0)}].dmo",
+	"Inputs": 10000,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 2,
+	"Map": "MANSION2-FIX",
+	"MapCRC": 2858509641,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 201884668,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 2500,
+	"StartDateTime": "2025-12-20 22:23:44",
+	"EndDateTime": "2025-12-20 22:25:20",
+	"Duration": "00:01:36",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 224,
+			"type": "chat",
+			"pid": 0,
+			"message": "MATA OS AZUIS PADER"
+		},
+		{
+			"tic": 514,
+			"type": "chat",
+			"pid": 0,
+			"message": "EOITA"
+		},
+		{
+			"tic": 534,
+			"type": "chat",
+			"pid": 1,
+			"message": "PQP"
+		},
+		{
+			"tic": 555,
+			"type": "chat",
+			"pid": 2,
+			"message": "AH NA OACREDITO"
+		},
+		{
+			"tic": 634,
+			"type": "chat",
+			"pid": 3,
+			"message": "PORRA"
+		},
+		{
+			"tic": 794,
+			"type": "chat",
+			"pid": 2,
+			"message": "QUAIS TEAMKS"
+		},
+		{
+			"tic": 831,
+			"type": "chat",
+			"pid": 3,
+			"message": "NUNCA VAI ROLA TDM NO PRODUKE"
+		},
+		{
+			"tic": 852,
+			"type": "chat",
+			"pid": 2,
+			"message": "VCS ESTAO?"
+		},
+		{
+			"tic": 969,
+			"type": "chat",
+			"pid": 1,
+			"message": "EU RED"
+		},
+		{
+			"tic": 1128,
+			"type": "chat",
+			"pid": 2,
+			"message": "PADER"
+		},
+		{
+			"tic": 1161,
+			"type": "chat",
+			"pid": 2,
+			"message": "E VC"
+		},
+		{
+			"tic": 1271,
+			"type": "chat",
+			"pid": 2,
+			"message": "VC TA RED AE"
+		},
+		{
+			"tic": 1407,
+			"type": "chat",
+			"pid": 0,
+			"message": "VE A COR AI PADER"
+		},
+		{
+			"tic": 1622,
+			"type": "chat",
+			"pid": 2,
+			"message": "AQ TA EU ZE BLUE, RESTO RED"
+		},
+		{
+			"tic": 1740,
+			"type": "chat",
+			"pid": 0,
+			"message": "QUI TB"
+		},
+		{
+			"tic": 1820,
+			"type": "chat",
+			"pid": 1,
+			"message": "AQI TBM"
+		},
+		{
+			"tic": 1837,
+			"type": "chat",
+			"pid": 2,
+			"message": "TA MTO ESQUISITO ESSE OUT"
+		},
+		{
+			"tic": 2104,
+			"type": "chat",
+			"pid": 2,
+			"message": "SOH EM TDM ESSE LIXO"
+		},
+		{
+			"tic": 2118,
+			"type": "chat",
+			"pid": 3,
+			"message": "AQUI TA EU E LARD RED"
+		},
+		{
+			"tic": 2289,
+			"type": "chat",
+			"pid": 2,
+			"message": "BOM, Q MERDA ENTOA"
+		},
+		{
+			"tic": 2359,
+			"type": "chat",
+			"pid": 2,
+			"message": "TEMOS UM BUG DRAL"
+		},
+		{
+			"tic": 2399,
+			"type": "chat",
+			"pid": 1,
+			"message": "VAMO TENTA DE NOVO"
+		},
+		{
+			"tic": 2403,
+			"type": "chat",
+			"pid": 2,
+			"message": "P ARRUMAR"
+		}
+	],
+	"Obituaries": []
+}

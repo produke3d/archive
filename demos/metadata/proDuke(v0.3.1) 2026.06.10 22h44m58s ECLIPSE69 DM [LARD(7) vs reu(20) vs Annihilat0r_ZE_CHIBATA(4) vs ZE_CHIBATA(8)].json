@@ -1,0 +1,167 @@
+{
+	"Id": "77c69b0a686a70f7271bd5e450ef615709ccba927a2c020b965d6c597348dfc3",
+	"Name": "proDuke(v0.3.1) 2026.06.10 22h44m58s ECLIPSE69 DM [LARD(7) vs reu(20) vs Annihilat0r_ZE_CHIBATA(4) vs ZE_CHIBATA(8)].dmo",
+	"Inputs": 34688,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "ECLIPSE69",
+	"MapCRC": 1485604142,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 7,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "Annihilat0r_",
+			"Type": 0,
+			"Team": 0,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 4,
+			"Winner": false
+		}
+	],
+	"Tics": 8672,
+	"StartDateTime": "2026-06-10 22:44:58",
+	"EndDateTime": "2026-06-10 22:50:31",
+	"Duration": "00:05:33",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 608,
+			"type": "chat",
+			"pid": 3,
+			"message": "CARAI"
+		},
+		{
+			"tic": 1870,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKKK"
+		},
+		{
+			"tic": 1928,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKK"
+		},
+		{
+			"tic": 1945,
+			"type": "chat",
+			"pid": 0,
+			"message": "N SABIA SAIR"
+		},
+		{
+			"tic": 1986,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 2829,
+			"type": "macro",
+			"pid": 3,
+			"message": "HAHHAHAAHAHAAHAHAHAHAHHAHAAAH!!U\u0017"
+		},
+		{
+			"tic": 5973,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKKKKK"
+		},
+		{
+			"tic": 6051,
+			"type": "macro",
+			"pid": 3,
+			"message": "HAHHAHAAHAHAAHAHAHAHAHHAHAAAH!!¬\u0018"
+		},
+		{
+			"tic": 6316,
+			"type": "chat",
+			"pid": 0,
+			"message": "EU NEM SEI OQ TEM LA"
+		},
+		{
+			"tic": 6573,
+			"type": "chat",
+			"pid": 3,
+			"message": "MIEDKIT"
+		},
+		{
+			"tic": 6640,
+			"type": "chat",
+			"pid": 3,
+			"message": "E ACHO QUE SHRINKER"
+		},
+		{
+			"tic": 6771,
+			"type": "chat",
+			"pid": 3,
+			"message": "ANNI SAFADO KK"
+		},
+		{
+			"tic": 8549,
+			"type": "chat",
+			"pid": 3,
+			"message": "REU DESPONTING IN HORIZONTIS"
+		},
+		{
+			"tic": 8579,
+			"type": "chat",
+			"pid": 3,
+			"message": "KKKK"
+		},
+		{
+			"tic": 8653,
+			"type": "chat",
+			"pid": 1,
+			"message": "EITA"
+		}
+	],
+	"Obituaries": []
+}

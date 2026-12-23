@@ -1,0 +1,203 @@
+{
+	"Id": "c4ed2fba7b8df691c93a81b1e995c29620631549b6c5bff495520a9d9d46fdd1",
+	"Name": "proDuke(v0.3) 2026.02.05 22h52m02s tdmctf_hollywood TDM [BLUE{ZECHIBATA(0)reu(0)} vs RED{lard(1)PaDer(0)}].dmo",
+	"Inputs": 10168,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 2,
+	"Map": "TDMCTF_HOLLYWOOD",
+	"MapCRC": 3141075630,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 201884668,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "lard",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 2542,
+	"StartDateTime": "2026-02-05 22:52:02",
+	"EndDateTime": "2026-02-05 22:53:39",
+	"Duration": "00:01:37",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 821,
+			"type": "chat",
+			"pid": 2,
+			"message": "SABE QD VC MORRE "
+		},
+		{
+			"tic": 959,
+			"type": "chat",
+			"pid": 2,
+			"message": "E NASCE DO LADO DO CARA"
+		},
+		{
+			"tic": 1098,
+			"type": "chat",
+			"pid": 3,
+			"message": "AZAR"
+		},
+		{
+			"tic": 1112,
+			"type": "team",
+			"pid": 1,
+			"message": "SIM"
+		},
+		{
+			"tic": 1119,
+			"type": "chat",
+			"pid": 2,
+			"message": "E VC NEM TEM VONTADE"
+		},
+		{
+			"tic": 1209,
+			"type": "chat",
+			"pid": 1,
+			"message": "SIM EH SEQUENCIA"
+		},
+		{
+			"tic": 1210,
+			"type": "chat",
+			"pid": 2,
+			"message": "DE REAGIR"
+		},
+		{
+			"tic": 1396,
+			"type": "chat",
+			"pid": 0,
+			"message": "QND EH VC FAZENDO AI TA TD BEM"
+		},
+		{
+			"tic": 1445,
+			"type": "chat",
+			"pid": 0,
+			"message": "NEH PADER"
+		},
+		{
+			"tic": 1697,
+			"type": "chat",
+			"pid": 2,
+			"message": "SIM "
+		},
+		{
+			"tic": 1803,
+			"type": "chat",
+			"pid": 3,
+			"message": "LKKKKKK"
+		},
+		{
+			"tic": 1824,
+			"type": "chat",
+			"pid": 1,
+			"message": "ACONTECE MTO CMIGO"
+		},
+		{
+			"tic": 1856,
+			"type": "chat",
+			"pid": 2,
+			"message": "VERDADE SO Q N E NORMAL"
+		},
+		{
+			"tic": 1886,
+			"type": "chat",
+			"pid": 1,
+			"message": "E LEVO DE BOA"
+		},
+		{
+			"tic": 2269,
+			"type": "chat",
+			"pid": 0,
+			"message": "N EH NORMAL OQ"
+		},
+		{
+			"tic": 2381,
+			"type": "chat",
+			"pid": 2,
+			"message": "PORRA N MORRE "
+		},
+		{
+			"tic": 2542,
+			"type": "chat",
+			"pid": 3,
+			"message": "DNKROZ"
+		},
+		{
+			"tic": 2542,
+			"type": "chat",
+			"pid": 1,
+			"message": "EITA"
+		},
+		{
+			"tic": 2542,
+			"type": "chat",
+			"pid": 3,
+			"message": "PQP"
+		},
+		{
+			"tic": 2542,
+			"type": "chat",
+			"pid": 0,
+			"message": "MDS DO CEU"
+		},
+		{
+			"tic": 2542,
+			"type": "chat",
+			"pid": 1,
+			"message": "GNOMOU"
+		}
+	],
+	"Obituaries": []
+}

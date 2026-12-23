@@ -1,0 +1,124 @@
+{
+	"Id": "54ede9502e2795e71c9b168d011656a3c93309c29c2879d37b0d48e1c93e501d",
+	"Name": "proDuke(v0.4) 2026.09.26 02h06m41s ROCH6 SURV [ZECHIBATA(7) vs LARD(10) vs REU(10) vs ESQUILO(0)].dmo",
+	"Inputs": 11056,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 4,
+	"Mode": 6,
+	"Map": "ROCH6",
+	"MapCRC": 3004359341,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 3,
+	"NetFlagsA": 275778313,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 0,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 7,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 10,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 10,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "ESQUILO",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 2764,
+	"StartDateTime": "2026-09-26 02:06:41",
+	"EndDateTime": "2026-09-26 02:08:27",
+	"Duration": "00:01:46",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 2092,
+			"type": "chat",
+			"pid": 1,
+			"message": "EU ACHO ESSE DAHORA"
+		},
+		{
+			"tic": 2326,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 2331,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKKKKK"
+		},
+		{
+			"tic": 2336,
+			"type": "macro",
+			"pid": 0,
+			"message": "HAHHAHAAHAHAAHAHAHAHAHHAHAAAH!!!!"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 2215,
+			"pid": 0,
+			"kid": 0,
+			"type": 90,
+			"frozen": 0,
+			"sect": 924,
+			"x": -26681,
+			"y": 14352,
+			"z": -62465
+		},
+		{
+			"tic": 2215,
+			"pid": 2,
+			"kid": 2,
+			"type": 90,
+			"frozen": 0,
+			"sect": 924,
+			"x": -28073,
+			"y": 15332,
+			"z": -62993
+		}
+	]
+}

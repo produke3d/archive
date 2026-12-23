@@ -1,0 +1,169 @@
+{
+	"Id": "8b10a9ee7f27f0da569757181159244b2b166ea7824718f65efeca759810c3e9",
+	"Name": "proDuke(v0.3) 2026.01.29 21h39m29s e4l11 DM [LARD(1) vs ZeChibata(0) vs REU(1)].dmo",
+	"Inputs": 24867,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 3,
+	"Level": 10,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 3848014213,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		}
+	],
+	"Tics": 8289,
+	"StartDateTime": "2026-01-29 21:39:29",
+	"EndDateTime": "2026-01-29 21:44:47",
+	"Duration": "00:05:18",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 1472,
+			"type": "chat",
+			"pid": 2,
+			"message": "\\KARAI"
+		},
+		{
+			"tic": 1522,
+			"type": "chat",
+			"pid": 2,
+			"message": "ULTIMO TIRO"
+		},
+		{
+			"tic": 1697,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKKK NAO VI"
+		},
+		{
+			"tic": 4359,
+			"type": "chat",
+			"pid": 2,
+			"message": "ACHO Q ANNI VAI VIR"
+		},
+		{
+			"tic": 4472,
+			"type": "chat",
+			"pid": 0,
+			"message": "ROX"
+		},
+		{
+			"tic": 6957,
+			"type": "chat",
+			"pid": 0,
+			"message": "KRL"
+		},
+		{
+			"tic": 6969,
+			"type": "chat",
+			"pid": 2,
+			"message": "SAFADO KKKKK"
+		},
+		{
+			"tic": 7228,
+			"type": "chat",
+			"pid": 2,
+			"message": "ESSA TATICA EH BOA"
+		},
+		{
+			"tic": 7275,
+			"type": "chat",
+			"pid": 2,
+			"message": "LEMNROP QUANDO"
+		},
+		{
+			"tic": 7344,
+			"type": "chat",
+			"pid": 2,
+			"message": "M,ATEI O HUNER NO CHUTE"
+		},
+		{
+			"tic": 7375,
+			"type": "chat",
+			"pid": 2,
+			"message": "COM ISSO"
+		},
+		{
+			"tic": 7430,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKK"
+		},
+		{
+			"tic": 7446,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKKKKKKKKKKK"
+		},
+		{
+			"tic": 8289,
+			"type": "chat",
+			"pid": 2,
+			"message": "TESTE"
+		},
+		{
+			"tic": 8289,
+			"type": "chat",
+			"pid": 1,
+			"message": "TESTE"
+		},
+		{
+			"tic": 8289,
+			"type": "chat",
+			"pid": 2,
+			"message": "DRAL CAIU\\"
+		},
+		{
+			"tic": 8289,
+			"type": "chat",
+			"pid": 1,
+			"message": "PUTZ"
+		}
+	],
+	"Obituaries": []
+}

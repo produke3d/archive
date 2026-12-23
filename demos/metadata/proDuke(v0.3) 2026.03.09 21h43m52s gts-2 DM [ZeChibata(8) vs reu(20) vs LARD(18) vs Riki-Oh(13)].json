@@ -1,0 +1,131 @@
+{
+	"Id": "e21449c2e3166a3283259a3b1398346994349887e6f31a3cf83368807fa820d6",
+	"Name": "proDuke(v0.3) 2026.03.09 21h43m52s gts-2 DM [ZeChibata(8) vs reu(20) vs LARD(18) vs Riki-Oh(13)].dmo",
+	"Inputs": 41988,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "GTS-2",
+	"MapCRC": 1157845854,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 10544124,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 8,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 3,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 18,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "Riki-Oh",
+			"Type": 0,
+			"Team": 1,
+			"Color": 16,
+			"Spectator": 0,
+			"Score": 13,
+			"Winner": false
+		}
+	],
+	"Tics": 10497,
+	"StartDateTime": "2026-03-09 21:43:52",
+	"EndDateTime": "2026-03-09 21:50:35",
+	"Duration": "00:06:43",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 638,
+			"type": "chat",
+			"pid": 2,
+			"message": "WE SHOULD PLAY HERETIC "
+		},
+		{
+			"tic": 709,
+			"type": "chat",
+			"pid": 2,
+			"message": "AND LEAVE RAFAB OUT"
+		},
+		{
+			"tic": 719,
+			"type": "chat",
+			"pid": 1,
+			"message": "LOL"
+		},
+		{
+			"tic": 788,
+			"type": "chat",
+			"pid": 0,
+			"message": "YES"
+		},
+		{
+			"tic": 908,
+			"type": "chat",
+			"pid": 0,
+			"message": "APOIED"
+		},
+		{
+			"tic": 10302,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKK"
+		},
+		{
+			"tic": 10322,
+			"type": "chat",
+			"pid": 2,
+			"message": "GG"
+		},
+		{
+			"tic": 10379,
+			"type": "chat",
+			"pid": 1,
+			"message": "GG"
+		},
+		{
+			"tic": 10402,
+			"type": "chat",
+			"pid": 3,
+			"message": "GG"
+		}
+	],
+	"Obituaries": []
+}

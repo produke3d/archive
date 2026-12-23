@@ -1,0 +1,227 @@
+{
+	"Id": "ffbb50a6349fe7244afa9775fb03abef8836eaf7887056efbc7df364a966be1c",
+	"Name": "proDuke(v0.5) 2026.12.21 21h56m13s E1L1 DM [LARD(0) vs JIRAYA(0) vs ZECHIBATA(0) vs REU(0)].dmo",
+	"Inputs": 6448,
+	"Version": 152,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 1,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 924532373,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 33788,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "JIRAYA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 9,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 1612,
+	"StartDateTime": "2026-12-21 21:56:13",
+	"EndDateTime": "2026-12-21 21:57:15",
+	"Duration": "00:01:02",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 102,
+			"type": "chat",
+			"pid": 2,
+			"message": "HOLLY TDM? OU ASSIM?"
+		},
+		{
+			"tic": 121,
+			"type": "chat",
+			"pid": 0,
+			"message": "FFA AQUI?"
+		},
+		{
+			"tic": 274,
+			"type": "chat",
+			"pid": 3,
+			"message": "ACH OQ JA TAMO"
+		},
+		{
+			"tic": 312,
+			"type": "chat",
+			"pid": 3,
+			"message": "ESQUENTED"
+		},
+		{
+			"tic": 362,
+			"type": "chat",
+			"pid": 3,
+			"message": "HORA DE 2X2"
+		},
+		{
+			"tic": 461,
+			"type": "chat",
+			"pid": 1,
+			"message": "OK"
+		},
+		{
+			"tic": 502,
+			"type": "chat",
+			"pid": 2,
+			"message": "OK MUDEMOS A COR"
+		},
+		{
+			"tic": 525,
+			"type": "chat",
+			"pid": 0,
+			"message": "VAMO TDM NA HOLLY DUPLA"
+		},
+		{
+			"tic": 545,
+			"type": "chat",
+			"pid": 2,
+			"message": "NEM PRECISA SAIR"
+		},
+		{
+			"tic": 606,
+			"type": "chat",
+			"pid": 3,
+			"message": "EH"
+		},
+		{
+			"tic": 769,
+			"type": "chat",
+			"pid": 2,
+			"message": "EU E LARD BLUE"
+		},
+		{
+			"tic": 825,
+			"type": "chat",
+			"pid": 3,
+			"message": "EU E JIRAYA"
+		},
+		{
+			"tic": 859,
+			"type": "chat",
+			"pid": 3,
+			"message": "JIRAYA"
+		},
+		{
+			"tic": 906,
+			"type": "chat",
+			"pid": 3,
+			"message": "VAI NO CONSOLE"
+		},
+		{
+			"tic": 916,
+			"type": "chat",
+			"pid": 0,
+			"message": "EU E ZE AZUL"
+		},
+		{
+			"tic": 933,
+			"type": "chat",
+			"pid": 3,
+			"message": "E POEM"
+		},
+		{
+			"tic": 972,
+			"type": "chat",
+			"pid": 3,
+			"message": "TEAM RED"
+		},
+		{
+			"tic": 1041,
+			"type": "chat",
+			"pid": 3,
+			"message": "OU TEAM 2"
+		},
+		{
+			"tic": 1120,
+			"type": "chat",
+			"pid": 2,
+			"message": "JA PUS"
+		},
+		{
+			"tic": 1182,
+			"type": "chat",
+			"pid": 1,
+			"message": "OK"
+		},
+		{
+			"tic": 1190,
+			"type": "chat",
+			"pid": 2,
+			"message": "DA PRA POR NO CONSOLE TB"
+		},
+		{
+			"tic": 1273,
+			"type": "chat",
+			"pid": 2,
+			"message": "TEAM BLUE"
+		},
+		{
+			"tic": 1414,
+			"type": "chat",
+			"pid": 3,
+			"message": "EU TBM JA PUS"
+		},
+		{
+			"tic": 1514,
+			"type": "chat",
+			"pid": 2,
+			"message": "PONHA AI ENTAO LARD"
+		},
+		{
+			"tic": 1571,
+			"type": "chat",
+			"pid": 2,
+			"message": "POE A TDM"
+		}
+	],
+	"Obituaries": []
+}

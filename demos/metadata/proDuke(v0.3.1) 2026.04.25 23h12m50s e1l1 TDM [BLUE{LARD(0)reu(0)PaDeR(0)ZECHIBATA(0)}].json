@@ -1,0 +1,125 @@
+{
+	"Id": "205b2faf7a6db6486884aabfe3970875950ed284fd30cac40a1a98d03dd01434",
+	"Name": "proDuke(v0.3.1) 2026.04.25 23h12m50s e1l1 TDM [BLUE{LARD(0)reu(0)PaDeR(0)ZECHIBATA(0)}].dmo",
+	"Inputs": 2884,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 2,
+	"Mode": 2,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 2147324,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 721,
+	"StartDateTime": "2026-04-25 23:12:50",
+	"EndDateTime": "2026-04-25 23:13:17",
+	"Duration": "00:00:27",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 72,
+			"type": "chat",
+			"pid": 1,
+			"message": "TEM QSER O OUTRO"
+		},
+		{
+			"tic": 176,
+			"type": "chat",
+			"pid": 3,
+			"message": "OIM REU TEAM 2"
+		},
+		{
+			"tic": 315,
+			"type": "chat",
+			"pid": 3,
+			"message": "MUDA AI REU"
+		},
+		{
+			"tic": 381,
+			"type": "chat",
+			"pid": 3,
+			"message": "E RESTARTA, LARD"
+		},
+		{
+			"tic": 415,
+			"type": "chat",
+			"pid": 0,
+			"message": "COLOCA RED ZE E REU"
+		},
+		{
+			"tic": 423,
+			"type": "chat",
+			"pid": 1,
+			"message": "NOS 2 RED?"
+		},
+		{
+			"tic": 520,
+			"type": "chat",
+			"pid": 3,
+			"message": "SIM"
+		},
+		{
+			"tic": 653,
+			"type": "chat",
+			"pid": 1,
+			"message": "FEITO GO"
+		}
+	],
+	"Obituaries": []
+}

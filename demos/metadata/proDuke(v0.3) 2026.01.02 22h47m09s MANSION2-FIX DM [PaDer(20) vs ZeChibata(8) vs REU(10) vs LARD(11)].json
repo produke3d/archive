@@ -1,0 +1,239 @@
+{
+	"Id": "4dcf11bb1e9a7ac93c6f1b21ae59c5646e957157cb0212b48e7c6b7f85a628c6",
+	"Name": "proDuke(v0.3) 2026.01.02 22h47m09s MANSION2-FIX DM [PaDer(20) vs ZeChibata(8) vs REU(10) vs LARD(11)].dmo",
+	"Inputs": 59236,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "MANSION2-FIX",
+	"MapCRC": 2858509641,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 4228092,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 1,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 2,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 2,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 8,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 10,
+			"Winner": false
+		},
+		{
+			"Id": 4,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 11,
+			"Winner": false
+		}
+	],
+	"Tics": 14809,
+	"StartDateTime": "2026-01-02 22:47:09",
+	"EndDateTime": "2026-01-02 22:56:38",
+	"Duration": "00:09:29",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 49,
+			"type": "chat",
+			"pid": 1,
+			"message": ""
+		},
+		{
+			"tic": 72,
+			"type": "chat",
+			"pid": 2,
+			"message": "MUITO..."
+		},
+		{
+			"tic": 147,
+			"type": "chat",
+			"pid": 3,
+			"message": "KKKKKKKKKKKKKKKK"
+		},
+		{
+			"tic": 162,
+			"type": "chat",
+			"pid": 2,
+			"message": "EU TARIA SUPER SUPER UTO"
+		},
+		{
+			"tic": 289,
+			"type": "chat",
+			"pid": 2,
+			"message": "FIZ SO 5 FRAGS"
+		},
+		{
+			"tic": 320,
+			"type": "chat",
+			"pid": 2,
+			"message": "E AI?"
+		},
+		{
+			"tic": 366,
+			"type": "chat",
+			"pid": 2,
+			"message": "QUERO JOGA MAIS"
+		},
+		{
+			"tic": 689,
+			"type": "chat",
+			"pid": 4,
+			"message": "O MAIS IMPORTANTE"
+		},
+		{
+			"tic": 826,
+			"type": "chat",
+			"pid": 4,
+			"message": "EH TER MAIS PARTIDAS EM PRODUK"
+		},
+		{
+			"tic": 832,
+			"type": "chat",
+			"pid": 2,
+			"message": "EH SE DIVERTIR"
+		},
+		{
+			"tic": 897,
+			"type": "chat",
+			"pid": 2,
+			"message": "OLHAR A ESTGRATEGIA"
+		},
+		{
+			"tic": 919,
+			"type": "chat",
+			"pid": 4,
+			"message": "DO QUE LIXOHDUKE"
+		},
+		{
+			"tic": 1143,
+			"type": "chat",
+			"pid": 4,
+			"message": "QUE DIVERSAO O QUE"
+		},
+		{
+			"tic": 1165,
+			"type": "chat",
+			"pid": 2,
+			"message": "NEM SEMPRE VENCEMOS"
+		},
+		{
+			"tic": 1269,
+			"type": "chat",
+			"pid": 4,
+			"message": "QUERO VER MEU PORT POPULAR"
+		},
+		{
+			"tic": 1327,
+			"type": "chat",
+			"pid": 4,
+			"message": "KKKKKKKK"
+		},
+		{
+			"tic": 1414,
+			"type": "chat",
+			"pid": 2,
+			"message": "RAMBME"
+		},
+		{
+			"tic": 1512,
+			"type": "chat",
+			"pid": 2,
+			"message": "TAMBEM"
+		},
+		{
+			"tic": 2350,
+			"type": "chat",
+			"pid": 4,
+			"message": "PEEGA O ZEE"
+		},
+		{
+			"tic": 7707,
+			"type": "chat",
+			"pid": 3,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 7734,
+			"type": "chat",
+			"pid": 3,
+			"message": "DROGA"
+		},
+		{
+			"tic": 11696,
+			"type": "chat",
+			"pid": 3,
+			"message": "CARAI"
+		},
+		{
+			"tic": 12275,
+			"type": "chat",
+			"pid": 3,
+			"message": "NOSSA"
+		},
+		{
+			"tic": 13495,
+			"type": "chat",
+			"pid": 4,
+			"message": "QND ACONTECE COM PADERO"
+		},
+		{
+			"tic": 13565,
+			"type": "chat",
+			"pid": 4,
+			"message": "AI TUDO BEM"
+		},
+		{
+			"tic": 13692,
+			"type": "chat",
+			"pid": 4,
+			"message": "MAS SE EH O CONTRARIO"
+		},
+		{
+			"tic": 13757,
+			"type": "chat",
+			"pid": 4,
+			"message": "MEU AMIGO..."
+		}
+	],
+	"Obituaries": []
+}

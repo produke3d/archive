@@ -1,0 +1,187 @@
+{
+	"Id": "4f134257de229945d481c5b79e3af46c2682c335249a91112536f9f2b213a4e7",
+	"Name": "proDuke(v0.3) 2025.12.08 20h23m41s KARNAGE7 DM [Pedrinho(15) vs PaDer(20) vs ZECHIBATA(7)].dmo",
+	"Inputs": 77127,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "KARNAGE7",
+	"MapCRC": 2975596544,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "Pedrinho",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 15,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 7,
+			"Winner": false
+		}
+	],
+	"Tics": 25709,
+	"StartDateTime": "2025-12-08 20:23:41",
+	"EndDateTime": "2025-12-08 20:40:09",
+	"Duration": "00:16:28",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 361,
+			"type": "chat",
+			"pid": 0,
+			"message": "LAGZAO"
+		},
+		{
+			"tic": 897,
+			"type": "chat",
+			"pid": 0,
+			"message": "N SEI PQ ACONTECE ISSO"
+		},
+		{
+			"tic": 1104,
+			"type": "chat",
+			"pid": 1,
+			"message": "GO"
+		},
+		{
+			"tic": 5178,
+			"type": "chat",
+			"pid": 0,
+			"message": "KRL"
+		},
+		{
+			"tic": 5294,
+			"type": "chat",
+			"pid": 0,
+			"message": "ESSA FOI FODA"
+		},
+		{
+			"tic": 6940,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH!\u001b"
+		},
+		{
+			"tic": 6945,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHi/"
+		},
+		{
+			"tic": 12137,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHo/"
+		},
+		{
+			"tic": 12143,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH¬P"
+		},
+		{
+			"tic": 20652,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH±P"
+		},
+		{
+			"tic": 20657,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHµP"
+		},
+		{
+			"tic": 20661,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHØ]"
+		},
+		{
+			"tic": 24024,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHé]"
+		},
+		{
+			"tic": 24041,
+			"type": "chat",
+			"pid": 0,
+			"message": "BAH"
+		},
+		{
+			"tic": 24295,
+			"type": "chat",
+			"pid": 0,
+			"message": "TRAVOU"
+		},
+		{
+			"tic": 24451,
+			"type": "chat",
+			"pid": 1,
+			"message": "SIM "
+		},
+		{
+			"tic": 24542,
+			"type": "chat",
+			"pid": 1,
+			"message": "LAGO"
+		},
+		{
+			"tic": 25115,
+			"type": "chat",
+			"pid": 1,
+			"message": "CUCUCU"
+		},
+		{
+			"tic": 25151,
+			"type": "chat",
+			"pid": 2,
+			"message": "IOD"
+		},
+		{
+			"tic": 25192,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH"
+		}
+	],
+	"Obituaries": []
+}

@@ -1,0 +1,95 @@
+{
+	"Id": "39b1af8fbb4953e3e801b5cce9840fcf5a49d587ac23ab8bdfc57f00741c084a",
+	"Name": "proDuke(v0.4) 2026.09.25 23h22m44s HFIOD2 DM [REU(0) vs ZECHIBATA(0) vs LARD(0) vs ESQUILO(0)].dmo",
+	"Inputs": 2004,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "HFIOD2",
+	"MapCRC": 3450001864,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 4,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "ESQUILO",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 501,
+	"StartDateTime": "2026-09-25 23:22:44",
+	"EndDateTime": "2026-09-25 23:23:03",
+	"Duration": "00:00:19",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 144,
+			"type": "chat",
+			"pid": 1,
+			"message": "HEIN?"
+		},
+		{
+			"tic": 203,
+			"type": "chat",
+			"pid": 0,
+			"message": "Q ISSO"
+		},
+		{
+			"tic": 240,
+			"type": "chat",
+			"pid": 2,
+			"message": "ELE TA SEM OS MAPAS"
+		}
+	],
+	"Obituaries": []
+}

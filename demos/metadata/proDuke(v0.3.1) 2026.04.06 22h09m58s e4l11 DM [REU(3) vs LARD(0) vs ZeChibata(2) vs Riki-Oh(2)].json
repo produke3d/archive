@@ -1,0 +1,197 @@
+{
+	"Id": "5087ecb75a13b39e162b4c0da8b0cea80e77d7e6c7aa9a42ff3e3ebdaad9d5b1",
+	"Name": "proDuke(v0.3.1) 2026.04.06 22h09m58s e4l11 DM [REU(3) vs LARD(0) vs ZeChibata(2) vs Riki-Oh(2)].dmo",
+	"Inputs": 16076,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 3,
+	"Level": 10,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 3848014213,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 508,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 3,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "Riki-Oh",
+			"Type": 0,
+			"Team": 1,
+			"Color": 16,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		}
+	],
+	"Tics": 4019,
+	"StartDateTime": "2026-04-06 22:09:58",
+	"EndDateTime": "2026-04-06 22:12:32",
+	"Duration": "00:02:34",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 298,
+			"type": "chat",
+			"pid": 2,
+			"message": "THIS MAP IS REALLY ADDICTIVE"
+		},
+		{
+			"tic": 409,
+			"type": "chat",
+			"pid": 2,
+			"message": "BUT YOU NEED TO GET"
+		},
+		{
+			"tic": 449,
+			"type": "chat",
+			"pid": 2,
+			"message": "UYSED TO IT"
+		},
+		{
+			"tic": 1687,
+			"type": "chat",
+			"pid": 1,
+			"message": "LOL"
+		},
+		{
+			"tic": 1725,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 1956,
+			"type": "chat",
+			"pid": 2,
+			"message": "QUASE KK"
+		},
+		{
+			"tic": 2830,
+			"type": "chat",
+			"pid": 1,
+			"message": "SAFADINHO"
+		},
+		{
+			"tic": 3021,
+			"type": "macro",
+			"pid": 2,
+			"message": "LARD: www.hduke.com.br"
+		},
+		{
+			"tic": 3124,
+			"type": "macro",
+			"pid": 1,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 3129,
+			"type": "macro",
+			"pid": 1,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 3134,
+			"type": "macro",
+			"pid": 1,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 3139,
+			"type": "macro",
+			"pid": 1,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 3143,
+			"type": "macro",
+			"pid": 1,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 3189,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 3247,
+			"type": "chat",
+			"pid": 0,
+			"message": "Q ISSO CARAI"
+		},
+		{
+			"tic": 3685,
+			"type": "macro",
+			"pid": 1,
+			"message": "Lucky Son of a Bitch."
+		},
+		{
+			"tic": 3968,
+			"type": "chat",
+			"pid": 2,
+			"message": "OH NO"
+		},
+		{
+			"tic": 3968,
+			"type": "chat",
+			"pid": 1,
+			"message": "LAG"
+		},
+		{
+			"tic": 3974,
+			"type": "chat",
+			"pid": 0,
+			"message": "LAGGED"
+		},
+		{
+			"tic": 3987,
+			"type": "chat",
+			"pid": 1,
+			"message": "UKRAINE BOMB"
+		}
+	],
+	"Obituaries": []
+}

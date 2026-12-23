@@ -1,0 +1,281 @@
+{
+	"Id": "56e3e829cef509c1f0355c6854e4ec4a09d5e6e159f077ee647202bfa9f43822",
+	"Name": "proDuke(v0.3) 2026.03.17 21h57m11s tdmctf_larumblev3 TDM [BLUE{PaDeRo_MaN(8)reu(12)} vs RED{Xitah(1)LARD(-1)}].dmo",
+	"Inputs": 60924,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 2,
+	"Map": "TDMCTF_LARUMBLEV3",
+	"MapCRC": 880318076,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 201884668,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PaDeRo_MaN",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 8,
+			"Winner": true
+		},
+		{
+			"Id": 1,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 12,
+			"Winner": true
+		},
+		{
+			"Id": 2,
+			"Name": "Xitah",
+			"Type": 0,
+			"Team": 2,
+			"Color": 3,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": -1,
+			"Winner": false
+		}
+	],
+	"Tics": 15231,
+	"StartDateTime": "2026-03-17 21:57:11",
+	"EndDateTime": "2026-03-17 22:06:56",
+	"Duration": "00:09:45",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 3295,
+			"type": "macro",
+			"pid": 3,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3299,
+			"type": "macro",
+			"pid": 3,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3304,
+			"type": "macro",
+			"pid": 3,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3308,
+			"type": "macro",
+			"pid": 3,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3312,
+			"type": "macro",
+			"pid": 3,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3317,
+			"type": "macro",
+			"pid": 3,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3321,
+			"type": "macro",
+			"pid": 3,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3325,
+			"type": "macro",
+			"pid": 3,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3329,
+			"type": "macro",
+			"pid": 3,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3334,
+			"type": "macro",
+			"pid": 3,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3338,
+			"type": "macro",
+			"pid": 3,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3342,
+			"type": "macro",
+			"pid": 3,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3347,
+			"type": "macro",
+			"pid": 3,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3351,
+			"type": "macro",
+			"pid": 3,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3356,
+			"type": "macro",
+			"pid": 3,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3361,
+			"type": "macro",
+			"pid": 3,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3365,
+			"type": "macro",
+			"pid": 3,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3370,
+			"type": "macro",
+			"pid": 3,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 3612,
+			"type": "chat",
+			"pid": 0,
+			"message": "HAULEANP"
+		},
+		{
+			"tic": 4027,
+			"type": "chat",
+			"pid": 3,
+			"message": "VC FOI   HAULERADO"
+		},
+		{
+			"tic": 7954,
+			"type": "chat",
+			"pid": 0,
+			"message": "CARTALHO"
+		},
+		{
+			"tic": 8106,
+			"type": "chat",
+			"pid": 3,
+			"message": "QUEM Q"
+		},
+		{
+			"tic": 8108,
+			"type": "chat",
+			"pid": 0,
+			"message": "EU WARP AQUIO EM CIMA "
+		},
+		{
+			"tic": 8243,
+			"type": "chat",
+			"pid": 3,
+			"message": "PORRA"
+		},
+		{
+			"tic": 8286,
+			"type": "chat",
+			"pid": 3,
+			"message": "EU VI"
+		},
+		{
+			"tic": 8334,
+			"type": "chat",
+			"pid": 3,
+			"message": "VC SUMIU"
+		},
+		{
+			"tic": 8374,
+			"type": "chat",
+			"pid": 0,
+			"message": "SIM "
+		},
+		{
+			"tic": 8532,
+			"type": "chat",
+			"pid": 0,
+			"message": "ALI DO FOGO AQUI EM CIMA"
+		},
+		{
+			"tic": 8671,
+			"type": "chat",
+			"pid": 1,
+			"message": "DPOS ME MOSTRA"
+		},
+		{
+			"tic": 14782,
+			"type": "chat",
+			"pid": 1,
+			"message": "CARAI"
+		},
+		{
+			"tic": 14924,
+			"type": "chat",
+			"pid": 3,
+			"message": "N DEU"
+		},
+		{
+			"tic": 14960,
+			"type": "chat",
+			"pid": 3,
+			"message": "KK"
+		},
+		{
+			"tic": 15128,
+			"type": "chat",
+			"pid": 2,
+			"message": "FIQUEI PERDIDO"
+		},
+		{
+			"tic": 15214,
+			"type": "chat",
+			"pid": 0,
+			"message": "LINDAMENTE"
+		}
+	],
+	"Obituaries": []
+}

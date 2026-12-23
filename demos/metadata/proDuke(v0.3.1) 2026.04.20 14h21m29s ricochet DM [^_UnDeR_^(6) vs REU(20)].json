@@ -1,0 +1,207 @@
+{
+	"Id": "2b55410670a213373a5cdeb0c01984aed4c7c25966b62a70e746b190be6e91b5",
+	"Name": "proDuke(v0.3.1) 2026.04.20 14h21m29s ricochet DM [^_UnDeR_^(6) vs REU(20)].dmo",
+	"Inputs": 41148,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "RICOCHET",
+	"MapCRC": 2351049020,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "^|UnDeR|^",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 4,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		}
+	],
+	"Tics": 20573,
+	"StartDateTime": "2026-04-20 14:21:29",
+	"EndDateTime": "2026-04-20 14:34:40",
+	"Duration": "00:13:11",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 1399,
+			"type": "macro",
+			"pid": 0,
+			"message": "Ha ha ha...Wasted!"
+		},
+		{
+			"tic": 1686,
+			"type": "macro",
+			"pid": 0,
+			"message": "Ha ha ha...Wasted!"
+		},
+		{
+			"tic": 1737,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 2369,
+			"type": "macro",
+			"pid": 0,
+			"message": "Ha ha ha...Wasted!"
+		},
+		{
+			"tic": 2381,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 8109,
+			"type": "macro",
+			"pid": 0,
+			"message": "Ha ha ha...Wasted!"
+		},
+		{
+			"tic": 8440,
+			"type": "macro",
+			"pid": 0,
+			"message": "Ha ha ha...Wasted!"
+		},
+		{
+			"tic": 8499,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKKKK"
+		},
+		{
+			"tic": 8652,
+			"type": "chat",
+			"pid": 0,
+			"message": "KCT"
+		},
+		{
+			"tic": 8716,
+			"type": "chat",
+			"pid": 0,
+			"message": ""
+		},
+		{
+			"tic": 8725,
+			"type": "chat",
+			"pid": 2,
+			"message": "JKKLKKKKKK"
+		},
+		{
+			"tic": 14040,
+			"type": "macro",
+			"pid": 0,
+			"message": "Ha ha ha...Wasted!"
+		},
+		{
+			"tic": 14112,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKKKKKK"
+		},
+		{
+			"tic": 14173,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKKK ME FODI"
+		},
+		{
+			"tic": 18841,
+			"type": "macro",
+			"pid": 0,
+			"message": "Ha ha ha...Wasted!"
+		},
+		{
+			"tic": 18893,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 19725,
+			"type": "chat",
+			"pid": 0,
+			"message": "AHAHHA"
+		},
+		{
+			"tic": 19753,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 19883,
+			"type": "chat",
+			"pid": 0,
+			"message": "MANO VOU TER QUE IR NESSA"
+		},
+		{
+			"tic": 19971,
+			"type": "chat",
+			"pid": 2,
+			"message": "BLZ MAN"
+		},
+		{
+			"tic": 20016,
+			"type": "chat",
+			"pid": 0,
+			"message": "VALEU PELO TREINO"
+		},
+		{
+			"tic": 20028,
+			"type": "chat",
+			"pid": 2,
+			"message": "GG!"
+		},
+		{
+			"tic": 20287,
+			"type": "chat",
+			"pid": 2,
+			"message": "HEHE VLW PELOS JOGOS"
+		},
+		{
+			"tic": 20392,
+			"type": "chat",
+			"pid": 0,
+			"message": "BOA SEMANA AIO"
+		},
+		{
+			"tic": 20511,
+			"type": "chat",
+			"pid": 2,
+			"message": "VLW MAN PROCE TVBM"
+		}
+	],
+	"Obituaries": []
+}

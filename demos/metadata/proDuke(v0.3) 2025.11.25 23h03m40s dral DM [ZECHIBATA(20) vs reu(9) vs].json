@@ -1,0 +1,217 @@
+{
+	"Id": "379567977c98e98b85ec7a39b2c99692532e8fc29be29c10baa9746c2e7d9322",
+	"Name": "proDuke(v0.3) 2025.11.25 23h03m40s dral DM [ZECHIBATA(20) vs reu(9) vs].dmo",
+	"Inputs": 81120,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "DRAL",
+	"MapCRC": 3469524822,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 3,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 1,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 2,
+			"Color": 14,
+			"Spectator": 0,
+			"Score": 9,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "Pedrinho",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 27041,
+	"StartDateTime": "2025-11-25 23:03:40",
+	"EndDateTime": "2025-11-25 23:21:00",
+	"Duration": "00:17:20",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 4012,
+			"type": "chat",
+			"pid": 0,
+			"message": "TRIPS ESTAO INVISIVEIS?"
+		},
+		{
+			"tic": 4103,
+			"type": "chat",
+			"pid": 1,
+			"message": "NAO"
+		},
+		{
+			"tic": 4138,
+			"type": "chat",
+			"pid": 2,
+			"message": "NAO"
+		},
+		{
+			"tic": 4168,
+			"type": "chat",
+			"pid": 0,
+			"message": "OK"
+		},
+		{
+			"tic": 16582,
+			"type": "chat",
+			"pid": 2,
+			"message": "ONDE ESTA"
+		},
+		{
+			"tic": 16643,
+			"type": "chat",
+			"pid": 2,
+			"message": "SAFADOWOLF"
+		},
+		{
+			"tic": 16848,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKK"
+		},
+		{
+			"tic": 17767,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKKKKK"
+		},
+		{
+			"tic": 18113,
+			"type": "chat",
+			"pid": 0,
+			"message": "KK"
+		},
+		{
+			"tic": 18814,
+			"type": "chat",
+			"pid": 2,
+			"message": "LIGUEM AS AUTOSCREENSHOTS"
+		},
+		{
+			"tic": 18934,
+			"type": "chat",
+			"pid": 2,
+			"message": "LIMIT HIT E KILL"
+		},
+		{
+			"tic": 18982,
+			"type": "chat",
+			"pid": 2,
+			"message": "EH COMEDIA"
+		},
+		{
+			"tic": 18993,
+			"type": "chat",
+			"pid": 1,
+			"message": "BOA"
+		},
+		{
+			"tic": 19026,
+			"type": "chat",
+			"pid": 1,
+			"message": "POD CRE"
+		},
+		{
+			"tic": 26590,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKK"
+		},
+		{
+			"tic": 26590,
+			"type": "chat",
+			"pid": 0,
+			"message": "NAO ACREDITO"
+		},
+		{
+			"tic": 26623,
+			"type": "chat",
+			"pid": 2,
+			"message": "GG"
+		},
+		{
+			"tic": 26679,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 26728,
+			"type": "chat",
+			"pid": 1,
+			"message": "GGG PIAZXADA"
+		},
+		{
+			"tic": 26832,
+			"type": "chat",
+			"pid": 0,
+			"message": "MASSA"
+		},
+		{
+			"tic": 26859,
+			"type": "chat",
+			"pid": 2,
+			"message": "GO WHATS"
+		},
+		{
+			"tic": 26860,
+			"type": "chat",
+			"pid": 1,
+			"message": "VOUI VER UM RANGO"
+		},
+		{
+			"tic": 26985,
+			"type": "chat",
+			"pid": 0,
+			"message": "SHOW G"
+		},
+		{
+			"tic": 27015,
+			"type": "chat",
+			"pid": 1,
+			"message": "GO"
+		},
+		{
+			"tic": 27022,
+			"type": "chat",
+			"pid": 0,
+			"message": "GG"
+		}
+	],
+	"Obituaries": []
+}

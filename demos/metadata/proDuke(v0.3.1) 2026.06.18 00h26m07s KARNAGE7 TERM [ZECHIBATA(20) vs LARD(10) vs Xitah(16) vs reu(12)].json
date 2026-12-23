@@ -1,0 +1,185 @@
+{
+	"Id": "7db5441fb567835bbaf6bab2c013fde81fae4a5f4d4644cb121f2a6c13a91bc8",
+	"Name": "proDuke(v0.3.1) 2026.06.18 00h26m07s KARNAGE7 TERM [ZECHIBATA(20) vs LARD(10) vs Xitah(16) vs reu(12)].dmo",
+	"Inputs": 45119,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 9,
+	"Map": "KARNAGE7",
+	"MapCRC": 2975596544,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 6341628,
+	"NetFlagsB": 8,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 10,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "Xitah",
+			"Type": 0,
+			"Team": 2,
+			"Color": 3,
+			"Spectator": 0,
+			"Score": 16,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 12,
+			"Winner": false
+		}
+	],
+	"Tics": 11349,
+	"StartDateTime": "2026-06-18 00:26:07",
+	"EndDateTime": "2026-06-18 00:33:23",
+	"Duration": "00:07:16",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 3058,
+			"type": "chat",
+			"pid": 0,
+			"message": "QUANDO APARECEU"
+		},
+		{
+			"tic": 3137,
+			"type": "chat",
+			"pid": 0,
+			"message": "TERMINATED EACH OTHER"
+		},
+		{
+			"tic": 3219,
+			"type": "chat",
+			"pid": 0,
+			"message": "GANHEI 5 FRAGS ACHO"
+		},
+		{
+			"tic": 3276,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH ASSIM MESMO?"
+		},
+		{
+			"tic": 3331,
+			"type": "chat",
+			"pid": 3,
+			"message": "SIM"
+		},
+		{
+			"tic": 3390,
+			"type": "chat",
+			"pid": 0,
+			"message": "OK"
+		},
+		{
+			"tic": 8665,
+			"type": "chat",
+			"pid": 1,
+			"message": "ESTAO TODOS VENDO A SETINHA?"
+		},
+		{
+			"tic": 8865,
+			"type": "chat",
+			"pid": 0,
+			"message": "SIM"
+		},
+		{
+			"tic": 9114,
+			"type": "chat",
+			"pid": 1,
+			"message": "SETINHA ROX"
+		},
+		{
+			"tic": 9218,
+			"type": "chat",
+			"pid": 3,
+			"message": "TA ROX MSM"
+		},
+		{
+			"tic": 10839,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKK"
+		},
+		{
+			"tic": 10848,
+			"type": "chat",
+			"pid": 3,
+			"message": "BOA ZE"
+		},
+		{
+			"tic": 10857,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKK GG"
+		},
+		{
+			"tic": 10973,
+			"type": "chat",
+			"pid": 3,
+			"message": "EU TOU CANSED"
+		},
+		{
+			"tic": 11111,
+			"type": "chat",
+			"pid": 3,
+			"message": "GG PIAZADA"
+		},
+		{
+			"tic": 11176,
+			"type": "chat",
+			"pid": 0,
+			"message": "GG"
+		},
+		{
+			"tic": 11177,
+			"type": "chat",
+			"pid": 1,
+			"message": "GG"
+		},
+		{
+			"tic": 11228,
+			"type": "chat",
+			"pid": 1,
+			"message": "TBM TO"
+		}
+	],
+	"Obituaries": []
+}

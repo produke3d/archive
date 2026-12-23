@@ -1,0 +1,161 @@
+{
+	"Id": "9a270f7e6a48d457eead9e5f145e7a05288773f25184f8f83c504c262e905424",
+	"Name": "proDuke(v0.3) 2025.10.27 22h33m45s dral DM [reu(0) vs Pedrinho(3) vs ZECHIBATA(1) vs Annihilat0r(1) vs].dmo",
+	"Inputs": 12512,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "DRAL",
+	"MapCRC": 4227858452,
+	"ScoreLimit": 19,
+	"TimeLimit": 6,
+	"ExtraLives": 0,
+	"NetFlagsA": 1,
+	"NetFlagsB": 0,
+	"NetFlagsC": 1,
+	"WeapFlags": 1,
+	"InvFlags": 0,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 2,
+			"Color": 14,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "Pedrinho",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 3,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 4,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "Annihilat0r",
+			"Type": 0,
+			"Team": 4,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		}
+	],
+	"Tics": 3128,
+	"StartDateTime": "2025-10-27 22:33:45",
+	"EndDateTime": "2025-10-27 22:35:45",
+	"Duration": "00:02:00",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 95,
+			"type": "chat",
+			"pid": 2,
+			"message": "E ENTRA BEM RAPIDO"
+		},
+		{
+			"tic": 252,
+			"type": "chat",
+			"pid": 2,
+			"message": "MASSA, NAO FICA MAI"
+		},
+		{
+			"tic": 346,
+			"type": "chat",
+			"pid": 2,
+			"message": "EM BRANCO"
+		},
+		{
+			"tic": 397,
+			"type": "chat",
+			"pid": 2,
+			"message": "AO ECREVER"
+		},
+		{
+			"tic": 493,
+			"type": "chat",
+			"pid": 0,
+			"message": "S"
+		},
+		{
+			"tic": 1981,
+			"type": "chat",
+			"pid": 1,
+			"message": "NAO ESQUECAM DE"
+		},
+		{
+			"tic": 2034,
+			"type": "chat",
+			"pid": 1,
+			"message": "CLICAR EM"
+		},
+		{
+			"tic": 2252,
+			"type": "chat",
+			"pid": 1,
+			"message": "OPTIONS > RECORDING SETUP"
+		},
+		{
+			"tic": 2395,
+			"type": "chat",
+			"pid": 1,
+			"message": "RECORD > AUTO"
+		},
+		{
+			"tic": 2404,
+			"type": "chat",
+			"pid": 2,
+			"message": "SIM SIM"
+		},
+		{
+			"tic": 2682,
+			"type": "chat",
+			"pid": 1,
+			"message": "ESSA EH A VERSAO DAS DEMOS"
+		},
+		{
+			"tic": 3128,
+			"type": "chat",
+			"pid": 2,
+			"message": "MILAGRE"
+		},
+		{
+			"tic": 3128,
+			"type": "chat",
+			"pid": 0,
+			"message": "ALT ENTER DO DRAL"
+		},
+		{
+			"tic": 3128,
+			"type": "chat",
+			"pid": 0,
+			"message": "FODA"
+		}
+	],
+	"Obituaries": []
+}

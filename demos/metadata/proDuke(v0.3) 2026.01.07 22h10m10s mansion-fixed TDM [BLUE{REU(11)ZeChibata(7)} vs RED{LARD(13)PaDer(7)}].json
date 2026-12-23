@@ -1,0 +1,131 @@
+{
+	"Id": "9c1fa22bfbe07fda722c9b8abc9b5ff4495ee38c7ab9e9c505452c1711dbac38",
+	"Name": "proDuke(v0.3) 2026.01.07 22h10m10s mansion-fixed TDM [BLUE{REU(11)ZeChibata(7)} vs RED{LARD(13)PaDer(7)}].dmo",
+	"Inputs": 71552,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 2,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 201884668,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 16,
+			"Spectator": 0,
+			"Score": 11,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 7,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 13,
+			"Winner": true
+		},
+		{
+			"Id": 3,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 7,
+			"Winner": true
+		}
+	],
+	"Tics": 17888,
+	"StartDateTime": "2026-01-07 22:10:10",
+	"EndDateTime": "2026-01-07 22:21:38",
+	"Duration": "00:11:28",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 103,
+			"type": "chat",
+			"pid": 1,
+			"message": "PRONTO NAO OCORRERA MAIS"
+		},
+		{
+			"tic": 476,
+			"type": "chat",
+			"pid": 3,
+			"message": "SQUISH NA PORTA"
+		},
+		{
+			"tic": 566,
+			"type": "chat",
+			"pid": 3,
+			"message": "NUNCA DEU OISS"
+		},
+		{
+			"tic": 758,
+			"type": "chat",
+			"pid": 2,
+			"message": "DA SIM"
+		},
+		{
+			"tic": 1605,
+			"type": "chat",
+			"pid": 3,
+			"message": "PORRA COMECEI MAL"
+		},
+		{
+			"tic": 17691,
+			"type": "chat",
+			"pid": 1,
+			"message": "SM JETPACK SEM NADA KK"
+		},
+		{
+			"tic": 17694,
+			"type": "chat",
+			"pid": 0,
+			"message": "AHHHH"
+		},
+		{
+			"tic": 17730,
+			"type": "chat",
+			"pid": 1,
+			"message": "GOSTEI"
+		},
+		{
+			"tic": 17847,
+			"type": "chat",
+			"pid": 1,
+			"message": "REVANCHE!"
+		}
+	],
+	"Obituaries": []
+}

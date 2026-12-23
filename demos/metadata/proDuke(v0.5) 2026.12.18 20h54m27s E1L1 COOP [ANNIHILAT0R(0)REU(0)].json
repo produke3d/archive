@@ -1,0 +1,111 @@
+{
+	"Id": "b78744963bc880823a4ef8e579cff4d47169ff646996dd232bf4f8bba12fcd15",
+	"Name": "proDuke(v0.5) 2026.12.18 20h54m27s E1L1 COOP [ANNIHILAT0R(0)REU(0)].dmo",
+	"Inputs": 2136,
+	"Version": 152,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 3,
+	"Mode": 1,
+	"Map": null,
+	"MapCRC": 924532373,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 33545,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 0,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ANNIHILAT0R",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 1068,
+	"StartDateTime": "2026-12-18 20:54:27",
+	"EndDateTime": "2026-12-18 20:55:08",
+	"Duration": "00:00:41",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 97,
+			"type": "chat",
+			"pid": 0,
+			"message": "TA OTIMO"
+		},
+		{
+			"tic": 247,
+			"type": "chat",
+			"pid": 1,
+			"message": "EH"
+		},
+		{
+			"tic": 334,
+			"type": "chat",
+			"pid": 1,
+			"message": "SOH UNS POUCOS BUGS AINDA"
+		},
+		{
+			"tic": 392,
+			"type": "chat",
+			"pid": 1,
+			"message": "TRABALHEIRA MANO"
+		},
+		{
+			"tic": 420,
+			"type": "chat",
+			"pid": 1,
+			"message": "EH FODA"
+		},
+		{
+			"tic": 430,
+			"type": "chat",
+			"pid": 0,
+			"message": "TESTA UMA COISA"
+		},
+		{
+			"tic": 543,
+			"type": "chat",
+			"pid": 0,
+			"message": "COLOCA NO MODO"
+		},
+		{
+			"tic": 737,
+			"type": "chat",
+			"pid": 0,
+			"message": "COOP SEM EU PODER"
+		},
+		{
+			"tic": 780,
+			"type": "chat",
+			"pid": 0,
+			"message": "DAR DANO"
+		}
+	],
+	"Obituaries": []
+}

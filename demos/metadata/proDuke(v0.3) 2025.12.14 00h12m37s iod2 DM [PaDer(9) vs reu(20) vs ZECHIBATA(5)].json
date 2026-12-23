@@ -1,0 +1,73 @@
+{
+	"Id": "236105b96da628190ec84b9ab1d6de80092a9b1c45e91631dbdaecc19f41078c",
+	"Name": "proDuke(v0.3) 2025.12.14 00h12m37s iod2 DM [PaDer(9) vs reu(20) vs ZECHIBATA(5)].dmo",
+	"Inputs": 21669,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "IOD2",
+	"MapCRC": 2973208575,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 9,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 4,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 3,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 5,
+			"Winner": false
+		}
+	],
+	"Tics": 7223,
+	"StartDateTime": "2025-12-14 00:12:37",
+	"EndDateTime": "2025-12-14 00:17:14",
+	"Duration": "00:04:37",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 7187,
+			"type": "chat",
+			"pid": 1,
+			"message": "GG"
+		}
+	],
+	"Obituaries": []
+}

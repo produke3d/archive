@@ -1,0 +1,179 @@
+{
+	"Id": "6052fd1dd9593e8462040e93f3d7fa6dbb720d5fba93d3a28328d160db876ba7",
+	"Name": "proDuke(v0.3) 2025.12.14 00h23m22s mansion2-fix DM [PaDer(14) vs ZeChibata(18) vs LARD(20) vs reu(17)].dmo",
+	"Inputs": 81836,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "MANSION2-FIX",
+	"MapCRC": 2858509641,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 14,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 2,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 18,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 4,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 3,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 17,
+			"Winner": false
+		}
+	],
+	"Tics": 20459,
+	"StartDateTime": "2025-12-14 00:23:22",
+	"EndDateTime": "2025-12-14 00:36:28",
+	"Duration": "00:13:06",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 1243,
+			"type": "chat",
+			"pid": 1,
+			"message": "SEM OUT"
+		},
+		{
+			"tic": 11233,
+			"type": "chat",
+			"pid": 3,
+			"message": "CARAIU"
+		},
+		{
+			"tic": 11341,
+			"type": "chat",
+			"pid": 3,
+			"message": "ME ROUBA O ATOMIC E AINDA ME M"
+		},
+		{
+			"tic": 11373,
+			"type": "chat",
+			"pid": 3,
+			"message": "MATA"
+		},
+		{
+			"tic": 11420,
+			"type": "chat",
+			"pid": 3,
+			"message": "KKK SAFADO"
+		},
+		{
+			"tic": 11427,
+			"type": "chat",
+			"pid": 1,
+			"message": "KK"
+		},
+		{
+			"tic": 19861,
+			"type": "chat",
+			"pid": 2,
+			"message": "GG"
+		},
+		{
+			"tic": 19892,
+			"type": "chat",
+			"pid": 2,
+			"message": "KRL"
+		},
+		{
+			"tic": 19893,
+			"type": "chat",
+			"pid": 3,
+			"message": "GG"
+		},
+		{
+			"tic": 19975,
+			"type": "chat",
+			"pid": 2,
+			"message": "ACHEI Q N IA CONSEGUIR"
+		},
+		{
+			"tic": 20008,
+			"type": "chat",
+			"pid": 1,
+			"message": "ESQUENTEI BEM"
+		},
+		{
+			"tic": 20014,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 20047,
+			"type": "chat",
+			"pid": 3,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 20088,
+			"type": "chat",
+			"pid": 3,
+			"message": "EU VI"
+		},
+		{
+			"tic": 20180,
+			"type": "chat",
+			"pid": 3,
+			"message": "VC TAVA COM 19 A UM TEMPAO"
+		},
+		{
+			"tic": 20337,
+			"type": "chat",
+			"pid": 2,
+			"message": "SINDROME DE PADERO"
+		},
+		{
+			"tic": 20452,
+			"type": "chat",
+			"pid": 3,
+			"message": "BORA NEXT"
+		}
+	],
+	"Obituaries": []
+}

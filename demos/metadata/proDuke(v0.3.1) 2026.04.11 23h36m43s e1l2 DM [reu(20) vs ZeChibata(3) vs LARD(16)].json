@@ -1,0 +1,187 @@
+{
+	"Id": "90941cf65e5149237d8329d78779d347892903f875161612f7c01c1ab0ce4619",
+	"Name": "proDuke(v0.3.1) 2026.04.11 23h36m43s e1l2 DM [reu(20) vs ZeChibata(3) vs LARD(16)].dmo",
+	"Inputs": 115845,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 1,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2725301659,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 50172,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 4,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 1,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 3,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 16,
+			"Winner": false
+		}
+	],
+	"Tics": 38615,
+	"StartDateTime": "2026-04-11 23:36:43",
+	"EndDateTime": "2026-04-12 00:01:28",
+	"Duration": "00:24:45",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 58,
+			"type": "chat",
+			"pid": 1,
+			"message": "NESSA OU OUTRA"
+		},
+		{
+			"tic": 145,
+			"type": "chat",
+			"pid": 1,
+			"message": "JA Q ESTOU ESQUENTING"
+		},
+		{
+			"tic": 14159,
+			"type": "chat",
+			"pid": 1,
+			"message": "NUKAGRE"
+		},
+		{
+			"tic": 14963,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 14970,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKKKKKKKK"
+		},
+		{
+			"tic": 20397,
+			"type": "chat",
+			"pid": 2,
+			"message": "CARALHO"
+		},
+		{
+			"tic": 27708,
+			"type": "chat",
+			"pid": 0,
+			"message": "PQP"
+		},
+		{
+			"tic": 28051,
+			"type": "chat",
+			"pid": 2,
+			"message": "MDS"
+		},
+		{
+			"tic": 29457,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKKKKK"
+		},
+		{
+			"tic": 33355,
+			"type": "chat",
+			"pid": 0,
+			"message": "DRLA TA DE DNKROZ KKK CARAI"
+		},
+		{
+			"tic": 34334,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKK"
+		},
+		{
+			"tic": 34378,
+			"type": "chat",
+			"pid": 2,
+			"message": "DROGA"
+		},
+		{
+			"tic": 35796,
+			"type": "chat",
+			"pid": 1,
+			"message": "TOU  JOGANDO SEM TENSAO"
+		},
+		{
+			"tic": 35848,
+			"type": "chat",
+			"pid": 1,
+			"message": "COM 100HZ"
+		},
+		{
+			"tic": 35898,
+			"type": "chat",
+			"pid": 1,
+			"message": "SEM FRAGBAR"
+		},
+		{
+			"tic": 35964,
+			"type": "chat",
+			"pid": 1,
+			"message": "ESQUENTING."
+		},
+		{
+			"tic": 36646,
+			"type": "chat",
+			"pid": 0,
+			"message": "SUX"
+		},
+		{
+			"tic": 38529,
+			"type": "chat",
+			"pid": 2,
+			"message": "GG"
+		},
+		{
+			"tic": 38538,
+			"type": "chat",
+			"pid": 0,
+			"message": "TRENSO"
+		},
+		{
+			"tic": 38578,
+			"type": "chat",
+			"pid": 0,
+			"message": "TENSO"
+		}
+	],
+	"Obituaries": []
+}

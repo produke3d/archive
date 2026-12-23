@@ -1,0 +1,79 @@
+{
+	"Id": "004d3826c9beaec1792bce5735e132399adadff0070f317277fbaac02c158ef5",
+	"Name": "proDuke(v0.3) 2026.03.09 20h45m10s MANSION-FIXED DM [lard(0) vs PaDeRo_MaN(1) vs ZECHIBATA(0)].dmo",
+	"Inputs": 2778,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 10544124,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "lard",
+			"Type": 0,
+			"Team": 3,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PaDeRo_MaN",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 944,
+	"StartDateTime": "2026-03-09 20:45:10",
+	"EndDateTime": "2026-03-09 20:45:46",
+	"Duration": "00:00:36",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 756,
+			"type": "chat",
+			"pid": 0,
+			"message": "YUPI"
+		},
+		{
+			"tic": 850,
+			"type": "chat",
+			"pid": 2,
+			"message": "REU"
+		}
+	],
+	"Obituaries": []
+}

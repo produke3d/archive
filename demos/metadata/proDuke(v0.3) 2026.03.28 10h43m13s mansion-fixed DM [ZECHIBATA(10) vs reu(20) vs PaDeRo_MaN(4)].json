@@ -1,0 +1,295 @@
+{
+	"Id": "190b42d924db983ee5b72cc8a7b295a223988478dc0b686bf08ec75df1ca2486",
+	"Name": "proDuke(v0.3) 2026.03.28 10h43m13s mansion-fixed DM [ZECHIBATA(10) vs reu(20) vs PaDeRo_MaN(4)].dmo",
+	"Inputs": 49737,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 24,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 10,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 2,
+			"Name": "PaDeRo_MaN",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 4,
+			"Winner": false
+		}
+	],
+	"Tics": 16579,
+	"StartDateTime": "2026-03-28 10:43:13",
+	"EndDateTime": "2026-03-28 10:53:50",
+	"Duration": "00:10:37",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 122,
+			"type": "chat",
+			"pid": 0,
+			"message": "EU TAVA MUDANDO"
+		},
+		{
+			"tic": 151,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAS OK"
+		},
+		{
+			"tic": 331,
+			"type": "chat",
+			"pid": 1,
+			"message": "SOH IR NO RPESET"
+		},
+		{
+			"tic": 368,
+			"type": "chat",
+			"pid": 1,
+			"message": "PRESET"
+		},
+		{
+			"tic": 395,
+			"type": "chat",
+			"pid": 1,
+			"message": "CLASSIC"
+		},
+		{
+			"tic": 444,
+			"type": "chat",
+			"pid": 1,
+			"message": "ELE ARRUMA SOZIN"
+		},
+		{
+			"tic": 501,
+			"type": "chat",
+			"pid": 0,
+			"message": "SHOW"
+		},
+		{
+			"tic": 552,
+			"type": "chat",
+			"pid": 0,
+			"message": "VDD"
+		},
+		{
+			"tic": 653,
+			"type": "chat",
+			"pid": 0,
+			"message": "TAVA LA MANUALMENTE"
+		},
+		{
+			"tic": 705,
+			"type": "chat",
+			"pid": 0,
+			"message": "NOS NETFLAGS KK"
+		},
+		{
+			"tic": 846,
+			"type": "chat",
+			"pid": 0,
+			"message": "TENTANDO."
+		},
+		{
+			"tic": 1379,
+			"type": "chat",
+			"pid": 0,
+			"message": "MILAGRE"
+		},
+		{
+			"tic": 5335,
+			"type": "chat",
+			"pid": 2,
+			"message": "CARA EU N SEI MATA"
+		},
+		{
+			"tic": 5392,
+			"type": "chat",
+			"pid": 2,
+			"message": "NO AR"
+		},
+		{
+			"tic": 5428,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 5481,
+			"type": "chat",
+			"pid": 2,
+			"message": "N TEM JEITO"
+		},
+		{
+			"tic": 13702,
+			"type": "chat",
+			"pid": 2,
+			"message": "Q NHACA"
+		},
+		{
+			"tic": 13798,
+			"type": "chat",
+			"pid": 0,
+			"message": "REU DESFILANDO VOANDO"
+		},
+		{
+			"tic": 14634,
+			"type": "chat",
+			"pid": 1,
+			"message": "CARAI"
+		},
+		{
+			"tic": 15172,
+			"type": "chat",
+			"pid": 1,
+			"message": "\\UFA"
+		},
+		{
+			"tic": 15210,
+			"type": "chat",
+			"pid": 2,
+			"message": "VAI TOMA NO CU"
+		},
+		{
+			"tic": 15282,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKKKK"
+		},
+		{
+			"tic": 15418,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKKKKK"
+		},
+		{
+			"tic": 15484,
+			"type": "chat",
+			"pid": 2,
+			"message": "TA LOCO"
+		},
+		{
+			"tic": 15517,
+			"type": "chat",
+			"pid": 0,
+			"message": "PRINTEI KK"
+		},
+		{
+			"tic": 15585,
+			"type": "chat",
+			"pid": 2,
+			"message": "N SEI MATA NO AR "
+		},
+		{
+			"tic": 15662,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 15703,
+			"type": "chat",
+			"pid": 1,
+			"message": "FOI COMEDIA"
+		},
+		{
+			"tic": 15718,
+			"type": "chat",
+			"pid": 2,
+			"message": "EU VO EM CIMA E N DA"
+		},
+		{
+			"tic": 15741,
+			"type": "chat",
+			"pid": 0,
+			"message": "REU TA ENDEMONIADO"
+		},
+		{
+			"tic": 15883,
+			"type": "chat",
+			"pid": 1,
+			"message": "PADER"
+		},
+		{
+			"tic": 15962,
+			"type": "chat",
+			"pid": 1,
+			"message": "CE TEM Q VIR MAIS PERTO"
+		},
+		{
+			"tic": 16043,
+			"type": "chat",
+			"pid": 1,
+			"message": "DE LONGE SSIM NAO DA"
+		},
+		{
+			"tic": 16246,
+			"type": "chat",
+			"pid": 2,
+			"message": "MAS PARECE ESTAR ENCOSTADO"
+		},
+		{
+			"tic": 16293,
+			"type": "chat",
+			"pid": 2,
+			"message": "E N VAI"
+		},
+		{
+			"tic": 16374,
+			"type": "chat",
+			"pid": 1,
+			"message": "TEM Q TAR MAIS PERTO"
+		},
+		{
+			"tic": 16456,
+			"type": "chat",
+			"pid": 0,
+			"message": "DE NOVO AQUI OU HOLLY?"
+		},
+		{
+			"tic": 16571,
+			"type": "chat",
+			"pid": 0,
+			"message": "AE KKKK"
+		}
+	],
+	"Obituaries": []
+}

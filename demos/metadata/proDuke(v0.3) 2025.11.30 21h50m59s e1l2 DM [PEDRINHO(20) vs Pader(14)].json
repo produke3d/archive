@@ -1,0 +1,253 @@
+{
+	"Id": "e1d3e7f791a0b8e33356c27d8b71164f491e6cf7ee13ba8f365fbe92c9d2a6b4",
+	"Name": "proDuke(v0.3) 2025.11.30 21h50m59s e1l2 DM [PEDRINHO(20) vs Pader(14)].dmo",
+	"Inputs": 177857,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 1,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2725301659,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PEDRINHO",
+			"Type": 0,
+			"Team": 4,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 1,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 4,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "Pader",
+			"Type": 0,
+			"Team": 5,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 14,
+			"Winner": false
+		}
+	],
+	"Tics": 59340,
+	"StartDateTime": "2025-11-30 21:50:59",
+	"EndDateTime": "2025-11-30 22:29:01",
+	"Duration": "00:38:02",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 149,
+			"type": "chat",
+			"pid": 1,
+			"message": "PADER TEM POUCO TEMPO"
+		},
+		{
+			"tic": 1350,
+			"type": "chat",
+			"pid": 1,
+			"message": "MILGRE KK"
+		},
+		{
+			"tic": 3047,
+			"type": "chat",
+			"pid": 1,
+			"message": "KK KARAI"
+		},
+		{
+			"tic": 4469,
+			"type": "chat",
+			"pid": 2,
+			"message": "TAVA MORTO"
+		},
+		{
+			"tic": 8551,
+			"type": "chat",
+			"pid": 2,
+			"message": "Q ISSO"
+		},
+		{
+			"tic": 8767,
+			"type": "chat",
+			"pid": 2,
+			"message": "AI TA DE SACANAJA"
+		},
+		{
+			"tic": 8793,
+			"type": "chat",
+			"pid": 1,
+			"message": "EXPLIDI  A PIPE"
+		},
+		{
+			"tic": 9024,
+			"type": "chat",
+			"pid": 2,
+			"message": "COMO SABIA Q TAVA AI"
+		},
+		{
+			"tic": 9541,
+			"type": "chat",
+			"pid": 1,
+			"message": "ESSA FAE EH PARA MIM"
+		},
+		{
+			"tic": 9614,
+			"type": "chat",
+			"pid": 1,
+			"message": "COMO A HOLLY EH PARA PADER"
+		},
+		{
+			"tic": 9708,
+			"type": "chat",
+			"pid": 1,
+			"message": "EU CONHECO BEM PQ EU JOGAVA"
+		},
+		{
+			"tic": 9778,
+			"type": "chat",
+			"pid": 1,
+			"message": "NA EPOCA"
+		},
+		{
+			"tic": 9961,
+			"type": "chat",
+			"pid": 2,
+			"message": "N E ISSO"
+		},
+		{
+			"tic": 10957,
+			"type": "chat",
+			"pid": 2,
+			"message": "VOU TE MOSTRA"
+		},
+		{
+			"tic": 11617,
+			"type": "chat",
+			"pid": 2,
+			"message": "VOU TE MOSTRAR DE QUEM E"
+		},
+		{
+			"tic": 18453,
+			"type": "chat",
+			"pid": 2,
+			"message": "VAI CAGA"
+		},
+		{
+			"tic": 18556,
+			"type": "chat",
+			"pid": 2,
+			"message": "WALHACK"
+		},
+		{
+			"tic": 18770,
+			"type": "chat",
+			"pid": 2,
+			"message": "NEM CAI FOI ATIRANDO"
+		},
+		{
+			"tic": 18961,
+			"type": "chat",
+			"pid": 0,
+			"message": "ASSISTE A DEMO"
+		},
+		{
+			"tic": 32715,
+			"type": "chat",
+			"pid": 1,
+			"message": "PAFT"
+		},
+		{
+			"tic": 46332,
+			"type": "chat",
+			"pid": 2,
+			"message": "PUTZ IA JOGA PIPE KKK"
+		},
+		{
+			"tic": 46407,
+			"type": "chat",
+			"pid": 2,
+			"message": " "
+		},
+		{
+			"tic": 53993,
+			"type": "chat",
+			"pid": 1,
+			"message": "PEDRINHO VAI RAPAR"
+		},
+		{
+			"tic": 55149,
+			"type": "chat",
+			"pid": 2,
+			"message": "VAMO JOGA MAIS"
+		},
+		{
+			"tic": 58534,
+			"type": "chat",
+			"pid": 0,
+			"message": "GG"
+		},
+		{
+			"tic": 58576,
+			"type": "chat",
+			"pid": 2,
+			"message": "BOA"
+		},
+		{
+			"tic": 58776,
+			"type": "chat",
+			"pid": 2,
+			"message": "PRA QUEM TAVA "
+		},
+		{
+			"tic": 58984,
+			"type": "chat",
+			"pid": 2,
+			"message": "13 A -1"
+		},
+		{
+			"tic": 59127,
+			"type": "chat",
+			"pid": 1,
+			"message": "SIM FOI BOA PADER"
+		},
+		{
+			"tic": 59147,
+			"type": "chat",
+			"pid": 1,
+			"message": "GG"
+		},
+		{
+			"tic": 59244,
+			"type": "chat",
+			"pid": 0,
+			"message": "QUAL MAP AGORA"
+		}
+	],
+	"Obituaries": []
+}

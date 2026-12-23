@@ -1,0 +1,83 @@
+{
+	"Id": "4d7e3b290733e883b80f98b057b7a7a3d7eabc5757d2eb7b8fa8800a8cc22ddb",
+	"Name": "proDuke(v0.3) 2026.03.17 21h26m34s tdmctf_ssl2 TDM [BLUE{PaDeRo_MaN(0)REU(0)} vs RED{LARD(0)Xitah(0)}].dmo",
+	"Inputs": 664,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 2,
+	"Map": "TDMCTF_SSL2",
+	"MapCRC": 4157264310,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 201884668,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PaDeRo_MaN",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "Xitah",
+			"Type": 0,
+			"Team": 2,
+			"Color": 3,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 166,
+	"StartDateTime": "2026-03-17 21:26:34",
+	"EndDateTime": "2026-03-17 21:26:40",
+	"Duration": "00:00:06",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 112,
+			"type": "chat",
+			"pid": 1,
+			"message": "UE"
+		}
+	],
+	"Obituaries": []
+}

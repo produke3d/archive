@@ -1,0 +1,431 @@
+{
+	"Id": "62327e1c203d7972c8192affd36c1e5afbc0b5f3abd74894eb70245c1dc14848",
+	"Name": "proDuke(v0.3.1) 2026.06.27 13h30m32s 1OSIRIS32 TDM [BLUE{ZE_CHIBATA(5)LARD(12)} vs RED{PaDeRO(7)UnDeR(13)}].dmo",
+	"Inputs": 33168,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 3,
+	"Mode": 2,
+	"Map": "1OSIRIS32",
+	"MapCRC": 1002530821,
+	"ScoreLimit": 20,
+	"TimeLimit": 10,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 5,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 12,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "PaDeRO",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 7,
+			"Winner": true
+		},
+		{
+			"Id": 3,
+			"Name": "UnDeR",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 13,
+			"Winner": true
+		}
+	],
+	"Tics": 8292,
+	"StartDateTime": "2026-06-27 13:30:32",
+	"EndDateTime": "2026-06-27 13:35:50",
+	"Duration": "00:05:18",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 79,
+			"type": "chat",
+			"pid": 0,
+			"message": "OLHA Q DAHORA"
+		},
+		{
+			"tic": 201,
+			"type": "chat",
+			"pid": 2,
+			"message": "N AQUI"
+		},
+		{
+			"tic": 263,
+			"type": "chat",
+			"pid": 0,
+			"message": "MTIMES JA SETADOS"
+		},
+		{
+			"tic": 395,
+			"type": "chat",
+			"pid": 0,
+			"message": "QUER MUDAR TIME?"
+		},
+		{
+			"tic": 480,
+			"type": "chat",
+			"pid": 1,
+			"message": "GOGO"
+		},
+		{
+			"tic": 672,
+			"type": "chat",
+			"pid": 2,
+			"message": "TROCA MAPA"
+		},
+		{
+			"tic": 724,
+			"type": "chat",
+			"pid": 2,
+			"message": ""
+		},
+		{
+			"tic": 800,
+			"type": "chat",
+			"pid": 3,
+			"message": "VAI UMA NESSA"
+		},
+		{
+			"tic": 871,
+			"type": "chat",
+			"pid": 3,
+			"message": "DEPOIA MUDA"
+		},
+		{
+			"tic": 919,
+			"type": "chat",
+			"pid": 0,
+			"message": "OK"
+		},
+		{
+			"tic": 983,
+			"type": "chat",
+			"pid": 2,
+			"message": "TA LOCO JA VIU GOSTA"
+		},
+		{
+			"tic": 1069,
+			"type": "macro",
+			"pid": 3,
+			"message": "Ha ha ha...Wasted!"
+		},
+		{
+			"tic": 1072,
+			"type": "macro",
+			"pid": 3,
+			"message": "Ha ha ha...Wasted!"
+		},
+		{
+			"tic": 1076,
+			"type": "chat",
+			"pid": 2,
+			"message": "TANTO DESSA MERDA"
+		},
+		{
+			"tic": 1076,
+			"type": "macro",
+			"pid": 3,
+			"message": "Ha ha ha...Wasted!"
+		},
+		{
+			"tic": 1170,
+			"type": "macro",
+			"pid": 1,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 1175,
+			"type": "macro",
+			"pid": 1,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 1209,
+			"type": "chat",
+			"pid": 0,
+			"message": "DECIDAM"
+		},
+		{
+			"tic": 1286,
+			"type": "chat",
+			"pid": 1,
+			"message": "GOGOGO"
+		},
+		{
+			"tic": 1295,
+			"type": "chat",
+			"pid": 0,
+			"message": "PRA MIM TANTO FAZ"
+		},
+		{
+			"tic": 1312,
+			"type": "chat",
+			"pid": 3,
+			"message": "GO"
+		},
+		{
+			"tic": 1339,
+			"type": "chat",
+			"pid": 2,
+			"message": "AQUI JA DEU"
+		},
+		{
+			"tic": 1348,
+			"type": "chat",
+			"pid": 0,
+			"message": "OK"
+		},
+		{
+			"tic": 1351,
+			"type": "chat",
+			"pid": 1,
+			"message": "ACABA RAPIDO"
+		},
+		{
+			"tic": 1419,
+			"type": "chat",
+			"pid": 0,
+			"message": "PADER CANSADO"
+		},
+		{
+			"tic": 1448,
+			"type": "chat",
+			"pid": 1,
+			"message": "DPS MANSION"
+		},
+		{
+			"tic": 1485,
+			"type": "chat",
+			"pid": 0,
+			"message": "OK"
+		},
+		{
+			"tic": 1515,
+			"type": "chat",
+			"pid": 0,
+			"message": "OK OK"
+		},
+		{
+			"tic": 1852,
+			"type": "chat",
+			"pid": 0,
+			"message": "PADER, FOCA NOS AZUIS"
+		},
+		{
+			"tic": 1970,
+			"type": "chat",
+			"pid": 1,
+			"message": "UNDER NUNCA JOGA"
+		},
+		{
+			"tic": 2029,
+			"type": "chat",
+			"pid": 1,
+			"message": "DEIXA ELE"
+		},
+		{
+			"tic": 2057,
+			"type": "chat",
+			"pid": 0,
+			"message": "TA BOM"
+		},
+		{
+			"tic": 2087,
+			"type": "chat",
+			"pid": 1,
+			"message": "SE DIVERTIR"
+		},
+		{
+			"tic": 2120,
+			"type": "chat",
+			"pid": 0,
+			"message": "PV PADER"
+		},
+		{
+			"tic": 2229,
+			"type": "chat",
+			"pid": 0,
+			"message": "EU JOGO X1 NA HOLLY DPS"
+		},
+		{
+			"tic": 2279,
+			"type": "chat",
+			"pid": 1,
+			"message": "DPS VAMO PADER MAP"
+		},
+		{
+			"tic": 2507,
+			"type": "chat",
+			"pid": 2,
+			"message": ""
+		},
+		{
+			"tic": 7372,
+			"type": "chat",
+			"pid": 0,
+			"message": "OPA"
+		},
+		{
+			"tic": 7604,
+			"type": "chat",
+			"pid": 1,
+			"message": "GOGOGO"
+		},
+		{
+			"tic": 8134,
+			"type": "chat",
+			"pid": 0,
+			"message": "BOA KKK"
+		},
+		{
+			"tic": 8144,
+			"type": "macro",
+			"pid": 3,
+			"message": "Ha ha ha...Wasted!"
+		},
+		{
+			"tic": 8148,
+			"type": "macro",
+			"pid": 3,
+			"message": "Ha ha ha...Wasted!"
+		},
+		{
+			"tic": 8152,
+			"type": "macro",
+			"pid": 3,
+			"message": "Ha ha ha...Wasted!"
+		},
+		{
+			"tic": 8156,
+			"type": "macro",
+			"pid": 3,
+			"message": "Ha ha ha...Wasted!"
+		},
+		{
+			"tic": 8159,
+			"type": "chat",
+			"pid": 1,
+			"message": "GG"
+		},
+		{
+			"tic": 8160,
+			"type": "macro",
+			"pid": 3,
+			"message": "Ha ha ha...Wasted!"
+		},
+		{
+			"tic": 8164,
+			"type": "macro",
+			"pid": 3,
+			"message": "Ha ha ha...Wasted!"
+		},
+		{
+			"tic": 8167,
+			"type": "macro",
+			"pid": 3,
+			"message": "Ha ha ha...Wasted!"
+		},
+		{
+			"tic": 8191,
+			"type": "chat",
+			"pid": 0,
+			"message": "AOGRA PADER MAP"
+		},
+		{
+			"tic": 8218,
+			"type": "chat",
+			"pid": 1,
+			"message": "MANSION"
+		},
+		{
+			"tic": 8236,
+			"type": "macro",
+			"pid": 2,
+			"message": "FOGE QUE EU TE PEGO!!!"
+		},
+		{
+			"tic": 8241,
+			"type": "macro",
+			"pid": 2,
+			"message": "FOGE QUE EU TE PEGO!!!"
+		},
+		{
+			"tic": 8246,
+			"type": "macro",
+			"pid": 2,
+			"message": "FOGE QUE EU TE PEGO!!!"
+		},
+		{
+			"tic": 8251,
+			"type": "macro",
+			"pid": 2,
+			"message": "FOGE QUE EU TE PEGO!!!"
+		},
+		{
+			"tic": 8255,
+			"type": "macro",
+			"pid": 2,
+			"message": "FOGE QUE EU TE PEGO!!!"
+		},
+		{
+			"tic": 8260,
+			"type": "macro",
+			"pid": 2,
+			"message": "VC ESTA NA MINHA MIRA!"
+		},
+		{
+			"tic": 8265,
+			"type": "macro",
+			"pid": 2,
+			"message": "VC ESTA NA MINHA MIRA!"
+		},
+		{
+			"tic": 8269,
+			"type": "macro",
+			"pid": 2,
+			"message": "VC ESTA NA MINHA MIRA!"
+		},
+		{
+			"tic": 8275,
+			"type": "macro",
+			"pid": 2,
+			"message": "VOU TE PEGAR !"
+		}
+	],
+	"Obituaries": []
+}

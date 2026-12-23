@@ -1,0 +1,147 @@
+{
+	"Id": "3e2251983c8e4156593bb6294a8cb5786ab8072e99f7331902c66de92a675517",
+	"Name": "proDuke(v0.3) 2025.12.21 01h43m55s mansion2-fix TDM [BLUE{LARD(-2)Storm(0)DRAL(0)} vs RED{ZECHIBATA(-3)reu(-3)}].dmo",
+	"Inputs": 15465,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 2,
+	"Map": "MANSION2-FIX",
+	"MapCRC": 2858509641,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 201884668,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": -2,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "Storm",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "DRAL",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 4,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 3093,
+	"StartDateTime": "2025-12-21 01:43:55",
+	"EndDateTime": "2025-12-21 01:45:53",
+	"Duration": "00:01:58",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 76,
+			"type": "chat",
+			"pid": 1,
+			"message": "COM OU SEM TILES?"
+		},
+		{
+			"tic": 1338,
+			"type": "chat",
+			"pid": 1,
+			"message": "EU LEMBRO QUE DAVA OUT"
+		},
+		{
+			"tic": 1417,
+			"type": "chat",
+			"pid": 1,
+			"message": "DAI AO RESTARTAR"
+		},
+		{
+			"tic": 1420,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH"
+		},
+		{
+			"tic": 1521,
+			"type": "chat",
+			"pid": 1,
+			"message": "DEU OUT DE NOVO"
+		},
+		{
+			"tic": 1594,
+			"type": "chat",
+			"pid": 1,
+			"message": "MAS NA DUVIDA PODEMOS"
+		},
+		{
+			"tic": 1632,
+			"type": "chat",
+			"pid": 1,
+			"message": "SAIR DO NN"
+		},
+		{
+			"tic": 2365,
+			"type": "chat",
+			"pid": 1,
+			"message": "LEMBRA DE MORRER JA APERTANDO "
+		},
+		{
+			"tic": 2394,
+			"type": "chat",
+			"pid": 1,
+			"message": "ESPACO"
+		},
+		{
+			"tic": 2756,
+			"type": "chat",
+			"pid": 1,
+			"message": "BORA COM WEAPONS ALL"
+		}
+	],
+	"Obituaries": []
+}

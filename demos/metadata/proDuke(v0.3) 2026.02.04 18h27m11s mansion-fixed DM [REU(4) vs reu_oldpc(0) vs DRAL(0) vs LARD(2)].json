@@ -1,0 +1,143 @@
+{
+	"Id": "c9fa16790950fd2545d5b0820d83f71f4b50f6d30ffe408525e90743c9b3c54e",
+	"Name": "proDuke(v0.3) 2026.02.04 18h27m11s mansion-fixed DM [REU(4) vs reu_oldpc(0) vs DRAL(0) vs LARD(2)].dmo",
+	"Inputs": 9949,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 58364,
+	"NetFlagsB": 0,
+	"NetFlagsC": 1,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 5,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 4,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "reu_oldpc",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "DRAL",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		}
+	],
+	"Tics": 2491,
+	"StartDateTime": "2026-02-04 18:27:11",
+	"EndDateTime": "2026-02-04 18:28:46",
+	"Duration": "00:01:35",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 247,
+			"type": "chat",
+			"pid": 2,
+			"message": "PADERS CFG"
+		},
+		{
+			"tic": 532,
+			"type": "chat",
+			"pid": 0,
+			"message": "SUX"
+		},
+		{
+			"tic": 575,
+			"type": "chat",
+			"pid": 0,
+			"message": "NAO DEU OUT"
+		},
+		{
+			"tic": 615,
+			"type": "chat",
+			"pid": 0,
+			"message": "Q MERDA"
+		},
+		{
+			"tic": 692,
+			"type": "chat",
+			"pid": 3,
+			"message": "CALMA"
+		},
+		{
+			"tic": 795,
+			"type": "chat",
+			"pid": 3,
+			"message": "NEM SEMPRE EH NA PRIMEIRA"
+		},
+		{
+			"tic": 923,
+			"type": "chat",
+			"pid": 3,
+			"message": "AS VEZES EH NA QUIARTA OU QUII"
+		},
+		{
+			"tic": 961,
+			"type": "chat",
+			"pid": 3,
+			"message": "QUINTA"
+		},
+		{
+			"tic": 2228,
+			"type": "chat",
+			"pid": 3,
+			"message": "SERA Q PRECISDA DE TIULES?"
+		},
+		{
+			"tic": 2337,
+			"type": "chat",
+			"pid": 0,
+			"message": "HMMM"
+		},
+		{
+			"tic": 2413,
+			"type": "chat",
+			"pid": 0,
+			"message": "TENTA POR"
+		}
+	],
+	"Obituaries": []
+}

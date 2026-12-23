@@ -1,0 +1,195 @@
+{
+	"Id": "ed8579cc334fdf969cbd37586a52c4c52a955d4db45674c1ed3eb6257dbe1199",
+	"Name": "proDuke(v0.3.1) 2026.06.01 00h07m39s e1l1 DM [Annihilat0r_ZE_CHIBATA(3) vs ZE_CHIBATA(10)].dmo",
+	"Inputs": 86092,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 0,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "Annihilat0r_",
+			"Type": 0,
+			"Team": 0,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 3,
+			"Winner": false
+		}
+	],
+	"Tics": 43045,
+	"StartDateTime": "2026-06-01 00:07:39",
+	"EndDateTime": "2026-06-01 00:35:14",
+	"Duration": "00:27:35",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 65,
+			"type": "chat",
+			"pid": 1,
+			"message": "AGORA FOI DE PRIMEIRA"
+		},
+		{
+			"tic": 281,
+			"type": "chat",
+			"pid": 0,
+			"message": "ERA A VERSAO"
+		},
+		{
+			"tic": 552,
+			"type": "chat",
+			"pid": 1,
+			"message": "MAS TIHA Q AVISAR"
+		},
+		{
+			"tic": 603,
+			"type": "chat",
+			"pid": 1,
+			"message": "NO COSNOLE"
+		},
+		{
+			"tic": 18772,
+			"type": "chat",
+			"pid": 0,
+			"message": "HAHA"
+		},
+		{
+			"tic": 18801,
+			"type": "chat",
+			"pid": 0,
+			"message": "BOA"
+		},
+		{
+			"tic": 18880,
+			"type": "macro",
+			"pid": 1,
+			"message": "HAHHAHAAHAHAAHAHAHAHAHHAHAAAH!!ÔI"
+		},
+		{
+			"tic": 18900,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUNTER: Tiles pra que?"
+		},
+		{
+			"tic": 20714,
+			"type": "chat",
+			"pid": 1,
+			"message": "ME EMBANANEI"
+		},
+		{
+			"tic": 34240,
+			"type": "macro",
+			"pid": 1,
+			"message": "HAHHAHAAHAHAAHAHAHAHAHHAHAAAH!!\u0006"
+		},
+		{
+			"tic": 34310,
+			"type": "chat",
+			"pid": 0,
+			"message": "HAHAHAHAHAHA"
+		},
+		{
+			"tic": 42621,
+			"type": "chat",
+			"pid": 0,
+			"message": "BOAAA"
+		},
+		{
+			"tic": 42634,
+			"type": "chat",
+			"pid": 1,
+			"message": "DEU 10"
+		},
+		{
+			"tic": 42652,
+			"type": "chat",
+			"pid": 0,
+			"message": "10"
+		},
+		{
+			"tic": 42709,
+			"type": "chat",
+			"pid": 1,
+			"message": "TA BOMKKK"
+		},
+		{
+			"tic": 42740,
+			"type": "chat",
+			"pid": 1,
+			"message": "CANSADO"
+		},
+		{
+			"tic": 42778,
+			"type": "chat",
+			"pid": 1,
+			"message": "VLW"
+		},
+		{
+			"tic": 42784,
+			"type": "chat",
+			"pid": 0,
+			"message": ":D"
+		},
+		{
+			"tic": 42804,
+			"type": "chat",
+			"pid": 1,
+			"message": "GG"
+		},
+		{
+			"tic": 42859,
+			"type": "chat",
+			"pid": 0,
+			"message": "GG"
+		},
+		{
+			"tic": 42894,
+			"type": "chat",
+			"pid": 1,
+			"message": "TA DEMAIS VC"
+		},
+		{
+			"tic": 42925,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKK"
+		},
+		{
+			"tic": 42957,
+			"type": "chat",
+			"pid": 1,
+			"message": "GG"
+		}
+	],
+	"Obituaries": []
+}

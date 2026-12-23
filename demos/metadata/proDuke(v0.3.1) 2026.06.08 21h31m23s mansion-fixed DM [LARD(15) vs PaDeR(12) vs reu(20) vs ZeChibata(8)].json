@@ -1,0 +1,179 @@
+{
+	"Id": "2ab2501409148d47bb45f670fbbec1492fbf3f6a39f19f72b420919a88651c39",
+	"Name": "proDuke(v0.3.1) 2026.06.08 21h31m23s mansion-fixed DM [LARD(15) vs PaDeR(12) vs reu(20) vs ZeChibata(8)].dmo",
+	"Inputs": 74368,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 50172,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 15,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 12,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 3,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 8,
+			"Winner": false
+		}
+	],
+	"Tics": 18592,
+	"StartDateTime": "2026-06-08 21:31:23",
+	"EndDateTime": "2026-06-08 21:43:18",
+	"Duration": "00:11:55",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 59,
+			"type": "rts",
+			"pid": 3,
+			"message": ":-1"
+		},
+		{
+			"tic": 5665,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH\r!"
+		},
+		{
+			"tic": 8461,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKKK PQP"
+		},
+		{
+			"tic": 8880,
+			"type": "chat",
+			"pid": 1,
+			"message": "OLHA SO MORRI 2 NO MESMO LUGAR"
+		},
+		{
+			"tic": 8954,
+			"type": "chat",
+			"pid": 1,
+			"message": ""
+		},
+		{
+			"tic": 16278,
+			"type": "chat",
+			"pid": 1,
+			"message": "LOCO "
+		},
+		{
+			"tic": 16355,
+			"type": "chat",
+			"pid": 1,
+			"message": "OLOCO"
+		},
+		{
+			"tic": 16508,
+			"type": "chat",
+			"pid": 0,
+			"message": "NOSSA"
+		},
+		{
+			"tic": 16551,
+			"type": "chat",
+			"pid": 0,
+			"message": "BUG"
+		},
+		{
+			"tic": 16628,
+			"type": "chat",
+			"pid": 2,
+			"message": "EITA"
+		},
+		{
+			"tic": 16661,
+			"type": "chat",
+			"pid": 2,
+			"message": "OQ DEWU"
+		},
+		{
+			"tic": 16708,
+			"type": "chat",
+			"pid": 0,
+			"message": "VET DEMO EM 10?30"
+		},
+		{
+			"tic": 16767,
+			"type": "chat",
+			"pid": 1,
+			"message": "ENTREI NA AGUA E ENCOLHI E MOR"
+		},
+		{
+			"tic": 16791,
+			"type": "chat",
+			"pid": 2,
+			"message": "TA"
+		},
+		{
+			"tic": 16836,
+			"type": "chat",
+			"pid": 1,
+			"message": "MORRI"
+		},
+		{
+			"tic": 16930,
+			"type": "chat",
+			"pid": 2,
+			"message": "CARAIO"
+		},
+		{
+			"tic": 18542,
+			"type": "chat",
+			"pid": 2,
+			"message": "KLKKKKK"
+		}
+	],
+	"Obituaries": []
+}

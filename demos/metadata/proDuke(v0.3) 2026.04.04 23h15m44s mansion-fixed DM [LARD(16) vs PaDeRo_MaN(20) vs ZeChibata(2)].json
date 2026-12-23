@@ -1,0 +1,79 @@
+{
+	"Id": "fbbcd96b2920ee359296b851c010c9dc4a417459bd1a4a181a5cd0da8be0aa5d",
+	"Name": "proDuke(v0.3) 2026.04.04 23h15m44s mansion-fixed DM [LARD(16) vs PaDeRo_MaN(20) vs ZeChibata(2)].dmo",
+	"Inputs": 64986,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 508,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 16,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PaDeRo_MaN",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 2,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		}
+	],
+	"Tics": 21662,
+	"StartDateTime": "2026-04-04 23:15:44",
+	"EndDateTime": "2026-04-04 23:29:37",
+	"Duration": "00:13:53",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 74,
+			"type": "chat",
+			"pid": 2,
+			"message": "FOI MAL, AGORA VAI"
+		},
+		{
+			"tic": 21635,
+			"type": "chat",
+			"pid": 2,
+			"message": "JOGUEI PESSIMO MAS OK"
+		}
+	],
+	"Obituaries": []
+}

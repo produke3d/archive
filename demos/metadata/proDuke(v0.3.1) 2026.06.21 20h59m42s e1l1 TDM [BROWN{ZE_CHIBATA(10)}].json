@@ -1,0 +1,213 @@
+{
+	"Id": "e318f86c581e4e3a2e6ae09e128d19cdecb6b6f693272a5cd8c3f500d65d14b0",
+	"Name": "proDuke(v0.3.1) 2026.06.21 20h59m42s e1l1 TDM [BROWN{ZE_CHIBATA(10)}].dmo",
+	"Inputs": 59650,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 2,
+	"Mode": 2,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 10,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 4,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 10,
+			"Winner": true
+		},
+		{
+			"Id": 1,
+			"Name": "Annihilat0r_",
+			"Type": 0,
+			"Team": 0,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 30323,
+	"StartDateTime": "2026-06-21 20:59:42",
+	"EndDateTime": "2026-06-21 21:19:08",
+	"Duration": "00:19:26",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 31,
+			"type": "chat",
+			"pid": 0,
+			"message": "1MIN"
+		},
+		{
+			"tic": 1248,
+			"type": "chat",
+			"pid": 0,
+			"message": "OK GO KK"
+		},
+		{
+			"tic": 3398,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH UM SINAL"
+		},
+		{
+			"tic": 3462,
+			"type": "chat",
+			"pid": 0,
+			"message": "Q TENHO Q COMPRAR"
+		},
+		{
+			"tic": 3509,
+			"type": "chat",
+			"pid": 0,
+			"message": "O INCENSO"
+		},
+		{
+			"tic": 3627,
+			"type": "chat",
+			"pid": 1,
+			"message": "SIM HAHAHA"
+		},
+		{
+			"tic": 3855,
+			"type": "chat",
+			"pid": 1,
+			"message": "OUCA O DUKER BRANCO"
+		},
+		{
+			"tic": 3889,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKK"
+		},
+		{
+			"tic": 4107,
+			"type": "chat",
+			"pid": 0,
+			"message": "SIM ! NAHAMA!"
+		},
+		{
+			"tic": 4197,
+			"type": "chat",
+			"pid": 0,
+			"message": "NAMAHA!"
+		},
+		{
+			"tic": 8502,
+			"type": "chat",
+			"pid": 1,
+			"message": "BOA"
+		},
+		{
+			"tic": 8590,
+			"type": "chat",
+			"pid": 0,
+			"message": "SUSTO"
+		},
+		{
+			"tic": 13965,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKK"
+		},
+		{
+			"tic": 19210,
+			"type": "chat",
+			"pid": 1,
+			"message": "EU SOU O DUKER BRANCO"
+		},
+		{
+			"tic": 19277,
+			"type": "macro",
+			"pid": 0,
+			"message": "HAHHAHAAHAHAAHAHAHAHAHHAHAAAH!!{K"
+		},
+		{
+			"tic": 19323,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: Tiles pra que?"
+		},
+		{
+			"tic": 19430,
+			"type": "chat",
+			"pid": 1,
+			"message": "NE"
+		},
+		{
+			"tic": 28884,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKK DOIDEIRA"
+		},
+		{
+			"tic": 28895,
+			"type": "chat",
+			"pid": 1,
+			"message": "BOAAA"
+		},
+		{
+			"tic": 28946,
+			"type": "chat",
+			"pid": 1,
+			"message": "HAHAHA"
+		},
+		{
+			"tic": 29497,
+			"type": "chat",
+			"pid": 0,
+			"message": "MANDI PARA REU"
+		},
+		{
+			"tic": 29656,
+			"type": "chat",
+			"pid": 0,
+			"message": "QUER IR COM RTS?"
+		},
+		{
+			"tic": 29743,
+			"type": "chat",
+			"pid": 0,
+			"message": "TEM OTRA VERSAO"
+		},
+		{
+			"tic": 30116,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAS TEM Q RENOMEAR"
+		},
+		{
+			"tic": 30168,
+			"type": "chat",
+			"pid": 0,
+			"message": "PRODUKE.EXE"
+		},
+		{
+			"tic": 30266,
+			"type": "chat",
+			"pid": 0,
+			"message": "E PRODUK.GRP"
+		}
+	],
+	"Obituaries": []
+}

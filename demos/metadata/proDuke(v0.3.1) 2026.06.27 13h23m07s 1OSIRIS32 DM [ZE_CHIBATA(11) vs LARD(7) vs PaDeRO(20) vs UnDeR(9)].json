@@ -1,0 +1,215 @@
+{
+	"Id": "1684833b8d6fce02e4ca789413a6b44d5320027df6e823f670931ed82b35a3fa",
+	"Name": "proDuke(v0.3.1) 2026.06.27 13h23m07s 1OSIRIS32 DM [ZE_CHIBATA(11) vs LARD(7) vs PaDeRO(20) vs UnDeR(9)].dmo",
+	"Inputs": 27248,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 3,
+	"Mode": 0,
+	"Map": "1OSIRIS32",
+	"MapCRC": 1002530821,
+	"ScoreLimit": 20,
+	"TimeLimit": 10,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 11,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 7,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "PaDeRO",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 3,
+			"Name": "UnDeR",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 9,
+			"Winner": false
+		}
+	],
+	"Tics": 6812,
+	"StartDateTime": "2026-06-27 13:23:07",
+	"EndDateTime": "2026-06-27 13:27:29",
+	"Duration": "00:04:22",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 151,
+			"type": "chat",
+			"pid": 1,
+			"message": "VOU ANOTAR AQUI"
+		},
+		{
+			"tic": 237,
+			"type": "chat",
+			"pid": 0,
+			"message": "ANOTA AI"
+		},
+		{
+			"tic": 313,
+			"type": "chat",
+			"pid": 1,
+			"message": "PEGAR ESSA DMO E MANDAR PRO RE"
+		},
+		{
+			"tic": 338,
+			"type": "chat",
+			"pid": 0,
+			"message": "FOI HUNTER INVADINDO"
+		},
+		{
+			"tic": 343,
+			"type": "chat",
+			"pid": 1,
+			"message": "REU"
+		},
+		{
+			"tic": 406,
+			"type": "chat",
+			"pid": 0,
+			"message": "A LISTA DE FRAGS"
+		},
+		{
+			"tic": 439,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 762,
+			"type": "chat",
+			"pid": 0,
+			"message": "EITA"
+		},
+		{
+			"tic": 1415,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAS Q TA LISO TA"
+		},
+		{
+			"tic": 1528,
+			"type": "chat",
+			"pid": 1,
+			"message": "Q MERDA TAVA OFF MEU RECORD"
+		},
+		{
+			"tic": 1584,
+			"type": "chat",
+			"pid": 1,
+			"message": "N SALVOU DEMO"
+		},
+		{
+			"tic": 1745,
+			"type": "chat",
+			"pid": 1,
+			"message": "VC SALVOU AI ZE?"
+		},
+		{
+			"tic": 1786,
+			"type": "chat",
+			"pid": 0,
+			"message": "AQI SALVOU"
+		},
+		{
+			"tic": 1888,
+			"type": "chat",
+			"pid": 1,
+			"message": "ME MANDA A DMO DPS POR FAVOR"
+		},
+		{
+			"tic": 2148,
+			"type": "chat",
+			"pid": 1,
+			"message": "DA MANSION"
+		},
+		{
+			"tic": 2428,
+			"type": "chat",
+			"pid": 0,
+			"message": "OK"
+		},
+		{
+			"tic": 3687,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHl\u000e"
+		},
+		{
+			"tic": 3692,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH\u000e"
+		},
+		{
+			"tic": 3728,
+			"type": "macro",
+			"pid": 1,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 3733,
+			"type": "macro",
+			"pid": 1,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 5561,
+			"type": "chat",
+			"pid": 0,
+			"message": "PADER PISTOLEIRO"
+		},
+		{
+			"tic": 6591,
+			"type": "chat",
+			"pid": 0,
+			"message": "AGORA FOI 20"
+		},
+		{
+			"tic": 6715,
+			"type": "chat",
+			"pid": 3,
+			"message": "VAI DE NOVO ESSA"
+		}
+	],
+	"Obituaries": []
+}

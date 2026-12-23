@@ -1,0 +1,255 @@
+{
+	"Id": "836e386afea495a59d57abe41190ab5a7e5ed83a46821181a1670fd82969ec85",
+	"Name": "proDuke(v0.4) 2026.09.03 23h03m42s HFROOFTOP_V2_RC4 TERM [PADER (5) vs LARD(-1) vs REU(1)].dmo",
+	"Inputs": 8556,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 9,
+	"Map": "HFROOFTOP_V2_RC4",
+	"MapCRC": 458808693,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 6349820,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PADER ",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 5,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": -1,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 3,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		}
+	],
+	"Tics": 2852,
+	"StartDateTime": "2026-09-03 23:03:42",
+	"EndDateTime": "2026-09-03 23:05:31",
+	"Duration": "00:01:49",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 55,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKK"
+		},
+		{
+			"tic": 116,
+			"type": "chat",
+			"pid": 2,
+			"message": "VAI TRAVAR"
+		},
+		{
+			"tic": 194,
+			"type": "chat",
+			"pid": 1,
+			"message": "EH"
+		},
+		{
+			"tic": 220,
+			"type": "chat",
+			"pid": 2,
+			"message": "PRODUKE NAO SUPORTA"
+		},
+		{
+			"tic": 283,
+			"type": "chat",
+			"pid": 2,
+			"message": "EU PUS MTO SETOR"
+		},
+		{
+			"tic": 401,
+			"type": "chat",
+			"pid": 2,
+			"message": "OU SPRITE SEI LA"
+		},
+		{
+			"tic": 481,
+			"type": "chat",
+			"pid": 0,
+			"message": "COMO SAI DAQUI"
+		},
+		{
+			"tic": 624,
+			"type": "chat",
+			"pid": 2,
+			"message": "SE JOGA"
+		},
+		{
+			"tic": 904,
+			"type": "chat",
+			"pid": 0,
+			"message": "PARA SERIO"
+		},
+		{
+			"tic": 1073,
+			"type": "chat",
+			"pid": 2,
+			"message": "SIM"
+		},
+		{
+			"tic": 1098,
+			"type": "chat",
+			"pid": 0,
+			"message": "ESSE FOI VC Q FEZ NE\\"
+		},
+		{
+			"tic": 1114,
+			"type": "chat",
+			"pid": 2,
+			"message": "EH MEU MAPA"
+		},
+		{
+			"tic": 1191,
+			"type": "chat",
+			"pid": 2,
+			"message": "SIM"
+		},
+		{
+			"tic": 2494,
+			"type": "chat",
+			"pid": 1,
+			"message": "EITA"
+		},
+		{
+			"tic": 2521,
+			"type": "chat",
+			"pid": 2,
+			"message": "SUX"
+		},
+		{
+			"tic": 2522,
+			"type": "chat",
+			"pid": 1,
+			"message": "OUT"
+		},
+		{
+			"tic": 2598,
+			"type": "chat",
+			"pid": 2,
+			"message": "ATE ISSO DA NO MAPA"
+		},
+		{
+			"tic": 2624,
+			"type": "chat",
+			"pid": 2,
+			"message": "TRISTE"
+		},
+		{
+			"tic": 2745,
+			"type": "chat",
+			"pid": 1,
+			"message": "JA SEI"
+		},
+		{
+			"tic": 2788,
+			"type": "chat",
+			"pid": 2,
+			"message": "FOI UM MAPEAMENTO"
+		},
+		{
+			"tic": 2812,
+			"type": "chat",
+			"pid": 0,
+			"message": "POR Q SERA"
+		},
+		{
+			"tic": 2828,
+			"type": "chat",
+			"pid": 2,
+			"message": "INUTIL"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 363,
+			"pid": 1,
+			"kid": 1,
+			"type": 43,
+			"frozen": 0,
+			"sect": 771,
+			"x": 14079,
+			"y": -281,
+			"z": 516864
+		},
+		{
+			"tic": 1021,
+			"pid": 1,
+			"kid": 2,
+			"type": 3,
+			"frozen": 0,
+			"sect": 684,
+			"x": 6718,
+			"y": 10251,
+			"z": -24251
+		},
+		{
+			"tic": 1714,
+			"pid": 0,
+			"kid": 0,
+			"type": 42,
+			"frozen": 0,
+			"sect": 560,
+			"x": -10949,
+			"y": -16731,
+			"z": 518183
+		},
+		{
+			"tic": 2169,
+			"pid": 1,
+			"kid": 0,
+			"type": 3,
+			"frozen": 0,
+			"sect": 709,
+			"x": 1115,
+			"y": 6687,
+			"z": -15383
+		},
+		{
+			"tic": 2515,
+			"pid": 2,
+			"kid": 0,
+			"type": 4,
+			"frozen": 0,
+			"sect": 144,
+			"x": 2921,
+			"y": 790,
+			"z": -9410
+		}
+	]
+}

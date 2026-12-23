@@ -1,0 +1,63 @@
+{
+	"Id": "62e067e592165e1867aab8add8f22365b08f59b29a3560da90a4379a982b2037",
+	"Name": "proDuke(v0.3) 2026.03.29 21h42m53s GTS-2 DM [Riki-Oh(1) vs ZECHIBATA(0)].dmo",
+	"Inputs": 1878,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "GTS-2",
+	"MapCRC": 1157845854,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 559100,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "Riki-Oh",
+			"Type": 0,
+			"Team": 1,
+			"Color": 16,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 939,
+	"StartDateTime": "2026-03-29 21:42:53",
+	"EndDateTime": "2026-03-29 21:43:29",
+	"Duration": "00:00:36",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 129,
+			"type": "chat",
+			"pid": 1,
+			"message": "WORKED IMMEDIATELLY"
+		}
+	],
+	"Obituaries": []
+}

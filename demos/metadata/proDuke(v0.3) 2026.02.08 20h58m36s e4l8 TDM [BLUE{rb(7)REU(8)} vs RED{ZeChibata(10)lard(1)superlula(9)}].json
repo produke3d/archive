@@ -1,0 +1,279 @@
+{
+	"Id": "1b6ac911b4b24d1dc7976db1121b64cec892ca4a7fb952027c1f51d08222d410",
+	"Name": "proDuke(v0.3) 2026.02.08 20h58m36s e4l8 TDM [BLUE{rb(7)REU(8)} vs RED{ZeChibata(10)lard(1)superlula(9)}].dmo",
+	"Inputs": 84220,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 3,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 2,
+	"Map": null,
+	"MapCRC": 3021250992,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 201901052,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 10,
+			"Winner": true
+		},
+		{
+			"Id": 1,
+			"Name": "lard",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": true
+		},
+		{
+			"Id": 2,
+			"Name": "superlula",
+			"Type": 0,
+			"Team": 2,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 9,
+			"Winner": true
+		},
+		{
+			"Id": 3,
+			"Name": "rb",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 7,
+			"Winner": false
+		},
+		{
+			"Id": 4,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 8,
+			"Winner": false
+		}
+	],
+	"Tics": 16844,
+	"StartDateTime": "2026-02-08 20:58:36",
+	"EndDateTime": "2026-02-08 21:09:23",
+	"Duration": "00:10:47",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 61,
+			"type": "chat",
+			"pid": 4,
+			"message": "N PODEMOS E3SQUEC"
+		},
+		{
+			"tic": 88,
+			"type": "chat",
+			"pid": 4,
+			"message": "DISS"
+		},
+		{
+			"tic": 107,
+			"type": "chat",
+			"pid": 2,
+			"message": "HDUKE NAO DA OUT :D"
+		},
+		{
+			"tic": 115,
+			"type": "chat",
+			"pid": 4,
+			"message": "SUX"
+		},
+		{
+			"tic": 167,
+			"type": "chat",
+			"pid": 1,
+			"message": "EH"
+		},
+		{
+			"tic": 181,
+			"type": "chat",
+			"pid": 4,
+			"message": "VDD"
+		},
+		{
+			"tic": 228,
+			"type": "chat",
+			"pid": 4,
+			"message": "MAS VO ARRUMAR"
+		},
+		{
+			"tic": 3656,
+			"type": "chat",
+			"pid": 1,
+			"message": "REU PISCANDO RED"
+		},
+		{
+			"tic": 3881,
+			"type": "chat",
+			"pid": 0,
+			"message": "REU TA PIS CANDO KKKK"
+		},
+		{
+			"tic": 4008,
+			"type": "chat",
+			"pid": 1,
+			"message": "LA ELE"
+		},
+		{
+			"tic": 4125,
+			"type": "chat",
+			"pid": 4,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 4841,
+			"type": "chat",
+			"pid": 4,
+			"message": "CARACA"
+		},
+		{
+			"tic": 7347,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 7437,
+			"type": "chat",
+			"pid": 2,
+			"message": "MAL"
+		},
+		{
+			"tic": 7507,
+			"type": "chat",
+			"pid": 0,
+			"message": "OK"
+		},
+		{
+			"tic": 9132,
+			"type": "chat",
+			"pid": 0,
+			"message": "KK"
+		},
+		{
+			"tic": 9634,
+			"type": "chat",
+			"pid": 4,
+			"message": "OPS"
+		},
+		{
+			"tic": 9681,
+			"type": "chat",
+			"pid": 4,
+			"message": "NEM VIU"
+		},
+		{
+			"tic": 9728,
+			"type": "chat",
+			"pid": 4,
+			"message": "NEM VU"
+		},
+		{
+			"tic": 10400,
+			"type": "chat",
+			"pid": 1,
+			"message": "KRL Q LAG "
+		},
+		{
+			"tic": 10588,
+			"type": "chat",
+			"pid": 1,
+			"message": "VCS N TAO COM LAG N?"
+		},
+		{
+			"tic": 10688,
+			"type": "chat",
+			"pid": 0,
+			"message": "VINGANCE"
+		},
+		{
+			"tic": 10785,
+			"type": "chat",
+			"pid": 4,
+			"message": "AQ TA LISO"
+		},
+		{
+			"tic": 11216,
+			"type": "chat",
+			"pid": 1,
+			"message": "TO TANKANDO O LAG DA GALERA"
+		},
+		{
+			"tic": 11304,
+			"type": "chat",
+			"pid": 1,
+			"message": "SAD"
+		},
+		{
+			"tic": 11689,
+			"type": "chat",
+			"pid": 1,
+			"message": "TO DE RELAY"
+		},
+		{
+			"tic": 11728,
+			"type": "chat",
+			"pid": 1,
+			"message": "RELARD"
+		},
+		{
+			"tic": 16355,
+			"type": "chat",
+			"pid": 4,
+			"message": "FODA"
+		},
+		{
+			"tic": 16479,
+			"type": "chat",
+			"pid": 1,
+			"message": "NEXT"
+		},
+		{
+			"tic": 16585,
+			"type": "chat",
+			"pid": 4,
+			"message": "EH N DEU RAFAB KKKKK"
+		},
+		{
+			"tic": 16752,
+			"type": "chat",
+			"pid": 2,
+			"message": ":D"
+		},
+		{
+			"tic": 16832,
+			"type": "chat",
+			"pid": 1,
+			"message": "ZE FEZ 10"
+		}
+	],
+	"Obituaries": []
+}

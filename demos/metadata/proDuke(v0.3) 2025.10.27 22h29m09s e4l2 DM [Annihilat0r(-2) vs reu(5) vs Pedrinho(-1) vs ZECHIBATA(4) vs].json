@@ -1,0 +1,95 @@
+{
+	"Id": "4d4c00956478bc977db96430ee3a571a320c0b6afa32d0eb95bbc7ac8ca58efa",
+	"Name": "proDuke(v0.3) 2025.10.27 22h29m09s e4l2 DM [Annihilat0r(-2) vs reu(5) vs Pedrinho(-1) vs ZECHIBATA(4) vs].dmo",
+	"Inputs": 22252,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 3,
+	"Level": 1,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 4227858452,
+	"ScoreLimit": 19,
+	"TimeLimit": 6,
+	"ExtraLives": 0,
+	"NetFlagsA": 1,
+	"NetFlagsB": 0,
+	"NetFlagsC": 1,
+	"WeapFlags": 1,
+	"InvFlags": 0,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "Annihilat0r",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": -2,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 2,
+			"Color": 14,
+			"Spectator": 0,
+			"Score": 5,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "Pedrinho",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": -1,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 5,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 4,
+			"Winner": false
+		}
+	],
+	"Tics": 5563,
+	"StartDateTime": "2025-10-27 22:29:09",
+	"EndDateTime": "2025-10-27 22:32:42",
+	"Duration": "00:03:33",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 3743,
+			"type": "chat",
+			"pid": 3,
+			"message": "CARAI"
+		},
+		{
+			"tic": 3822,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 4109,
+			"type": "chat",
+			"pid": 0,
+			"message": "AFFF"
+		}
+	],
+	"Obituaries": []
+}

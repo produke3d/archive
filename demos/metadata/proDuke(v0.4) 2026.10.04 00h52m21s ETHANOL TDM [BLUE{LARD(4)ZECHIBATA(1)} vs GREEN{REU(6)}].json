@@ -1,0 +1,277 @@
+{
+	"Id": "8a1ee33839f61e2c8ea88cd7aeb4251f94ea995f2a170da6eb11b5a3d6eec76f",
+	"Name": "proDuke(v0.4) 2026.10.04 00h52m21s ETHANOL TDM [BLUE{LARD(4)ZECHIBATA(1)} vs GREEN{REU(6)}].dmo",
+	"Inputs": 35226,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 2,
+	"Map": "ETHANOL",
+	"MapCRC": 746546211,
+	"ScoreLimit": 10,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 208200700,
+	"NetFlagsB": 1,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 3,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 6,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 4,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		}
+	],
+	"Tics": 11742,
+	"StartDateTime": "2026-10-04 00:52:21",
+	"EndDateTime": "2026-10-04 00:59:52",
+	"Duration": "00:07:31",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 4345,
+			"type": "rts",
+			"pid": 1,
+			"message": "padero_4.rts:0xf406a988:8"
+		},
+		{
+			"tic": 4457,
+			"type": "rts",
+			"pid": 2,
+			"message": "padero_4.rts:0xf406a988:0"
+		},
+		{
+			"tic": 4502,
+			"type": "chat",
+			"pid": 1,
+			"message": "CARAIO"
+		},
+		{
+			"tic": 4550,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 4569,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKK"
+		},
+		{
+			"tic": 8417,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKK"
+		},
+		{
+			"tic": 8459,
+			"type": "chat",
+			"pid": 1,
+			"message": "COMO"
+		},
+		{
+			"tic": 11325,
+			"type": "chat",
+			"pid": 1,
+			"message": "ZE RED"
+		},
+		{
+			"tic": 11325,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH"
+		},
+		{
+			"tic": 11449,
+			"type": "chat",
+			"pid": 2,
+			"message": "LAG FODA"
+		},
+		{
+			"tic": 11576,
+			"type": "chat",
+			"pid": 1,
+			"message": "TRISTE"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 2038,
+			"pid": 0,
+			"kid": 1,
+			"type": 3,
+			"frozen": 0,
+			"sect": 332,
+			"x": -5365,
+			"y": 14040,
+			"z": -76257
+		},
+		{
+			"tic": 2391,
+			"pid": 2,
+			"kid": 0,
+			"type": 4,
+			"frozen": 0,
+			"sect": 292,
+			"x": -9037,
+			"y": 21797,
+			"z": 35679
+		},
+		{
+			"tic": 2771,
+			"pid": 0,
+			"kid": 1,
+			"type": 3,
+			"frozen": 0,
+			"sect": 344,
+			"x": -9957,
+			"y": 24219,
+			"z": 11103
+		},
+		{
+			"tic": 4418,
+			"pid": 1,
+			"kid": 0,
+			"type": 4,
+			"frozen": 0,
+			"sect": 27,
+			"x": 2395,
+			"y": 8027,
+			"z": -1039
+		},
+		{
+			"tic": 5103,
+			"pid": 2,
+			"kid": 0,
+			"type": 3,
+			"frozen": 0,
+			"sect": 118,
+			"x": 1452,
+			"y": 7512,
+			"z": -27136
+		},
+		{
+			"tic": 5459,
+			"pid": 2,
+			"kid": 0,
+			"type": 3,
+			"frozen": 0,
+			"sect": 341,
+			"x": -2205,
+			"y": 10533,
+			"z": 4076
+		},
+		{
+			"tic": 6380,
+			"pid": 0,
+			"kid": 1,
+			"type": 5,
+			"frozen": 0,
+			"sect": 233,
+			"x": 4474,
+			"y": 8818,
+			"z": -9795
+		},
+		{
+			"tic": 6821,
+			"pid": 0,
+			"kid": 1,
+			"type": 3,
+			"frozen": 0,
+			"sect": 76,
+			"x": 545,
+			"y": 4943,
+			"z": -10944
+		},
+		{
+			"tic": 7877,
+			"pid": 0,
+			"kid": 1,
+			"type": 6,
+			"frozen": 0,
+			"sect": 343,
+			"x": -1061,
+			"y": 6196,
+			"z": -1185
+		},
+		{
+			"tic": 8349,
+			"pid": 1,
+			"kid": 1,
+			"type": 6,
+			"frozen": 0,
+			"sect": 125,
+			"x": -3419,
+			"y": 9570,
+			"z": -13440
+		},
+		{
+			"tic": 8686,
+			"pid": 1,
+			"kid": 0,
+			"type": 3,
+			"frozen": 0,
+			"sect": 233,
+			"x": 3237,
+			"y": 12961,
+			"z": -496
+		},
+		{
+			"tic": 9375,
+			"pid": 0,
+			"kid": 2,
+			"type": 6,
+			"frozen": 0,
+			"sect": 267,
+			"x": 2779,
+			"y": 6912,
+			"z": -1160
+		},
+		{
+			"tic": 10559,
+			"pid": 1,
+			"kid": 0,
+			"type": 3,
+			"frozen": 0,
+			"sect": 98,
+			"x": -2216,
+			"y": 9380,
+			"z": -2962
+		}
+	]
+}

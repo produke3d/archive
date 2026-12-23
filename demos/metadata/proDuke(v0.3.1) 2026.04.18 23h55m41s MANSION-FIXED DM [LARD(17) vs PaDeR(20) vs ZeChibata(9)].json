@@ -1,0 +1,337 @@
+{
+	"Id": "d9171f43322959d6a365749d3e7320c4cf3c1d264e15bfe25fe174e1e767813b",
+	"Name": "proDuke(v0.3.1) 2026.04.18 23h55m41s MANSION-FIXED DM [LARD(17) vs PaDeR(20) vs ZeChibata(9)].dmo",
+	"Inputs": 81069,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 50172,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 17,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 2,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 9,
+			"Winner": false
+		}
+	],
+	"Tics": 27023,
+	"StartDateTime": "2026-04-18 23:55:41",
+	"EndDateTime": "2026-04-19 00:13:00",
+	"Duration": "00:17:19",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 4513,
+			"type": "macro",
+			"pid": 1,
+			"message": "LARD MEU PATO CUCUCU!!!"
+		},
+		{
+			"tic": 4538,
+			"type": "macro",
+			"pid": 1,
+			"message": "LARD MEU PATO CUCUCU!!!"
+		},
+		{
+			"tic": 4543,
+			"type": "macro",
+			"pid": 1,
+			"message": "LARD MEU PATO CUCUCU!!!"
+		},
+		{
+			"tic": 4547,
+			"type": "macro",
+			"pid": 1,
+			"message": "LARD MEU PATO CUCUCU!!!"
+		},
+		{
+			"tic": 4551,
+			"type": "macro",
+			"pid": 1,
+			"message": "LARD MEU PATO CUCUCU!!!"
+		},
+		{
+			"tic": 4556,
+			"type": "macro",
+			"pid": 1,
+			"message": "LARD MEU PATO CUCUCU!!!"
+		},
+		{
+			"tic": 4560,
+			"type": "macro",
+			"pid": 1,
+			"message": "LARD MEU PATO CUCUCU!!!"
+		},
+		{
+			"tic": 4564,
+			"type": "macro",
+			"pid": 1,
+			"message": "LARD MEU PATO CUCUCU!!!"
+		},
+		{
+			"tic": 4569,
+			"type": "macro",
+			"pid": 1,
+			"message": "LARD MEU PATO CUCUCU!!!"
+		},
+		{
+			"tic": 4573,
+			"type": "macro",
+			"pid": 1,
+			"message": "LARD MEU PATO CUCUCU!!!"
+		},
+		{
+			"tic": 4578,
+			"type": "macro",
+			"pid": 1,
+			"message": "LARD MEU PATO CUCUCU!!!"
+		},
+		{
+			"tic": 4582,
+			"type": "macro",
+			"pid": 1,
+			"message": "LARD MEU PATO CUCUCU!!!"
+		},
+		{
+			"tic": 4587,
+			"type": "macro",
+			"pid": 1,
+			"message": "LARD MEU PATO CUCUCU!!!"
+		},
+		{
+			"tic": 4590,
+			"type": "macro",
+			"pid": 1,
+			"message": "LARD MEU PATO CUCUCU!!!"
+		},
+		{
+			"tic": 5537,
+			"type": "chat",
+			"pid": 0,
+			"message": "PADER TA PERDENDO PRO ZE"
+		},
+		{
+			"tic": 5595,
+			"type": "chat",
+			"pid": 0,
+			"message": "CUCUCUCU"
+		},
+		{
+			"tic": 7806,
+			"type": "macro",
+			"pid": 1,
+			"message": "LARD MEU PATO CUCUCU!!!"
+		},
+		{
+			"tic": 7810,
+			"type": "macro",
+			"pid": 1,
+			"message": "LARD MEU PATO CUCUCU!!!"
+		},
+		{
+			"tic": 7814,
+			"type": "macro",
+			"pid": 1,
+			"message": "LARD MEU PATO CUCUCU!!!"
+		},
+		{
+			"tic": 7818,
+			"type": "macro",
+			"pid": 1,
+			"message": "LARD MEU PATO CUCUCU!!!"
+		},
+		{
+			"tic": 7822,
+			"type": "macro",
+			"pid": 1,
+			"message": "LARD MEU PATO CUCUCU!!!"
+		},
+		{
+			"tic": 7826,
+			"type": "macro",
+			"pid": 1,
+			"message": "LARD MEU PATO CUCUCU!!!"
+		},
+		{
+			"tic": 10816,
+			"type": "chat",
+			"pid": 1,
+			"message": "LARD PERDENDO PRO ZE"
+		},
+		{
+			"tic": 11598,
+			"type": "chat",
+			"pid": 0,
+			"message": "MODO ROX ATIVADO"
+		},
+		{
+			"tic": 15616,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 15693,
+			"type": "macro",
+			"pid": 2,
+			"message": "HAHHAHAAHAHAAHAHAHAHAHHAHAAAH!!!B"
+		},
+		{
+			"tic": 16929,
+			"type": "chat",
+			"pid": 0,
+			"message": "1 DE VIDA KKKK"
+		},
+		{
+			"tic": 21239,
+			"type": "chat",
+			"pid": 0,
+			"message": "HAULER"
+		},
+		{
+			"tic": 21393,
+			"type": "macro",
+			"pid": 1,
+			"message": "LARD MEU PATO CUCUCU!!!"
+		},
+		{
+			"tic": 21398,
+			"type": "macro",
+			"pid": 1,
+			"message": "LARD MEU PATO CUCUCU!!!"
+		},
+		{
+			"tic": 21402,
+			"type": "macro",
+			"pid": 1,
+			"message": "LARD MEU PATO CUCUCU!!!"
+		},
+		{
+			"tic": 21407,
+			"type": "macro",
+			"pid": 1,
+			"message": "LARD MEU PATO CUCUCU!!!"
+		},
+		{
+			"tic": 21411,
+			"type": "macro",
+			"pid": 1,
+			"message": "LARD MEU PATO CUCUCU!!!"
+		},
+		{
+			"tic": 21416,
+			"type": "macro",
+			"pid": 1,
+			"message": "LARD MEU PATO CUCUCU!!!"
+		},
+		{
+			"tic": 21420,
+			"type": "macro",
+			"pid": 1,
+			"message": "LARD MEU PATO CUCUCU!!!"
+		},
+		{
+			"tic": 21425,
+			"type": "macro",
+			"pid": 1,
+			"message": "LARD MEU PATO CUCUCU!!!"
+		},
+		{
+			"tic": 21429,
+			"type": "macro",
+			"pid": 1,
+			"message": "LARD MEU PATO CUCUCU!!!"
+		},
+		{
+			"tic": 21434,
+			"type": "macro",
+			"pid": 1,
+			"message": "LARD MEU PATO CUCUCU!!!"
+		},
+		{
+			"tic": 21438,
+			"type": "macro",
+			"pid": 1,
+			"message": "LARD MEU PATO CUCUCU!!!"
+		},
+		{
+			"tic": 21443,
+			"type": "macro",
+			"pid": 1,
+			"message": "LARD MEU PATO CUCUCU!!!"
+		},
+		{
+			"tic": 21454,
+			"type": "macro",
+			"pid": 1,
+			"message": "CUCUCU CUCUCU!!!!!!!!"
+		},
+		{
+			"tic": 21458,
+			"type": "macro",
+			"pid": 1,
+			"message": "CUCUCU CUCUCU!!!!!!!!"
+		},
+		{
+			"tic": 21463,
+			"type": "macro",
+			"pid": 1,
+			"message": "CUCUCU CUCUCU!!!!!!!!"
+		},
+		{
+			"tic": 21467,
+			"type": "macro",
+			"pid": 1,
+			"message": "CUCUCU CUCUCU!!!!!!!!"
+		},
+		{
+			"tic": 21471,
+			"type": "macro",
+			"pid": 1,
+			"message": "CUCUCU CUCUCU!!!!!!!!"
+		}
+	],
+	"Obituaries": []
+}

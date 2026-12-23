@@ -1,0 +1,147 @@
+{
+	"Id": "c70952194b3c46cfc8fc3526530148a983fdc28bb85c34e0a3eff4138a65c838",
+	"Name": "proDuke(v0.4) 2026.09.09 20h54m54s MANSION-FIXED DM [5080(0) vs PADER (0)].dmo",
+	"Inputs": 4499,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 58364,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "5080",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PADER ",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 2266,
+	"StartDateTime": "2026-09-09 20:54:54",
+	"EndDateTime": "2026-09-09 20:56:21",
+	"Duration": "00:01:27",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 121,
+			"type": "chat",
+			"pid": 0,
+			"message": "LAG?"
+		},
+		{
+			"tic": 402,
+			"type": "chat",
+			"pid": 1,
+			"message": "ESTOU COM HUB"
+		},
+		{
+			"tic": 532,
+			"type": "chat",
+			"pid": 1,
+			"message": "SERA Q MUDA "
+		},
+		{
+			"tic": 681,
+			"type": "chat",
+			"pid": 0,
+			"message": "HUB DO QUE?"
+		},
+		{
+			"tic": 989,
+			"type": "chat",
+			"pid": 1,
+			"message": "PRA REDE "
+		},
+		{
+			"tic": 1090,
+			"type": "chat",
+			"pid": 0,
+			"message": "HMMMMMM"
+		},
+		{
+			"tic": 1147,
+			"type": "chat",
+			"pid": 0,
+			"message": "TALVEZ"
+		},
+		{
+			"tic": 1422,
+			"type": "chat",
+			"pid": 1,
+			"message": "O CABO VAI NELE NO HUB"
+		},
+		{
+			"tic": 1541,
+			"type": "chat",
+			"pid": 1,
+			"message": "DO HUB PRA MEU PC"
+		},
+		{
+			"tic": 1706,
+			"type": "chat",
+			"pid": 0,
+			"message": "DEPENDE DESSE HUB AI"
+		},
+		{
+			"tic": 1789,
+			"type": "chat",
+			"pid": 0,
+			"message": "MANDA FOTO LA NO GRUPO"
+		},
+		{
+			"tic": 1886,
+			"type": "chat",
+			"pid": 0,
+			"message": "PERGUNTA PROS CARA"
+		},
+		{
+			"tic": 2023,
+			"type": "chat",
+			"pid": 0,
+			"message": "REU E ZE DEVEM MANJAR MAIS"
+		},
+		{
+			"tic": 2155,
+			"type": "chat",
+			"pid": 1,
+			"message": "VOU POR DIRETO PERA AI]"
+		},
+		{
+			"tic": 2187,
+			"type": "chat",
+			"pid": 1,
+			"message": ""
+		}
+	],
+	"Obituaries": []
+}

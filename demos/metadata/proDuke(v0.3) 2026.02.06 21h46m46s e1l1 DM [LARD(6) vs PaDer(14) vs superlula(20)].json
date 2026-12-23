@@ -1,0 +1,121 @@
+{
+	"Id": "03c11a17f0a09e955d2ef22da3afc0747e86e567847984f86ea587505671e154",
+	"Name": "proDuke(v0.3) 2026.02.06 21h46m46s e1l1 DM [LARD(6) vs PaDer(14) vs superlula(20)].dmo",
+	"Inputs": 87318,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARDBOZO",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 14,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "superlula",
+			"Type": 0,
+			"Team": 1,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		}
+	],
+	"Tics": 29183,
+	"StartDateTime": "2026-02-06 21:46:46",
+	"EndDateTime": "2026-02-06 22:05:28",
+	"Duration": "00:18:42",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 14364,
+			"type": "chat",
+			"pid": 2,
+			"message": ":D"
+		},
+		{
+			"tic": 16696,
+			"type": "chat",
+			"pid": 0,
+			"message": "Q MENTIRA"
+		},
+		{
+			"tic": 27295,
+			"type": "chat",
+			"pid": 1,
+			"message": "O ZE TA LA EM CIMA "
+		},
+		{
+			"tic": 27394,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKK"
+		},
+		{
+			"tic": 27446,
+			"type": "chat",
+			"pid": 1,
+			"message": "COM PIPE ESPERANDO"
+		},
+		{
+			"tic": 28524,
+			"type": "chat",
+			"pid": 2,
+			"message": "GG"
+		},
+		{
+			"tic": 28574,
+			"type": "chat",
+			"pid": 2,
+			"message": "EU ROX"
+		},
+		{
+			"tic": 28648,
+			"type": "chat",
+			"pid": 2,
+			"message": "PRODUKE SUX"
+		},
+		{
+			"tic": 28714,
+			"type": "chat",
+			"pid": 2,
+			"message": "HDUKE ROX"
+		}
+	],
+	"Obituaries": []
+}

@@ -1,0 +1,109 @@
+{
+	"Id": "e207b2ab506fd7648403b99b88d05e3ed839958524a80cc5ce8c60e6eb1f07ed",
+	"Name": "proDuke(v0.4) 2026.09.21 21h36m47s HFIOD2 TDM [RED{LARD(0)ZECHIBATA(0)} vs BROWN{REU(1)}].dmo",
+	"Inputs": 1458,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 2,
+	"Map": "HFIOD2",
+	"MapCRC": 3450001864,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 4,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 486,
+	"StartDateTime": "2026-09-21 21:36:47",
+	"EndDateTime": "2026-09-21 21:37:05",
+	"Duration": "00:00:18",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 195,
+			"type": "chat",
+			"pid": 1,
+			"message": "VAMO NAQUELE"
+		},
+		{
+			"tic": 238,
+			"type": "chat",
+			"pid": 1,
+			"message": "DOOMED"
+		},
+		{
+			"tic": 317,
+			"type": "chat",
+			"pid": 2,
+			"message": "BIRA"
+		},
+		{
+			"tic": 336,
+			"type": "chat",
+			"pid": 0,
+			"message": "POEM AER"
+		},
+		{
+			"tic": 354,
+			"type": "chat",
+			"pid": 2,
+			"message": "BORA"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 262,
+			"pid": 2,
+			"kid": 0,
+			"type": 4,
+			"frozen": 0,
+			"sect": 180,
+			"x": 6306,
+			"y": -9490,
+			"z": -8465
+		}
+	]
+}

@@ -1,0 +1,201 @@
+{
+	"Id": "802969e426857b98098a3b05fc353c8db178410f9089133dd5769eeca717aff9",
+	"Name": "proDuke(v0.3) 2026.01.29 21h58m51s mansion-fixed DM [PaDer(1) vs ZECHIBATA(2) vs Annihilat0r(2) vs LARD(2) vs reu(8)].dmo",
+	"Inputs": 26443,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "Annihilat0r",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		},
+		{
+			"Id": 4,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 5600,
+	"StartDateTime": "2026-01-29 21:58:51",
+	"EndDateTime": "2026-01-29 22:02:26",
+	"Duration": "00:03:35",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 1348,
+			"type": "chat",
+			"pid": 3,
+			"message": "HELL ENCOLHIDO"
+		},
+		{
+			"tic": 1396,
+			"type": "chat",
+			"pid": 3,
+			"message": "NA PIUSCINA"
+		},
+		{
+			"tic": 1429,
+			"type": "chat",
+			"pid": 3,
+			"message": "PEGA ELE"
+		},
+		{
+			"tic": 2222,
+			"type": "chat",
+			"pid": 3,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 2334,
+			"type": "chat",
+			"pid": 4,
+			"message": "KKK TRISTE"
+		},
+		{
+			"tic": 3674,
+			"type": "chat",
+			"pid": 3,
+			"message": "CADE O CACETINHO MAN"
+		},
+		{
+			"tic": 4155,
+			"type": "chat",
+			"pid": 4,
+			"message": "OXE"
+		},
+		{
+			"tic": 4235,
+			"type": "chat",
+			"pid": 3,
+			"message": "UEH"
+		},
+		{
+			"tic": 4641,
+			"type": "chat",
+			"pid": 3,
+			"message": "ELE CAIU?"
+		},
+		{
+			"tic": 4801,
+			"type": "chat",
+			"pid": 1,
+			"message": "ELE SAIU MESMO"
+		},
+		{
+			"tic": 4835,
+			"type": "chat",
+			"pid": 4,
+			"message": "NAO"
+		},
+		{
+			"tic": 4863,
+			"type": "chat",
+			"pid": 2,
+			"message": "O QUE ACONTECEU"
+		},
+		{
+			"tic": 4865,
+			"type": "chat",
+			"pid": 4,
+			"message": "ELE SAIU"
+		},
+		{
+			"tic": 4942,
+			"type": "chat",
+			"pid": 4,
+			"message": "TA LA FALANDO NAO SEI OQ"
+		},
+		{
+			"tic": 4971,
+			"type": "chat",
+			"pid": 4,
+			"message": "NO NN"
+		},
+		{
+			"tic": 5123,
+			"type": "chat",
+			"pid": 1,
+			"message": "FALANDO Q NAO FUNCIONOU PARA E"
+		},
+		{
+			"tic": 5151,
+			"type": "chat",
+			"pid": 1,
+			"message": "ELE"
+		},
+		{
+			"tic": 5239,
+			"type": "chat",
+			"pid": 3,
+			"message": "UEH"
+		},
+		{
+			"tic": 5366,
+			"type": "chat",
+			"pid": 3,
+			"message": "GO LA PEGAR ELE"
+		}
+	],
+	"Obituaries": []
+}

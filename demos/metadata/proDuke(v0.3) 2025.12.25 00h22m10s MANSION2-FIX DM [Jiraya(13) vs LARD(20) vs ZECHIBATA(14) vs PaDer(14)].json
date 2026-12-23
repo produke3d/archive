@@ -1,0 +1,191 @@
+{
+	"Id": "ba61bf363a63bb1972dd55ad7193d4eec88784925c83962bd2ebf92f8beebd8a",
+	"Name": "proDuke(v0.3) 2025.12.25 00h22m10s MANSION2-FIX DM [Jiraya(13) vs LARD(20) vs ZECHIBATA(14) vs PaDer(14)].dmo",
+	"Inputs": 84616,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "MANSION2-FIX",
+	"MapCRC": 2858509641,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "Jiraya",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 13,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 14,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 14,
+			"Winner": false
+		}
+	],
+	"Tics": 21154,
+	"StartDateTime": "2025-12-25 00:22:10",
+	"EndDateTime": "2025-12-25 00:35:43",
+	"Duration": "00:13:33",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 1783,
+			"type": "chat",
+			"pid": 0,
+			"message": "KK"
+		},
+		{
+			"tic": 10937,
+			"type": "chat",
+			"pid": 0,
+			"message": "EITA"
+		},
+		{
+			"tic": 13225,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 13230,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 13235,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 16331,
+			"type": "macro",
+			"pid": 3,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHà?"
+		},
+		{
+			"tic": 16352,
+			"type": "macro",
+			"pid": 3,
+			"message": "SE LASCOUUUUU KKKKKKKK"
+		},
+		{
+			"tic": 16358,
+			"type": "macro",
+			"pid": 3,
+			"message": "SE LASCOUUUUU KKKKKKKK"
+		},
+		{
+			"tic": 16364,
+			"type": "macro",
+			"pid": 3,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 18253,
+			"type": "macro",
+			"pid": 3,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHRG"
+		},
+		{
+			"tic": 18258,
+			"type": "macro",
+			"pid": 3,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH_G"
+		},
+		{
+			"tic": 18271,
+			"type": "macro",
+			"pid": 3,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 18278,
+			"type": "macro",
+			"pid": 3,
+			"message": "SE LASCOUUUUU KKKKKKKK"
+		},
+		{
+			"tic": 18284,
+			"type": "macro",
+			"pid": 3,
+			"message": "SE LASCOUUUUU KKKKKKKK"
+		},
+		{
+			"tic": 20785,
+			"type": "chat",
+			"pid": 1,
+			"message": "GG"
+		},
+		{
+			"tic": 20795,
+			"type": "chat",
+			"pid": 3,
+			"message": ""
+		},
+		{
+			"tic": 20804,
+			"type": "chat",
+			"pid": 0,
+			"message": "GG"
+		},
+		{
+			"tic": 20821,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKK"
+		},
+		{
+			"tic": 20990,
+			"type": "chat",
+			"pid": 2,
+			"message": "BOA"
+		}
+	],
+	"Obituaries": []
+}

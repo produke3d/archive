@@ -1,0 +1,179 @@
+{
+	"Id": "a2c5c05f48693383168728301c29b75163ae31cd238248034a3311d907de2a75",
+	"Name": "proDuke(v0.3) 2026.03.09 21h24m20s e4l2 DM [Riki-Oh(5) vs REU(20) vs ZeChibata(9) vs lard(8)].dmo",
+	"Inputs": 88468,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 3,
+	"Level": 1,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2286715019,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 10544124,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "Riki-Oh",
+			"Type": 0,
+			"Team": 1,
+			"Color": 16,
+			"Spectator": 0,
+			"Score": 5,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 2,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 9,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "lard",
+			"Type": 0,
+			"Team": 3,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 8,
+			"Winner": false
+		}
+	],
+	"Tics": 22117,
+	"StartDateTime": "2026-03-09 21:24:20",
+	"EndDateTime": "2026-03-09 21:38:30",
+	"Duration": "00:14:10",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 261,
+			"type": "chat",
+			"pid": 0,
+			"message": "YOU GUYS PLAY GTS-2?"
+		},
+		{
+			"tic": 437,
+			"type": "chat",
+			"pid": 2,
+			"message": "GTA?"
+		},
+		{
+			"tic": 653,
+			"type": "chat",
+			"pid": 1,
+			"message": "WE CAN PLAY THAT NEXT"
+		},
+		{
+			"tic": 678,
+			"type": "chat",
+			"pid": 0,
+			"message": "GTS-2, DUKE MAP"
+		},
+		{
+			"tic": 864,
+			"type": "chat",
+			"pid": 2,
+			"message": "OH YES"
+		},
+		{
+			"tic": 4762,
+			"type": "chat",
+			"pid": 1,
+			"message": "\\CARAI KKK"
+		},
+		{
+			"tic": 5068,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKK QUASE"
+		},
+		{
+			"tic": 5149,
+			"type": "chat",
+			"pid": 2,
+			"message": "SIM QUASE"
+		},
+		{
+			"tic": 6831,
+			"type": "chat",
+			"pid": 1,
+			"message": "KLKKKKK"
+		},
+		{
+			"tic": 6918,
+			"type": "macro",
+			"pid": 3,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 6953,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKK  KRL"
+		},
+		{
+			"tic": 18942,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKKKK"
+		},
+		{
+			"tic": 20252,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKK SAFDADO"
+		},
+		{
+			"tic": 20457,
+			"type": "chat",
+			"pid": 2,
+			"message": "KK AO MENOS UMA EU"
+		},
+		{
+			"tic": 20502,
+			"type": "chat",
+			"pid": 2,
+			"message": "FACO"
+		},
+		{
+			"tic": 20587,
+			"type": "chat",
+			"pid": 2,
+			"message": "EH TIPO PETELECO"
+		},
+		{
+			"tic": 20634,
+			"type": "chat",
+			"pid": 2,
+			"message": "NA ORELHA"
+		}
+	],
+	"Obituaries": []
+}

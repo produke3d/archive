@@ -1,0 +1,263 @@
+{
+	"Id": "2830632b4de0f1f6db43d01c30452b55dbeed52a99682f9f578278ea5987506a",
+	"Name": "proDuke(v0.3.1) 2026.07.07 22h03m05s tdmctf_hollywood TDM [BLUE{LAAARDE(10)PaDeRO(10)} vs RED{ZECHIBATA(7)reu(10)}].dmo",
+	"Inputs": 107553,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 3,
+	"Mode": 2,
+	"Map": "TDMCTF_HOLLYWOOD",
+	"MapCRC": 3996642091,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 2638844,
+	"NetFlagsB": 0,
+	"NetFlagsC": 1,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 3,
+			"Spectator": 0,
+			"Score": 7,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LAAARDE",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 10,
+			"Winner": true
+		},
+		{
+			"Id": 2,
+			"Name": "PaDeRO",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 10,
+			"Winner": true
+		},
+		{
+			"Id": 3,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 10,
+			"Winner": false
+		}
+	],
+	"Tics": 26923,
+	"StartDateTime": "2026-07-07 22:03:05",
+	"EndDateTime": "2026-07-07 22:20:20",
+	"Duration": "00:17:15",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 87,
+			"type": "chat",
+			"pid": 0,
+			"message": "BOA"
+		},
+		{
+			"tic": 8080,
+			"type": "chat",
+			"pid": 0,
+			"message": "DEIXA EU SER FELIZ"
+		},
+		{
+			"tic": 8130,
+			"type": "chat",
+			"pid": 0,
+			"message": "UMA VEZ NA VIDA"
+		},
+		{
+			"tic": 8156,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKK"
+		},
+		{
+			"tic": 15804,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHPE"
+		},
+		{
+			"tic": 17744,
+			"type": "chat",
+			"pid": 1,
+			"message": "A NAO"
+		},
+		{
+			"tic": 17760,
+			"type": "chat",
+			"pid": 3,
+			"message": "KKKKKKK"
+		},
+		{
+			"tic": 17801,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKKKKKKK"
+		},
+		{
+			"tic": 17937,
+			"type": "chat",
+			"pid": 1,
+			"message": "POOOOOH PARA"
+		},
+		{
+			"tic": 17975,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 18792,
+			"type": "macro",
+			"pid": 0,
+			"message": "CHEETAH: Essa fase nao!! Vou quI"
+		},
+		{
+			"tic": 18835,
+			"type": "macro",
+			"pid": 0,
+			"message": "ZECHIBATA: E tooooome chibata!"
+		},
+		{
+			"tic": 18997,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR: Po parahh! Deixa O"
+		},
+		{
+			"tic": 20369,
+			"type": "chat",
+			"pid": 0,
+			"message": "BOA"
+		},
+		{
+			"tic": 22133,
+			"type": "chat",
+			"pid": 0,
+			"message": "CARAI 18 A 18"
+		},
+		{
+			"tic": 22190,
+			"type": "chat",
+			"pid": 0,
+			"message": "LIGUEI A FRAGBAR"
+		},
+		{
+			"tic": 25752,
+			"type": "chat",
+			"pid": 3,
+			"message": "SUX"
+		},
+		{
+			"tic": 26054,
+			"type": "chat",
+			"pid": 3,
+			"message": "KKKK GG"
+		},
+		{
+			"tic": 26066,
+			"type": "chat",
+			"pid": 1,
+			"message": "KRL"
+		},
+		{
+			"tic": 26095,
+			"type": "chat",
+			"pid": 1,
+			"message": "GG"
+		},
+		{
+			"tic": 26103,
+			"type": "chat",
+			"pid": 0,
+			"message": "PRONTO"
+		},
+		{
+			"tic": 26130,
+			"type": "chat",
+			"pid": 3,
+			"message": "FODA"
+		},
+		{
+			"tic": 26161,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 26247,
+			"type": "chat",
+			"pid": 0,
+			"message": "PADERO DORMIRA COMO ANJO"
+		},
+		{
+			"tic": 26346,
+			"type": "chat",
+			"pid": 0,
+			"message": "E POR AQUI TANTO FAZ MESMO"
+		},
+		{
+			"tic": 26376,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKK"
+		},
+		{
+			"tic": 26409,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKK"
+		},
+		{
+			"tic": 26514,
+			"type": "chat",
+			"pid": 3,
+			"message": "JOGAO PESSOAL VLW"
+		},
+		{
+			"tic": 26609,
+			"type": "chat",
+			"pid": 0,
+			"message": "CANSED"
+		},
+		{
+			"tic": 26635,
+			"type": "chat",
+			"pid": 1,
+			"message": "GG D MAIS"
+		},
+		{
+			"tic": 26674,
+			"type": "chat",
+			"pid": 2,
+			"message": "BALEU"
+		}
+	],
+	"Obituaries": []
+}

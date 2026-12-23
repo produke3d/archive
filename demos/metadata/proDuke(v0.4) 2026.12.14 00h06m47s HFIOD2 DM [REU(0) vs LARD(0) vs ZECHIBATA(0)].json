@@ -1,0 +1,85 @@
+{
+	"Id": "a951207bf4e25822e975f26f65b0a5c6875e7e022fc1db0e560ba5085d12aa56",
+	"Name": "proDuke(v0.4) 2026.12.14 00h06m47s HFIOD2 DM [REU(0) vs LARD(0) vs ZECHIBATA(0)].dmo",
+	"Inputs": 903,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 1,
+	"Mode": 0,
+	"Map": "HFIOD2",
+	"MapCRC": 3704144697,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 33788,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 8,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 16,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 301,
+	"StartDateTime": "2026-12-14 00:06:47",
+	"EndDateTime": "2026-12-14 00:06:58",
+	"Duration": "00:00:11",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 117,
+			"type": "chat",
+			"pid": 1,
+			"message": "TO SEM MAPA NA PASTA"
+		},
+		{
+			"tic": 202,
+			"type": "chat",
+			"pid": 1,
+			"message": "TA UMA BAGUNCA AQUI"
+		},
+		{
+			"tic": 249,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKK"
+		}
+	],
+	"Obituaries": []
+}

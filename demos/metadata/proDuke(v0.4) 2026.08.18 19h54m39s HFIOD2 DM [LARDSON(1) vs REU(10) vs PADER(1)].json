@@ -1,0 +1,348 @@
+{
+	"Id": "9f1b98a6b6a595057b13d0b719f736f8f87f5ed30ab4faad90b377f3070074e2",
+	"Name": "proDuke(v0.4) 2026.08.18 19h54m39s HFIOD2 DM [LARDSON(1) vs REU(10) vs PADER(1)].dmo",
+	"Inputs": 10915,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 3,
+	"Mode": 0,
+	"Map": "HFIOD2",
+	"MapCRC": 3450001864,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARDSON",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 10,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "PADER",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		}
+	],
+	"Tics": 3663,
+	"StartDateTime": "2026-08-18 19:54:39",
+	"EndDateTime": "2026-08-18 19:56:59",
+	"Duration": "00:02:20",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 78,
+			"type": "chat",
+			"pid": 1,
+			"message": "SAIDERA"
+		},
+		{
+			"tic": 113,
+			"type": "chat",
+			"pid": 1,
+			"message": "VO TER Q SAIR"
+		},
+		{
+			"tic": 292,
+			"type": "chat",
+			"pid": 0,
+			"message": "OK"
+		},
+		{
+			"tic": 1108,
+			"type": "chat",
+			"pid": 2,
+			"message": " CARA ESSA IOD EU N GOSTO"
+		},
+		{
+			"tic": 1258,
+			"type": "chat",
+			"pid": 1,
+			"message": "PQ PADER"
+		},
+		{
+			"tic": 1287,
+			"type": "chat",
+			"pid": 2,
+			"message": "PORQ EU ESTRANHO KKKKK "
+		},
+		{
+			"tic": 1305,
+			"type": "chat",
+			"pid": 1,
+			"message": "MELHOR EM TUDO"
+		},
+		{
+			"tic": 1441,
+			"type": "chat",
+			"pid": 1,
+			"message": "TUI Q EH BUGADO KKKKK"
+		},
+		{
+			"tic": 1509,
+			"type": "chat",
+			"pid": 1,
+			"message": "ITENS SAO IGUAIS"
+		},
+		{
+			"tic": 1606,
+			"type": "chat",
+			"pid": 2,
+			"message": "E IGUAL EU SEI MAS FICO PERDID"
+		},
+		{
+			"tic": 1649,
+			"type": "chat",
+			"pid": 1,
+			"message": "OBOM, QUASE"
+		},
+		{
+			"tic": 1745,
+			"type": "chat",
+			"pid": 2,
+			"message": "ACHO Q A COR"
+		},
+		{
+			"tic": 1839,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAS EH IGUAL"
+		},
+		{
+			"tic": 1870,
+			"type": "chat",
+			"pid": 1,
+			"message": "CARALHO PADER"
+		},
+		{
+			"tic": 1923,
+			"type": "chat",
+			"pid": 1,
+			"message": "COMO KKKKKKK"
+		},
+		{
+			"tic": 1944,
+			"type": "chat",
+			"pid": 0,
+			"message": "COMO Q FICA PERDIDO"
+		},
+		{
+			"tic": 2153,
+			"type": "chat",
+			"pid": 2,
+			"message": "EU SEI MAS N ME ACHYO NELA "
+		},
+		{
+			"tic": 3177,
+			"type": "chat",
+			"pid": 0,
+			"message": "PARADO MAN?"
+		},
+		{
+			"tic": 3385,
+			"type": "chat",
+			"pid": 1,
+			"message": "BOM"
+		},
+		{
+			"tic": 3404,
+			"type": "chat",
+			"pid": 1,
+			"message": "GG"
+		},
+		{
+			"tic": 3538,
+			"type": "chat",
+			"pid": 0,
+			"message": "SAD"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 134,
+			"pid": 1,
+			"kid": 2,
+			"type": 3,
+			"frozen": 0,
+			"sect": 9,
+			"x": 5405,
+			"y": -5894,
+			"z": -45568
+		},
+		{
+			"tic": 208,
+			"pid": 2,
+			"kid": 1,
+			"type": 3,
+			"frozen": 0,
+			"sect": 440,
+			"x": 9631,
+			"y": -3489,
+			"z": -41147
+		},
+		{
+			"tic": 236,
+			"pid": 0,
+			"kid": 1,
+			"type": 3,
+			"frozen": 0,
+			"sect": 396,
+			"x": 12635,
+			"y": -604,
+			"z": -48865
+		},
+		{
+			"tic": 553,
+			"pid": 2,
+			"kid": 1,
+			"type": 3,
+			"frozen": 0,
+			"sect": 220,
+			"x": 4298,
+			"y": -4890,
+			"z": -33958
+		},
+		{
+			"tic": 648,
+			"pid": 2,
+			"kid": 1,
+			"type": 3,
+			"frozen": 0,
+			"sect": 369,
+			"x": 2157,
+			"y": 5690,
+			"z": -9728
+		},
+		{
+			"tic": 732,
+			"pid": 0,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 551,
+			"x": 2084,
+			"y": 3749,
+			"z": -9335
+		},
+		{
+			"tic": 732,
+			"pid": 1,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 533,
+			"x": 2120,
+			"y": 4170,
+			"z": -9378
+		},
+		{
+			"tic": 866,
+			"pid": 1,
+			"kid": 0,
+			"type": 2,
+			"frozen": 0,
+			"sect": 386,
+			"x": -1731,
+			"y": -8357,
+			"z": -9377
+		},
+		{
+			"tic": 920,
+			"pid": 2,
+			"kid": 1,
+			"type": 2,
+			"frozen": 0,
+			"sect": 329,
+			"x": 13173,
+			"y": -9177,
+			"z": -33909
+		},
+		{
+			"tic": 1051,
+			"pid": 0,
+			"kid": 1,
+			"type": 3,
+			"frozen": 0,
+			"sect": 549,
+			"x": 4905,
+			"y": 4039,
+			"z": -9468
+		},
+		{
+			"tic": 2170,
+			"pid": 0,
+			"kid": 1,
+			"type": 3,
+			"frozen": 0,
+			"sect": 590,
+			"x": 11867,
+			"y": -12002,
+			"z": -23011
+		},
+		{
+			"tic": 2371,
+			"pid": 2,
+			"kid": 1,
+			"type": 3,
+			"frozen": 0,
+			"sect": 394,
+			"x": 8958,
+			"y": -7003,
+			"z": -36254
+		},
+		{
+			"tic": 2539,
+			"pid": 2,
+			"kid": 1,
+			"type": 5,
+			"frozen": 0,
+			"sect": 422,
+			"x": -3676,
+			"y": 1361,
+			"z": -12352
+		},
+		{
+			"tic": 2970,
+			"pid": 0,
+			"kid": 1,
+			"type": 5,
+			"frozen": 0,
+			"sect": 82,
+			"x": 2662,
+			"y": 1201,
+			"z": -9392
+		}
+	]
+}

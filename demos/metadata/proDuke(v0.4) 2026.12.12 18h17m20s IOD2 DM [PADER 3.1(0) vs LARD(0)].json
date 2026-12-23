@@ -1,0 +1,63 @@
+{
+	"Id": "c401409e0406af1de2948521339c8233c976f8f627bf4d041da3a6a37b5e5ab3",
+	"Name": "proDuke(v0.4) 2026.12.12 18h17m20s IOD2 DM [PADER 3.1(0) vs LARD(0)].dmo",
+	"Inputs": 597,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 1,
+	"Mode": 0,
+	"Map": "IOD2",
+	"MapCRC": 2973208575,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 33788,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PADER 3.1",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 16,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 322,
+	"StartDateTime": "2026-12-12 18:17:20",
+	"EndDateTime": "2026-12-12 18:17:32",
+	"Duration": "00:00:12",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 63,
+			"type": "chat",
+			"pid": 0,
+			"message": "TILKES"
+		}
+	],
+	"Obituaries": []
+}

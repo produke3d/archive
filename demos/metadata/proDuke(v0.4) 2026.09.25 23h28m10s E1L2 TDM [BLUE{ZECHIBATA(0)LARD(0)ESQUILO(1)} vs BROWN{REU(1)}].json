@@ -1,0 +1,172 @@
+{
+	"Id": "76f289a9a368174e7bd25f098c2d9e3316103f75bd2c445503c2a4301e102ad3",
+	"Name": "proDuke(v0.4) 2026.09.25 23h28m10s E1L2 TDM [BLUE{ZECHIBATA(0)LARD(0)ESQUILO(1)} vs BROWN{REU(1)}].dmo",
+	"Inputs": 17220,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 1,
+	"Skill": 2,
+	"Mode": 2,
+	"Map": null,
+	"MapCRC": 2725301659,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 6292476,
+	"NetFlagsB": 1,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 4,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "ESQUILO",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		}
+	],
+	"Tics": 4305,
+	"StartDateTime": "2026-09-25 23:28:10",
+	"EndDateTime": "2026-09-25 23:30:55",
+	"Duration": "00:02:45",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 170,
+			"type": "chat",
+			"pid": 1,
+			"message": "ATAQUEMOS O MARROM"
+		},
+		{
+			"tic": 2311,
+			"type": "chat",
+			"pid": 2,
+			"message": "CARALHO"
+		},
+		{
+			"tic": 2458,
+			"type": "chat",
+			"pid": 2,
+			"message": "RAFAEL BARRIENTO"
+		},
+		{
+			"tic": 2518,
+			"type": "chat",
+			"pid": 2,
+			"message": "PRIMEIRA KILL"
+		},
+		{
+			"tic": 2568,
+			"type": "chat",
+			"pid": 2,
+			"message": "LOGO O REU"
+		},
+		{
+			"tic": 2655,
+			"type": "chat",
+			"pid": 1,
+			"message": "EITA"
+		},
+		{
+			"tic": 3654,
+			"type": "chat",
+			"pid": 2,
+			"message": "VACILEI"
+		},
+		{
+			"tic": 3736,
+			"type": "chat",
+			"pid": 2,
+			"message": "TARGET NAMES LIGADO"
+		},
+		{
+			"tic": 3805,
+			"type": "chat",
+			"pid": 2,
+			"message": "VOU DESLIGAR"
+		},
+		{
+			"tic": 3843,
+			"type": "chat",
+			"pid": 2,
+			"message": "BLZ/"
+		},
+		{
+			"tic": 3885,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKK"
+		},
+		{
+			"tic": 3985,
+			"type": "chat",
+			"pid": 1,
+			"message": "TD BEN"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 2114,
+			"pid": 2,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 140,
+			"x": -10149,
+			"y": 27809,
+			"z": -43169
+		},
+		{
+			"tic": 2197,
+			"pid": 0,
+			"kid": 3,
+			"type": 5,
+			"frozen": 0,
+			"sect": 139,
+			"x": -10149,
+			"y": 28525,
+			"z": -50176
+		}
+	]
+}

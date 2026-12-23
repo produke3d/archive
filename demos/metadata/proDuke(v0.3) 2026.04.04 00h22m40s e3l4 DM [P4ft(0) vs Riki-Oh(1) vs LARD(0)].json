@@ -1,0 +1,181 @@
+{
+	"Id": "b9860235477664f8baf0e317cda0f5577e37d33b70f75503d37724f78d2a9f5b",
+	"Name": "proDuke(v0.3) 2026.04.04 00h22m40s e3l4 DM [P4ft(0) vs Riki-Oh(1) vs LARD(0)].dmo",
+	"Inputs": 12021,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 2,
+	"Level": 3,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 84795113,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 33276,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "P4ft",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "Riki-Oh",
+			"Type": 0,
+			"Team": 1,
+			"Color": 16,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 4007,
+	"StartDateTime": "2026-04-04 00:22:40",
+	"EndDateTime": "2026-04-04 00:25:14",
+	"Duration": "00:02:34",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 113,
+			"type": "chat",
+			"pid": 2,
+			"message": "COME OUT HERE"
+		},
+		{
+			"tic": 236,
+			"type": "chat",
+			"pid": 1,
+			"message": "BUT I DONT KNOW HOW TO PERFORM"
+		},
+		{
+			"tic": 313,
+			"type": "chat",
+			"pid": 1,
+			"message": "TEM"
+		},
+		{
+			"tic": 511,
+			"type": "chat",
+			"pid": 2,
+			"message": "LET ME SHOW TWO EASY"
+		},
+		{
+			"tic": 542,
+			"type": "chat",
+			"pid": 2,
+			"message": "ONES"
+		},
+		{
+			"tic": 629,
+			"type": "chat",
+			"pid": 0,
+			"message": "SPAM JUMP AND HOLD CROUCH"
+		},
+		{
+			"tic": 1120,
+			"type": "chat",
+			"pid": 2,
+			"message": "THERE IS ANOTHER ONE HERE"
+		},
+		{
+			"tic": 1663,
+			"type": "chat",
+			"pid": 2,
+			"message": "COME HERE"
+		},
+		{
+			"tic": 1867,
+			"type": "chat",
+			"pid": 2,
+			"message": "BY THE ELEVATORS"
+		},
+		{
+			"tic": 2416,
+			"type": "chat",
+			"pid": 2,
+			"message": "COME DOWN HERE"
+		},
+		{
+			"tic": 2554,
+			"type": "chat",
+			"pid": 2,
+			"message": "TO THE ELEVATORS"
+		},
+		{
+			"tic": 2616,
+			"type": "chat",
+			"pid": 0,
+			"message": "BETTER BIND CROUCH ON Q"
+		},
+		{
+			"tic": 2890,
+			"type": "chat",
+			"pid": 0,
+			"message": "EASY TO PERFORM WARPS"
+		},
+		{
+			"tic": 3041,
+			"type": "chat",
+			"pid": 2,
+			"message": "JUST GO FOWARDS"
+		},
+		{
+			"tic": 3100,
+			"type": "chat",
+			"pid": 2,
+			"message": "AND JUMP"
+		},
+		{
+			"tic": 3200,
+			"type": "chat",
+			"pid": 2,
+			"message": "LIKE HARY POTTER"
+		},
+		{
+			"tic": 3269,
+			"type": "chat",
+			"pid": 2,
+			"message": "ON THAT WALL"
+		},
+		{
+			"tic": 3592,
+			"type": "chat",
+			"pid": 2,
+			"message": "LET ME PUT ON COOP SO U"
+		},
+		{
+			"tic": 3674,
+			"type": "chat",
+			"pid": 2,
+			"message": "CAN SEE MY SCREEN"
+		}
+	],
+	"Obituaries": []
+}

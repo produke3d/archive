@@ -1,0 +1,123 @@
+{
+	"Id": "ca0369fdd50820f4fe0c2a06d717e00530bb273af921908553b0676ba0277c63",
+	"Name": "proDuke(v0.3) 2026.04.03 00h42m23s MANSION2 DM [LARD(0) vs ZECHIBATA(0) vs Annihilat0r(0) vs PaDeRo_MaN(0) vs reu(0)].dmo",
+	"Inputs": 2495,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MANSION2",
+	"MapCRC": 1678880359,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 508,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "Annihilat0r",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "PaDeRo_MaN",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 4,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 499,
+	"StartDateTime": "2026-04-03 00:42:23",
+	"EndDateTime": "2026-04-03 00:42:42",
+	"Duration": "00:00:19",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 112,
+			"type": "chat",
+			"pid": 2,
+			"message": "EITA"
+		},
+		{
+			"tic": 221,
+			"type": "chat",
+			"pid": 4,
+			"message": "PIOROU KJKKK"
+		},
+		{
+			"tic": 254,
+			"type": "chat",
+			"pid": 1,
+			"message": "ANNI SEM APAS"
+		},
+		{
+			"tic": 287,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 377,
+			"type": "chat",
+			"pid": 4,
+			"message": "E O MEU DIFERENTE"
+		},
+		{
+			"tic": 411,
+			"type": "chat",
+			"pid": 1,
+			"message": "ANNI 0 MAPAS"
+		}
+	],
+	"Obituaries": []
+}

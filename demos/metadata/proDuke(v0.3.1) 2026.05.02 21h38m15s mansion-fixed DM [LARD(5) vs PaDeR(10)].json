@@ -1,0 +1,171 @@
+{
+	"Id": "b9a3f31d7f14699e34a79a1d0de9060c7569b30b7dea01824e87558c360c90d8",
+	"Name": "proDuke(v0.3.1) 2026.05.02 21h38m15s mansion-fixed DM [LARD(5) vs PaDeR(10)].dmo",
+	"Inputs": 38246,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 10,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 6292476,
+	"NetFlagsB": 0,
+	"NetFlagsC": 64,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 5,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 10,
+			"Winner": true
+		}
+	],
+	"Tics": 19122,
+	"StartDateTime": "2026-05-02 21:38:15",
+	"EndDateTime": "2026-05-02 21:50:30",
+	"Duration": "00:12:15",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 2822,
+			"type": "macro",
+			"pid": 0,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 2824,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 2827,
+			"type": "macro",
+			"pid": 0,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 2828,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 2831,
+			"type": "macro",
+			"pid": 0,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 2833,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 2835,
+			"type": "macro",
+			"pid": 0,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 2837,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 2839,
+			"type": "macro",
+			"pid": 0,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 18262,
+			"type": "chat",
+			"pid": 0,
+			"message": "GG"
+		},
+		{
+			"tic": 18363,
+			"type": "chat",
+			"pid": 1,
+			"message": "BOA"
+		},
+		{
+			"tic": 18390,
+			"type": "chat",
+			"pid": 1,
+			"message": ""
+		},
+		{
+			"tic": 18769,
+			"type": "chat",
+			"pid": 0,
+			"message": "SE OS CARAS FOREM"
+		},
+		{
+			"tic": 18817,
+			"type": "chat",
+			"pid": 0,
+			"message": "EU VOLTO"
+		},
+		{
+			"tic": 18827,
+			"type": "chat",
+			"pid": 1,
+			"message": "QUER ALGUMA OUTRA"
+		},
+		{
+			"tic": 18919,
+			"type": "chat",
+			"pid": 0,
+			"message": "CANSED"
+		},
+		{
+			"tic": 18969,
+			"type": "chat",
+			"pid": 1,
+			"message": "OK"
+		},
+		{
+			"tic": 18989,
+			"type": "chat",
+			"pid": 1,
+			"message": ""
+		},
+		{
+			"tic": 19091,
+			"type": "chat",
+			"pid": 0,
+			"message": "GGS"
+		}
+	],
+	"Obituaries": []
+}

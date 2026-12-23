@@ -1,0 +1,217 @@
+{
+	"Id": "02f04b4e291a743b65d176a8a576bb18ddf797a2cd648d11acb4a3287095cb07",
+	"Name": "proDuke(v0.3) 2026.01.08 22h13m28s e3l4 DM [PaDer(18) vs LARD(20) vs reu(18)].dmo",
+	"Inputs": 106371,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 2,
+	"Level": 3,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 84795113,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 18,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 35456,
+	"StartDateTime": "2026-01-08 22:13:28",
+	"EndDateTime": "2026-01-08 22:36:11",
+	"Duration": "00:22:43",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 6902,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKK PQP"
+		},
+		{
+			"tic": 7720,
+			"type": "chat",
+			"pid": 1,
+			"message": "CARALHO"
+		},
+		{
+			"tic": 13962,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHê?"
+		},
+		{
+			"tic": 16362,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH:@"
+		},
+		{
+			"tic": 16442,
+			"type": "chat",
+			"pid": 2,
+			"message": "HHAHAHAHA"
+		},
+		{
+			"tic": 29536,
+			"type": "chat",
+			"pid": 0,
+			"message": "N ACIONO MED"
+		},
+		{
+			"tic": 30550,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH[w"
+		},
+		{
+			"tic": 30555,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH`w"
+		},
+		{
+			"tic": 30560,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHiw"
+		},
+		{
+			"tic": 30569,
+			"type": "chat",
+			"pid": 1,
+			"message": "PQP"
+		},
+		{
+			"tic": 30580,
+			"type": "macro",
+			"pid": 0,
+			"message": "SE LASCOUUUUU KKKKKKKK"
+		},
+		{
+			"tic": 30586,
+			"type": "macro",
+			"pid": 0,
+			"message": "SE LASCOUUUUU KKKKKKKK"
+		},
+		{
+			"tic": 30591,
+			"type": "macro",
+			"pid": 0,
+			"message": "SE LASCOUUUUU KKKKKKKK"
+		},
+		{
+			"tic": 30602,
+			"type": "chat",
+			"pid": 1,
+			"message": "1 DE VIDA"
+		},
+		{
+			"tic": 30645,
+			"type": "chat",
+			"pid": 1,
+			"message": "DESGRACA"
+		},
+		{
+			"tic": 30688,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 34920,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKK"
+		},
+		{
+			"tic": 34950,
+			"type": "chat",
+			"pid": 1,
+			"message": "PQP"
+		},
+		{
+			"tic": 35024,
+			"type": "chat",
+			"pid": 0,
+			"message": "JOGAO"
+		},
+		{
+			"tic": 35040,
+			"type": "chat",
+			"pid": 2,
+			"message": "DISPUTED EIN"
+		},
+		{
+			"tic": 35164,
+			"type": "chat",
+			"pid": 1,
+			"message": "ESSA FPOI"
+		},
+		{
+			"tic": 35204,
+			"type": "chat",
+			"pid": 2,
+			"message": "PIAZADA"
+		},
+		{
+			"tic": 35267,
+			"type": "chat",
+			"pid": 2,
+			"message": "VO TER Q IR"
+		},
+		{
+			"tic": 35301,
+			"type": "chat",
+			"pid": 2,
+			"message": "GGS AE"
+		},
+		{
+			"tic": 35385,
+			"type": "chat",
+			"pid": 1,
+			"message": "GGG"
+		}
+	],
+	"Obituaries": []
+}

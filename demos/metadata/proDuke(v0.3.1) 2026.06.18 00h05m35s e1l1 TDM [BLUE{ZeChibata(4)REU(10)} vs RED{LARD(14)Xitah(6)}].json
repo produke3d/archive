@@ -1,0 +1,173 @@
+{
+	"Id": "5a32daefdbb6fee754133036651a69e972b86cbda3c31eb4bef508b0c79265ff",
+	"Name": "proDuke(v0.3.1) 2026.06.18 00h05m35s e1l1 TDM [BLUE{ZeChibata(4)REU(10)} vs RED{LARD(14)Xitah(6)}].dmo",
+	"Inputs": 89007,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 2,
+	"Mode": 2,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 203998204,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 14,
+			"Winner": true
+		},
+		{
+			"Id": 1,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 4,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 10,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "Xitah",
+			"Type": 0,
+			"Team": 2,
+			"Color": 3,
+			"Spectator": 0,
+			"Score": 6,
+			"Winner": true
+		}
+	],
+	"Tics": 22273,
+	"StartDateTime": "2026-06-18 00:05:35",
+	"EndDateTime": "2026-06-18 00:19:51",
+	"Duration": "00:14:16",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 32,
+			"type": "chat",
+			"pid": 1,
+			"message": "OK"
+		},
+		{
+			"tic": 4860,
+			"type": "chat",
+			"pid": 1,
+			"message": "EITA"
+		},
+		{
+			"tic": 5495,
+			"type": "chat",
+			"pid": 0,
+			"message": "SAFADO"
+		},
+		{
+			"tic": 5581,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 5585,
+			"type": "chat",
+			"pid": 0,
+			"message": "VEIO DE VAGARINHO"
+		},
+		{
+			"tic": 5626,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 5644,
+			"type": "chat",
+			"pid": 2,
+			"message": "VI Q A OUTRA NAO ABRIU"
+		},
+		{
+			"tic": 19117,
+			"type": "chat",
+			"pid": 1,
+			"message": "MAL"
+		},
+		{
+			"tic": 20038,
+			"type": "chat",
+			"pid": 1,
+			"message": "TA FODA"
+		},
+		{
+			"tic": 21997,
+			"type": "chat",
+			"pid": 0,
+			"message": "NOSSA"
+		},
+		{
+			"tic": 22001,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKK"
+		},
+		{
+			"tic": 22011,
+			"type": "chat",
+			"pid": 2,
+			"message": "GG"
+		},
+		{
+			"tic": 22034,
+			"type": "chat",
+			"pid": 0,
+			"message": "GG"
+		},
+		{
+			"tic": 22076,
+			"type": "chat",
+			"pid": 1,
+			"message": "CAMSED TOTAL"
+		},
+		{
+			"tic": 22273,
+			"type": "chat",
+			"pid": 2,
+			"message": "VLW XITA"
+		},
+		{
+			"tic": 22273,
+			"type": "rts",
+			"pid": 2,
+			"message": ":2"
+		}
+	],
+	"Obituaries": []
+}

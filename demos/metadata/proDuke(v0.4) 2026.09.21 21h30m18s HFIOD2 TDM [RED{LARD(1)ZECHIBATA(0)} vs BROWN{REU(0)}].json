@@ -1,0 +1,97 @@
+{
+	"Id": "421d1f3efc81518b32fd2db134a98b5891497ad6162e49272fd79359080604ad",
+	"Name": "proDuke(v0.4) 2026.09.21 21h30m18s HFIOD2 TDM [RED{LARD(1)ZECHIBATA(0)} vs BROWN{REU(0)}].dmo",
+	"Inputs": 1356,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 2,
+	"Map": "HFIOD2",
+	"MapCRC": 3450001864,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 4,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 452,
+	"StartDateTime": "2026-09-21 21:30:18",
+	"EndDateTime": "2026-09-21 21:30:35",
+	"Duration": "00:00:17",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 117,
+			"type": "chat",
+			"pid": 0,
+			"message": "TEAMS VCS"
+		},
+		{
+			"tic": 243,
+			"type": "chat",
+			"pid": 1,
+			"message": "AH"
+		},
+		{
+			"tic": 402,
+			"type": "chat",
+			"pid": 2,
+			"message": "POE AI RED"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 205,
+			"pid": 0,
+			"kid": 1,
+			"type": 5,
+			"frozen": 0,
+			"sect": 46,
+			"x": -493,
+			"y": -6390,
+			"z": -9670
+		}
+	]
+}

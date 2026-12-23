@@ -1,0 +1,91 @@
+{
+	"Id": "c11ab6157a52668da580db7df2f37e0a1571922cf471a3e7724c4f969f43ac0e",
+	"Name": "proDuke(v0.3) 2026.01.04 21h40m35s 1osiris32 DM [ZeChibata(3) vs MADURO(19) vs PaDer(20)].dmo",
+	"Inputs": 34710,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "1OSIRIS32",
+	"MapCRC": 1002530821,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 2,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 3,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "MADURO",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 19,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		}
+	],
+	"Tics": 11570,
+	"StartDateTime": "2026-01-04 21:40:35",
+	"EndDateTime": "2026-01-04 21:48:00",
+	"Duration": "00:07:25",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 399,
+			"type": "chat",
+			"pid": 0,
+			"message": "HUNTER VIRARAH EREMITA"
+		},
+		{
+			"tic": 11420,
+			"type": "chat",
+			"pid": 0,
+			"message": "Q PARTIDA HORRIVL PARA MIM"
+		},
+		{
+			"tic": 11455,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 11504,
+			"type": "chat",
+			"pid": 0,
+			"message": "BORA DENOVO"
+		}
+	],
+	"Obituaries": []
+}

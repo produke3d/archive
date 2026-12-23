@@ -1,0 +1,160 @@
+{
+	"Id": "f563542fff01ef082feb40c802462c5dacf20ea6e775f4008111ab847df856b9",
+	"Name": "proDuke(v0.4) 2026.09.03 23h09m49s LEDGESB1 TERM [PADER (0) vs LARD(0) vs REU(4)].dmo",
+	"Inputs": 4230,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 9,
+	"Map": "LEDGESB1",
+	"MapCRC": 3168191348,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 6349820,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PADER ",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 3,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 4,
+			"Winner": false
+		}
+	],
+	"Tics": 1410,
+	"StartDateTime": "2026-09-03 23:09:49",
+	"EndDateTime": "2026-09-03 23:10:43",
+	"Duration": "00:00:54",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 963,
+			"type": "chat",
+			"pid": 1,
+			"message": "PERA"
+		},
+		{
+			"tic": 1042,
+			"type": "chat",
+			"pid": 1,
+			"message": "VOU REINICIAR"
+		},
+		{
+			"tic": 1138,
+			"type": "chat",
+			"pid": 0,
+			"message": "N GANHA NUNCA AQUI VAMO SEM T3"
+		},
+		{
+			"tic": 1143,
+			"type": "chat",
+			"pid": 2,
+			"message": "PO KKKKK"
+		},
+		{
+			"tic": 1176,
+			"type": "chat",
+			"pid": 1,
+			"message": "COM 1 SOH MUDANCA"
+		},
+		{
+			"tic": 1224,
+			"type": "chat",
+			"pid": 0,
+			"message": "N"
+		},
+		{
+			"tic": 1329,
+			"type": "chat",
+			"pid": 0,
+			"message": "AI VOU DESLIGAR"
+		},
+		{
+			"tic": 1385,
+			"type": "chat",
+			"pid": 2,
+			"message": "SEM JET?"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 93,
+			"pid": 1,
+			"kid": 2,
+			"type": 5,
+			"frozen": 0,
+			"sect": 3,
+			"x": 35136,
+			"y": 25042,
+			"z": 15290
+		},
+		{
+			"tic": 732,
+			"pid": 1,
+			"kid": 2,
+			"type": 5,
+			"frozen": 0,
+			"sect": 0,
+			"x": 37029,
+			"y": 35031,
+			"z": -1094
+		},
+		{
+			"tic": 853,
+			"pid": 1,
+			"kid": 2,
+			"type": 5,
+			"frozen": 0,
+			"sect": 4,
+			"x": 42843,
+			"y": 30294,
+			"z": -1185
+		},
+		{
+			"tic": 918,
+			"pid": 0,
+			"kid": 2,
+			"type": 5,
+			"frozen": 0,
+			"sect": 4,
+			"x": 35269,
+			"y": 24741,
+			"z": -576
+		}
+	]
+}

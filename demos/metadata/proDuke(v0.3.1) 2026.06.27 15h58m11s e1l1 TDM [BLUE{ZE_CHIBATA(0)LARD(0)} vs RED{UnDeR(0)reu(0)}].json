@@ -1,0 +1,143 @@
+{
+	"Id": "d2daf5ad2711b93f4c092353fd6f76316bb2a21800fd675043594c4f3384abcb",
+	"Name": "proDuke(v0.3.1) 2026.06.27 15h58m11s e1l1 TDM [BLUE{ZE_CHIBATA(0)LARD(0)} vs RED{UnDeR(0)reu(0)}].dmo",
+	"Inputs": 3204,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 3,
+	"Mode": 2,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 6292476,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "UnDeR",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "reuhilat0r",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 801,
+	"StartDateTime": "2026-06-27 15:58:11",
+	"EndDateTime": "2026-06-27 15:58:41",
+	"Duration": "00:00:30",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 138,
+			"type": "chat",
+			"pid": 2,
+			"message": "UNDER COLOCA BLUE"
+		},
+		{
+			"tic": 182,
+			"type": "chat",
+			"pid": 1,
+			"message": "TEM Q MUDAR TEAM"
+		},
+		{
+			"tic": 278,
+			"type": "chat",
+			"pid": 0,
+			"message": "ONDE"
+		},
+		{
+			"tic": 287,
+			"type": "chat",
+			"pid": 1,
+			"message": "VAI NO CONSOLE"
+		},
+		{
+			"tic": 332,
+			"type": "chat",
+			"pid": 1,
+			"message": "DO LADO DO 1"
+		},
+		{
+			"tic": 387,
+			"type": "chat",
+			"pid": 1,
+			"message": "DAO DIGITA"
+		},
+		{
+			"tic": 437,
+			"type": "chat",
+			"pid": 1,
+			"message": "TEAM 1"
+		},
+		{
+			"tic": 472,
+			"type": "chat",
+			"pid": 1,
+			"message": "SO ISSO"
+		},
+		{
+			"tic": 613,
+			"type": "chat",
+			"pid": 3,
+			"message": "OU PELO PLAYER SETUP"
+		},
+		{
+			"tic": 698,
+			"type": "chat",
+			"pid": 1,
+			"message": "ISSO"
+		},
+		{
+			"tic": 726,
+			"type": "chat",
+			"pid": 0,
+			"message": "JA"
+		}
+	],
+	"Obituaries": []
+}

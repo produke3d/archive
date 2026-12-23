@@ -1,0 +1,721 @@
+{
+	"Id": "01c4b2a18d864daa8f2d011c439df5c0a844fb50033df3e9cbfaab195b495bf6",
+	"Name": "proDuke(v0.3.1) 2026.04.18 20h53m52s e1l2 DM [ZeChibata(4) vs PaDeR(17) vs LARD(19)].dmo",
+	"Inputs": 192033,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 1,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2725301659,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 50172,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 4,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 17,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 19,
+			"Winner": false
+		}
+	],
+	"Tics": 64011,
+	"StartDateTime": "2026-04-18 20:53:52",
+	"EndDateTime": "2026-04-18 21:34:53",
+	"Duration": "00:41:01",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 286,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH$\u0001"
+		},
+		{
+			"tic": 292,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH(\u0001"
+		},
+		{
+			"tic": 296,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHy\u0001"
+		},
+		{
+			"tic": 377,
+			"type": "chat",
+			"pid": 0,
+			"message": "EITA"
+		},
+		{
+			"tic": 461,
+			"type": "macro",
+			"pid": 1,
+			"message": "HAHAHA VC E FRACO..."
+		},
+		{
+			"tic": 473,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHÞ\u0001"
+		},
+		{
+			"tic": 478,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHâ\u0001"
+		},
+		{
+			"tic": 482,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHç\u0001"
+		},
+		{
+			"tic": 487,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHð\u0001"
+		},
+		{
+			"tic": 496,
+			"type": "macro",
+			"pid": 1,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 501,
+			"type": "macro",
+			"pid": 1,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 507,
+			"type": "macro",
+			"pid": 1,
+			"message": "SE LASCOUUUUU KKKKKKKK"
+		},
+		{
+			"tic": 3847,
+			"type": "macro",
+			"pid": 1,
+			"message": "HAHAHA VC E FRACO..."
+		},
+		{
+			"tic": 3852,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH\u0011\u000f"
+		},
+		{
+			"tic": 3857,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH\u0016\u000f"
+		},
+		{
+			"tic": 3862,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH\u000b0"
+		},
+		{
+			"tic": 12299,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 12304,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 12308,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 12312,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 15723,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 15728,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 15732,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 15736,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 15740,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 15745,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 15749,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 15753,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 33515,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 33520,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 33524,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 33529,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 33533,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 33538,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 33542,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 33546,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 33550,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 33555,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 33559,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 33564,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 33568,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 33573,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 33577,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 33581,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 33586,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 33590,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 33596,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 33681,
+			"type": "chat",
+			"pid": 1,
+			"message": "SOBRA"
+		},
+		{
+			"tic": 37489,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHv"
+		},
+		{
+			"tic": 37494,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH{"
+		},
+		{
+			"tic": 37499,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH"
+		},
+		{
+			"tic": 37505,
+			"type": "macro",
+			"pid": 1,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 37510,
+			"type": "macro",
+			"pid": 1,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 37514,
+			"type": "macro",
+			"pid": 1,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 37519,
+			"type": "macro",
+			"pid": 1,
+			"message": "SE LASCOUUUUU KKKKKKKK"
+		},
+		{
+			"tic": 37524,
+			"type": "macro",
+			"pid": 1,
+			"message": "SE LASCOUUUUU KKKKKKKK"
+		},
+		{
+			"tic": 37528,
+			"type": "macro",
+			"pid": 1,
+			"message": "SE LASCOUUUUU KKKKKKKK"
+		},
+		{
+			"tic": 37537,
+			"type": "macro",
+			"pid": 1,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 37542,
+			"type": "macro",
+			"pid": 1,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 37546,
+			"type": "macro",
+			"pid": 1,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 37550,
+			"type": "macro",
+			"pid": 1,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 37555,
+			"type": "macro",
+			"pid": 1,
+			"message": "SE LASCOUUUUU KKKKKKKK"
+		},
+		{
+			"tic": 37560,
+			"type": "macro",
+			"pid": 1,
+			"message": "SE LASCOUUUUU KKKKKKKK"
+		},
+		{
+			"tic": 37566,
+			"type": "macro",
+			"pid": 1,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 37571,
+			"type": "macro",
+			"pid": 1,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 37833,
+			"type": "chat",
+			"pid": 1,
+			"message": "APRENDA COMIGO LARD"
+		},
+		{
+			"tic": 37891,
+			"type": "chat",
+			"pid": 1,
+			"message": "VEJA DEMO"
+		},
+		{
+			"tic": 38753,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHf"
+		},
+		{
+			"tic": 38758,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHj"
+		},
+		{
+			"tic": 38762,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH*"
+		},
+		{
+			"tic": 39466,
+			"type": "chat",
+			"pid": 0,
+			"message": "PADER MARRENTO"
+		},
+		{
+			"tic": 41879,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKK"
+		},
+		{
+			"tic": 42395,
+			"type": "chat",
+			"pid": 1,
+			"message": "OLOCO"
+		},
+		{
+			"tic": 42494,
+			"type": "chat",
+			"pid": 1,
+			"message": "NUNCA VI ISSO "
+		},
+		{
+			"tic": 42667,
+			"type": "chat",
+			"pid": 1,
+			"message": "SQUISH AQUI NMOSSA"
+		},
+		{
+			"tic": 42814,
+			"type": "chat",
+			"pid": 1,
+			"message": "NO ESGOTO"
+		},
+		{
+			"tic": 42933,
+			"type": "chat",
+			"pid": 2,
+			"message": "SEMPRE TEVE"
+		},
+		{
+			"tic": 42936,
+			"type": "chat",
+			"pid": 0,
+			"message": "SIM TEM"
+		},
+		{
+			"tic": 47619,
+			"type": "chat",
+			"pid": 1,
+			"message": "BOA ZE"
+		},
+		{
+			"tic": 47717,
+			"type": "chat",
+			"pid": 0,
+			"message": "MILAGRE"
+		},
+		{
+			"tic": 50312,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 50316,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 50321,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 50325,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 50329,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 50371,
+			"type": "chat",
+			"pid": 1,
+			"message": "Q CAGADA ESSA"
+		},
+		{
+			"tic": 54532,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 54537,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 54541,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 54545,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 54549,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 54553,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 56263,
+			"type": "chat",
+			"pid": 1,
+			"message": "HAUYLER HA7ULER"
+		},
+		{
+			"tic": 59998,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHdê"
+		},
+		{
+			"tic": 60004,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHiê"
+		},
+		{
+			"tic": 60009,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH\u0005ë"
+		},
+		{
+			"tic": 60165,
+			"type": "chat",
+			"pid": 1,
+			"message": "2 CAGAO SO ASSIM MESMO"
+		},
+		{
+			"tic": 60346,
+			"type": "chat",
+			"pid": 1,
+			"message": "FOGE Q NE LEBRE"
+		},
+		{
+			"tic": 60501,
+			"type": "chat",
+			"pid": 2,
+			"message": "CHORA MAIS"
+		},
+		{
+			"tic": 60650,
+			"type": "chat",
+			"pid": 1,
+			"message": "CHORA "
+		},
+		{
+			"tic": 60815,
+			"type": "chat",
+			"pid": 1,
+			"message": "VCS N ME ENCARAM"
+		},
+		{
+			"tic": 60877,
+			"type": "chat",
+			"pid": 1,
+			"message": "SO FOGE"
+		},
+		{
+			"tic": 60954,
+			"type": "chat",
+			"pid": 1,
+			"message": "CAGOES"
+		},
+		{
+			"tic": 60997,
+			"type": "chat",
+			"pid": 2,
+			"message": "TE PEGUEI VARIAS JA"
+		},
+		{
+			"tic": 61251,
+			"type": "chat",
+			"pid": 1,
+			"message": "EU SEIM ARMJA"
+		},
+		{
+			"tic": 63530,
+			"type": "chat",
+			"pid": 2,
+			"message": "TOMA"
+		},
+		{
+			"tic": 63694,
+			"type": "chat",
+			"pid": 1,
+			"message": "CLARO EU "
+		},
+		{
+			"tic": 64011,
+			"type": "chat",
+			"pid": 0,
+			"message": "VIX"
+		},
+		{
+			"tic": 64011,
+			"type": "chat",
+			"pid": 2,
+			"message": "OPLHA QUE FDP"
+		}
+	],
+	"Obituaries": []
+}

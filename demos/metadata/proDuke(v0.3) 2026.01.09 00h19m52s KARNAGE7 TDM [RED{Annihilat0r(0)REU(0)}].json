@@ -1,0 +1,119 @@
+{
+	"Id": "888c4bef4178aa7ad336e746ec85ebb3fa5248264a163674e4691dc1e550fe0f",
+	"Name": "proDuke(v0.3) 2026.01.09 00h19m52s KARNAGE7 TDM [RED{Annihilat0r(0)REU(0)}].dmo",
+	"Inputs": 2424,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 2,
+	"Map": "KARNAGE7",
+	"MapCRC": 2975596544,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 201884668,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "Annihilat0r",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 695,
+	"StartDateTime": "2026-01-09 00:19:52",
+	"EndDateTime": "2026-01-09 00:20:18",
+	"Duration": "00:00:26",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 73,
+			"type": "chat",
+			"pid": 1,
+			"message": "EITA"
+		},
+		{
+			"tic": 217,
+			"type": "chat",
+			"pid": 2,
+			"message": "MUDA AI"
+		},
+		{
+			"tic": 304,
+			"type": "chat",
+			"pid": 1,
+			"message": "PASTA DIFERENTE"
+		},
+		{
+			"tic": 359,
+			"type": "chat",
+			"pid": 1,
+			"message": "DO ANNI"
+		},
+		{
+			"tic": 452,
+			"type": "chat",
+			"pid": 2,
+			"message": "AI AI"
+		},
+		{
+			"tic": 576,
+			"type": "chat",
+			"pid": 3,
+			"message": "A TELA TA TODA BUGADA AQUI"
+		},
+		{
+			"tic": 613,
+			"type": "chat",
+			"pid": 3,
+			"message": "CARAI"
+		}
+	],
+	"Obituaries": []
+}

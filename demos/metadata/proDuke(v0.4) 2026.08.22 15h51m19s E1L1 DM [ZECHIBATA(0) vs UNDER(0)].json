@@ -1,0 +1,56 @@
+{
+	"Id": "9c0f7053d5b697619c64a137198201ef0301ba7e90897db1f495d5bcb3fd95f0",
+	"Name": "proDuke(v0.4) 2026.08.22 15h51m19s E1L1 DM [ZECHIBATA(0) vs UNDER(0)].dmo",
+	"Inputs": 236,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 3,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "UNDER",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 118,
+	"StartDateTime": "2026-08-22 15:51:19",
+	"EndDateTime": "2026-08-22 15:51:23",
+	"Duration": "00:00:04",
+	"Finished": false,
+	"Chat": [],
+	"Obituaries": []
+}

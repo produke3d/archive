@@ -1,0 +1,113 @@
+{
+	"Id": "f0318b5dee48a85cec4e9a31cb2c842f4d510adc579374f1971914a72df6cef3",
+	"Name": "proDuke(v0.4) 2026.09.16 21h24m51s 1OSIRIS32 TDM [BLUE{PADER 3.0(1)5080(0)} vs RED{REU(0)ZECHIBATA(0)}].dmo",
+	"Inputs": 1896,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 2,
+	"Map": "1OSIRIS32",
+	"MapCRC": 1002530821,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 201884668,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PADER 3.0",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "5080",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 474,
+	"StartDateTime": "2026-09-16 21:24:51",
+	"EndDateTime": "2026-09-16 21:25:09",
+	"Duration": "00:00:18",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 43,
+			"type": "chat",
+			"pid": 3,
+			"message": "OUTRO"
+		},
+		{
+			"tic": 74,
+			"type": "chat",
+			"pid": 2,
+			"message": "ESQENTING 80%"
+		},
+		{
+			"tic": 356,
+			"type": "chat",
+			"pid": 3,
+			"message": "VAMO OUTRO"
+		},
+		{
+			"tic": 471,
+			"type": "chat",
+			"pid": 1,
+			"message": "ESCOLHE AI"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 346,
+			"pid": 2,
+			"kid": 0,
+			"type": 3,
+			"frozen": 0,
+			"sect": 4,
+			"x": 31396,
+			"y": 55003,
+			"z": -1189
+		}
+	]
+}

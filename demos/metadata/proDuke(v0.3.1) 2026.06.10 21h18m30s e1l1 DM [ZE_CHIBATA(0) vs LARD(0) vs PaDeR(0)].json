@@ -1,0 +1,109 @@
+{
+	"Id": "c4ecbdda55d36a5d5417369978e96f40719e174710d3587747f631c574cd6521",
+	"Name": "proDuke(v0.3.1) 2026.06.10 21h18m30s e1l1 DM [ZE_CHIBATA(0) vs LARD(0) vs PaDeR(0)].dmo",
+	"Inputs": 1164,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 0,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 387,
+	"StartDateTime": "2026-06-10 21:18:30",
+	"EndDateTime": "2026-06-10 21:18:44",
+	"Duration": "00:00:14",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 120,
+			"type": "chat",
+			"pid": 0,
+			"message": "NAO DEU CERTO O"
+		},
+		{
+			"tic": 174,
+			"type": "chat",
+			"pid": 0,
+			"message": "-EXPLOITMODE"
+		},
+		{
+			"tic": 210,
+			"type": "chat",
+			"pid": 0,
+			"message": "ENTAO EH"
+		},
+		{
+			"tic": 254,
+			"type": "chat",
+			"pid": 1,
+			"message": "EHJ COM BARRA"
+		},
+		{
+			"tic": 326,
+			"type": "chat",
+			"pid": 0,
+			"message": "/EXPLOITMODE?"
+		},
+		{
+			"tic": 358,
+			"type": "chat",
+			"pid": 0,
+			"message": "AH SIM"
+		},
+		{
+			"tic": 372,
+			"type": "chat",
+			"pid": 1,
+			"message": "VC COLOCOU HIFEN"
+		}
+	],
+	"Obituaries": []
+}

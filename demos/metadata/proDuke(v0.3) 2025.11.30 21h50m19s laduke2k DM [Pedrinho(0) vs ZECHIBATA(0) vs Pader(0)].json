@@ -1,0 +1,139 @@
+{
+	"Id": "20ab324c3b5897fe4b74e9dddd719a3f5a59c5cc0b2c132f1e8ebbb96bfb157a",
+	"Name": "proDuke(v0.3) 2025.11.30 21h50m19s laduke2k DM [Pedrinho(0) vs ZECHIBATA(0) vs Pader(0)].dmo",
+	"Inputs": 3774,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "LADUKE2K",
+	"MapCRC": 2707685754,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "Pedrinho",
+			"Type": 0,
+			"Team": 3,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 4,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "Pader",
+			"Type": 0,
+			"Team": 4,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 1258,
+	"StartDateTime": "2025-11-30 21:50:19",
+	"EndDateTime": "2025-11-30 21:51:07",
+	"Duration": "00:00:48",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 277,
+			"type": "chat",
+			"pid": 2,
+			"message": "MAPA ESSE"
+		},
+		{
+			"tic": 440,
+			"type": "chat",
+			"pid": 1,
+			"message": "FODA DE MAPA ASSIM EH"
+		},
+		{
+			"tic": 527,
+			"type": "chat",
+			"pid": 1,
+			"message": "Q NAO CONHECMOS KKK"
+		},
+		{
+			"tic": 537,
+			"type": "chat",
+			"pid": 0,
+			"message": "N CONHECO"
+		},
+		{
+			"tic": 586,
+			"type": "chat",
+			"pid": 1,
+			"message": "DAI JOGAMOS NA DOIDA"
+		},
+		{
+			"tic": 654,
+			"type": "chat",
+			"pid": 1,
+			"message": "POE KARNAGE SEI LA"
+		},
+		{
+			"tic": 668,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAS EEH BOM"
+		},
+		{
+			"tic": 700,
+			"type": "chat",
+			"pid": 1,
+			"message": "RED LIGHT"
+		},
+		{
+			"tic": 711,
+			"type": "chat",
+			"pid": 2,
+			"message": "PUTA MERDA "
+		},
+		{
+			"tic": 809,
+			"type": "chat",
+			"pid": 2,
+			"message": ""
+		},
+		{
+			"tic": 1024,
+			"type": "chat",
+			"pid": 2,
+			"message": "COLOCA UM LEGAL ZE"
+		},
+		{
+			"tic": 1195,
+			"type": "chat",
+			"pid": 2,
+			"message": "Q CONHECEMOS POR Q TEMOS"
+		}
+	],
+	"Obituaries": []
+}

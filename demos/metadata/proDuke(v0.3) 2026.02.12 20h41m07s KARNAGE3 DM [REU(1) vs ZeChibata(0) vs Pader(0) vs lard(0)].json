@@ -1,0 +1,113 @@
+{
+	"Id": "39dd5c9bcce899a51be8623e1aa4376a87ca11323c4e3a83dd2545f5866731dc",
+	"Name": "proDuke(v0.3) 2026.02.12 20h41m07s KARNAGE3 DM [REU(1) vs ZeChibata(0) vs Pader(0) vs lard(0)].dmo",
+	"Inputs": 5763,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "KARNAGE3",
+	"MapCRC": 2908490177,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 50172,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "Pader",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "lard",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 1470,
+	"StartDateTime": "2026-02-12 20:41:07",
+	"EndDateTime": "2026-02-12 20:42:03",
+	"Duration": "00:00:56",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 150,
+			"type": "chat",
+			"pid": 3,
+			"message": "VISH"
+		},
+		{
+			"tic": 150,
+			"type": "chat",
+			"pid": 3,
+			"message": "ZE RED"
+		},
+		{
+			"tic": 220,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH"
+		},
+		{
+			"tic": 232,
+			"type": "chat",
+			"pid": 1,
+			"message": "PODE ER ROTA"
+		},
+		{
+			"tic": 1269,
+			"type": "chat",
+			"pid": 0,
+			"message": "FODA"
+		},
+		{
+			"tic": 1345,
+			"type": "chat",
+			"pid": 1,
+			"message": "EH ROTA"
+		}
+	],
+	"Obituaries": []
+}

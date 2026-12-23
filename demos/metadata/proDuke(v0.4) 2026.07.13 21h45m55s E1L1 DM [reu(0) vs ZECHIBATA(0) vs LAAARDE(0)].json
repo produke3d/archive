@@ -1,0 +1,66 @@
+{
+	"Id": "fb9a4d601109d1b130c8f530e16bd6c3df9fe62dbe2afdbe0f09d99679faee3e",
+	"Name": "proDuke(v0.4) 2026.07.13 21h45m55s E1L1 DM [reu(0) vs ZECHIBATA(0) vs LAAARDE(0)].dmo",
+	"Inputs": 540,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 3,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 1,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 3,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LAAARDE",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 180,
+	"StartDateTime": "2026-07-13 21:45:55",
+	"EndDateTime": "2026-07-13 21:46:01",
+	"Duration": "00:00:06",
+	"Finished": false,
+	"Chat": [],
+	"Obituaries": []
+}

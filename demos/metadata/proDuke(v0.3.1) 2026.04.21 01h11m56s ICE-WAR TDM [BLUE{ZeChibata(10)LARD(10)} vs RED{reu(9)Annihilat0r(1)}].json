@@ -1,0 +1,125 @@
+{
+	"Id": "ac21483299e3b8975312c185e21839f18d89591dda8581234b138f7f30780219",
+	"Name": "proDuke(v0.3.1) 2026.04.21 01h11m56s ICE-WAR TDM [BLUE{ZeChibata(10)LARD(10)} vs RED{reu(9)Annihilat0r(1)}].dmo",
+	"Inputs": 30212,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 2,
+	"Map": "ICE-WAR",
+	"MapCRC": 2965435096,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 204006396,
+	"NetFlagsB": 0,
+	"NetFlagsC": 1,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 9,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "Annihilat0r",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 10,
+			"Winner": true
+		},
+		{
+			"Id": 3,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 10,
+			"Winner": true
+		}
+	],
+	"Tics": 7553,
+	"StartDateTime": "2026-04-21 01:11:56",
+	"EndDateTime": "2026-04-21 01:16:46",
+	"Duration": "00:04:50",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 54,
+			"type": "chat",
+			"pid": 2,
+			"message": "BOA"
+		},
+		{
+			"tic": 7027,
+			"type": "chat",
+			"pid": 3,
+			"message": "CARALHO WARPOU"
+		},
+		{
+			"tic": 7178,
+			"type": "chat",
+			"pid": 2,
+			"message": "EITA"
+		},
+		{
+			"tic": 7185,
+			"type": "chat",
+			"pid": 0,
+			"message": "DA PRA PASSAR"
+		},
+		{
+			"tic": 7230,
+			"type": "chat",
+			"pid": 0,
+			"message": "EPLA JANELKA"
+		},
+		{
+			"tic": 7269,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 7316,
+			"type": "chat",
+			"pid": 3,
+			"message": "N SABIA"
+		},
+		{
+			"tic": 7357,
+			"type": "chat",
+			"pid": 3,
+			"message": "KKKKKK"
+		}
+	],
+	"Obituaries": []
+}

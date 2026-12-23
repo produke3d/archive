@@ -1,0 +1,66 @@
+{
+	"Id": "8fa5ec9dd9cb3b3cd7619d70cd1ee4725efe289807c0f86fc5f064aa934f9c05",
+	"Name": "proDuke(v0.5) 2026.11.23 23h07m21s IOD2 SURV [LARD(0)REU(0)DRAL(0)].dmo",
+	"Inputs": 3617,
+	"Version": 152,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 1,
+	"Mode": 6,
+	"Map": "IOD2",
+	"MapCRC": 2973208575,
+	"ScoreLimit": 20,
+	"TimeLimit": 20,
+	"ExtraLives": 5,
+	"NetFlagsA": 1141244681,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 0,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 3,
+			"Color": 0,
+			"Spectator": 1,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 6,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "DRAL",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 1237,
+	"StartDateTime": "2026-11-23 23:07:21",
+	"EndDateTime": "2026-11-23 23:08:08",
+	"Duration": "00:00:47",
+	"Finished": false,
+	"Chat": [],
+	"Obituaries": []
+}

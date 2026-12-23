@@ -1,0 +1,139 @@
+{
+	"Id": "d8f11136a2d9aeb1d442c25ff8a9b99a82113b698a61196f3d23e1ed4be7c75b",
+	"Name": "proDuke(v0.3) 2026.02.08 00h55m09s e1l2 DM [ZeChibata(-2) vs LARD(10) vs superlula(20)].dmo",
+	"Inputs": 77226,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 1,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2725301659,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": -2,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 10,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "superlula",
+			"Type": 0,
+			"Team": 1,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		}
+	],
+	"Tics": 25742,
+	"StartDateTime": "2026-02-08 00:55:09",
+	"EndDateTime": "2026-02-08 01:11:39",
+	"Duration": "00:16:30",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 59,
+			"type": "macro",
+			"pid": 0,
+			"message": "ZECHIBATA: E tooooome chibata!"
+		},
+		{
+			"tic": 91,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR: Po parahh! Deixa Â\t"
+		},
+		{
+			"tic": 2498,
+			"type": "chat",
+			"pid": 2,
+			"message": "BOA"
+		},
+		{
+			"tic": 2728,
+			"type": "chat",
+			"pid": 0,
+			"message": "KK MILAGREX"
+		},
+		{
+			"tic": 11358,
+			"type": "chat",
+			"pid": 2,
+			"message": "LARD TA NO ESCURO"
+		},
+		{
+			"tic": 11453,
+			"type": "chat",
+			"pid": 2,
+			"message": "TODO FU"
+		},
+		{
+			"tic": 24603,
+			"type": "chat",
+			"pid": 2,
+			"message": "BOA"
+		},
+		{
+			"tic": 24829,
+			"type": "chat",
+			"pid": 2,
+			"message": "NANI?"
+		},
+		{
+			"tic": 25478,
+			"type": "chat",
+			"pid": 2,
+			"message": "ROX"
+		},
+		{
+			"tic": 25514,
+			"type": "chat",
+			"pid": 1,
+			"message": "NEXT"
+		},
+		{
+			"tic": 25591,
+			"type": "chat",
+			"pid": 2,
+			"message": "NEXT"
+		},
+		{
+			"tic": 25735,
+			"type": "chat",
+			"pid": 1,
+			"message": "FALA AI ZE"
+		}
+	],
+	"Obituaries": []
+}

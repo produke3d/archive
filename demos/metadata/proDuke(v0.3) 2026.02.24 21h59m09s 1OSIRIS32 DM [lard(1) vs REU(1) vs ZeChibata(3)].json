@@ -1,0 +1,127 @@
+{
+	"Id": "3d9dc17886683076c8d69884bb30016c7baf70ffaf47d7594af325616371c37b",
+	"Name": "proDuke(v0.3) 2026.02.24 21h59m09s 1OSIRIS32 DM [lard(1) vs REU(1) vs ZeChibata(3)].dmo",
+	"Inputs": 4074,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "1OSIRIS32",
+	"MapCRC": 1002530821,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 11592700,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "lard",
+			"Type": 0,
+			"Team": 3,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 3,
+			"Winner": false
+		}
+	],
+	"Tics": 1422,
+	"StartDateTime": "2026-02-24 21:59:09",
+	"EndDateTime": "2026-02-24 22:00:03",
+	"Duration": "00:00:54",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 150,
+			"type": "chat",
+			"pid": 1,
+			"message": "EH TA LAG"
+		},
+		{
+			"tic": 328,
+			"type": "chat",
+			"pid": 2,
+			"message": "NAO EH AQUI"
+		},
+		{
+			"tic": 495,
+			"type": "chat",
+			"pid": 1,
+			"message": "HELLAG HOJE"
+		},
+		{
+			"tic": 731,
+			"type": "chat",
+			"pid": 2,
+			"message": "CLAAARO"
+		},
+		{
+			"tic": 929,
+			"type": "chat",
+			"pid": 2,
+			"message": "EITA"
+		},
+		{
+			"tic": 944,
+			"type": "chat",
+			"pid": 1,
+			"message": "EITA"
+		},
+		{
+			"tic": 1035,
+			"type": "chat",
+			"pid": 0,
+			"message": "MUITO LAG"
+		},
+		{
+			"tic": 1053,
+			"type": "chat",
+			"pid": 1,
+			"message": "LAG TA FODA"
+		},
+		{
+			"tic": 1269,
+			"type": "chat",
+			"pid": 0,
+			"message": "GO NN"
+		},
+		{
+			"tic": 1370,
+			"type": "rts",
+			"pid": 1,
+			"message": "DUKE.RTS:2"
+		}
+	],
+	"Obituaries": []
+}

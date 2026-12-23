@@ -1,0 +1,103 @@
+{
+	"Id": "28ea90e0bfb5cd8b87b222b5788e39c4df694da452e8ddccdd1549ff57dff215",
+	"Name": "proDuke(v0.3.1) 2026.06.27 23h14m55s 1OSIRIS32 DM [leo_jiraya(6) vs ZE_CHIBATA(13) vs reu(20)].dmo",
+	"Inputs": 29466,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 3,
+	"Mode": 0,
+	"Map": "1OSIRIS32",
+	"MapCRC": 1002530821,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 0,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "leo_jiraya",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 6,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 13,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		}
+	],
+	"Tics": 9822,
+	"StartDateTime": "2026-06-27 23:14:55",
+	"EndDateTime": "2026-06-27 23:21:12",
+	"Duration": "00:06:17",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 2378,
+			"type": "chat",
+			"pid": 1,
+			"message": "EITA"
+		},
+		{
+			"tic": 2424,
+			"type": "chat",
+			"pid": 1,
+			"message": "NISSO AI"
+		},
+		{
+			"tic": 2513,
+			"type": "chat",
+			"pid": 1,
+			"message": "VAI FICAR 20 A 20 KK"
+		},
+		{
+			"tic": 2588,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 5073,
+			"type": "rts",
+			"pid": 1,
+			"message": "MADURO_0.RTS:-1"
+		},
+		{
+			"tic": 9769,
+			"type": "chat",
+			"pid": 0,
+			"message": "GG"
+		}
+	],
+	"Obituaries": []
+}

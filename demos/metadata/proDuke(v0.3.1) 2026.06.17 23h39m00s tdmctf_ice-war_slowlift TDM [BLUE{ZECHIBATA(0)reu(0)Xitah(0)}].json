@@ -1,0 +1,393 @@
+{
+	"Id": "f2a093009d397e23693d4484ac138ffc917aa6eaa863280c7d50589fd9e7e773",
+	"Name": "proDuke(v0.3.1) 2026.06.17 23h39m00s tdmctf_ice-war_slowlift TDM [BLUE{ZECHIBATA(0)reu(0)Xitah(0)}].dmo",
+	"Inputs": 21633,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 2,
+	"Map": "TDMCTF_ICE-WAR_SLOWLIFT",
+	"MapCRC": 2987840043,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 203998204,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "Jiraya",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "Xitah",
+			"Type": 0,
+			"Team": 1,
+			"Color": 3,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 4,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 4393,
+	"StartDateTime": "2026-06-17 23:39:00",
+	"EndDateTime": "2026-06-17 23:41:48",
+	"Duration": "00:02:48",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 46,
+			"type": "chat",
+			"pid": 4,
+			"message": "VAI DA BOM"
+		},
+		{
+			"tic": 349,
+			"type": "chat",
+			"pid": 3,
+			"message": "UE EU E  RU DE NOVO"
+		},
+		{
+			"tic": 578,
+			"type": "chat",
+			"pid": 4,
+			"message": "XITA VC ERA 2"
+		},
+		{
+			"tic": 615,
+			"type": "chat",
+			"pid": 0,
+			"message": "TA TRES DO MESMO TIME"
+		},
+		{
+			"tic": 654,
+			"type": "chat",
+			"pid": 4,
+			"message": "COLOCOU 1"
+		},
+		{
+			"tic": 687,
+			"type": "chat",
+			"pid": 2,
+			"message": "TU NAO POS A TEAM CORETA XITA"
+		},
+		{
+			"tic": 709,
+			"type": "chat",
+			"pid": 3,
+			"message": "MAL\\\\"
+		},
+		{
+			"tic": 724,
+			"type": "chat",
+			"pid": 2,
+			"message": "MAS NAO SAIA"
+		},
+		{
+			"tic": 755,
+			"type": "chat",
+			"pid": 2,
+			"message": "NAO SAIA"
+		},
+		{
+			"tic": 781,
+			"type": "chat",
+			"pid": 3,
+			"message": "E"
+		},
+		{
+			"tic": 819,
+			"type": "chat",
+			"pid": 0,
+			"message": "POE CONSOLE"
+		},
+		{
+			"tic": 842,
+			"type": "chat",
+			"pid": 2,
+			"message": "DIGITA NO CONSOLE"
+		},
+		{
+			"tic": 888,
+			"type": "chat",
+			"pid": 2,
+			"message": "TEAM 2"
+		},
+		{
+			"tic": 900,
+			"type": "chat",
+			"pid": 0,
+			"message": "DAI DIGITA"
+		},
+		{
+			"tic": 973,
+			"type": "chat",
+			"pid": 3,
+			"message": "OK"
+		},
+		{
+			"tic": 1156,
+			"type": "chat",
+			"pid": 0,
+			"message": "DIGITOU?"
+		},
+		{
+			"tic": 1198,
+			"type": "chat",
+			"pid": 2,
+			"message": "AVISA QND FIZER"
+		},
+		{
+			"tic": 1209,
+			"type": "chat",
+			"pid": 0,
+			"message": "SO RESTARTAR"
+		},
+		{
+			"tic": 1214,
+			"type": "chat",
+			"pid": 1,
+			"message": "EU PUS 2"
+		},
+		{
+			"tic": 1308,
+			"type": "chat",
+			"pid": 2,
+			"message": "Q DAI RESETA"
+		},
+		{
+			"tic": 1362,
+			"type": "chat",
+			"pid": 2,
+			"message": "RESETAMOS"
+		},
+		{
+			"tic": 1519,
+			"type": "chat",
+			"pid": 2,
+			"message": "FEZ AI?"
+		},
+		{
+			"tic": 1793,
+			"type": "chat",
+			"pid": 0,
+			"message": "CHEETAH, VC DIGITOU?"
+		},
+		{
+			"tic": 1834,
+			"type": "chat",
+			"pid": 0,
+			"message": "TEAM 2?"
+		},
+		{
+			"tic": 1885,
+			"type": "chat",
+			"pid": 0,
+			"message": "SO DAR ENTER"
+		},
+		{
+			"tic": 1914,
+			"type": "chat",
+			"pid": 0,
+			"message": "AVISAR"
+		},
+		{
+			"tic": 1959,
+			"type": "chat",
+			"pid": 0,
+			"message": "E VAMOS REINICIAR"
+		},
+		{
+			"tic": 1973,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKKKKK"
+		},
+		{
+			"tic": 2532,
+			"type": "chat",
+			"pid": 2,
+			"message": "XITA?"
+		},
+		{
+			"tic": 2593,
+			"type": "chat",
+			"pid": 0,
+			"message": "CADE CHEETAH"
+		},
+		{
+			"tic": 2628,
+			"type": "chat",
+			"pid": 3,
+			"message": "NAO ACHEI [PERA"
+		},
+		{
+			"tic": 2715,
+			"type": "chat",
+			"pid": 0,
+			"message": "CARA"
+		},
+		{
+			"tic": 2747,
+			"type": "chat",
+			"pid": 0,
+			"message": "CONSOLE"
+		},
+		{
+			"tic": 2814,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH DO LADO DO NUMERO 1"
+		},
+		{
+			"tic": 2815,
+			"type": "chat",
+			"pid": 2,
+			"message": "CONSOEL KRA"
+		},
+		{
+			"tic": 2925,
+			"type": "chat",
+			"pid": 2,
+			"message": "TECLA ~"
+		},
+		{
+			"tic": 2967,
+			"type": "chat",
+			"pid": 0,
+			"message": "AI DIGITA"
+		},
+		{
+			"tic": 2995,
+			"type": "chat",
+			"pid": 2,
+			"message": "DO LADO DO 1"
+		},
+		{
+			"tic": 3022,
+			"type": "chat",
+			"pid": 0,
+			"message": "TEAM 2"
+		},
+		{
+			"tic": 3134,
+			"type": "chat",
+			"pid": 0,
+			"message": "E DA ENTER"
+		},
+		{
+			"tic": 3164,
+			"type": "chat",
+			"pid": 0,
+			"message": "SO ISSO"
+		},
+		{
+			"tic": 3373,
+			"type": "chat",
+			"pid": 0,
+			"message": "PADER SABE FAZER"
+		},
+		{
+			"tic": 3498,
+			"type": "chat",
+			"pid": 2,
+			"message": "BOM"
+		},
+		{
+			"tic": 3542,
+			"type": "chat",
+			"pid": 4,
+			"message": "KKKKKKKKKKKKKK"
+		},
+		{
+			"tic": 3661,
+			"type": "chat",
+			"pid": 2,
+			"message": "VAI NO PLAYER SETUOP ENTAO"
+		},
+		{
+			"tic": 3746,
+			"type": "chat",
+			"pid": 2,
+			"message": "E POEM LA TEAM 2"
+		},
+		{
+			"tic": 3797,
+			"type": "chat",
+			"pid": 4,
+			"message": "PADER EH A REGUA"
+		},
+		{
+			"tic": 3975,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKKKKKK"
+		},
+		{
+			"tic": 4020,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKKKK"
+		},
+		{
+			"tic": 4072,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKKKKKKKKKKKKKKKKKK"
+		},
+		{
+			"tic": 4181,
+			"type": "chat",
+			"pid": 2,
+			"message": "AI EH QUESTAO DE HONRA"
+		}
+	],
+	"Obituaries": []
+}

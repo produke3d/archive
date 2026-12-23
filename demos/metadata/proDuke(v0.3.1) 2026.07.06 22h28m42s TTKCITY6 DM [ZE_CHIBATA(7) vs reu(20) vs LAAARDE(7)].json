@@ -1,0 +1,241 @@
+{
+	"Id": "0a770d7705516c863583a3a65d5a0c12e59b223580bfa06474fa7d43b39dc2fb",
+	"Name": "proDuke(v0.3.1) 2026.07.06 22h28m42s TTKCITY6 DM [ZE_CHIBATA(7) vs reu(20) vs LAAARDE(7)].dmo",
+	"Inputs": 90258,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 3,
+	"Mode": 0,
+	"Map": "TTKCITY6",
+	"MapCRC": 3033225973,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 1,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 7,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 2,
+			"Name": "LAAARDE",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 7,
+			"Winner": false
+		}
+	],
+	"Tics": 30086,
+	"StartDateTime": "2026-07-06 22:28:42",
+	"EndDateTime": "2026-07-06 22:47:59",
+	"Duration": "00:19:17",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 983,
+			"type": "chat",
+			"pid": 1,
+			"message": "PQP"
+		},
+		{
+			"tic": 5634,
+			"type": "chat",
+			"pid": 1,
+			"message": "ACHO Q TO PRESO KKKK"
+		},
+		{
+			"tic": 5709,
+			"type": "chat",
+			"pid": 1,
+			"message": "N DA P SAI DAQUI"
+		},
+		{
+			"tic": 5753,
+			"type": "chat",
+			"pid": 1,
+			"message": "DO ESGOTO"
+		},
+		{
+			"tic": 5832,
+			"type": "chat",
+			"pid": 2,
+			"message": "BUEIRO"
+		},
+		{
+			"tic": 5870,
+			"type": "chat",
+			"pid": 0,
+			"message": "TEM JETPACK"
+		},
+		{
+			"tic": 5941,
+			"type": "chat",
+			"pid": 1,
+			"message": ""
+		},
+		{
+			"tic": 6001,
+			"type": "chat",
+			"pid": 1,
+			"message": "AHHHH"
+		},
+		{
+			"tic": 6420,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 6520,
+			"type": "macro",
+			"pid": 0,
+			"message": "ANNIHILATOR: I've found an UFO!\u0019"
+		},
+		{
+			"tic": 6558,
+			"type": "macro",
+			"pid": 0,
+			"message": "LARD: Se nao tiver TRIPs euNaoVÈ&"
+		},
+		{
+			"tic": 9928,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKKKKKK"
+		},
+		{
+			"tic": 9945,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKKKKKKKKKKK"
+		},
+		{
+			"tic": 9991,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKKKKK"
+		},
+		{
+			"tic": 10026,
+			"type": "chat",
+			"pid": 2,
+			"message": "CARALHO"
+		},
+		{
+			"tic": 13164,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 25395,
+			"type": "chat",
+			"pid": 0,
+			"message": "ZERO LAG, Q BOM"
+		},
+		{
+			"tic": 25423,
+			"type": "chat",
+			"pid": 1,
+			"message": "\\KKKKKKK"
+		},
+		{
+			"tic": 25477,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 25605,
+			"type": "chat",
+			"pid": 2,
+			"message": "FOI AQUEL;E BUG?"
+		},
+		{
+			"tic": 25685,
+			"type": "chat",
+			"pid": 1,
+			"message": "NAO"
+		},
+		{
+			"tic": 25700,
+			"type": "chat",
+			"pid": 2,
+			"message": "OU VC ME ACEROTU DNV?"
+		},
+		{
+			"tic": 25725,
+			"type": "chat",
+			"pid": 1,
+			"message": "EU FUGI"
+		},
+		{
+			"tic": 25840,
+			"type": "chat",
+			"pid": 1,
+			"message": "SIM"
+		},
+		{
+			"tic": 25878,
+			"type": "chat",
+			"pid": 1,
+			"message": "ACERTEI DNV"
+		},
+		{
+			"tic": 25993,
+			"type": "chat",
+			"pid": 2,
+			"message": "DEU PRA ENTENDER NADA"
+		},
+		{
+			"tic": 26092,
+			"type": "chat",
+			"pid": 2,
+			"message": "DUKE FICOU PULANDO NO ACIDO"
+		},
+		{
+			"tic": 26220,
+			"type": "chat",
+			"pid": 1,
+			"message": "EH DA SLOPE"
+		},
+		{
+			"tic": 26327,
+			"type": "chat",
+			"pid": 2,
+			"message": "AH"
+		}
+	],
+	"Obituaries": []
+}

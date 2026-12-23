@@ -1,0 +1,83 @@
+{
+	"Id": "89dffb89b96b2c6ac001ece0cefc5829b579f7d378e3649826dcda4801af755c",
+	"Name": "proDuke(v0.3) 2025.12.12 16h58m49s mansion2-fix DM [Madame(0) vs reu(0) vs Caio(0) vs ZECHIBATA(0)].dmo",
+	"Inputs": 2804,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "MANSION2-FIX",
+	"MapCRC": 2858509641,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 517116,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "Madame",
+			"Type": 0,
+			"Team": 4,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 7,
+			"Color": 14,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "Caio",
+			"Type": 0,
+			"Team": 4,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 701,
+	"StartDateTime": "2025-12-12 16:58:49",
+	"EndDateTime": "2025-12-12 16:59:15",
+	"Duration": "00:00:26",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 384,
+			"type": "chat",
+			"pid": 1,
+			"message": "BIZARRO"
+		}
+	],
+	"Obituaries": []
+}

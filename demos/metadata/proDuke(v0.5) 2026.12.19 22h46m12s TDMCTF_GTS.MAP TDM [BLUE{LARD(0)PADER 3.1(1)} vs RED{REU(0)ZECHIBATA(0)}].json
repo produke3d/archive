@@ -1,0 +1,137 @@
+{
+	"Id": "a79909be23ea452e51f91ce0d6c4ab245a59c8f9fc85d276f901dfaa21d0d4c6",
+	"Name": "proDuke(v0.5) 2026.12.19 22h46m12s TDMCTF_GTS.MAP TDM [BLUE{LARD(0)PADER 3.1(1)} vs RED{REU(0)ZECHIBATA(0)}].dmo",
+	"Inputs": 3520,
+	"Version": 152,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 1,
+	"Mode": 2,
+	"Map": "TDMCTF_GTS",
+	"MapCRC": 2559925651,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 558076,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "PADER 3.1",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 880,
+	"StartDateTime": "2026-12-19 22:46:12",
+	"EndDateTime": "2026-12-19 22:46:45",
+	"Duration": "00:00:33",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 117,
+			"type": "chat",
+			"pid": 3,
+			"message": "DEI VALOR"
+		},
+		{
+			"tic": 150,
+			"type": "chat",
+			"pid": 1,
+			"message": "PERA"
+		},
+		{
+			"tic": 235,
+			"type": "chat",
+			"pid": 1,
+			"message": "QUERO MATAR O PADER"
+		},
+		{
+			"tic": 456,
+			"type": "chat",
+			"pid": 0,
+			"message": "PO MAS DAI N TEM TIME"
+		},
+		{
+			"tic": 502,
+			"type": "chat",
+			"pid": 3,
+			"message": "MATAR DE RAIVA"
+		},
+		{
+			"tic": 511,
+			"type": "chat",
+			"pid": 0,
+			"message": "Q DA CERTO KKK"
+		},
+		{
+			"tic": 535,
+			"type": "chat",
+			"pid": 3,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 792,
+			"type": "chat",
+			"pid": 0,
+			"message": "RESETA AI"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 871,
+			"pid": 0,
+			"kid": 2,
+			"type": 3,
+			"frozen": 0,
+			"sect": 55,
+			"x": 24814,
+			"y": 54849,
+			"z": -24741
+		}
+	]
+}

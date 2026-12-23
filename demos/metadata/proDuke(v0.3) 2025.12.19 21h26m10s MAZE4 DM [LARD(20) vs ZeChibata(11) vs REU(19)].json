@@ -1,0 +1,283 @@
+{
+	"Id": "0157cc4010b5a54c0b51d298e9d94d7ab64d7d0e47b594633b1f47bc630beee9",
+	"Name": "proDuke(v0.3) 2025.12.19 21h26m10s MAZE4 DM [LARD(20) vs ZeChibata(11) vs REU(19)].dmo",
+	"Inputs": 66999,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "MAZE4",
+	"MapCRC": 183702118,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARDnho",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 3,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 11,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 4,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 19,
+			"Winner": false
+		}
+	],
+	"Tics": 22333,
+	"StartDateTime": "2025-12-19 21:26:10",
+	"EndDateTime": "2025-12-19 21:40:28",
+	"Duration": "00:14:18",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 713,
+			"type": "chat",
+			"pid": 0,
+			"message": "VAMO PEGA ESSE PILANTRA"
+		},
+		{
+			"tic": 901,
+			"type": "chat",
+			"pid": 1,
+			"message": "TA MARRENTO O REU"
+		},
+		{
+			"tic": 971,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 3047,
+			"type": "chat",
+			"pid": 0,
+			"message": "OQO"
+		},
+		{
+			"tic": 3106,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKKKKK"
+		},
+		{
+			"tic": 3171,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKKKKKK"
+		},
+		{
+			"tic": 3241,
+			"type": "chat",
+			"pid": 0,
+			"message": "NOSSA"
+		},
+		{
+			"tic": 3336,
+			"type": "chat",
+			"pid": 2,
+			"message": "Q DEU KK"
+		},
+		{
+			"tic": 3448,
+			"type": "chat",
+			"pid": 0,
+			"message": "ISSO NA DMO VAI SER COMEDIA D+"
+		},
+		{
+			"tic": 3514,
+			"type": "chat",
+			"pid": 0,
+			"message": "EU MT BURRO"
+		},
+		{
+			"tic": 3557,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKKK"
+		},
+		{
+			"tic": 3610,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 3627,
+			"type": "chat",
+			"pid": 0,
+			"message": "BOTEI A TRIP"
+		},
+		{
+			"tic": 3684,
+			"type": "chat",
+			"pid": 0,
+			"message": "E 1 SEG DEPOIS"
+		},
+		{
+			"tic": 3734,
+			"type": "chat",
+			"pid": 0,
+			"message": "CAI NE;LA"
+		},
+		{
+			"tic": 3787,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKK"
+		},
+		{
+			"tic": 3790,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKKKKKK"
+		},
+		{
+			"tic": 4395,
+			"type": "chat",
+			"pid": 2,
+			"message": "CARAI KKK"
+		},
+		{
+			"tic": 4986,
+			"type": "chat",
+			"pid": 1,
+			"message": "O YUPI FOI O REU Q REENTRU"
+		},
+		{
+			"tic": 5162,
+			"type": "chat",
+			"pid": 1,
+			"message": "NN FICA DERRUBANDO"
+		},
+		{
+			"tic": 17668,
+			"type": "chat",
+			"pid": 0,
+			"message": "FDM"
+		},
+		{
+			"tic": 17710,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 17775,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKKKK"
+		},
+		{
+			"tic": 17859,
+			"type": "chat",
+			"pid": 1,
+			"message": "EITA NEM VI"
+		},
+		{
+			"tic": 17875,
+			"type": "chat",
+			"pid": 2,
+			"message": "CORRI  PRO LADO CERTO KKKK"
+		},
+		{
+			"tic": 21645,
+			"type": "chat",
+			"pid": 0,
+			"message": "KRL"
+		},
+		{
+			"tic": 21663,
+			"type": "chat",
+			"pid": 1,
+			"message": "KK"
+		},
+		{
+			"tic": 21682,
+			"type": "chat",
+			"pid": 2,
+			"message": "CARAI"
+		},
+		{
+			"tic": 21692,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 21762,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 21839,
+			"type": "chat",
+			"pid": 0,
+			"message": "COM 1 TIRO"
+		},
+		{
+			"tic": 21885,
+			"type": "chat",
+			"pid": 0,
+			"message": "DE PISTOL"
+		},
+		{
+			"tic": 21978,
+			"type": "chat",
+			"pid": 2,
+			"message": "EU ATA COIM 1"
+		},
+		{
+			"tic": 22067,
+			"type": "chat",
+			"pid": 2,
+			"message": "TAVA"
+		},
+		{
+			"tic": 22072,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKK"
+		},
+		{
+			"tic": 22192,
+			"type": "chat",
+			"pid": 0,
+			"message": "NEXT"
+		}
+	],
+	"Obituaries": []
+}

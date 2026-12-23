@@ -1,0 +1,73 @@
+{
+	"Id": "2cfb64a3ccecae13845c4ca70a78a11f71734e089d6ac66222707ddfb3f8c5a3",
+	"Name": "proDuke(v0.3) 2026.02.06 22h50m16s DRAL DM [PaDer(0) vs ZECHIBATA(0) vs lard(0)].dmo",
+	"Inputs": 1103,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "DRAL",
+	"MapCRC": 3469524822,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "lard",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 422,
+	"StartDateTime": "2026-02-06 22:50:16",
+	"EndDateTime": "2026-02-06 22:50:32",
+	"Duration": "00:00:16",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 177,
+			"type": "chat",
+			"pid": 0,
+			"message": "VIXE ESSE N "
+		}
+	],
+	"Obituaries": []
+}

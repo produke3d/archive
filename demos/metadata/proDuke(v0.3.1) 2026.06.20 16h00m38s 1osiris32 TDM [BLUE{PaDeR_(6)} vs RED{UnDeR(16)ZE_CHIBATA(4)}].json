@@ -1,0 +1,175 @@
+{
+	"Id": "4ca113f09e320f6bda5bf83521220db30ca29a898c1ef26da2541d148adbf7de",
+	"Name": "proDuke(v0.3.1) 2026.06.20 16h00m38s 1osiris32 TDM [BLUE{PaDeR_(6)} vs RED{UnDeR(16)ZE_CHIBATA(4)}].dmo",
+	"Inputs": 25644,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 2,
+	"Map": "1OSIRIS32",
+	"MapCRC": 1002530821,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PaDeR_",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 6,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "UnDeR",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 16,
+			"Winner": true
+		},
+		{
+			"Id": 2,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 4,
+			"Winner": true
+		}
+	],
+	"Tics": 8548,
+	"StartDateTime": "2026-06-20 16:00:38",
+	"EndDateTime": "2026-06-20 16:06:06",
+	"Duration": "00:05:28",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 26,
+			"type": "chat",
+			"pid": 2,
+			"message": "OK"
+		},
+		{
+			"tic": 352,
+			"type": "chat",
+			"pid": 2,
+			"message": "MATA O AZULLL SAFADO"
+		},
+		{
+			"tic": 681,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKK ESSA FFA QUIASE NEM GANHO"
+		},
+		{
+			"tic": 2513,
+			"type": "chat",
+			"pid": 2,
+			"message": "BOA"
+		},
+		{
+			"tic": 3380,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH:\r"
+		},
+		{
+			"tic": 3386,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHa\r"
+		},
+		{
+			"tic": 3425,
+			"type": "chat",
+			"pid": 2,
+			"message": "MAL"
+		},
+		{
+			"tic": 3624,
+			"type": "macro",
+			"pid": 1,
+			"message": "Ha ha ha...Wasted!"
+		},
+		{
+			"tic": 3628,
+			"type": "macro",
+			"pid": 1,
+			"message": "Ha ha ha...Wasted!"
+		},
+		{
+			"tic": 3632,
+			"type": "macro",
+			"pid": 1,
+			"message": "Ha ha ha...Wasted!"
+		},
+		{
+			"tic": 3786,
+			"type": "macro",
+			"pid": 2,
+			"message": "GARGANTEADOR: Po parahh! Deixa ¨ "
+		},
+		{
+			"tic": 8360,
+			"type": "macro",
+			"pid": 1,
+			"message": "Ha ha ha...Wasted!"
+		},
+		{
+			"tic": 8365,
+			"type": "macro",
+			"pid": 1,
+			"message": "Ha ha ha...Wasted!"
+		},
+		{
+			"tic": 8370,
+			"type": "macro",
+			"pid": 1,
+			"message": "Ha ha ha...Wasted!"
+		},
+		{
+			"tic": 8373,
+			"type": "macro",
+			"pid": 1,
+			"message": "Ha ha ha...Wasted!"
+		},
+		{
+			"tic": 8376,
+			"type": "chat",
+			"pid": 2,
+			"message": "AE"
+		},
+		{
+			"tic": 8377,
+			"type": "macro",
+			"pid": 1,
+			"message": "Ha ha ha...Wasted!"
+		},
+		{
+			"tic": 8435,
+			"type": "chat",
+			"pid": 2,
+			"message": "AOGRA HOLLY"
+		}
+	],
+	"Obituaries": []
+}

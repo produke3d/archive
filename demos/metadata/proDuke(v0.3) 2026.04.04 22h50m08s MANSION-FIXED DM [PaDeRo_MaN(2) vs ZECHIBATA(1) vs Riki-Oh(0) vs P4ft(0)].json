@@ -1,0 +1,107 @@
+{
+	"Id": "d986ebacaca04465a46e313e63dc8c4b0dcc094009933a6da69f701e39d32fef",
+	"Name": "proDuke(v0.3) 2026.04.04 22h50m08s MANSION-FIXED DM [PaDeRo_MaN(2) vs ZECHIBATA(1) vs Riki-Oh(0) vs P4ft(0)].dmo",
+	"Inputs": 7412,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 10,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 33276,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PaDeRo_MaN",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "Riki-Oh",
+			"Type": 0,
+			"Team": 1,
+			"Color": 16,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "P4ft",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 1853,
+	"StartDateTime": "2026-04-04 22:50:08",
+	"EndDateTime": "2026-04-04 22:51:19",
+	"Duration": "00:01:11",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 40,
+			"type": "chat",
+			"pid": 1,
+			"message": "NICE"
+		},
+		{
+			"tic": 1244,
+			"type": "chat",
+			"pid": 1,
+			"message": "PAFT LAG"
+		},
+		{
+			"tic": 1396,
+			"type": "chat",
+			"pid": 1,
+			"message": "5 SECONDS"
+		},
+		{
+			"tic": 1581,
+			"type": "chat",
+			"pid": 1,
+			"message": "GROSS"
+		},
+		{
+			"tic": 1741,
+			"type": "chat",
+			"pid": 3,
+			"message": "NO"
+		}
+	],
+	"Obituaries": []
+}

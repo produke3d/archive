@@ -1,0 +1,139 @@
+{
+	"Id": "784b37dde6ddfa5d97e55d5e42ac4e9de851f8cdbebeeee968a1f0eb59e4947e",
+	"Name": "proDuke(v0.3.1) 2026.05.11 21h44m59s Stairway DM [REU(8) vs LARD(1) vs ZeChibata(4)].dmo",
+	"Inputs": 17004,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "STAIRWAY",
+	"MapCRC": 1635563449,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 2,
+	"InvFlags": 17,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 8,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 3,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 4,
+			"Winner": false
+		}
+	],
+	"Tics": 5668,
+	"StartDateTime": "2026-05-11 21:44:59",
+	"EndDateTime": "2026-05-11 21:48:37",
+	"Duration": "00:03:38",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 2846,
+			"type": "chat",
+			"pid": 2,
+			"message": "FASE BEM FEITA, PARECE"
+		},
+		{
+			"tic": 2938,
+			"type": "chat",
+			"pid": 2,
+			"message": "TER SECTOR OVER SECTOR"
+		},
+		{
+			"tic": 3049,
+			"type": "chat",
+			"pid": 1,
+			"message": "N TEM"
+		},
+		{
+			"tic": 3161,
+			"type": "chat",
+			"pid": 2,
+			"message": "POOISI EH"
+		},
+		{
+			"tic": 3198,
+			"type": "chat",
+			"pid": 2,
+			"message": "COM SPRITE"
+		},
+		{
+			"tic": 3242,
+			"type": "chat",
+			"pid": 2,
+			"message": "MASSA"
+		},
+		{
+			"tic": 5044,
+			"type": "chat",
+			"pid": 2,
+			"message": "ESSA FASE FOI INSPIRADA"
+		},
+		{
+			"tic": 5254,
+			"type": "chat",
+			"pid": 2,
+			"message": "NA MUSICA"
+		},
+		{
+			"tic": 5437,
+			"type": "chat",
+			"pid": 2,
+			"message": "STAIRWAY T OHEAVEN?"
+		},
+		{
+			"tic": 5563,
+			"type": "chat",
+			"pid": 0,
+			"message": "NAO"
+		},
+		{
+			"tic": 5648,
+			"type": "chat",
+			"pid": 1,
+			"message": "N"
+		},
+		{
+			"tic": 5668,
+			"type": "chat",
+			"pid": 1,
+			"message": "FOI EM OUTRO JOGO"
+		}
+	],
+	"Obituaries": []
+}

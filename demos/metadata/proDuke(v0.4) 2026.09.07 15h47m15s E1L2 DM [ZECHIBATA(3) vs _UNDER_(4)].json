@@ -1,0 +1,183 @@
+{
+	"Id": "c0c8576043413271667d56aa8f4477ada29c223125fcec576ed33aeccd821865",
+	"Name": "proDuke(v0.4) 2026.09.07 15h47m15s E1L2 DM [ZECHIBATA(3) vs _UNDER_(4)].dmo",
+	"Inputs": 12838,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 1,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2725301659,
+	"ScoreLimit": 10,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 3,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "_UNDER_",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 4,
+			"Winner": false
+		}
+	],
+	"Tics": 6419,
+	"StartDateTime": "2026-09-07 15:47:15",
+	"EndDateTime": "2026-09-07 15:51:21",
+	"Duration": "00:04:06",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 63,
+			"type": "chat",
+			"pid": 0,
+			"message": "SIM EH MEIO LENTO"
+		},
+		{
+			"tic": 4589,
+			"type": "chat",
+			"pid": 1,
+			"message": "CARAMBA AHAHA"
+		},
+		{
+			"tic": 4679,
+			"type": "chat",
+			"pid": 0,
+			"message": "UFA"
+		},
+		{
+			"tic": 4857,
+			"type": "macro",
+			"pid": 0,
+			"message": "HAHHAHAAHAHAAHAHAHAHAHHAHAAAH!!!!"
+		},
+		{
+			"tic": 5178,
+			"type": "chat",
+			"pid": 1,
+			"message": "AHHAHA Q Q E IUSSO"
+		},
+		{
+			"tic": 5316,
+			"type": "chat",
+			"pid": 0,
+			"message": "ESSA CAGUEI"
+		},
+		{
+			"tic": 6305,
+			"type": "chat",
+			"pid": 1,
+			"message": "IXOP"
+		},
+		{
+			"tic": 6340,
+			"type": "chat",
+			"pid": 0,
+			"message": "EITA"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 1723,
+			"pid": 1,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 59,
+			"x": -5105,
+			"y": 1012,
+			"z": 856
+		},
+		{
+			"tic": 1937,
+			"pid": 0,
+			"kid": 1,
+			"type": 2,
+			"frozen": 0,
+			"sect": 42,
+			"x": -765,
+			"y": 12311,
+			"z": -1112
+		},
+		{
+			"tic": 2377,
+			"pid": 0,
+			"kid": 1,
+			"type": 5,
+			"frozen": 0,
+			"sect": 30,
+			"x": -1106,
+			"y": 2631,
+			"z": -129
+		},
+		{
+			"tic": 4072,
+			"pid": 0,
+			"kid": 1,
+			"type": 3,
+			"frozen": 0,
+			"sect": 60,
+			"x": -4284,
+			"y": 677,
+			"z": 4095
+		},
+		{
+			"tic": 4410,
+			"pid": 1,
+			"kid": 0,
+			"type": 2,
+			"frozen": 0,
+			"sect": 112,
+			"x": 432,
+			"y": 1181,
+			"z": -3062
+		},
+		{
+			"tic": 4765,
+			"pid": 0,
+			"kid": 1,
+			"type": 2,
+			"frozen": 0,
+			"sect": 187,
+			"x": -23064,
+			"y": 30373,
+			"z": -69633
+		},
+		{
+			"tic": 5008,
+			"pid": 1,
+			"kid": 0,
+			"type": 6,
+			"frozen": 0,
+			"sect": 60,
+			"x": -4524,
+			"y": 677,
+			"z": -1262
+		}
+	]
+}

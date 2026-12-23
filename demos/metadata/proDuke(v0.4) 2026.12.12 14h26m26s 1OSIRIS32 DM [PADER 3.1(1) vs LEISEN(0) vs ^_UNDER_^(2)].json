@@ -1,0 +1,107 @@
+{
+	"Id": "b945e6c59e352623e49779aa81094cad8eec6b56e0a48fe738631443b923e6dc",
+	"Name": "proDuke(v0.4) 2026.12.12 14h26m26s 1OSIRIS32 DM [PADER 3.1(1) vs LEISEN(0) vs ^_UNDER_^(2)].dmo",
+	"Inputs": 2452,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 1,
+	"Mode": 0,
+	"Map": "1OSIRIS32",
+	"MapCRC": 1002530821,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 33788,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PADER 3.1",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LEISEN",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "^|UNDER|^",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		}
+	],
+	"Tics": 862,
+	"StartDateTime": "2026-12-12 14:26:26",
+	"EndDateTime": "2026-12-12 14:26:59",
+	"Duration": "00:00:33",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 859,
+			"type": "chat",
+			"pid": 0,
+			"message": "L3EISEN"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 157,
+			"pid": 1,
+			"kid": 2,
+			"type": 2,
+			"frozen": 0,
+			"sect": 54,
+			"x": 41957,
+			"y": 51086,
+			"z": 39771
+		},
+		{
+			"tic": 169,
+			"pid": 2,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 4,
+			"x": 31067,
+			"y": 54391,
+			"z": -1189
+		},
+		{
+			"tic": 347,
+			"pid": 0,
+			"kid": 2,
+			"type": 3,
+			"frozen": 0,
+			"sect": 19,
+			"x": 29487,
+			"y": 46122,
+			"z": 39864
+		}
+	]
+}

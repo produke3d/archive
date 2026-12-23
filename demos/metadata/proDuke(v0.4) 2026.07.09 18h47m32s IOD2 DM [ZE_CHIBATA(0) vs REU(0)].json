@@ -1,0 +1,165 @@
+{
+	"Id": "baa101d655711fc38a1c149ca20cb45e0bf4fc176d7e654cc81fcb12b2f70dfd",
+	"Name": "proDuke(v0.4) 2026.07.09 18h47m32s IOD2 DM [ZE_CHIBATA(0) vs REU(0)].dmo",
+	"Inputs": 1510,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 3,
+	"Mode": 0,
+	"Map": "IOD2",
+	"MapCRC": 2973208575,
+	"ScoreLimit": 10,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 755,
+	"StartDateTime": "2026-07-09 18:47:32",
+	"EndDateTime": "2026-07-09 18:48:01",
+	"Duration": "00:00:29",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 60,
+			"type": "chat",
+			"pid": 0,
+			"message": "MTO RAIDO"
+		},
+		{
+			"tic": 96,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 163,
+			"type": "chat",
+			"pid": 1,
+			"message": "BOM MOSTROU"
+		},
+		{
+			"tic": 210,
+			"type": "chat",
+			"pid": 1,
+			"message": "TEU NOME ALI"
+		},
+		{
+			"tic": 211,
+			"type": "chat",
+			"pid": 0,
+			"message": "TEM Q POR ALGUM DELAY"
+		},
+		{
+			"tic": 280,
+			"type": "chat",
+			"pid": 0,
+			"message": "2 SEC"
+		},
+		{
+			"tic": 285,
+			"type": "chat",
+			"pid": 1,
+			"message": "SERA Q EU BOTO"
+		},
+		{
+			"tic": 342,
+			"type": "chat",
+			"pid": 1,
+			"message": "MAIS ABAIXO?"
+		},
+		{
+			"tic": 375,
+			"type": "chat",
+			"pid": 0,
+			"message": "ERA BOM"
+		},
+		{
+			"tic": 383,
+			"type": "chat",
+			"pid": 1,
+			"message": "O TEXTO"
+		},
+		{
+			"tic": 408,
+			"type": "chat",
+			"pid": 1,
+			"message": "?"
+		},
+		{
+			"tic": 463,
+			"type": "chat",
+			"pid": 0,
+			"message": "UM DELAYZINHO"
+		},
+		{
+			"tic": 555,
+			"type": "chat",
+			"pid": 0,
+			"message": "O TEXTO TA BOM"
+		},
+		{
+			"tic": 598,
+			"type": "chat",
+			"pid": 1,
+			"message": "CALMA CALMA KKKK"
+		},
+		{
+			"tic": 614,
+			"type": "chat",
+			"pid": 0,
+			"message": "VAI DE NOVO"
+		},
+		{
+			"tic": 645,
+			"type": "chat",
+			"pid": 0,
+			"message": "PRA EU VER"
+		},
+		{
+			"tic": 669,
+			"type": "chat",
+			"pid": 1,
+			"message": "DELAY EH DPS"
+		},
+		{
+			"tic": 680,
+			"type": "chat",
+			"pid": 0,
+			"message": "MUDA AI"
+		}
+	],
+	"Obituaries": []
+}

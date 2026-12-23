@@ -1,0 +1,108 @@
+{
+	"Id": "1ae0f974582f0977dd38596b290a358eea6b0e30b7d71bd0a61a8ca4584f8cc8",
+	"Name": "proDuke(v0.4) 2026.07.20 21h34m52s MAZE4 DM [ZECHIBATA(1) vs REU(1) vs LARDSON(0)].dmo",
+	"Inputs": 3441,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 3,
+	"Mode": 0,
+	"Map": "MAZE4",
+	"MapCRC": 183702118,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 4,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARDSON",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 1147,
+	"StartDateTime": "2026-07-20 21:34:52",
+	"EndDateTime": "2026-07-20 21:35:36",
+	"Duration": "00:00:44",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 689,
+			"type": "chat",
+			"pid": 2,
+			"message": "VAMO TERM NESSA"
+		},
+		{
+			"tic": 737,
+			"type": "chat",
+			"pid": 2,
+			"message": "XO POR"
+		},
+		{
+			"tic": 809,
+			"type": "chat",
+			"pid": 1,
+			"message": "BOA"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 235,
+			"pid": 2,
+			"kid": 1,
+			"type": 5,
+			"frozen": 0,
+			"sect": 10,
+			"x": -4478,
+			"y": 2903,
+			"z": 1006
+		},
+		{
+			"tic": 843,
+			"pid": 2,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 21,
+			"x": 13058,
+			"y": 6491,
+			"z": 5956
+		}
+	]
+}

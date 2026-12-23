@@ -1,0 +1,81 @@
+{
+	"Id": "4b5541419ffeb86de8d5a605340a7aea894cf2bff96820c9ff0c092945de7b60",
+	"Name": "proDuke(v0.4) 2026.08.15 16h38m14s 1OSIRIS32 DM [ZECHIBATA(0) vs DUKEPLAYER(0)].dmo",
+	"Inputs": 1112,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "1OSIRIS32",
+	"MapCRC": 1002530821,
+	"ScoreLimit": 0,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "DUKEPLAYER",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 555,
+	"StartDateTime": "2026-08-15 16:38:14",
+	"EndDateTime": "2026-08-15 16:38:35",
+	"Duration": "00:00:21",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 28,
+			"type": "chat",
+			"pid": 0,
+			"message": "SHOW"
+		},
+		{
+			"tic": 378,
+			"type": "chat",
+			"pid": 1,
+			"message": "ESQUECI DE MUDAR NICK"
+		},
+		{
+			"tic": 449,
+			"type": "chat",
+			"pid": 0,
+			"message": "TUDO BEM"
+		},
+		{
+			"tic": 470,
+			"type": "chat",
+			"pid": 1,
+			"message": "VOLTA L;A"
+		}
+	],
+	"Obituaries": []
+}

@@ -1,0 +1,173 @@
+{
+	"Id": "672f38a75ee960f03d2dc69abed3e8fdd7ee9a03aa57b88d27f994041bb265c2",
+	"Name": "proDuke(v0.3) 2026.02.03 22h23m19s mansion-fixed DM [reu(20) vs LARD(5) vs ZeChibata(7) vs PaDer(8)].dmo",
+	"Inputs": 44672,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 58364,
+	"NetFlagsB": 0,
+	"NetFlagsC": 1,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 5,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 7,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 8,
+			"Winner": false
+		}
+	],
+	"Tics": 11168,
+	"StartDateTime": "2026-02-03 22:23:19",
+	"EndDateTime": "2026-02-03 22:30:28",
+	"Duration": "00:07:09",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 89,
+			"type": "chat",
+			"pid": 2,
+			"message": "PADER GANHOU A OUTRA"
+		},
+		{
+			"tic": 1676,
+			"type": "chat",
+			"pid": 0,
+			"message": "CARAI"
+		},
+		{
+			"tic": 1706,
+			"type": "chat",
+			"pid": 0,
+			"message": "AHAHHA"
+		},
+		{
+			"tic": 2683,
+			"type": "macro",
+			"pid": 3,
+			"message": "SE LASCOUUUUU KKKKKKKK"
+		},
+		{
+			"tic": 2754,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 2758,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 2763,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 2791,
+			"type": "macro",
+			"pid": 3,
+			"message": "SE LASCOUUUUU KKKKKKKK"
+		},
+		{
+			"tic": 2795,
+			"type": "macro",
+			"pid": 3,
+			"message": "SE LASCOUUUUU KKKKKKKK"
+		},
+		{
+			"tic": 2799,
+			"type": "macro",
+			"pid": 3,
+			"message": "SE LASCOUUUUU KKKKKKKK"
+		},
+		{
+			"tic": 4006,
+			"type": "macro",
+			"pid": 1,
+			"message": "CACETINHO MAN| POH PARA"
+		},
+		{
+			"tic": 4012,
+			"type": "macro",
+			"pid": 1,
+			"message": "CACETINHO MAN| POH PARA"
+		},
+		{
+			"tic": 4016,
+			"type": "macro",
+			"pid": 1,
+			"message": "CACETINHO MAN| POH PARA"
+		},
+		{
+			"tic": 4020,
+			"type": "macro",
+			"pid": 1,
+			"message": "CACETINHO MAN| POH PARA"
+		},
+		{
+			"tic": 4106,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: Como ousa?"
+		},
+		{
+			"tic": 4398,
+			"type": "macro",
+			"pid": 3,
+			"message": "SE LASCOUUUUU KKKKKKKK"
+		}
+	],
+	"Obituaries": []
+}

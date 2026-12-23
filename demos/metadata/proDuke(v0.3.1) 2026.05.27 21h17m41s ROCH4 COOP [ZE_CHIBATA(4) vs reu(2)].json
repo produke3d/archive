@@ -1,0 +1,81 @@
+{
+	"Id": "87ccf18ac4d492032d0d3d0ae24940f652aa92fd3f38105579ffda014a279893",
+	"Name": "proDuke(v0.3.1) 2026.05.27 21h17m41s ROCH4 COOP [ZE_CHIBATA(4) vs reu(2)].dmo",
+	"Inputs": 3232,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 1,
+	"Map": "ROCH4",
+	"MapCRC": 1195036922,
+	"ScoreLimit": 0,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 777,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 0,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 3,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 4,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		}
+	],
+	"Tics": 1616,
+	"StartDateTime": "2026-05-27 21:17:41",
+	"EndDateTime": "2026-05-27 21:18:43",
+	"Duration": "00:01:02",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 825,
+			"type": "chat",
+			"pid": 1,
+			"message": "QUE TALK SURVIVOR"
+		},
+		{
+			"tic": 891,
+			"type": "chat",
+			"pid": 1,
+			"message": "AO IVNES DE COOP?"
+		},
+		{
+			"tic": 986,
+			"type": "chat",
+			"pid": 0,
+			"message": "PODE SER"
+		},
+		{
+			"tic": 1042,
+			"type": "chat",
+			"pid": 1,
+			"message": "TA PERA"
+		}
+	],
+	"Obituaries": []
+}

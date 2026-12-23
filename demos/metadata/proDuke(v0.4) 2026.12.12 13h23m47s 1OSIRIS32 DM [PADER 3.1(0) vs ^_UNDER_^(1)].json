@@ -1,0 +1,87 @@
+{
+	"Id": "68683c625b51cf5a43a9143192bfc98902acecdac0672fa6f27a96ac979addc4",
+	"Name": "proDuke(v0.4) 2026.12.12 13h23m47s 1OSIRIS32 DM [PADER 3.1(0) vs ^_UNDER_^(1)].dmo",
+	"Inputs": 1332,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 1,
+	"Mode": 0,
+	"Map": "1OSIRIS32",
+	"MapCRC": 1002530821,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 33788,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PADER 3.1",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "^|UNDER|^",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		}
+	],
+	"Tics": 665,
+	"StartDateTime": "2026-12-12 13:23:47",
+	"EndDateTime": "2026-12-12 13:24:12",
+	"Duration": "00:00:25",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 501,
+			"type": "chat",
+			"pid": 0,
+			"message": "PERA "
+		},
+		{
+			"tic": 598,
+			"type": "chat",
+			"pid": 1,
+			"message": "Q SDERA"
+		},
+		{
+			"tic": 654,
+			"type": "chat",
+			"pid": 0,
+			"message": "VOU MUDAR MIRA AQUI"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 498,
+			"pid": 0,
+			"kid": 1,
+			"type": 3,
+			"frozen": 0,
+			"sect": 6,
+			"x": 41461,
+			"y": 42968,
+			"z": -1096
+		}
+	]
+}

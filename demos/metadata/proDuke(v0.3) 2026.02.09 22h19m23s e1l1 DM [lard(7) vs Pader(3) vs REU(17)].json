@@ -1,0 +1,265 @@
+{
+	"Id": "b040d9e90c786d0bbba25b1b168e9ae2313ee404611e815928dfed461f5456f6",
+	"Name": "proDuke(v0.3) 2026.02.09 22h19m23s e1l1 DM [lard(7) vs Pader(3) vs REU(17)].dmo",
+	"Inputs": 88527,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 35836,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "lard",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 7,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "Pader",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 3,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 17,
+			"Winner": false
+		}
+	],
+	"Tics": 29509,
+	"StartDateTime": "2026-02-09 22:19:23",
+	"EndDateTime": "2026-02-09 22:38:17",
+	"Duration": "00:18:54",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 9934,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHÔ&"
+		},
+		{
+			"tic": 9940,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH\u001e'"
+		},
+		{
+			"tic": 10014,
+			"type": "chat",
+			"pid": 0,
+			"message": "CUCUCUCUCUC"
+		},
+		{
+			"tic": 10772,
+			"type": "chat",
+			"pid": 1,
+			"message": "TAVA CUIDANDO HELL AI ME MATEI"
+		},
+		{
+			"tic": 12002,
+			"type": "chat",
+			"pid": 2,
+			"message": "CARAI"
+		},
+		{
+			"tic": 12052,
+			"type": "chat",
+			"pid": 2,
+			"message": "TA XIT AGROA DE 12"
+		},
+		{
+			"tic": 12133,
+			"type": "chat",
+			"pid": 2,
+			"message": "RAFAB ERA TEU LAG"
+		},
+		{
+			"tic": 12231,
+			"type": "chat",
+			"pid": 0,
+			"message": "TO [RESTANDO ATENCAO"
+		},
+		{
+			"tic": 12296,
+			"type": "chat",
+			"pid": 0,
+			"message": "TALVEZ"
+		},
+		{
+			"tic": 12711,
+			"type": "chat",
+			"pid": 0,
+			"message": "CONCENTRACAO MAXIMA"
+		},
+		{
+			"tic": 12758,
+			"type": "chat",
+			"pid": 0,
+			"message": "NA 12"
+		},
+		{
+			"tic": 12900,
+			"type": "chat",
+			"pid": 1,
+			"message": ""
+		},
+		{
+			"tic": 13796,
+			"type": "chat",
+			"pid": 1,
+			"message": ""
+		},
+		{
+			"tic": 20160,
+			"type": "chat",
+			"pid": 1,
+			"message": ""
+		},
+		{
+			"tic": 24384,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 24417,
+			"type": "chat",
+			"pid": 0,
+			"message": "QUASE"
+		},
+		{
+			"tic": 24519,
+			"type": "chat",
+			"pid": 2,
+			"message": "EH KKKK"
+		},
+		{
+			"tic": 26442,
+			"type": "chat",
+			"pid": 0,
+			"message": "PARADO MAN"
+		},
+		{
+			"tic": 26956,
+			"type": "chat",
+			"pid": 0,
+			"message": "OXE"
+		},
+		{
+			"tic": 26963,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 26995,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 28108,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 28129,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 28169,
+			"type": "chat",
+			"pid": 0,
+			"message": "DESGRAMA"
+		},
+		{
+			"tic": 28833,
+			"type": "chat",
+			"pid": 0,
+			"message": "PADER"
+		},
+		{
+			"tic": 28903,
+			"type": "chat",
+			"pid": 0,
+			"message": "DEVE TER"
+		},
+		{
+			"tic": 28976,
+			"type": "chat",
+			"pid": 0,
+			"message": "MINIMZADO O JOGO"
+		},
+		{
+			"tic": 29058,
+			"type": "chat",
+			"pid": 0,
+			"message": "TA LAGANDO PRA KRL DNV"
+		},
+		{
+			"tic": 29293,
+			"type": "chat",
+			"pid": 0,
+			"message": "TA AI PADER?"
+		},
+		{
+			"tic": 29352,
+			"type": "chat",
+			"pid": 2,
+			"message": "EU DEVIA TAR CODANDO"
+		},
+		{
+			"tic": 29480,
+			"type": "chat",
+			"pid": 0,
+			"message": "POISE"
+		},
+		{
+			"tic": 29509,
+			"type": "chat",
+			"pid": 0,
+			"message": "BORA CODAR"
+		},
+		{
+			"tic": 29509,
+			"type": "chat",
+			"pid": 2,
+			"message": "GG"
+		}
+	],
+	"Obituaries": []
+}

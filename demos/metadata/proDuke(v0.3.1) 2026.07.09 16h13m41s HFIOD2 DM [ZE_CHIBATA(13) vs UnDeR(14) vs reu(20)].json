@@ -1,0 +1,97 @@
+{
+	"Id": "a14103ee277ee64627c629f0cb949dd04c7aa7d3d08b2d4bb7e87a08aec425cb",
+	"Name": "proDuke(v0.3.1) 2026.07.09 16h13m41s HFIOD2 DM [ZE_CHIBATA(13) vs UnDeR(14) vs reu(20)].dmo",
+	"Inputs": 21429,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "HFIOD2",
+	"MapCRC": 3450001864,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 13,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "UnDeR",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 14,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 7143,
+	"StartDateTime": "2026-07-09 16:13:41",
+	"EndDateTime": "2026-07-09 16:18:15",
+	"Duration": "00:04:34",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 51,
+			"type": "chat",
+			"pid": 0,
+			"message": "TREVANCHE"
+		},
+		{
+			"tic": 1599,
+			"type": "chat",
+			"pid": 0,
+			"message": "TA LISEX"
+		},
+		{
+			"tic": 7025,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 7037,
+			"type": "macro",
+			"pid": 1,
+			"message": "Ha ha ha...Wasted!"
+		},
+		{
+			"tic": 7041,
+			"type": "macro",
+			"pid": 1,
+			"message": "Ha ha ha...Wasted!"
+		}
+	],
+	"Obituaries": []
+}

@@ -1,0 +1,139 @@
+{
+	"Id": "549a1e0d665a261f3a7a0d7ae1d11a23ab0a4331d5bb1e2444380c00cfc95110",
+	"Name": "proDuke(v0.3.1) 2026.06.20 16h26m00s SSL2 TDM [BLUE{PaDeR_(17)} vs RED{UnDeR(11)ZE_CHIBATA(9)}].dmo",
+	"Inputs": 27881,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 2,
+	"Map": "SSL2",
+	"MapCRC": 3380941664,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PaDeR_",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 17,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "UnDeR",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 11,
+			"Winner": true
+		},
+		{
+			"Id": 2,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 9,
+			"Winner": true
+		}
+	],
+	"Tics": 9324,
+	"StartDateTime": "2026-06-20 16:26:00",
+	"EndDateTime": "2026-06-20 16:31:58",
+	"Duration": "00:05:58",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 4470,
+			"type": "chat",
+			"pid": 2,
+			"message": "ACIRRED"
+		},
+		{
+			"tic": 8918,
+			"type": "chat",
+			"pid": 2,
+			"message": "AE KK"
+		},
+		{
+			"tic": 8931,
+			"type": "chat",
+			"pid": 0,
+			"message": "BOA "
+		},
+		{
+			"tic": 8938,
+			"type": "chat",
+			"pid": 1,
+			"message": "HAHA"
+		},
+		{
+			"tic": 8984,
+			"type": "chat",
+			"pid": 2,
+			"message": "DISPUTED"
+		},
+		{
+			"tic": 9029,
+			"type": "chat",
+			"pid": 0,
+			"message": "AQUI E TENSO"
+		},
+		{
+			"tic": 9032,
+			"type": "chat",
+			"pid": 2,
+			"message": "GG"
+		},
+		{
+			"tic": 9083,
+			"type": "chat",
+			"pid": 0,
+			"message": "OUTRA"
+		},
+		{
+			"tic": 9086,
+			"type": "chat",
+			"pid": 1,
+			"message": "BOA GALERA"
+		},
+		{
+			"tic": 9087,
+			"type": "chat",
+			"pid": 2,
+			"message": "SIM"
+		},
+		{
+			"tic": 9133,
+			"type": "chat",
+			"pid": 0,
+			"message": "AQUI"
+		},
+		{
+			"tic": 9164,
+			"type": "chat",
+			"pid": 1,
+			"message": "VOU TER Q IR"
+		}
+	],
+	"Obituaries": []
+}

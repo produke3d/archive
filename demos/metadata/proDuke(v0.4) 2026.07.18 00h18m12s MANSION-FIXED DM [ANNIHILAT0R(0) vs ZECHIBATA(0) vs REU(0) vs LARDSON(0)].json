@@ -1,0 +1,208 @@
+{
+	"Id": "078ab6d90c2e1f635228a0afcb57152efd59e13acf3af2f40fe9a9534a07017d",
+	"Name": "proDuke(v0.4) 2026.07.18 00h18m12s MANSION-FIXED DM [ANNIHILAT0R(0) vs ZECHIBATA(0) vs REU(0) vs LARDSON(0)].dmo",
+	"Inputs": 6320,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 3,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ANNIHILAT0R",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "LARDSON",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 1580,
+	"StartDateTime": "2026-07-18 00:18:12",
+	"EndDateTime": "2026-07-18 00:19:12",
+	"Duration": "00:01:00",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 39,
+			"type": "rts",
+			"pid": 3,
+			"message": "bolsonaro_1.rts:0xbf7d7a3c:2"
+		},
+		{
+			"tic": 51,
+			"type": "chat",
+			"pid": 0,
+			"message": "OW"
+		},
+		{
+			"tic": 215,
+			"type": "chat",
+			"pid": 1,
+			"message": "QUER IR NA SUA RED"
+		},
+		{
+			"tic": 224,
+			"type": "chat",
+			"pid": 2,
+			"message": "FLA ANNI"
+		},
+		{
+			"tic": 245,
+			"type": "chat",
+			"pid": 0,
+			"message": "PODE POR O RED"
+		},
+		{
+			"tic": 252,
+			"type": "chat",
+			"pid": 1,
+			"message": "VEIL?"
+		},
+		{
+			"tic": 393,
+			"type": "chat",
+			"pid": 0,
+			"message": "SIM"
+		},
+		{
+			"tic": 478,
+			"type": "chat",
+			"pid": 0,
+			"message": "MOSTRAR PARA O REU"
+		},
+		{
+			"tic": 711,
+			"type": "chat",
+			"pid": 1,
+			"message": "TEM UNS Q NAO TEM O MAPA"
+		},
+		{
+			"tic": 824,
+			"type": "chat",
+			"pid": 2,
+			"message": "EH EU NAO TENHO"
+		},
+		{
+			"tic": 867,
+			"type": "chat",
+			"pid": 3,
+			"message": "REU NTEM,"
+		},
+		{
+			"tic": 945,
+			"type": "chat",
+			"pid": 2,
+			"message": "MANDA LA PELO AL"
+		},
+		{
+			"tic": 1046,
+			"type": "rts",
+			"pid": 2,
+			"message": "leojiraya_0.rts:0xc54b3f8b:5"
+		},
+		{
+			"tic": 1122,
+			"type": "chat",
+			"pid": 1,
+			"message": "VOU MANDAR AGORA"
+		},
+		{
+			"tic": 1254,
+			"type": "chat",
+			"pid": 3,
+			"message": "AL TRANSFERE>"
+		},
+		{
+			"tic": 1292,
+			"type": "chat",
+			"pid": 3,
+			"message": "?"
+		},
+		{
+			"tic": 1302,
+			"type": "rts",
+			"pid": 2,
+			"message": "padero2_0.rts:0x9ec42768:6"
+		},
+		{
+			"tic": 1520,
+			"type": "rts",
+			"pid": 2,
+			"message": "padero2_0.rts:0x9ec42768:6"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 707,
+			"pid": 2,
+			"kid": 3,
+			"type": 5,
+			"frozen": 0,
+			"sect": 234,
+			"x": 4210,
+			"y": -5434,
+			"z": -34977
+		},
+		{
+			"tic": 707,
+			"pid": 3,
+			"kid": 3,
+			"type": 5,
+			"frozen": 0,
+			"sect": 234,
+			"x": 3531,
+			"y": -5425,
+			"z": -29701
+		}
+	]
+}

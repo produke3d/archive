@@ -1,0 +1,175 @@
+{
+	"Id": "986747a0fa0a5823a9630ffebf200dd6381627133542015f8fa2950703b54534",
+	"Name": "proDuke(v0.3) 2025.11.30 22h34m29s mansion2-fix DM [Pader(1) vs PEDRINHO(5) vs IOD_P4ft_(1)].dmo",
+	"Inputs": 17370,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "MANSION2-FIX",
+	"MapCRC": 2858509641,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "Pader",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PEDRINHO",
+			"Type": 0,
+			"Team": 5,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 5,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "IOD*P4ft*",
+			"Type": 0,
+			"Team": 2,
+			"Color": 11,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 5790,
+	"StartDateTime": "2025-11-30 22:34:29",
+	"EndDateTime": "2025-11-30 22:38:11",
+	"Duration": "00:03:42",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 2969,
+			"type": "chat",
+			"pid": 2,
+			"message": "WHY I SPAWN USING BOOTS"
+		},
+		{
+			"tic": 3127,
+			"type": "chat",
+			"pid": 1,
+			"message": "WEAPON PREFRENCE"
+		},
+		{
+			"tic": 3391,
+			"type": "chat",
+			"pid": 1,
+			"message": "FIX IT AND RESTART"
+		},
+		{
+			"tic": 3552,
+			"type": "chat",
+			"pid": 1,
+			"message": "I DONT KNOW WHY IT"
+		},
+		{
+			"tic": 3619,
+			"type": "chat",
+			"pid": 1,
+			"message": "DEFAULTS TO BOOTS"
+		},
+		{
+			"tic": 4077,
+			"type": "chat",
+			"pid": 1,
+			"message": "PLAYER OPTOPNS"
+		},
+		{
+			"tic": 4170,
+			"type": "chat",
+			"pid": 1,
+			"message": "WEAPON PREFERENCE"
+		},
+		{
+			"tic": 4229,
+			"type": "chat",
+			"pid": 0,
+			"message": "Q TEM"
+		},
+		{
+			"tic": 4301,
+			"type": "chat",
+			"pid": 1,
+			"message": "PUT BOOTS AT 10"
+		},
+		{
+			"tic": 4497,
+			"type": "chat",
+			"pid": 1,
+			"message": "AND THEN WE RESTART"
+		},
+		{
+			"tic": 4753,
+			"type": "chat",
+			"pid": 2,
+			"message": "IDK HOW USE IT LOL"
+		},
+		{
+			"tic": 4975,
+			"type": "chat",
+			"pid": 1,
+			"message": "OPTIONS > PLAYER OPTIONS"
+		},
+		{
+			"tic": 5062,
+			"type": "chat",
+			"pid": 1,
+			"message": "WEAPON PREFERENCE"
+		},
+		{
+			"tic": 5252,
+			"type": "chat",
+			"pid": 1,
+			"message": "PRESS LEFT ON NUMBER 10"
+		},
+		{
+			"tic": 5332,
+			"type": "chat",
+			"pid": 1,
+			"message": "TO SET KICK"
+		},
+		{
+			"tic": 5703,
+			"type": "chat",
+			"pid": 2,
+			"message": "GUESS IS DONE"
+		},
+		{
+			"tic": 5737,
+			"type": "chat",
+			"pid": 0,
+			"message": "QUAL VAI SER"
+		},
+		{
+			"tic": 5750,
+			"type": "chat",
+			"pid": 1,
+			"message": "WE HAVE TO FIX THIS"
+		}
+	],
+	"Obituaries": []
+}

@@ -1,0 +1,205 @@
+{
+	"Id": "62cec26ecc9a5324bfc2dddbbf959ab52876207fbd3bb7cf677783d238a1434b",
+	"Name": "proDuke(v0.3) 2025.12.19 20h53m02s nukeshop DM [LARD(4) vs ZeChibata(-2) vs REU(20)].dmo",
+	"Inputs": 40578,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "NUKESHOP",
+	"MapCRC": 4258095130,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARDnho",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 3,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": -2,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 4,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		}
+	],
+	"Tics": 13526,
+	"StartDateTime": "2025-12-19 20:53:02",
+	"EndDateTime": "2025-12-19 21:01:42",
+	"Duration": "00:08:40",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 839,
+			"type": "chat",
+			"pid": 0,
+			"message": "ESSE MAPA COM VISIBILITY"
+		},
+		{
+			"tic": 896,
+			"type": "chat",
+			"pid": 0,
+			"message": "IRIA PRO SACO"
+		},
+		{
+			"tic": 1046,
+			"type": "chat",
+			"pid": 1,
+			"message": "SIM"
+		},
+		{
+			"tic": 1082,
+			"type": "chat",
+			"pid": 2,
+			"message": "EH"
+		},
+		{
+			"tic": 7801,
+			"type": "chat",
+			"pid": 1,
+			"message": "PADER JA TERIA QUITADO KK"
+		},
+		{
+			"tic": 7910,
+			"type": "chat",
+			"pid": 0,
+			"message": "ACHO QUE"
+		},
+		{
+			"tic": 8017,
+			"type": "chat",
+			"pid": 0,
+			"message": "TARGET NAMES TEM QUE VIR"
+		},
+		{
+			"tic": 8079,
+			"type": "chat",
+			"pid": 0,
+			"message": "OFF NO CLASSIC"
+		},
+		{
+			"tic": 8123,
+			"type": "chat",
+			"pid": 0,
+			"message": "NAO?"
+		},
+		{
+			"tic": 8326,
+			"type": "chat",
+			"pid": 2,
+			"message": "NAO SEI PQ"
+		},
+		{
+			"tic": 8419,
+			"type": "chat",
+			"pid": 2,
+			"message": "\\QUANDO DA P"
+		},
+		{
+			"tic": 8514,
+			"type": "chat",
+			"pid": 2,
+			"message": "ESCOLHER SUA PROPRIA COR"
+		},
+		{
+			"tic": 8606,
+			"type": "chat",
+			"pid": 2,
+			"message": "BLQOEUAR ISSO EH FODA"
+		},
+		{
+			"tic": 8765,
+			"type": "chat",
+			"pid": 0,
+			"message": "HMMM"
+		},
+		{
+			"tic": 8892,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAS AI"
+		},
+		{
+			"tic": 8950,
+			"type": "chat",
+			"pid": 0,
+			"message": "FORCE AUTO?"
+		},
+		{
+			"tic": 9023,
+			"type": "chat",
+			"pid": 0,
+			"message": "RESOLVE"
+		},
+		{
+			"tic": 9117,
+			"type": "chat",
+			"pid": 2,
+			"message": "EH"
+		},
+		{
+			"tic": 13150,
+			"type": "chat",
+			"pid": 0,
+			"message": "GG"
+		},
+		{
+			"tic": 13213,
+			"type": "chat",
+			"pid": 1,
+			"message": "OBLITERADO"
+		},
+		{
+			"tic": 13224,
+			"type": "chat",
+			"pid": 0,
+			"message": "NEXT?"
+		},
+		{
+			"tic": 13357,
+			"type": "chat",
+			"pid": 1,
+			"message": "RED LIGHT"
+		},
+		{
+			"tic": 13373,
+			"type": "chat",
+			"pid": 2,
+			"message": "GO"
+		}
+	],
+	"Obituaries": []
+}

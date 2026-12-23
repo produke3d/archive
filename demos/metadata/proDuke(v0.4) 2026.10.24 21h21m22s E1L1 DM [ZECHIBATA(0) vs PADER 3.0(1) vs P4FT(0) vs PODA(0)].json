@@ -1,0 +1,113 @@
+{
+	"Id": "75a67755776b929b9e2011bc3c6cf47cd88495e0e917d151eddc5ea9a62257a6",
+	"Name": "proDuke(v0.4) 2026.10.24 21h21m22s E1L1 DM [ZECHIBATA(0) vs PADER 3.0(1) vs P4FT(0) vs PODA(0)].dmo",
+	"Inputs": 3597,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PADER 3.0",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "P4FT",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "PODA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 900,
+	"StartDateTime": "2026-10-24 21:21:22",
+	"EndDateTime": "2026-10-24 21:21:56",
+	"Duration": "00:00:34",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 22,
+			"type": "rts",
+			"pid": 0,
+			"message": "padero_3.rts:0x8b4af2a9:-1"
+		},
+		{
+			"tic": 848,
+			"type": "chat",
+			"pid": 0,
+			"message": "PAFT RED"
+		},
+		{
+			"tic": 878,
+			"type": "chat",
+			"pid": 1,
+			"message": "SEM CHAN CE"
+		},
+		{
+			"tic": 886,
+			"type": "chat",
+			"pid": 1,
+			"message": "PAFT LAGADO"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 338,
+			"pid": 3,
+			"kid": 1,
+			"type": 5,
+			"frozen": 0,
+			"sect": 134,
+			"x": 23274,
+			"y": 47749,
+			"z": -52444
+		}
+	]
+}

@@ -1,0 +1,141 @@
+{
+	"Id": "a4df7f9c87d425b667ad9a3437c12d207db0c0c32a9248bba316ae8b87905573",
+	"Name": "proDuke(v0.4) 2026.08.08 23h55m50s TDMCTF_ICE-WAR CTF [BLUE{REU(0)ZECHIBATA(0)} vs RED{JIRAYA(0)LARD(0)PADER (0)}].dmo",
+	"Inputs": 7025,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 3,
+	"Map": "TDMCTF_ICE-WAR",
+	"MapCRC": 3296918423,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 8389628,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "JIRAYA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 4,
+			"Name": "PADER ",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 1405,
+	"StartDateTime": "2026-08-08 23:55:50",
+	"EndDateTime": "2026-08-08 23:56:44",
+	"Duration": "00:00:54",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 40,
+			"type": "chat",
+			"pid": 0,
+			"message": "GO GO"
+		},
+		{
+			"tic": 570,
+			"type": "chat",
+			"pid": 4,
+			"message": "SEM ROIDS "
+		},
+		{
+			"tic": 851,
+			"type": "chat",
+			"pid": 0,
+			"message": "TA"
+		},
+		{
+			"tic": 886,
+			"type": "chat",
+			"pid": 0,
+			"message": "VO TIRA"
+		},
+		{
+			"tic": 948,
+			"type": "chat",
+			"pid": 0,
+			"message": "O ROIDS"
+		},
+		{
+			"tic": 1014,
+			"type": "chat",
+			"pid": 0,
+			"message": "QND TA COM FLAG"
+		},
+		{
+			"tic": 1123,
+			"type": "chat",
+			"pid": 2,
+			"message": "ISSO"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 869,
+			"pid": 0,
+			"kid": 1,
+			"type": 3,
+			"frozen": 0,
+			"sect": 227,
+			"x": -11702,
+			"y": -933,
+			"z": 1978
+		}
+	]
+}

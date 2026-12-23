@@ -1,0 +1,115 @@
+{
+	"Id": "0140f5fe515b31d36252c2f61fef5e39c3331e8806f9bc77f6778d49c85ed221",
+	"Name": "proDuke(v0.3.1) 2026.06.15 21h28m17s HFIOD2 DM [ZE_CHIBATA(4) vs LARD(6) vs reu(20)].dmo",
+	"Inputs": 16008,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "HFIOD2",
+	"MapCRC": 3450001864,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 4,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 6,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 5336,
+	"StartDateTime": "2026-06-15 21:28:17",
+	"EndDateTime": "2026-06-15 21:31:42",
+	"Duration": "00:03:25",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 513,
+			"type": "chat",
+			"pid": 0,
+			"message": "TEMOS Q Q JOGAR"
+		},
+		{
+			"tic": 580,
+			"type": "chat",
+			"pid": 0,
+			"message": "A VERSAO BETA COM RTS"
+		},
+		{
+			"tic": 659,
+			"type": "chat",
+			"pid": 0,
+			"message": "VAMOS DPS?"
+		},
+		{
+			"tic": 1276,
+			"type": "chat",
+			"pid": 2,
+			"message": "PDOEMO"
+		},
+		{
+			"tic": 1517,
+			"type": "chat",
+			"pid": 0,
+			"message": "TOU EMPOLGADO AO EXTREMO"
+		},
+		{
+			"tic": 1581,
+			"type": "chat",
+			"pid": 0,
+			"message": "COM RTS KK"
+		},
+		{
+			"tic": 5246,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKK RAFAB MODE"
+		},
+		{
+			"tic": 5305,
+			"type": "chat",
+			"pid": 1,
+			"message": "S"
+		}
+	],
+	"Obituaries": []
+}

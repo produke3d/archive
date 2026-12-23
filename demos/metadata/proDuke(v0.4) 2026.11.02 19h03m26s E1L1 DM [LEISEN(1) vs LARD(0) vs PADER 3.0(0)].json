@@ -1,0 +1,103 @@
+{
+	"Id": "ab0ce16d1b9d003d1745a5c84921d80d8239a4c964007128a3f374154cf5bb76",
+	"Name": "proDuke(v0.4) 2026.11.02 19h03m26s E1L1 DM [LEISEN(1) vs LARD(0) vs PADER 3.0(0)].dmo",
+	"Inputs": 1950,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 115580,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LEISEN",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "PADER 3.0",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 649,
+	"StartDateTime": "2026-11-02 19:03:26",
+	"EndDateTime": "2026-11-02 19:03:50",
+	"Duration": "00:00:24",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 136,
+			"type": "chat",
+			"pid": 2,
+			"message": "TB GHRANDE"
+		},
+		{
+			"tic": 256,
+			"type": "chat",
+			"pid": 1,
+			"message": "COMO"
+		},
+		{
+			"tic": 596,
+			"type": "chat",
+			"pid": 2,
+			"message": "TREMENDO AQUI"
+		},
+		{
+			"tic": 626,
+			"type": "chat",
+			"pid": 1,
+			"message": "GO NN"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 368,
+			"pid": 2,
+			"kid": 0,
+			"type": 3,
+			"frozen": 0,
+			"sect": 188,
+			"x": 5542,
+			"y": 50040,
+			"z": -55384
+		}
+	]
+}

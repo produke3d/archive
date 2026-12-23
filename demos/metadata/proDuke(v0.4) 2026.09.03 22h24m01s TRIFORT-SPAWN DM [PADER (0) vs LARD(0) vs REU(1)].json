@@ -1,0 +1,103 @@
+{
+	"Id": "e04a539ee701555cf4bfcc5e5dfd5d2a4b6356d62b7e122553854643371dcca4",
+	"Name": "proDuke(v0.4) 2026.09.03 22h24m01s TRIFORT-SPAWN DM [PADER (0) vs LARD(0) vs REU(1)].dmo",
+	"Inputs": 3195,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "TRIFORT-SPAWN",
+	"MapCRC": 3517829703,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 58364,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PADER ",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 3,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		}
+	],
+	"Tics": 1065,
+	"StartDateTime": "2026-09-03 22:24:01",
+	"EndDateTime": "2026-09-03 22:24:41",
+	"Duration": "00:00:40",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 177,
+			"type": "chat",
+			"pid": 0,
+			"message": "LARD JA ACUSANBDO"
+		},
+		{
+			"tic": 407,
+			"type": "chat",
+			"pid": 0,
+			"message": "AGORA TROCA JA Q ENJOOU"
+		},
+		{
+			"tic": 550,
+			"type": "chat",
+			"pid": 2,
+			"message": "ESCOLHE AI OUTRO"
+		},
+		{
+			"tic": 914,
+			"type": "chat",
+			"pid": 1,
+			"message": "QQR COISA PADER VAI RECLAMAR"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 193,
+			"pid": 1,
+			"kid": 2,
+			"type": 5,
+			"frozen": 0,
+			"sect": 87,
+			"x": 17683,
+			"y": 36460,
+			"z": -66725
+		}
+	]
+}

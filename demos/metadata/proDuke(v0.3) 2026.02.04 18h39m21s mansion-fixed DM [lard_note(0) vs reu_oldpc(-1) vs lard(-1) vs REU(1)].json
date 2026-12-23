@@ -1,0 +1,371 @@
+{
+	"Id": "6f40d183d3ca4ac205ff383d281d5236f31a4a713bd7909246a6f95141b6452b",
+	"Name": "proDuke(v0.3) 2026.02.04 18h39m21s mansion-fixed DM [lard_note(0) vs reu_oldpc(-1) vs lard(-1) vs REU(1)].dmo",
+	"Inputs": 23752,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 58364,
+	"NetFlagsB": 0,
+	"NetFlagsC": 1,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "lard_note",
+			"Type": 0,
+			"Team": 4,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "reu_oldpc",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": -1,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "lard",
+			"Type": 0,
+			"Team": 4,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": -1,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 4,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		}
+	],
+	"Tics": 5937,
+	"StartDateTime": "2026-02-04 18:39:21",
+	"EndDateTime": "2026-02-04 18:43:09",
+	"Duration": "00:03:48",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 373,
+			"type": "chat",
+			"pid": 2,
+			"message": "TENTA MATAR ALGUEM JUNTO"
+		},
+		{
+			"tic": 543,
+			"type": "chat",
+			"pid": 2,
+			"message": "RPG QUEIMA ROPA"
+		},
+		{
+			"tic": 1164,
+			"type": "chat",
+			"pid": 2,
+			"message": "EH N ACONTECE ESSA PORRRA"
+		},
+		{
+			"tic": 2071,
+			"type": "chat",
+			"pid": 3,
+			"message": "EH KRA"
+		},
+		{
+			"tic": 2125,
+			"type": "chat",
+			"pid": 3,
+			"message": "Q MERDA"
+		},
+		{
+			"tic": 2264,
+			"type": "chat",
+			"pid": 2,
+			"message": "FODA"
+		},
+		{
+			"tic": 2362,
+			"type": "chat",
+			"pid": 3,
+			"message": "BOM"
+		},
+		{
+			"tic": 2381,
+			"type": "chat",
+			"pid": 2,
+			"message": "DOIDERA DO KRL"
+		},
+		{
+			"tic": 2414,
+			"type": "chat",
+			"pid": 3,
+			"message": "SIMULANDO"
+		},
+		{
+			"tic": 2476,
+			"type": "chat",
+			"pid": 3,
+			"message": "NAO TEVE COMO"
+		},
+		{
+			"tic": 2503,
+			"type": "chat",
+			"pid": 3,
+			"message": "TRISTE"
+		},
+		{
+			"tic": 2624,
+			"type": "chat",
+			"pid": 3,
+			"message": "E OLHANDO NO COD"
+		},
+		{
+			"tic": 2661,
+			"type": "chat",
+			"pid": 3,
+			"message": "TBM NAO"
+		},
+		{
+			"tic": 2720,
+			"type": "chat",
+			"pid": 3,
+			"message": "O JEITO VAI SER"
+		},
+		{
+			"tic": 2766,
+			"type": "chat",
+			"pid": 3,
+			"message": "O DUMP MESMO"
+		},
+		{
+			"tic": 2838,
+			"type": "chat",
+			"pid": 3,
+			"message": "QUERIA EVITAR ISSO"
+		},
+		{
+			"tic": 2914,
+			"type": "chat",
+			"pid": 3,
+			"message": "MAS NAO VAI TER OUTRA FORMA"
+		},
+		{
+			"tic": 3115,
+			"type": "chat",
+			"pid": 3,
+			"message": "EH FODA"
+		},
+		{
+			"tic": 3141,
+			"type": "chat",
+			"pid": 2,
+			"message": "DE UMA COISA SABEMOS"
+		},
+		{
+			"tic": 3275,
+			"type": "chat",
+			"pid": 2,
+			"message": "PRECISA DE ZE OU PADER"
+		},
+		{
+			"tic": 3500,
+			"type": "chat",
+			"pid": 3,
+			"message": "FICO PENSANDO SE"
+		},
+		{
+			"tic": 3516,
+			"type": "chat",
+			"pid": 2,
+			"message": "ENTAO EH ALGUMA MERDA"
+		},
+		{
+			"tic": 3565,
+			"type": "chat",
+			"pid": 3,
+			"message": "E SE"
+		},
+		{
+			"tic": 3569,
+			"type": "chat",
+			"pid": 2,
+			"message": "NO PC DEL;ES"
+		},
+		{
+			"tic": 3731,
+			"type": "chat",
+			"pid": 3,
+			"message": "EH"
+		},
+		{
+			"tic": 3780,
+			"type": "chat",
+			"pid": 3,
+			"message": "A MERDA"
+		},
+		{
+			"tic": 3805,
+			"type": "chat",
+			"pid": 3,
+			"message": "EH Q"
+		},
+		{
+			"tic": 3900,
+			"type": "chat",
+			"pid": 3,
+			"message": "EH SOH NA PRIMEIRA PARTIDA"
+		},
+		{
+			"tic": 3926,
+			"type": "chat",
+			"pid": 3,
+			"message": "ISSO"
+		},
+		{
+			"tic": 3993,
+			"type": "chat",
+			"pid": 3,
+			"message": "EH MTO ESQUISITO"
+		},
+		{
+			"tic": 3996,
+			"type": "chat",
+			"pid": 2,
+			"message": "S"
+		},
+		{
+			"tic": 4171,
+			"type": "chat",
+			"pid": 2,
+			"message": "EH ALGUMA VARIAVEL"
+		},
+		{
+			"tic": 4245,
+			"type": "chat",
+			"pid": 2,
+			"message": "COM SUJEIRA"
+		},
+		{
+			"tic": 4327,
+			"type": "chat",
+			"pid": 3,
+			"message": "SIM"
+		},
+		{
+			"tic": 4407,
+			"type": "chat",
+			"pid": 3,
+			"message": "BOM"
+		},
+		{
+			"tic": 4473,
+			"type": "chat",
+			"pid": 3,
+			"message": "EH A VIDA MANO"
+		},
+		{
+			"tic": 4570,
+			"type": "chat",
+			"pid": 2,
+			"message": "EU VOUTENTAR"
+		},
+		{
+			"tic": 4576,
+			"type": "chat",
+			"pid": 3,
+			"message": "VLW PELOS TESTES"
+		},
+		{
+			"tic": 4656,
+			"type": "chat",
+			"pid": 2,
+			"message": "PEGAR OS TILES DO ZE"
+		},
+		{
+			"tic": 4757,
+			"type": "chat",
+			"pid": 2,
+			"message": "ELE VAI MANDAR DE BOA"
+		},
+		{
+			"tic": 4850,
+			"type": "chat",
+			"pid": 2,
+			"message": "PADERO N SEI"
+		},
+		{
+			"tic": 4882,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 4943,
+			"type": "chat",
+			"pid": 2,
+			"message": "MAS VOU TENTAR"
+		},
+		{
+			"tic": 5120,
+			"type": "chat",
+			"pid": 2,
+			"message": "VAMO PEDIR PRA ELE LA NO GRUPO"
+		},
+		{
+			"tic": 5691,
+			"type": "chat",
+			"pid": 3,
+			"message": "BOM"
+		},
+		{
+			"tic": 5728,
+			"type": "chat",
+			"pid": 3,
+			"message": "EH A VIDA"
+		},
+		{
+			"tic": 5777,
+			"type": "chat",
+			"pid": 2,
+			"message": "S"
+		},
+		{
+			"tic": 5833,
+			"type": "chat",
+			"pid": 3,
+			"message": "VLW AE"
+		},
+		{
+			"tic": 5835,
+			"type": "chat",
+			"pid": 2,
+			"message": "GO WHATS"
+		}
+	],
+	"Obituaries": []
+}

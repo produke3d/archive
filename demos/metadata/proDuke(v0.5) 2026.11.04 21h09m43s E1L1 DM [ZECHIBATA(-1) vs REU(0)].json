@@ -1,0 +1,441 @@
+{
+	"Id": "b1870c99b8161dcce37b565b62dde2dc37a1336a65b85b63cbb10d18d0e207e1",
+	"Name": "proDuke(v0.5) 2026.11.04 21h09m43s E1L1 DM [ZECHIBATA(-1) vs REU(0)].dmo",
+	"Inputs": 15798,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 508,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": -1,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 7899,
+	"StartDateTime": "2026-11-04 21:09:43",
+	"EndDateTime": "2026-11-04 21:14:46",
+	"Duration": "00:05:03",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 60,
+			"type": "chat",
+			"pid": 0,
+			"message": "SOU O P1"
+		},
+		{
+			"tic": 118,
+			"type": "chat",
+			"pid": 1,
+			"message": "SIM"
+		},
+		{
+			"tic": 218,
+			"type": "chat",
+			"pid": 1,
+			"message": "TESTA AI"
+		},
+		{
+			"tic": 341,
+			"type": "chat",
+			"pid": 0,
+			"message": "BOA!!!"
+		},
+		{
+			"tic": 384,
+			"type": "chat",
+			"pid": 0,
+			"message": "DEU CERTOO"
+		},
+		{
+			"tic": 413,
+			"type": "chat",
+			"pid": 1,
+			"message": "ROXXXXX"
+		},
+		{
+			"tic": 855,
+			"type": "chat",
+			"pid": 0,
+			"message": "TOU TESTANDO MAIS"
+		},
+		{
+			"tic": 2320,
+			"type": "chat",
+			"pid": 1,
+			"message": "SABAI ESSE WARP? KKKK"
+		},
+		{
+			"tic": 2445,
+			"type": "chat",
+			"pid": 0,
+			"message": "AVI DE NOVO"
+		},
+		{
+			"tic": 2517,
+			"type": "chat",
+			"pid": 0,
+			"message": "SIM"
+		},
+		{
+			"tic": 2600,
+			"type": "chat",
+			"pid": 0,
+			"message": "DAS SOBRAS"
+		},
+		{
+			"tic": 2657,
+			"type": "chat",
+			"pid": 0,
+			"message": "DIFICIL"
+		},
+		{
+			"tic": 2713,
+			"type": "chat",
+			"pid": 0,
+			"message": "SOMBRAS"
+		},
+		{
+			"tic": 2754,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAS POSSIVEL"
+		},
+		{
+			"tic": 2829,
+			"type": "chat",
+			"pid": 0,
+			"message": "COM JETPACK EH MAIS FACIL"
+		},
+		{
+			"tic": 2945,
+			"type": "chat",
+			"pid": 0,
+			"message": "SINISTRO KKKK"
+		},
+		{
+			"tic": 3154,
+			"type": "chat",
+			"pid": 0,
+			"message": "MTO DAHORA OS WARPS"
+		},
+		{
+			"tic": 3206,
+			"type": "chat",
+			"pid": 0,
+			"message": "AH"
+		},
+		{
+			"tic": 3291,
+			"type": "chat",
+			"pid": 0,
+			"message": "MEU MOUSE TA MIRANDO"
+		},
+		{
+			"tic": 3360,
+			"type": "chat",
+			"pid": 0,
+			"message": "LA EMBAIXO"
+		},
+		{
+			"tic": 3403,
+			"type": "chat",
+			"pid": 0,
+			"message": "SO CONFIGURAR"
+		},
+		{
+			"tic": 3810,
+			"type": "chat",
+			"pid": 0,
+			"message": "PARA MIRA FICAR LIVRE NE"
+		},
+		{
+			"tic": 3889,
+			"type": "chat",
+			"pid": 1,
+			"message": "SIM"
+		},
+		{
+			"tic": 4109,
+			"type": "chat",
+			"pid": 0,
+			"message": "UMA COISA QNOEI"
+		},
+		{
+			"tic": 4116,
+			"type": "chat",
+			"pid": 1,
+			"message": "SE JOGA DE MOUSE PRESO?"
+		},
+		{
+			"tic": 4232,
+			"type": "chat",
+			"pid": 0,
+			"message": "VARIA"
+		},
+		{
+			"tic": 4318,
+			"type": "chat",
+			"pid": 0,
+			"message": "MIRA PRA BAIXO TOTAL"
+		},
+		{
+			"tic": 4373,
+			"type": "chat",
+			"pid": 0,
+			"message": "PARA AI DE ANDAR"
+		},
+		{
+			"tic": 4619,
+			"type": "chat",
+			"pid": 0,
+			"message": "MIRA PRA BAIXO"
+		},
+		{
+			"tic": 4726,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKKK"
+		},
+		{
+			"tic": 4799,
+			"type": "chat",
+			"pid": 0,
+			"message": "FICA FREE CAM COM"
+		},
+		{
+			"tic": 4851,
+			"type": "chat",
+			"pid": 0,
+			"message": "MIRA LA EMBAIXO"
+		},
+		{
+			"tic": 4944,
+			"type": "chat",
+			"pid": 1,
+			"message": "SIM"
+		},
+		{
+			"tic": 5013,
+			"type": "chat",
+			"pid": 1,
+			"message": "ELE MANTEM O ANBGULO"
+		},
+		{
+			"tic": 5040,
+			"type": "chat",
+			"pid": 1,
+			"message": "Q TAVA"
+		},
+		{
+			"tic": 5075,
+			"type": "chat",
+			"pid": 0,
+			"message": "DAI SO USAR O"
+		},
+		{
+			"tic": 5136,
+			"type": "chat",
+			"pid": 0,
+			"message": "FREE MIRA"
+		},
+		{
+			"tic": 5157,
+			"type": "chat",
+			"pid": 0,
+			"message": "BOA"
+		},
+		{
+			"tic": 5161,
+			"type": "chat",
+			"pid": 1,
+			"message": "FAZ OUTRA COISA AI"
+		},
+		{
+			"tic": 5229,
+			"type": "chat",
+			"pid": 1,
+			"message": "APERTA"
+		},
+		{
+			"tic": 5253,
+			"type": "chat",
+			"pid": 1,
+			"message": "F7"
+		},
+		{
+			"tic": 5352,
+			"type": "chat",
+			"pid": 1,
+			"message": "GIRA O MOUSE"
+		},
+		{
+			"tic": 5401,
+			"type": "chat",
+			"pid": 1,
+			"message": "EM MINHA VOLTA"
+		},
+		{
+			"tic": 5638,
+			"type": "chat",
+			"pid": 1,
+			"message": "VIU AI?"
+		},
+		{
+			"tic": 5742,
+			"type": "chat",
+			"pid": 1,
+			"message": "CHASECAM ESTILO CS KKKKK"
+		},
+		{
+			"tic": 5862,
+			"type": "chat",
+			"pid": 0,
+			"message": "MTO MASSA"
+		},
+		{
+			"tic": 6036,
+			"type": "chat",
+			"pid": 1,
+			"message": "ROLINHA DO MOUSE"
+		},
+		{
+			"tic": 6119,
+			"type": "chat",
+			"pid": 1,
+			"message": "DA ZOOM IN E OUT"
+		},
+		{
+			"tic": 6154,
+			"type": "chat",
+			"pid": 0,
+			"message": "EU VI"
+		},
+		{
+			"tic": 6298,
+			"type": "chat",
+			"pid": 0,
+			"message": "MMMMMMTO DAHORA"
+		},
+		{
+			"tic": 6493,
+			"type": "chat",
+			"pid": 0,
+			"message": "E NAO FICA HALL OF MIRRORS"
+		},
+		{
+			"tic": 6765,
+			"type": "chat",
+			"pid": 0,
+			"message": "EU FICO INDO ATRAS DE VOCE"
+		},
+		{
+			"tic": 6844,
+			"type": "chat",
+			"pid": 0,
+			"message": "COMO SE EU FOSSE UM PLAYER"
+		},
+		{
+			"tic": 6900,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAGNETICO"
+		},
+		{
+			"tic": 6921,
+			"type": "chat",
+			"pid": 1,
+			"message": "SIM"
+		},
+		{
+			"tic": 6924,
+			"type": "chat",
+			"pid": 0,
+			"message": "SEU"
+		},
+		{
+			"tic": 7021,
+			"type": "chat",
+			"pid": 0,
+			"message": "PLAYER REAL"
+		},
+		{
+			"tic": 7093,
+			"type": "chat",
+			"pid": 0,
+			"message": "RESPEITANDO MAPA"
+		},
+		{
+			"tic": 7210,
+			"type": "chat",
+			"pid": 0,
+			"message": "CARA, TA INCRIVEL"
+		},
+		{
+			"tic": 7515,
+			"type": "rts",
+			"pid": 0,
+			"message": "padero_1.rts:0xdb7852c3:-1"
+		},
+		{
+			"tic": 7758,
+			"type": "chat",
+			"pid": 0,
+			"message": "BOR AJOGAR COM OS CARAS"
+		},
+		{
+			"tic": 7811,
+			"type": "chat",
+			"pid": 0,
+			"message": "NAO ACHEI MAIS BUGS"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 200,
+			"pid": 0,
+			"kid": 0,
+			"type": 32,
+			"frozen": 0,
+			"sect": 306,
+			"x": -31243,
+			"y": 7160,
+			"z": -162324
+		}
+	]
+}

@@ -1,0 +1,227 @@
+{
+	"Id": "b786511971229e2d0f4aefc00f00e6b1796e74d8e6a2f0c1b70ee354184533d3",
+	"Name": "proDuke(v0.3.1) 2026.04.20 21h57m56s MANSION-FIXED DM [reu(2) vs PaDeR(1) vs LARD(0) vs ZECHIBATA(-1)].dmo",
+	"Inputs": 12519,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 203981820,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": -1,
+			"Winner": false
+		}
+	],
+	"Tics": 3221,
+	"StartDateTime": "2026-04-20 21:57:56",
+	"EndDateTime": "2026-04-20 21:59:59",
+	"Duration": "00:02:03",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 171,
+			"type": "chat",
+			"pid": 3,
+			"message": "VALENDO!"
+		},
+		{
+			"tic": 268,
+			"type": "chat",
+			"pid": 2,
+			"message": "EU POSSO ATE DE MADRUGA"
+		},
+		{
+			"tic": 359,
+			"type": "chat",
+			"pid": 3,
+			"message": "REU, SERA QUE VALE A PENA"
+		},
+		{
+			"tic": 453,
+			"type": "chat",
+			"pid": 3,
+			"message": "NA TOOD LIST MOSTRAR"
+		},
+		{
+			"tic": 537,
+			"type": "chat",
+			"pid": 3,
+			"message": "QUEM STARTOU MAPA?"
+		},
+		{
+			"tic": 715,
+			"type": "chat",
+			"pid": 0,
+			"message": "HMMM TALVEZ"
+		},
+		{
+			"tic": 749,
+			"type": "chat",
+			"pid": 3,
+			"message": "EU ATE POSSO DE MADRUGA TOO"
+		},
+		{
+			"tic": 787,
+			"type": "chat",
+			"pid": 0,
+			"message": "MOSTRAR NO CONSOLE"
+		},
+		{
+			"tic": 919,
+			"type": "chat",
+			"pid": 3,
+			"message": "ISSO"
+		},
+		{
+			"tic": 920,
+			"type": "chat",
+			"pid": 2,
+			"message": "IA FALAR ISSO"
+		},
+		{
+			"tic": 1075,
+			"type": "chat",
+			"pid": 3,
+			"message": "POE NO TXT TODO AI"
+		},
+		{
+			"tic": 1830,
+			"type": "chat",
+			"pid": 2,
+			"message": "QUE TXT OQ"
+		},
+		{
+			"tic": 1937,
+			"type": "chat",
+			"pid": 2,
+			"message": "AQUI EH TD NA NUVEM"
+		},
+		{
+			"tic": 1969,
+			"type": "chat",
+			"pid": 1,
+			"message": "JOGA AI TA MUITO LAG"
+		},
+		{
+			"tic": 2103,
+			"type": "chat",
+			"pid": 3,
+			"message": "EH FORMA DE FALAR"
+		},
+		{
+			"tic": 2417,
+			"type": "chat",
+			"pid": 0,
+			"message": "BOM"
+		},
+		{
+			"tic": 2473,
+			"type": "chat",
+			"pid": 0,
+			"message": "TA LAG MSM"
+		},
+		{
+			"tic": 2622,
+			"type": "chat",
+			"pid": 2,
+			"message": "REU TA PISCANDO HARD ALI"
+		},
+		{
+			"tic": 2672,
+			"type": "chat",
+			"pid": 0,
+			"message": "VLW PESSOAL"
+		},
+		{
+			"tic": 2773,
+			"type": "chat",
+			"pid": 2,
+			"message": "SAD"
+		},
+		{
+			"tic": 2805,
+			"type": "chat",
+			"pid": 0,
+			"message": "VAO VCS"
+		},
+		{
+			"tic": 2858,
+			"type": "chat",
+			"pid": 3,
+			"message": "VLW A TENTATIVA"
+		},
+		{
+			"tic": 2993,
+			"type": "chat",
+			"pid": 3,
+			"message": "PODE SER A HORA TB"
+		},
+		{
+			"tic": 3145,
+			"type": "chat",
+			"pid": 3,
+			"message": "CONTINUEMOS ENTAO"
+		},
+		{
+			"tic": 3162,
+			"type": "chat",
+			"pid": 2,
+			"message": "TRISTE"
+		}
+	],
+	"Obituaries": []
+}

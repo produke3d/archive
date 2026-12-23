@@ -1,0 +1,227 @@
+{
+	"Id": "5c3638d6aee43f617082986bb9ae1bcc8f2c3f6c528c94c7a1ab80ca1666540d",
+	"Name": "proDuke(v0.3) 2026.01.07 22h30m34s mansion-fixed TDM [BLUE{reu(15)ZECHIBATA(5)}].dmo",
+	"Inputs": 80320,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 2,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 201884668,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 16,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 20342,
+	"StartDateTime": "2026-01-07 22:30:34",
+	"EndDateTime": "2026-01-07 22:43:36",
+	"Duration": "00:13:02",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 66,
+			"type": "chat",
+			"pid": 1,
+			"message": "PRA TIRAR A TEIMA"
+		},
+		{
+			"tic": 89,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKK"
+		},
+		{
+			"tic": 1856,
+			"type": "chat",
+			"pid": 1,
+			"message": "MAL"
+		},
+		{
+			"tic": 2971,
+			"type": "macro",
+			"pid": 3,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH\r"
+		},
+		{
+			"tic": 3467,
+			"type": "chat",
+			"pid": 0,
+			"message": "NSOISA"
+		},
+		{
+			"tic": 3755,
+			"type": "chat",
+			"pid": 1,
+			"message": "ESSA PORTRA TEM PROBLEM"
+		},
+		{
+			"tic": 5935,
+			"type": "chat",
+			"pid": 3,
+			"message": "PORRA COMO Q MATA NO AR"
+		},
+		{
+			"tic": 6105,
+			"type": "chat",
+			"pid": 3,
+			"message": ""
+		},
+		{
+			"tic": 6352,
+			"type": "chat",
+			"pid": 3,
+			"message": "NUNCA CONSIGO SEMPRE SEM QUERE"
+		},
+		{
+			"tic": 12288,
+			"type": "chat",
+			"pid": 0,
+			"message": "\\KKKKKK"
+		},
+		{
+			"tic": 19654,
+			"type": "chat",
+			"pid": 1,
+			"message": "CARALHO"
+		},
+		{
+			"tic": 19664,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKKK"
+		},
+		{
+			"tic": 19758,
+			"type": "chat",
+			"pid": 0,
+			"message": "ELE MORREU 3X"
+		},
+		{
+			"tic": 19792,
+			"type": "chat",
+			"pid": 0,
+			"message": "SEGUIDA"
+		},
+		{
+			"tic": 19829,
+			"type": "chat",
+			"pid": 1,
+			"message": "DISPUTED PRA UM CARALHO"
+		},
+		{
+			"tic": 19850,
+			"type": "chat",
+			"pid": 0,
+			"message": "PRA SHRINKER"
+		},
+		{
+			"tic": 19852,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKK"
+		},
+		{
+			"tic": 19936,
+			"type": "chat",
+			"pid": 0,
+			"message": "ELE FICA D KRA"
+		},
+		{
+			"tic": 19999,
+			"type": "chat",
+			"pid": 1,
+			"message": "E VC TB REU"
+		},
+		{
+			"tic": 20088,
+			"type": "chat",
+			"pid": 0,
+			"message": "S"
+		},
+		{
+			"tic": 20104,
+			"type": "chat",
+			"pid": 1,
+			"message": "ELE CHEGARAM A VIRAR"
+		},
+		{
+			"tic": 20225,
+			"type": "chat",
+			"pid": 1,
+			"message": "BOA "
+		},
+		{
+			"tic": 20267,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKK"
+		},
+		{
+			"tic": 20304,
+			"type": "chat",
+			"pid": 0,
+			"message": "GG"
+		},
+		{
+			"tic": 20329,
+			"type": "chat",
+			"pid": 1,
+			"message": "GG"
+		}
+	],
+	"Obituaries": []
+}

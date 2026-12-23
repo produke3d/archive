@@ -1,0 +1,251 @@
+{
+	"Id": "c84c04d5f0fc86503b357f76f853230a7327b56410e71faeea2c101eed413c11",
+	"Name": "proDuke(v0.3) 2026.01.02 22h17m11s 1osiris32 DM [DORK~P4ft(17) vs ZeChibata(18) vs LARD(18) vs reu(20)].dmo",
+	"Inputs": 53624,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "1OSIRIS32",
+	"MapCRC": 1002530821,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "DORK~P4ft",
+			"Type": 0,
+			"Team": 1,
+			"Color": 3,
+			"Spectator": 0,
+			"Score": 17,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 2,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 18,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 18,
+			"Winner": false
+		},
+		{
+			"Id": 4,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		}
+	],
+	"Tics": 13405,
+	"StartDateTime": "2026-01-02 22:17:11",
+	"EndDateTime": "2026-01-02 22:25:46",
+	"Duration": "00:08:35",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 2662,
+			"type": "chat",
+			"pid": 0,
+			"message": "CANT HIT A SHIT KK"
+		},
+		{
+			"tic": 3095,
+			"type": "chat",
+			"pid": 4,
+			"message": "KKK N CONSIGO"
+		},
+		{
+			"tic": 3138,
+			"type": "chat",
+			"pid": 4,
+			"message": "TO RIDNO AQ"
+		},
+		{
+			"tic": 3290,
+			"type": "chat",
+			"pid": 4,
+			"message": "O APDER TA PUTO"
+		},
+		{
+			"tic": 3323,
+			"type": "chat",
+			"pid": 4,
+			"message": "KKKK"
+		},
+		{
+			"tic": 3324,
+			"type": "chat",
+			"pid": 2,
+			"message": "OQ PADER FALOU LA"
+		},
+		{
+			"tic": 3491,
+			"type": "chat",
+			"pid": 4,
+			"message": "Q EU NAO DEVIA"
+		},
+		{
+			"tic": 3531,
+			"type": "chat",
+			"pid": 4,
+			"message": "TER VOLTADO"
+		},
+		{
+			"tic": 3565,
+			"type": "chat",
+			"pid": 4,
+			"message": "DA MISSAO"
+		},
+		{
+			"tic": 3625,
+			"type": "chat",
+			"pid": 4,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 3679,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKKKKKKKKKKKKKKKKKKKJ"
+		},
+		{
+			"tic": 3795,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKKKKKKKKKKKKKKKKKK"
+		},
+		{
+			"tic": 3866,
+			"type": "chat",
+			"pid": 2,
+			"message": "PORRA"
+		},
+		{
+			"tic": 3975,
+			"type": "chat",
+			"pid": 2,
+			"message": "HAULER TINHA RAZAO"
+		},
+		{
+			"tic": 4050,
+			"type": "chat",
+			"pid": 2,
+			"message": "PADER QUITER"
+		},
+		{
+			"tic": 5909,
+			"type": "chat",
+			"pid": 0,
+			"message": "CANT EVEN HIT CHIBATA WTF KKK"
+		},
+		{
+			"tic": 6213,
+			"type": "chat",
+			"pid": 4,
+			"message": "YEAH ITS LAGGY"
+		},
+		{
+			"tic": 6399,
+			"type": "chat",
+			"pid": 0,
+			"message": "RESTART_"
+		},
+		{
+			"tic": 12726,
+			"type": "chat",
+			"pid": 2,
+			"message": "GG"
+		},
+		{
+			"tic": 12851,
+			"type": "chat",
+			"pid": 4,
+			"message": "VIREI NOS 45"
+		},
+		{
+			"tic": 13077,
+			"type": "chat",
+			"pid": 2,
+			"message": "QUEREM MAIS?"
+		},
+		{
+			"tic": 13172,
+			"type": "chat",
+			"pid": 4,
+			"message": "EU TOU CANSED"
+		},
+		{
+			"tic": 13185,
+			"type": "chat",
+			"pid": 1,
+			"message": "MAZE?"
+		},
+		{
+			"tic": 13209,
+			"type": "chat",
+			"pid": 0,
+			"message": "SIM"
+		},
+		{
+			"tic": 13301,
+			"type": "chat",
+			"pid": 4,
+			"message": "LAST"
+		},
+		{
+			"tic": 13301,
+			"type": "chat",
+			"pid": 1,
+			"message": "FINALEIRA?"
+		},
+		{
+			"tic": 13307,
+			"type": "chat",
+			"pid": 2,
+			"message": "MAZE ENTAO"
+		},
+		{
+			"tic": 13343,
+			"type": "chat",
+			"pid": 2,
+			"message": "SAIDERA"
+		},
+		{
+			"tic": 13403,
+			"type": "chat",
+			"pid": 4,
+			"message": "AND I WILL LEAVE"
+		}
+	],
+	"Obituaries": []
+}

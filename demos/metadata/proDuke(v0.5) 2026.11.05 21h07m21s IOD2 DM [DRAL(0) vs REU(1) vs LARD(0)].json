@@ -1,0 +1,217 @@
+{
+	"Id": "d2099235c3c0a9eb2de0f13215dd2097e86672b43605f5e602406bf5d29fc64c",
+	"Name": "proDuke(v0.5) 2026.11.05 21h07m21s IOD2 DM [DRAL(0) vs REU(1) vs LARD(0)].dmo",
+	"Inputs": 7677,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "IOD2",
+	"MapCRC": 2973208575,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 115580,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 641,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "DRAL",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 3,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 2558,
+	"StartDateTime": "2026-11-05 21:07:21",
+	"EndDateTime": "2026-11-05 21:08:59",
+	"Duration": "00:01:38",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 80,
+			"type": "chat",
+			"pid": 2,
+			"message": "MATA O DRAL"
+		},
+		{
+			"tic": 306,
+			"type": "chat",
+			"pid": 2,
+			"message": "HMM PERAI"
+		},
+		{
+			"tic": 500,
+			"type": "chat",
+			"pid": 2,
+			"message": "EH"
+		},
+		{
+			"tic": 671,
+			"type": "chat",
+			"pid": 2,
+			"message": "O HYBRID TA DIFERENTE"
+		},
+		{
+			"tic": 731,
+			"type": "chat",
+			"pid": 2,
+			"message": "EU TINHA FEITO"
+		},
+		{
+			"tic": 825,
+			"type": "chat",
+			"pid": 2,
+			"message": "PRA SOH APARECER"
+		},
+		{
+			"tic": 923,
+			"type": "chat",
+			"pid": 2,
+			"message": "QND VC FIZER KILL"
+		},
+		{
+			"tic": 1004,
+			"type": "chat",
+			"pid": 2,
+			"message": "OU LEVAR KILL"
+		},
+		{
+			"tic": 1096,
+			"type": "chat",
+			"pid": 2,
+			"message": "NUNCA MOSTRAR DOS OUTROS"
+		},
+		{
+			"tic": 1257,
+			"type": "chat",
+			"pid": 2,
+			"message": "DOS OUTROS FICARIA NOS OBITUAR"
+		},
+		{
+			"tic": 1270,
+			"type": "chat",
+			"pid": 1,
+			"message": "HM"
+		},
+		{
+			"tic": 1328,
+			"type": "chat",
+			"pid": 2,
+			"message": "LA EM CIMA MSM"
+		},
+		{
+			"tic": 1507,
+			"type": "chat",
+			"pid": 1,
+			"message": "HM EH DAI TERIA Q MEXER"
+		},
+		{
+			"tic": 1656,
+			"type": "chat",
+			"pid": 1,
+			"message": "NAO EPRCEBI ISSO DAI KKKKKK"
+		},
+		{
+			"tic": 1763,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKK DE BOA"
+		},
+		{
+			"tic": 1980,
+			"type": "chat",
+			"pid": 2,
+			"message": "DEVE SER EASY "
+		},
+		{
+			"tic": 2004,
+			"type": "chat",
+			"pid": 1,
+			"message": "DA P FAZER EH EASY"
+		},
+		{
+			"tic": 2277,
+			"type": "chat",
+			"pid": 1,
+			"message": "BOM EH A VIDA"
+		},
+		{
+			"tic": 2353,
+			"type": "chat",
+			"pid": 1,
+			"message": "ROX Q TA FUNANDO"
+		},
+		{
+			"tic": 2371,
+			"type": "chat",
+			"pid": 2,
+			"message": "NICE"
+		},
+		{
+			"tic": 2430,
+			"type": "chat",
+			"pid": 2,
+			"message": "SIM"
+		},
+		{
+			"tic": 2471,
+			"type": "chat",
+			"pid": 1,
+			"message": "GO WATS"
+		},
+		{
+			"tic": 2529,
+			"type": "chat",
+			"pid": 2,
+			"message": "GOL"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 181,
+			"pid": 0,
+			"kid": 1,
+			"type": 5,
+			"frozen": 0,
+			"sect": 0,
+			"x": 1447,
+			"y": -4518,
+			"z": -9224
+		}
+	]
+}

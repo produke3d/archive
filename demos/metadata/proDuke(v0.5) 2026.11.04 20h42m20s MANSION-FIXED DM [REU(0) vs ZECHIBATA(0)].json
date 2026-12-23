@@ -1,0 +1,69 @@
+{
+	"Id": "c26ab6cf44682a30d9b04142fd81991a28e96063dab903d94744fad423b0158d",
+	"Name": "proDuke(v0.5) 2026.11.04 20h42m20s MANSION-FIXED DM [REU(0) vs ZECHIBATA(0)].dmo",
+	"Inputs": 344,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 508,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 172,
+	"StartDateTime": "2026-11-04 20:42:20",
+	"EndDateTime": "2026-11-04 20:42:26",
+	"Duration": "00:00:06",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 70,
+			"type": "chat",
+			"pid": 1,
+			"message": "TEM MAPA COM SQUISH"
+		},
+		{
+			"tic": 111,
+			"type": "chat",
+			"pid": 1,
+			"message": "FACIL NAO TEM"
+		}
+	],
+	"Obituaries": []
+}

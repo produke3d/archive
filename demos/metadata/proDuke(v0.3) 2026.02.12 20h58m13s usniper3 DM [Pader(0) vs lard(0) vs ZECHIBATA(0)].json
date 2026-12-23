@@ -1,0 +1,103 @@
+{
+	"Id": "877d0c3c26e6b80895170675707f929a53f58940e84f64903ea8895a9283af82",
+	"Name": "proDuke(v0.3) 2026.02.12 20h58m13s usniper3 DM [Pader(0) vs lard(0) vs ZECHIBATA(0)].dmo",
+	"Inputs": 1632,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "USNIPER3",
+	"MapCRC": 701904037,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 50172,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "Pader",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "lard",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 544,
+	"StartDateTime": "2026-02-12 20:58:13",
+	"EndDateTime": "2026-02-12 20:58:33",
+	"Duration": "00:00:20",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 119,
+			"type": "chat",
+			"pid": 2,
+			"message": "JA VI QUE ENTAO EH"
+		},
+		{
+			"tic": 123,
+			"type": "chat",
+			"pid": 2,
+			"message": "EU E PADER"
+		},
+		{
+			"tic": 193,
+			"type": "chat",
+			"pid": 1,
+			"message": "EH"
+		},
+		{
+			"tic": 202,
+			"type": "chat",
+			"pid": 1,
+			"message": "ZE LAGGED"
+		},
+		{
+			"tic": 202,
+			"type": "chat",
+			"pid": 0,
+			"message": "ZE LAGAO"
+		},
+		{
+			"tic": 300,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKK"
+		}
+	],
+	"Obituaries": []
+}

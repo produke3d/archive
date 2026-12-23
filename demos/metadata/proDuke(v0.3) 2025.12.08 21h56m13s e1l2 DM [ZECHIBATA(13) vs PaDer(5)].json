@@ -1,0 +1,313 @@
+{
+	"Id": "bf1aee4722e93e649dff69d2c5c5dde87346764528510d6e36adc232aa1ae651",
+	"Name": "proDuke(v0.3) 2025.12.08 21h56m13s e1l2 DM [ZECHIBATA(13) vs PaDer(5)].dmo",
+	"Inputs": 124415,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 1,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2725301659,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "Pedrinho",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 5,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 13,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 5,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 5,
+			"Winner": false
+		}
+	],
+	"Tics": 41504,
+	"StartDateTime": "2025-12-08 21:56:13",
+	"EndDateTime": "2025-12-08 22:22:49",
+	"Duration": "00:26:36",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 25,
+			"type": "chat",
+			"pid": 1,
+			"message": "BOA"
+		},
+		{
+			"tic": 513,
+			"type": "chat",
+			"pid": 2,
+			"message": "Q LAGADO"
+		},
+		{
+			"tic": 2197,
+			"type": "chat",
+			"pid": 0,
+			"message": "MDS"
+		},
+		{
+			"tic": 2226,
+			"type": "chat",
+			"pid": 0,
+			"message": "TA FODA HOJKE"
+		},
+		{
+			"tic": 2451,
+			"type": "chat",
+			"pid": 1,
+			"message": "TA MESMO"
+		},
+		{
+			"tic": 2602,
+			"type": "chat",
+			"pid": 0,
+			"message": "TRISTE"
+		},
+		{
+			"tic": 2876,
+			"type": "chat",
+			"pid": 1,
+			"message": "IMINENTE ATAQUE VENEZUELA?"
+		},
+		{
+			"tic": 3322,
+			"type": "chat",
+			"pid": 0,
+			"message": "HUNTER FLOODANDO PLC"
+		},
+		{
+			"tic": 5294,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH\\\u001b"
+		},
+		{
+			"tic": 7004,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH²Z"
+		},
+		{
+			"tic": 23218,
+			"type": "chat",
+			"pid": 0,
+			"message": "KRL"
+		},
+		{
+			"tic": 23267,
+			"type": "chat",
+			"pid": 0,
+			"message": "COMO"
+		},
+		{
+			"tic": 23344,
+			"type": "chat",
+			"pid": 1,
+			"message": "KK"
+		},
+		{
+			"tic": 23360,
+			"type": "chat",
+			"pid": 0,
+			"message": "TA COM CHEATS"
+		},
+		{
+			"tic": 26159,
+			"type": "chat",
+			"pid": 2,
+			"message": "CARA DO CEU N TENHO PACIENCIA"
+		},
+		{
+			"tic": 26304,
+			"type": "chat",
+			"pid": 2,
+			"message": "COM ESTILO DO ZE"
+		},
+		{
+			"tic": 27127,
+			"type": "chat",
+			"pid": 1,
+			"message": "MIRA NO PEDRO"
+		},
+		{
+			"tic": 29472,
+			"type": "chat",
+			"pid": 2,
+			"message": "VAO SE LASCA"
+		},
+		{
+			"tic": 31102,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHy"
+		},
+		{
+			"tic": 31108,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH¶z"
+		},
+		{
+			"tic": 31414,
+			"type": "chat",
+			"pid": 0,
+			"message": "COMO"
+		},
+		{
+			"tic": 31468,
+			"type": "chat",
+			"pid": 0,
+			"message": "Q N SE MATOU"
+		},
+		{
+			"tic": 31480,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKK"
+		},
+		{
+			"tic": 31505,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKK"
+		},
+		{
+			"tic": 31553,
+			"type": "chat",
+			"pid": 0,
+			"message": "TA COM CHJEATS"
+		},
+		{
+			"tic": 31623,
+			"type": "chat",
+			"pid": 2,
+			"message": "ASSIIMM"
+		},
+		{
+			"tic": 31741,
+			"type": "chat",
+			"pid": 0,
+			"message": "PADER SAFADO"
+		},
+		{
+			"tic": 31826,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHs|"
+		},
+		{
+			"tic": 31859,
+			"type": "chat",
+			"pid": 0,
+			"message": "PEIDA NO PAO"
+		},
+		{
+			"tic": 38983,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHM"
+		},
+		{
+			"tic": 38989,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHO"
+		},
+		{
+			"tic": 38991,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH "
+		},
+		{
+			"tic": 39328,
+			"type": "chat",
+			"pid": 1,
+			"message": "CHETA"
+		},
+		{
+			"tic": 39491,
+			"type": "chat",
+			"pid": 0,
+			"message": "QUEREM TERMINARE SSA?"
+		},
+		{
+			"tic": 39608,
+			"type": "chat",
+			"pid": 1,
+			"message": "PODE SER"
+		},
+		{
+			"tic": 39813,
+			"type": "chat",
+			"pid": 0,
+			"message": "POR MI QUITAMOS"
+		},
+		{
+			"tic": 39860,
+			"type": "chat",
+			"pid": 0,
+			"message": "PRA PEGAR ELE"
+		},
+		{
+			"tic": 40561,
+			"type": "chat",
+			"pid": 0,
+			"message": "N CREIO"
+		},
+		{
+			"tic": 40609,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 41344,
+			"type": "chat",
+			"pid": 0,
+			"message": "VMAO PEGA ELE"
+		},
+		{
+			"tic": 41503,
+			"type": "chat",
+			"pid": 2,
+			"message": "VCS Q SABEM"
+		}
+	],
+	"Obituaries": []
+}

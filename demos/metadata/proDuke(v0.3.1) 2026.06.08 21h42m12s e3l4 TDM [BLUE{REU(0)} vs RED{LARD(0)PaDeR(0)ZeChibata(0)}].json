@@ -1,0 +1,101 @@
+{
+	"Id": "5fc66a60afe38b97b0ca61fce9d184c667cb7ce88f04aa32f932bd418f55aefe",
+	"Name": "proDuke(v0.3.1) 2026.06.08 21h42m12s e3l4 TDM [BLUE{REU(0)} vs RED{LARD(0)PaDeR(0)ZeChibata(0)}].dmo",
+	"Inputs": 1440,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 2,
+	"Level": 3,
+	"Skill": 2,
+	"Mode": 2,
+	"Map": null,
+	"MapCRC": 84795113,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 50172,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 360,
+	"StartDateTime": "2026-06-08 21:42:12",
+	"EndDateTime": "2026-06-08 21:42:25",
+	"Duration": "00:00:13",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 130,
+			"type": "chat",
+			"pid": 0,
+			"message": "ZE VAI BLUE"
+		},
+		{
+			"tic": 140,
+			"type": "chat",
+			"pid": 2,
+			"message": "ZE POE MTEAM 1"
+		},
+		{
+			"tic": 246,
+			"type": "chat",
+			"pid": 3,
+			"message": "OK"
+		},
+		{
+			"tic": 279,
+			"type": "chat",
+			"pid": 3,
+			"message": "PODE IR"
+		}
+	],
+	"Obituaries": []
+}

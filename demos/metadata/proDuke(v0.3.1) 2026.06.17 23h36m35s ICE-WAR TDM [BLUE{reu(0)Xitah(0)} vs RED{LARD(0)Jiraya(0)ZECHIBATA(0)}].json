@@ -1,0 +1,117 @@
+{
+	"Id": "afeb366f01abe6c2b6a82f7010ba2253023f9855d5d3a1284363dc11d0b2e5a7",
+	"Name": "proDuke(v0.3.1) 2026.06.17 23h36m35s ICE-WAR TDM [BLUE{reu(0)Xitah(0)} vs RED{LARD(0)Jiraya(0)ZECHIBATA(0)}].dmo",
+	"Inputs": 1411,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 2,
+	"Map": "ICE-WAR",
+	"MapCRC": 2965435096,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 203998204,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "Xitah",
+			"Type": 0,
+			"Team": 1,
+			"Color": 3,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "Jiraya",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 4,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 290,
+	"StartDateTime": "2026-06-17 23:36:35",
+	"EndDateTime": "2026-06-17 23:36:46",
+	"Duration": "00:00:11",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 119,
+			"type": "chat",
+			"pid": 2,
+			"message": "MUDA TIME"
+		},
+		{
+			"tic": 137,
+			"type": "chat",
+			"pid": 0,
+			"message": "XITA SEM MAPA"
+		},
+		{
+			"tic": 164,
+			"type": "chat",
+			"pid": 1,
+			"message": "CHEETA N VAI TER NENHUM"
+		},
+		{
+			"tic": 217,
+			"type": "chat",
+			"pid": 1,
+			"message": "GO NN"
+		},
+		{
+			"tic": 285,
+			"type": "chat",
+			"pid": 3,
+			"message": "VAMO DRAL MAP"
+		}
+	],
+	"Obituaries": []
+}

@@ -1,0 +1,308 @@
+{
+	"Id": "281c8495635cd7bfd3fc01f12fb46ad282d8cb4fae6e2cbff9931d11cc7814b0",
+	"Name": "proDuke(v0.4) 2026.08.08 23h18m20s MANSION-FIXED DM [REU(2) vs JIRAYA(2) vs LARD(1) vs ZECHIBATA(-2) vs PADER (1)].dmo",
+	"Inputs": 15200,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "JIRAYA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": -2,
+			"Winner": false
+		},
+		{
+			"Id": 4,
+			"Name": "PADER ",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		}
+	],
+	"Tics": 3040,
+	"StartDateTime": "2026-08-08 23:18:20",
+	"EndDateTime": "2026-08-08 23:20:16",
+	"Duration": "00:01:56",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 104,
+			"type": "chat",
+			"pid": 3,
+			"message": "LEO, VAI EM SOUND OPTIONS"
+		},
+		{
+			"tic": 169,
+			"type": "chat",
+			"pid": 3,
+			"message": "PARA ATIVAR RTS"
+		},
+		{
+			"tic": 443,
+			"type": "rts",
+			"pid": 3,
+			"message": "PastorMirim_1.rts:0xff884e4f:0"
+		},
+		{
+			"tic": 488,
+			"type": "chat",
+			"pid": 0,
+			"message": "SOUND OPTIONS > VOICE > FULL"
+		},
+		{
+			"tic": 1402,
+			"type": "chat",
+			"pid": 1,
+			"message": "AQUI DENTRO DO JOGO"
+		},
+		{
+			"tic": 1479,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH"
+		},
+		{
+			"tic": 1516,
+			"type": "chat",
+			"pid": 3,
+			"message": "SIM"
+		},
+		{
+			"tic": 1541,
+			"type": "chat",
+			"pid": 3,
+			"message": "ESC"
+		},
+		{
+			"tic": 1593,
+			"type": "chat",
+			"pid": 0,
+			"message": "SOUND OPTIONS"
+		},
+		{
+			"tic": 1609,
+			"type": "chat",
+			"pid": 3,
+			"message": "OPTIONS"
+		},
+		{
+			"tic": 1722,
+			"type": "chat",
+			"pid": 0,
+			"message": "VOICE QUOTES"
+		},
+		{
+			"tic": 1780,
+			"type": "chat",
+			"pid": 0,
+			"message": "POEM"
+		},
+		{
+			"tic": 1807,
+			"type": "chat",
+			"pid": 0,
+			"message": "FUL;L"
+		},
+		{
+			"tic": 1846,
+			"type": "chat",
+			"pid": 3,
+			"message": "SOUND SETUP"
+		},
+		{
+			"tic": 1875,
+			"type": "chat",
+			"pid": 1,
+			"message": "OK"
+		},
+		{
+			"tic": 1903,
+			"type": "chat",
+			"pid": 3,
+			"message": "EM VOICE QUOTES"
+		},
+		{
+			"tic": 1941,
+			"type": "chat",
+			"pid": 3,
+			"message": "PO FULL"
+		},
+		{
+			"tic": 2651,
+			"type": "chat",
+			"pid": 0,
+			"message": "\\EITA"
+		},
+		{
+			"tic": 2786,
+			"type": "chat",
+			"pid": 3,
+			"message": "JIRAYA TA COM CABO?"
+		},
+		{
+			"tic": 2845,
+			"type": "chat",
+			"pid": 2,
+			"message": "TRAVO"
+		},
+		{
+			"tic": 2884,
+			"type": "chat",
+			"pid": 0,
+			"message": "LAGOU"
+		},
+		{
+			"tic": 2921,
+			"type": "chat",
+			"pid": 1,
+			"message": "TRAVED"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 875,
+			"pid": 0,
+			"kid": 2,
+			"type": 3,
+			"frozen": 0,
+			"sect": 151,
+			"x": 6258,
+			"y": -7205,
+			"z": -37949
+		},
+		{
+			"tic": 1874,
+			"pid": 4,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 234,
+			"x": -7046,
+			"y": -4110,
+			"z": -36131
+		},
+		{
+			"tic": 2117,
+			"pid": 3,
+			"kid": 3,
+			"type": 5,
+			"frozen": 0,
+			"sect": 168,
+			"x": -9780,
+			"y": -6208,
+			"z": -37088
+		},
+		{
+			"tic": 2253,
+			"pid": 3,
+			"kid": 1,
+			"type": 5,
+			"frozen": 0,
+			"sect": 218,
+			"x": 4018,
+			"y": 6565,
+			"z": -3281
+		},
+		{
+			"tic": 2301,
+			"pid": 4,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 234,
+			"x": -10267,
+			"y": -6113,
+			"z": -36131
+		},
+		{
+			"tic": 2573,
+			"pid": 1,
+			"kid": 4,
+			"type": 2,
+			"frozen": 0,
+			"sect": 226,
+			"x": 5156,
+			"y": 8089,
+			"z": -14692
+		},
+		{
+			"tic": 2580,
+			"pid": 4,
+			"kid": 1,
+			"type": 5,
+			"frozen": 0,
+			"sect": 226,
+			"x": 4650,
+			"y": 12491,
+			"z": -9472
+		},
+		{
+			"tic": 2619,
+			"pid": 3,
+			"kid": 3,
+			"type": 5,
+			"frozen": 0,
+			"sect": 234,
+			"x": -10843,
+			"y": -5940,
+			"z": -32182
+		}
+	]
+}

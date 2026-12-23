@@ -1,0 +1,125 @@
+{
+	"Id": "4a3c4d85ab23f3f68fa068100063cad71c457a0a13bb6f802e718c6d607d2365",
+	"Name": "proDuke(v0.3.1) 2026.04.08 20h52m42s DRAL DM [Riki-Oh(5) vs LARD(13) vs vvvv(7) vs ZeChibata(6)].dmo",
+	"Inputs": 33988,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "DRAL",
+	"MapCRC": 3469524822,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "Riki-Oh",
+			"Type": 0,
+			"Team": 1,
+			"Color": 16,
+			"Spectator": 0,
+			"Score": 5,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 13,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "vvvv",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 7,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 6,
+			"Winner": false
+		}
+	],
+	"Tics": 8497,
+	"StartDateTime": "2026-04-08 20:52:42",
+	"EndDateTime": "2026-04-08 20:58:08",
+	"Duration": "00:05:26",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 7692,
+			"type": "chat",
+			"pid": 1,
+			"message": "LAG"
+		},
+		{
+			"tic": 7776,
+			"type": "chat",
+			"pid": 3,
+			"message": "DAMN LAG"
+		},
+		{
+			"tic": 7987,
+			"type": "chat",
+			"pid": 1,
+			"message": "NEXT MAP"
+		},
+		{
+			"tic": 8036,
+			"type": "chat",
+			"pid": 3,
+			"message": "THIS IS A HARD LAG"
+		},
+		{
+			"tic": 8174,
+			"type": "chat",
+			"pid": 3,
+			"message": "ALMOST IMPOSSIBLE"
+		},
+		{
+			"tic": 8217,
+			"type": "chat",
+			"pid": 2,
+			"message": "2V2 WHEN"
+		},
+		{
+			"tic": 8246,
+			"type": "chat",
+			"pid": 3,
+			"message": "TO AVOID OUT"
+		},
+		{
+			"tic": 8439,
+			"type": "chat",
+			"pid": 3,
+			"message": "ONE MORE WITH FFA"
+		}
+	],
+	"Obituaries": []
+}

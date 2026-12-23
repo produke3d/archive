@@ -1,0 +1,95 @@
+{
+	"Id": "c9ad547c1cf5e2df4169b3537406e42cd9073904091ecef857a36d9588201976",
+	"Name": "proDuke(v0.3) 2026.02.05 22h49m04s tdmctf_hollywood TDM [BLUE{ZeChibata(0)REU(0)} vs RED{lard(0)PaDer(0)}].dmo",
+	"Inputs": 1596,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 2,
+	"Map": "TDMCTF_HOLLYWOOD",
+	"MapCRC": 3141075630,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 201884668,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "lard",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 399,
+	"StartDateTime": "2026-02-05 22:49:04",
+	"EndDateTime": "2026-02-05 22:49:19",
+	"Duration": "00:00:15",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 232,
+			"type": "chat",
+			"pid": 0,
+			"message": "OUT"
+		},
+		{
+			"tic": 269,
+			"type": "chat",
+			"pid": 3,
+			"message": "DESSA VEZ FOI RPAIDO KKKK"
+		},
+		{
+			"tic": 361,
+			"type": "chat",
+			"pid": 3,
+			"message": "RAPIDO"
+		}
+	],
+	"Obituaries": []
+}

@@ -1,0 +1,90 @@
+{
+	"Id": "238ee40e90e7045d272a6264cfe0694a366bf20a3860bfb9d64e64e5a995891b",
+	"Name": "proDuke(v0.4) 2026.11.02 01h06m35s IOD2 DM [DRAL(0) vs LARD(3)].dmo",
+	"Inputs": 816,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "IOD2",
+	"MapCRC": 2973208575,
+	"ScoreLimit": 3,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 189308,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "DRAL",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 3,
+			"Winner": true
+		}
+	],
+	"Tics": 407,
+	"StartDateTime": "2026-11-02 01:06:35",
+	"EndDateTime": "2026-11-02 01:06:50",
+	"Duration": "00:00:15",
+	"Finished": true,
+	"Chat": [],
+	"Obituaries": [
+		{
+			"tic": 136,
+			"pid": 0,
+			"kid": 1,
+			"type": 3,
+			"frozen": 0,
+			"sect": 0,
+			"x": 1999,
+			"y": -4029,
+			"z": -9224
+		},
+		{
+			"tic": 247,
+			"pid": 0,
+			"kid": 1,
+			"type": 5,
+			"frozen": 0,
+			"sect": 44,
+			"x": -1536,
+			"y": -12160,
+			"z": -9408
+		},
+		{
+			"tic": 370,
+			"pid": 0,
+			"kid": 1,
+			"type": 5,
+			"frozen": 0,
+			"sect": 26,
+			"x": 4480,
+			"y": -768,
+			"z": -32960
+		}
+	]
+}

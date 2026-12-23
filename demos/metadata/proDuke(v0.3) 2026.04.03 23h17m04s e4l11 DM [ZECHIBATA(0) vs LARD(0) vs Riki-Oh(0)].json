@@ -1,0 +1,97 @@
+{
+	"Id": "4f11b8ed724ac9f1bcf3430bc62b556873c439b83cf9f6a1d55506a5e6b6d2ef",
+	"Name": "proDuke(v0.3) 2026.04.03 23h17m04s e4l11 DM [ZECHIBATA(0) vs LARD(0) vs Riki-Oh(0)].dmo",
+	"Inputs": 5820,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 3,
+	"Level": 10,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 3848014213,
+	"ScoreLimit": 10,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "Riki-Oh",
+			"Type": 0,
+			"Team": 1,
+			"Color": 16,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 1940,
+	"StartDateTime": "2026-04-03 23:17:04",
+	"EndDateTime": "2026-04-03 23:18:18",
+	"Duration": "00:01:14",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 22,
+			"type": "chat",
+			"pid": 0,
+			"message": "OK"
+		},
+		{
+			"tic": 593,
+			"type": "chat",
+			"pid": 1,
+			"message": "LAG"
+		},
+		{
+			"tic": 1539,
+			"type": "chat",
+			"pid": 1,
+			"message": "OH NO"
+		},
+		{
+			"tic": 1618,
+			"type": "chat",
+			"pid": 1,
+			"message": "TOO MUCH LAG"
+		},
+		{
+			"tic": 1731,
+			"type": "chat",
+			"pid": 0,
+			"message": "AGAIN"
+		}
+	],
+	"Obituaries": []
+}

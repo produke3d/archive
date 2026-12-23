@@ -1,0 +1,431 @@
+{
+	"Id": "d7df46b4aad2b42d32842378b96a1f9db1d28cb9ec6be9a1f9bad619a205b6f8",
+	"Name": "proDuke(v0.3) 2025.12.11 22h15m16s e1l2 DM [ZeChibata(0) vs REU(7) vs PaDer(5) vs Pedrinho(1)].dmo",
+	"Inputs": 46176,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 1,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2725301659,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 353276,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 7,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 4,
+			"Color": 14,
+			"Spectator": 0,
+			"Score": 7,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 4,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 5,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "Pedrinho",
+			"Type": 0,
+			"Team": 5,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		}
+	],
+	"Tics": 11544,
+	"StartDateTime": "2025-12-11 22:15:16",
+	"EndDateTime": "2025-12-11 22:22:40",
+	"Duration": "00:07:24",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 127,
+			"type": "chat",
+			"pid": 1,
+			"message": "DPSTESTAMOS ISSO NO X1 DRAL"
+		},
+		{
+			"tic": 250,
+			"type": "chat",
+			"pid": 1,
+			"message": "VAMOS ACHAR ESSA PORRA"
+		},
+		{
+			"tic": 267,
+			"type": "chat",
+			"pid": 3,
+			"message": "COMO Q N ACONTECEU ISSO"
+		},
+		{
+			"tic": 398,
+			"type": "chat",
+			"pid": 3,
+			"message": "NO MEU TESTE COM NOTEBOOK?"
+		},
+		{
+			"tic": 485,
+			"type": "chat",
+			"pid": 3,
+			"message": "ERA PRA DAR A MSM MERDA"
+		},
+		{
+			"tic": 490,
+			"type": "chat",
+			"pid": 1,
+			"message": "SEI LA"
+		},
+		{
+			"tic": 1559,
+			"type": "chat",
+			"pid": 2,
+			"message": "VIU"
+		},
+		{
+			"tic": 1578,
+			"type": "chat",
+			"pid": 1,
+			"message": "S"
+		},
+		{
+			"tic": 1768,
+			"type": "chat",
+			"pid": 2,
+			"message": "EU MORRI AGORA "
+		},
+		{
+			"tic": 1826,
+			"type": "chat",
+			"pid": 3,
+			"message": "VAI GARGANTEAR JA"
+		},
+		{
+			"tic": 2004,
+			"type": "chat",
+			"pid": 1,
+			"message": "EH A PRIMEIRA DE TODAS PARTIDA"
+		},
+		{
+			"tic": 2052,
+			"type": "chat",
+			"pid": 2,
+			"message": "NA LAVA  NO ESGOTO"
+		},
+		{
+			"tic": 2118,
+			"type": "chat",
+			"pid": 1,
+			"message": "E NAO AP RIMEIRA DA PARTIDA"
+		},
+		{
+			"tic": 2188,
+			"type": "chat",
+			"pid": 2,
+			"message": "E N FICO -1"
+		},
+		{
+			"tic": 2304,
+			"type": "chat",
+			"pid": 1,
+			"message": "CLKARO"
+		},
+		{
+			"tic": 2329,
+			"type": "chat",
+			"pid": 3,
+			"message": "VC N TAVA COM 1?"
+		},
+		{
+			"tic": 2383,
+			"type": "chat",
+			"pid": 1,
+			"message": "VC ME MATOU"
+		},
+		{
+			"tic": 2478,
+			"type": "chat",
+			"pid": 3,
+			"message": "KKKKKKK"
+		},
+		{
+			"tic": 2514,
+			"type": "chat",
+			"pid": 0,
+			"message": "ISSO"
+		},
+		{
+			"tic": 2534,
+			"type": "chat",
+			"pid": 2,
+			"message": "N SEI"
+		},
+		{
+			"tic": 2542,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 2669,
+			"type": "chat",
+			"pid": 0,
+			"message": "MATOU DE ESPINGARDA"
+		},
+		{
+			"tic": 2672,
+			"type": "chat",
+			"pid": 1,
+			"message": "VC ME MATOUI"
+		},
+		{
+			"tic": 2687,
+			"type": "chat",
+			"pid": 2,
+			"message": ""
+		},
+		{
+			"tic": 2739,
+			"type": "chat",
+			"pid": 1,
+			"message": "DE 12 LA NA RUA"
+		},
+		{
+			"tic": 2781,
+			"type": "chat",
+			"pid": 1,
+			"message": "NO PREDIO"
+		},
+		{
+			"tic": 2794,
+			"type": "chat",
+			"pid": 2,
+			"message": "DAAAA"
+		},
+		{
+			"tic": 2819,
+			"type": "chat",
+			"pid": 2,
+			"message": ""
+		},
+		{
+			"tic": 2859,
+			"type": "chat",
+			"pid": 2,
+			"message": ""
+		},
+		{
+			"tic": 2998,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKK"
+		},
+		{
+			"tic": 3237,
+			"type": "chat",
+			"pid": 0,
+			"message": "MINIBUGGY ANDAR DEMAIS"
+		},
+		{
+			"tic": 3265,
+			"type": "chat",
+			"pid": 0,
+			"message": "DA NISSO"
+		},
+		{
+			"tic": 3656,
+			"type": "chat",
+			"pid": 2,
+			"message": "DAQUI A POUCO SE ME IRRITAR"
+		},
+		{
+			"tic": 3785,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKKKK"
+		},
+		{
+			"tic": 3953,
+			"type": "chat",
+			"pid": 2,
+			"message": "VOU APERTA O NUKKEM BOOTONN"
+		},
+		{
+			"tic": 3966,
+			"type": "chat",
+			"pid": 0,
+			"message": "AI USA LANTERNA DE CABECA"
+		},
+		{
+			"tic": 4117,
+			"type": "chat",
+			"pid": 0,
+			"message": "MINERADOR MINIBUGGY"
+		},
+		{
+			"tic": 4211,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 6008,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH}\u0017"
+		},
+		{
+			"tic": 6013,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH\u0017"
+		},
+		{
+			"tic": 6018,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHõ\u0017"
+		},
+		{
+			"tic": 6133,
+			"type": "chat",
+			"pid": 1,
+			"message": "OXE"
+		},
+		{
+			"tic": 6193,
+			"type": "chat",
+			"pid": 1,
+			"message": "BUGASDO ALI"
+		},
+		{
+			"tic": 6261,
+			"type": "chat",
+			"pid": 1,
+			"message": "VIU DRAL"
+		},
+		{
+			"tic": 6340,
+			"type": "chat",
+			"pid": 1,
+			"message": "OIBITUARY BUGADO"
+		},
+		{
+			"tic": 6375,
+			"type": "chat",
+			"pid": 3,
+			"message": "VI"
+		},
+		{
+			"tic": 6411,
+			"type": "chat",
+			"pid": 1,
+			"message": "BOM Q EH NO INICIO"
+		},
+		{
+			"tic": 6442,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHw\""
+		},
+		{
+			"tic": 8823,
+			"type": "chat",
+			"pid": 1,
+			"message": "TESTE"
+		},
+		{
+			"tic": 8855,
+			"type": "chat",
+			"pid": 3,
+			"message": "CAIU NV"
+		},
+		{
+			"tic": 9214,
+			"type": "chat",
+			"pid": 3,
+			"message": "ZE"
+		},
+		{
+			"tic": 9546,
+			"type": "chat",
+			"pid": 1,
+			"message": "HUNTER TA INVANDINDO O PLC"
+		},
+		{
+			"tic": 9623,
+			"type": "chat",
+			"pid": 1,
+			"message": "PELO USB"
+		},
+		{
+			"tic": 9660,
+			"type": "chat",
+			"pid": 0,
+			"message": "SO PODE SER"
+		},
+		{
+			"tic": 9691,
+			"type": "chat",
+			"pid": 3,
+			"message": "TA AI ZE?"
+		},
+		{
+			"tic": 9908,
+			"type": "chat",
+			"pid": 2,
+			"message": "N DUVIDO"
+		},
+		{
+			"tic": 10272,
+			"type": "chat",
+			"pid": 0,
+			"message": "QQ COISA VOU PARA O PC DE CASA"
+		},
+		{
+			"tic": 11544,
+			"type": "chat",
+			"pid": 3,
+			"message": "I"
+		},
+		{
+			"tic": 11544,
+			"type": "chat",
+			"pid": 2,
+			"message": "ZZEE"
+		}
+	],
+	"Obituaries": []
+}

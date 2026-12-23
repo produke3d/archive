@@ -1,0 +1,66 @@
+{
+	"Id": "8b83bead1d41d915cca0e020732fa44dafb00937b33d43e6b3bdc619ea5c250e",
+	"Name": "proDuke(v0.3.1) 2026.05.10 00h06m44s e1l1 DM [PaDeR(0) vs ZECHIBATA(0) vs DukePlayer(0)].dmo",
+	"Inputs": 474,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 0,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 3,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "DukePlayer",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 158,
+	"StartDateTime": "2026-05-10 00:06:44",
+	"EndDateTime": "2026-05-10 00:06:50",
+	"Duration": "00:00:06",
+	"Finished": false,
+	"Chat": [],
+	"Obituaries": []
+}

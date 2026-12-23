@@ -1,0 +1,109 @@
+{
+	"Id": "ba256bc8fdb62d4293c17af0a54bbd348eb41891b17532a79da8812a35f24a9e",
+	"Name": "proDuke(v0.3.1) 2026.04.28 23h08m26s e4l10 DM [PaDeR(2) vs REU(0) vs LARD(0)].dmo",
+	"Inputs": 2136,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 3,
+	"Level": 9,
+	"Skill": 3,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2317507015,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 508,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 4,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 712,
+	"StartDateTime": "2026-04-28 23:08:26",
+	"EndDateTime": "2026-04-28 23:08:53",
+	"Duration": "00:00:27",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 135,
+			"type": "chat",
+			"pid": 1,
+			"message": "ESSE N DA PRA DM"
+		},
+		{
+			"tic": 199,
+			"type": "chat",
+			"pid": 1,
+			"message": "SOH DUKE TAG"
+		},
+		{
+			"tic": 397,
+			"type": "chat",
+			"pid": 1,
+			"message": "VM UM BOM"
+		},
+		{
+			"tic": 445,
+			"type": "chat",
+			"pid": 1,
+			"message": "Q QUASE"
+		},
+		{
+			"tic": 485,
+			"type": "chat",
+			"pid": 1,
+			"message": "N VAMOS"
+		},
+		{
+			"tic": 531,
+			"type": "chat",
+			"pid": 1,
+			"message": "FREEWAY"
+		},
+		{
+			"tic": 601,
+			"type": "chat",
+			"pid": 2,
+			"message": "OK"
+		}
+	],
+	"Obituaries": []
+}

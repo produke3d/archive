@@ -1,0 +1,159 @@
+{
+	"Id": "dfb88628c479a817107be4d0469a3a4625fc7985da7783c83402b8c2f411e54e",
+	"Name": "proDuke(v0.3) 2025.12.21 01h45m57s mansion2-fix TDM [BLUE{LARD(-1)Storm(0)DRAL(0)} vs RED{ZECHIBATA(0)reu(-3)}].dmo",
+	"Inputs": 9495,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 2,
+	"Map": "MANSION2-FIX",
+	"MapCRC": 2858509641,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 201884668,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 2047,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": -1,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "Storm",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "DRAL",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 4,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": -3,
+			"Winner": false
+		}
+	],
+	"Tics": 1898,
+	"StartDateTime": "2025-12-21 01:45:57",
+	"EndDateTime": "2025-12-21 01:47:10",
+	"Duration": "00:01:13",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 272,
+			"type": "chat",
+			"pid": 3,
+			"message": "TESTE"
+		},
+		{
+			"tic": 329,
+			"type": "chat",
+			"pid": 2,
+			"message": ""
+		},
+		{
+			"tic": 375,
+			"type": "chat",
+			"pid": 2,
+			"message": "TESTE"
+		},
+		{
+			"tic": 388,
+			"type": "chat",
+			"pid": 1,
+			"message": "TESTE"
+		},
+		{
+			"tic": 1125,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH"
+		},
+		{
+			"tic": 1150,
+			"type": "chat",
+			"pid": 1,
+			"message": "MASSA, SO AGORA VI"
+		},
+		{
+			"tic": 1201,
+			"type": "chat",
+			"pid": 0,
+			"message": "SE OUT"
+		},
+		{
+			"tic": 1228,
+			"type": "chat",
+			"pid": 1,
+			"message": "O ICONE DO CACTO"
+		},
+		{
+			"tic": 1262,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 1330,
+			"type": "chat",
+			"pid": 4,
+			"message": "KLKKKKKK"
+		},
+		{
+			"tic": 1827,
+			"type": "chat",
+			"pid": 1,
+			"message": "BORA TENTAR ALGO DIFERENTE"
+		},
+		{
+			"tic": 1851,
+			"type": "chat",
+			"pid": 1,
+			"message": "NN"
+		}
+	],
+	"Obituaries": []
+}

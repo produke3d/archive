@@ -1,0 +1,85 @@
+{
+	"Id": "77390ffefc0504bce0c83ce0ec39da74f2830d8e9c480ae80f13eb1d15816991",
+	"Name": "proDuke(v0.3.1) 2026.04.20 21h53m29s e1l1 DM [PaDeR(2) vs ZECHIBATA(5) vs LARD(1)].dmo",
+	"Inputs": 6594,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 5,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		}
+	],
+	"Tics": 2198,
+	"StartDateTime": "2026-04-20 21:53:29",
+	"EndDateTime": "2026-04-20 21:54:53",
+	"Duration": "00:01:24",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 174,
+			"type": "chat",
+			"pid": 2,
+			"message": "EH SEM LAG"
+		},
+		{
+			"tic": 365,
+			"type": "chat",
+			"pid": 1,
+			"message": "LISO LISO LESO"
+		},
+		{
+			"tic": 1478,
+			"type": "chat",
+			"pid": 1,
+			"message": "EITA"
+		}
+	],
+	"Obituaries": []
+}

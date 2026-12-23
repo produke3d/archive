@@ -1,0 +1,141 @@
+{
+	"Id": "723bf11aae59a5c57186827bf134236e2857205d8f77a991e4b0d687cd0ef160",
+	"Name": "proDuke(v0.3) 2025.12.08 19h12m18s mansion2-fix DM [PEDRINHO(10) vs PaDer(1)].dmo",
+	"Inputs": 36936,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "MANSION2-FIX",
+	"MapCRC": 2858509641,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PEDRINHON",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		}
+	],
+	"Tics": 18468,
+	"StartDateTime": "2025-12-08 19:12:18",
+	"EndDateTime": "2025-12-08 19:24:08",
+	"Duration": "00:11:50",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 11850,
+			"type": "chat",
+			"pid": 1,
+			"message": "PUTA MERDA"
+		},
+		{
+			"tic": 11958,
+			"type": "chat",
+			"pid": 1,
+			"message": "TAVA COM 100"
+		},
+		{
+			"tic": 11989,
+			"type": "chat",
+			"pid": 1,
+			"message": ""
+		},
+		{
+			"tic": 12062,
+			"type": "chat",
+			"pid": 0,
+			"message": "KRL"
+		},
+		{
+			"tic": 12121,
+			"type": "chat",
+			"pid": 0,
+			"message": "VAMO VE NA DMO"
+		},
+		{
+			"tic": 12173,
+			"type": "chat",
+			"pid": 0,
+			"message": "DPS"
+		},
+		{
+			"tic": 14467,
+			"type": "chat",
+			"pid": 1,
+			"message": "VAI SE CAGA"
+		},
+		{
+			"tic": 14504,
+			"type": "chat",
+			"pid": 1,
+			"message": " "
+		},
+		{
+			"tic": 14566,
+			"type": "chat",
+			"pid": 1,
+			"message": "  "
+		},
+		{
+			"tic": 14589,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 18145,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 18177,
+			"type": "chat",
+			"pid": 0,
+			"message": "KRL"
+		},
+		{
+			"tic": 18354,
+			"type": "chat",
+			"pid": 1,
+			"message": "Q FOI"
+		},
+		{
+			"tic": 18375,
+			"type": "chat",
+			"pid": 1,
+			"message": ""
+		}
+	],
+	"Obituaries": []
+}

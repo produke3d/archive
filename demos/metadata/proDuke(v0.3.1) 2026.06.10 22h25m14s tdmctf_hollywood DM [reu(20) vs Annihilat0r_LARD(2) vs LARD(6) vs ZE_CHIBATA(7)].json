@@ -1,0 +1,149 @@
+{
+	"Id": "52b598ff8f369e9a4ae6bd7335abf294dfbf5ed708f0327d0e23f30843c7053d",
+	"Name": "proDuke(v0.3.1) 2026.06.10 22h25m14s tdmctf_hollywood DM [reu(20) vs Annihilat0r_LARD(2) vs LARD(6) vs ZE_CHIBATA(7)].dmo",
+	"Inputs": 72036,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "TDMCTF_HOLLYWOOD",
+	"MapCRC": 3996642091,
+	"ScoreLimit": 0,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "Annihilat0r_",
+			"Type": 0,
+			"Team": 0,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 7,
+			"Winner": false
+		}
+	],
+	"Tics": 18009,
+	"StartDateTime": "2026-06-10 22:25:14",
+	"EndDateTime": "2026-06-10 22:36:46",
+	"Duration": "00:11:32",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 43,
+			"type": "chat",
+			"pid": 3,
+			"message": "AE"
+		},
+		{
+			"tic": 397,
+			"type": "chat",
+			"pid": 3,
+			"message": "FIZ A MUSICA DO PADERO"
+		},
+		{
+			"tic": 451,
+			"type": "chat",
+			"pid": 3,
+			"message": "DPS VEJAM KK"
+		},
+		{
+			"tic": 1634,
+			"type": "rts",
+			"pid": 3,
+			"message": "DUKE.RTS:-1"
+		},
+		{
+			"tic": 6858,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 6932,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKK"
+		},
+		{
+			"tic": 7450,
+			"type": "chat",
+			"pid": 3,
+			"message": "REU MTO RAPIDO"
+		},
+		{
+			"tic": 17468,
+			"type": "chat",
+			"pid": 2,
+			"message": "20"
+		},
+		{
+			"tic": 17719,
+			"type": "chat",
+			"pid": 0,
+			"message": "HEHE QUAL AGR"
+		},
+		{
+			"tic": 17837,
+			"type": "chat",
+			"pid": 3,
+			"message": "ECLIPSE"
+		},
+		{
+			"tic": 17949,
+			"type": "chat",
+			"pid": 0,
+			"message": "GO"
+		},
+		{
+			"tic": 17998,
+			"type": "chat",
+			"pid": 0,
+			"message": "SO PERA"
+		}
+	],
+	"Obituaries": []
+}

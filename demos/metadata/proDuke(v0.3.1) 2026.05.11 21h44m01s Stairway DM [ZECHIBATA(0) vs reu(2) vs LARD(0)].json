@@ -1,0 +1,97 @@
+{
+	"Id": "563af1bd91ef88aef7289b28b7b781c395aa5efea175739222b0e2b574e4347b",
+	"Name": "proDuke(v0.3.1) 2026.05.11 21h44m01s Stairway DM [ZECHIBATA(0) vs reu(2) vs LARD(0)].dmo",
+	"Inputs": 1383,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "STAIRWAY",
+	"MapCRC": 1635563449,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 2,
+	"InvFlags": 17,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 3,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 461,
+	"StartDateTime": "2026-05-11 21:44:01",
+	"EndDateTime": "2026-05-11 21:44:18",
+	"Duration": "00:00:17",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 97,
+			"type": "chat",
+			"pid": 0,
+			"message": "AH ESSA FASE"
+		},
+		{
+			"tic": 461,
+			"type": "chat",
+			"pid": 0,
+			"message": "COMECAR LOGO NUMA"
+		},
+		{
+			"tic": 461,
+			"type": "chat",
+			"pid": 0,
+			"message": "FASE TIPO LEDGES EH FODA"
+		},
+		{
+			"tic": 461,
+			"type": "chat",
+			"pid": 1,
+			"message": "LAGGG"
+		},
+		{
+			"tic": 461,
+			"type": "chat",
+			"pid": 0,
+			"message": ""
+		}
+	],
+	"Obituaries": []
+}

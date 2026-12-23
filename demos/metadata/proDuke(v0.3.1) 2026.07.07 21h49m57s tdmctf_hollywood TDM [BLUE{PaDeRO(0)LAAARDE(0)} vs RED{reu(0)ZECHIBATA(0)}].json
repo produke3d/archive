@@ -1,0 +1,149 @@
+{
+	"Id": "c1e14044c6a9ec86a623d24c8bd99fff776d179abfb217eaf142ef18a01e50d3",
+	"Name": "proDuke(v0.3.1) 2026.07.07 21h49m57s tdmctf_hollywood TDM [BLUE{PaDeRO(0)LAAARDE(0)} vs RED{reu(0)ZECHIBATA(0)}].dmo",
+	"Inputs": 6324,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 3,
+	"Mode": 2,
+	"Map": "TDMCTF_HOLLYWOOD",
+	"MapCRC": 3996642091,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 17404,
+	"NetFlagsB": 0,
+	"NetFlagsC": 1,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PaDeRO",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 3,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "LAAARDE",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 1581,
+	"StartDateTime": "2026-07-07 21:49:57",
+	"EndDateTime": "2026-07-07 21:50:57",
+	"Duration": "00:01:00",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 50,
+			"type": "chat",
+			"pid": 2,
+			"message": "OK"
+		},
+		{
+			"tic": 89,
+			"type": "chat",
+			"pid": 3,
+			"message": "LAGERO MAN"
+		},
+		{
+			"tic": 199,
+			"type": "chat",
+			"pid": 3,
+			"message": "3"
+		},
+		{
+			"tic": 220,
+			"type": "chat",
+			"pid": 3,
+			"message": "2"
+		},
+		{
+			"tic": 243,
+			"type": "chat",
+			"pid": 3,
+			"message": "1"
+		},
+		{
+			"tic": 866,
+			"type": "chat",
+			"pid": 3,
+			"message": "TA COM"
+		},
+		{
+			"tic": 943,
+			"type": "chat",
+			"pid": 3,
+			"message": "TEAMLESS SPAWN?"
+		},
+		{
+			"tic": 1079,
+			"type": "chat",
+			"pid": 0,
+			"message": "HMM N SEI"
+		},
+		{
+			"tic": 1120,
+			"type": "chat",
+			"pid": 2,
+			"message": "NAO SEI O QUE EH ISSO"
+		},
+		{
+			"tic": 1181,
+			"type": "chat",
+			"pid": 3,
+			"message": "TEM Q POR NESSE MAPA"
+		},
+		{
+			"tic": 1322,
+			"type": "chat",
+			"pid": 3,
+			"message": "VO POR"
+		},
+		{
+			"tic": 1375,
+			"type": "chat",
+			"pid": 2,
+			"message": "OK"
+		}
+	],
+	"Obituaries": []
+}

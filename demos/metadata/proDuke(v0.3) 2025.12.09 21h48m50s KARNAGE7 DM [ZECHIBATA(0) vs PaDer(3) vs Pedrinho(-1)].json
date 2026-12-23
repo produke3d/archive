@@ -1,0 +1,79 @@
+{
+	"Id": "908149a0a667566fd3295afba7bb336ea5dcc135d82b38937669ddacabed6f7a",
+	"Name": "proDuke(v0.3) 2025.12.09 21h48m50s KARNAGE7 DM [ZECHIBATA(0) vs PaDer(3) vs Pedrinho(-1)].dmo",
+	"Inputs": 4485,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "KARNAGE7",
+	"MapCRC": 2975596544,
+	"ScoreLimit": 10,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 254972,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 5,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 3,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "Pedrinho",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": -1,
+			"Winner": false
+		}
+	],
+	"Tics": 1495,
+	"StartDateTime": "2025-12-09 21:48:50",
+	"EndDateTime": "2025-12-09 21:49:47",
+	"Duration": "00:00:57",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 1115,
+			"type": "chat",
+			"pid": 2,
+			"message": "MAS Q MERDA"
+		},
+		{
+			"tic": 1229,
+			"type": "chat",
+			"pid": 1,
+			"message": "SEI"
+		}
+	],
+	"Obituaries": []
+}

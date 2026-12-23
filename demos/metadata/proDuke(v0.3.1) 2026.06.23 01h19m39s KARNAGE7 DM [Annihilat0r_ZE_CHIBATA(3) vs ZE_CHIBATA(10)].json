@@ -1,0 +1,195 @@
+{
+	"Id": "2d3eb39a87bc79f6945c4d6992f2eacadd7b9a6edc98429db14764a6d86a146b",
+	"Name": "proDuke(v0.3.1) 2026.06.23 01h19m39s KARNAGE7 DM [Annihilat0r_ZE_CHIBATA(3) vs ZE_CHIBATA(10)].dmo",
+	"Inputs": 31850,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "KARNAGE7",
+	"MapCRC": 2975596544,
+	"ScoreLimit": 10,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "Annihilat0r_",
+			"Type": 0,
+			"Team": 0,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 3,
+			"Winner": false
+		}
+	],
+	"Tics": 15925,
+	"StartDateTime": "2026-06-23 01:19:39",
+	"EndDateTime": "2026-06-23 01:29:51",
+	"Duration": "00:10:12",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 7228,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKK"
+		},
+		{
+			"tic": 7268,
+			"type": "macro",
+			"pid": 1,
+			"message": "HAHHAHAAHAHAAHAHAHAHAHHAHAAAH!!3"
+		},
+		{
+			"tic": 13212,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKK"
+		},
+		{
+			"tic": 13419,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUNTER: Tiles pra que?"
+		},
+		{
+			"tic": 13557,
+			"type": "chat",
+			"pid": 0,
+			"message": "NE"
+		},
+		{
+			"tic": 14271,
+			"type": "chat",
+			"pid": 0,
+			"message": "SHOWWWW"
+		},
+		{
+			"tic": 14318,
+			"type": "chat",
+			"pid": 0,
+			"message": "KRA"
+		},
+		{
+			"tic": 14352,
+			"type": "chat",
+			"pid": 1,
+			"message": "BOA"
+		},
+		{
+			"tic": 14372,
+			"type": "chat",
+			"pid": 0,
+			"message": "A PARTIDA"
+		},
+		{
+			"tic": 14475,
+			"type": "chat",
+			"pid": 1,
+			"message": "VC TA MTO REFLEXO"
+		},
+		{
+			"tic": 14486,
+			"type": "chat",
+			"pid": 0,
+			"message": "FICA BEM MELHOR"
+		},
+		{
+			"tic": 14534,
+			"type": "chat",
+			"pid": 0,
+			"message": "SEM TILES"
+		},
+		{
+			"tic": 14597,
+			"type": "chat",
+			"pid": 1,
+			"message": "SIM"
+		},
+		{
+			"tic": 14648,
+			"type": "chat",
+			"pid": 1,
+			"message": "SOMBRAS E TAL"
+		},
+		{
+			"tic": 14727,
+			"type": "chat",
+			"pid": 1,
+			"message": "E SABER USAR MAIS"
+		},
+		{
+			"tic": 14771,
+			"type": "chat",
+			"pid": 1,
+			"message": "NIGHT VISION"
+		},
+		{
+			"tic": 14857,
+			"type": "chat",
+			"pid": 0,
+			"message": "SIM"
+		},
+		{
+			"tic": 14865,
+			"type": "chat",
+			"pid": 1,
+			"message": "NESSANAO PRECISA"
+		},
+		{
+			"tic": 15133,
+			"type": "chat",
+			"pid": 0,
+			"message": "VOCE TEM O DUKERSTAIN AI"
+		},
+		{
+			"tic": 15256,
+			"type": "chat",
+			"pid": 0,
+			"message": "CASTLE DUKESTRAIN"
+		},
+		{
+			"tic": 15375,
+			"type": "chat",
+			"pid": 1,
+			"message": "FASE? OU MOD?"
+		},
+		{
+			"tic": 15500,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAPA"
+		},
+		{
+			"tic": 15556,
+			"type": "chat",
+			"pid": 1,
+			"message": "DEIXA EU -VER"
+		}
+	],
+	"Obituaries": []
+}

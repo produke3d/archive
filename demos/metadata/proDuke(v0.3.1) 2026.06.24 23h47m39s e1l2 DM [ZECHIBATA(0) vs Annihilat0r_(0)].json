@@ -1,0 +1,56 @@
+{
+	"Id": "822d6803ec47715cb84cd37e184b08d01459d03ee507f7c09c225d95fe3c6ba2",
+	"Name": "proDuke(v0.3.1) 2026.06.24 23h47m39s e1l2 DM [ZECHIBATA(0) vs Annihilat0r_(0)].dmo",
+	"Inputs": 52,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 1,
+	"Skill": 4,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2725301659,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 9212,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "Annihilat0r_",
+			"Type": 0,
+			"Team": 0,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 25,
+	"StartDateTime": "2026-06-24 23:47:39",
+	"EndDateTime": "2026-06-24 23:47:39",
+	"Duration": "00:00:00",
+	"Finished": false,
+	"Chat": [],
+	"Obituaries": []
+}

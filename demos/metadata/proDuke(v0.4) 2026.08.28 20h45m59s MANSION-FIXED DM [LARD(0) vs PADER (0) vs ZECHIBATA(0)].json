@@ -1,0 +1,85 @@
+{
+	"Id": "1c21ba0c0f2bee6b34e8192db29b8b48130629db3031101bc3cb64a8fc7ead80",
+	"Name": "proDuke(v0.4) 2026.08.28 20h45m59s MANSION-FIXED DM [LARD(0) vs PADER (0) vs ZECHIBATA(0)].dmo",
+	"Inputs": 690,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 50172,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PADER ",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 229,
+	"StartDateTime": "2026-08-28 20:45:59",
+	"EndDateTime": "2026-08-28 20:46:07",
+	"Duration": "00:00:08",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 43,
+			"type": "chat",
+			"pid": 0,
+			"message": "PERA"
+		},
+		{
+			"tic": 104,
+			"type": "chat",
+			"pid": 0,
+			"message": "ATUALIZA OS RTS"
+		},
+		{
+			"tic": 183,
+			"type": "chat",
+			"pid": 2,
+			"message": "VDD"
+		}
+	],
+	"Obituaries": []
+}

@@ -1,0 +1,209 @@
+{
+	"Id": "be30b04c73a9b19c4d35f6542c8634a6a4e4e317abb77f83b0398b99fe310ff8",
+	"Name": "proDuke(v0.3) 2025.12.20 22h25m09s MANSION2-FIX TDM [BLUE{ZECHIBATA(5)reu(15)} vs RED{LARD(10)PaDer(9)}].dmo",
+	"Inputs": 81596,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 2,
+	"Map": "MANSION2-FIX",
+	"MapCRC": 2858509641,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 201884668,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 5,
+			"Winner": true
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 10,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 15,
+			"Winner": true
+		},
+		{
+			"Id": 3,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 9,
+			"Winner": false
+		}
+	],
+	"Tics": 20399,
+	"StartDateTime": "2025-12-20 22:25:09",
+	"EndDateTime": "2025-12-20 22:38:13",
+	"Duration": "00:13:04",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 118,
+			"type": "chat",
+			"pid": 2,
+			"message": "N VAI DA PRA LANCAR ESSA PORRA"
+		},
+		{
+			"tic": 147,
+			"type": "chat",
+			"pid": 2,
+			"message": "PQP"
+		},
+		{
+			"tic": 5806,
+			"type": "chat",
+			"pid": 3,
+			"message": "PORRA Q MERDA"
+		},
+		{
+			"tic": 5933,
+			"type": "chat",
+			"pid": 3,
+			"message": "ISSO E AZAR EM"
+		},
+		{
+			"tic": 9901,
+			"type": "chat",
+			"pid": 1,
+			"message": "VOLTA PADER"
+		},
+		{
+			"tic": 11434,
+			"type": "chat",
+			"pid": 1,
+			"message": "KRL"
+		},
+		{
+			"tic": 19305,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKK"
+		},
+		{
+			"tic": 19308,
+			"type": "chat",
+			"pid": 1,
+			"message": "GG"
+		},
+		{
+			"tic": 19317,
+			"type": "chat",
+			"pid": 2,
+			"message": "CARAI"
+		},
+		{
+			"tic": 19357,
+			"type": "chat",
+			"pid": 2,
+			"message": "ACIRRADO"
+		},
+		{
+			"tic": 19376,
+			"type": "chat",
+			"pid": 3,
+			"message": "CARA;JP"
+		},
+		{
+			"tic": 19384,
+			"type": "chat",
+			"pid": 1,
+			"message": "SEM OUT"
+		},
+		{
+			"tic": 19504,
+			"type": "chat",
+			"pid": 1,
+			"message": "S"
+		},
+		{
+			"tic": 19609,
+			"type": "chat",
+			"pid": 2,
+			"message": "PQ SERA Q DEU AQUELE OUT"
+		},
+		{
+			"tic": 19656,
+			"type": "chat",
+			"pid": 3,
+			"message": "PORQ DEU ANTES"
+		},
+		{
+			"tic": 19675,
+			"type": "chat",
+			"pid": 2,
+			"message": "SUX"
+		},
+		{
+			"tic": 19841,
+			"type": "chat",
+			"pid": 1,
+			"message": "ALGUMA SUJEIRA DE MEMORIA"
+		},
+		{
+			"tic": 19881,
+			"type": "chat",
+			"pid": 2,
+			"message": "VAI SE FODA"
+		},
+		{
+			"tic": 19912,
+			"type": "chat",
+			"pid": 1,
+			"message": "LA NOS RESET"
+		},
+		{
+			"tic": 19937,
+			"type": "chat",
+			"pid": 2,
+			"message": "ARRUMA ESSA PORRA"
+		},
+		{
+			"tic": 20070,
+			"type": "chat",
+			"pid": 2,
+			"message": "NAO SEI"
+		},
+		{
+			"tic": 20114,
+			"type": "chat",
+			"pid": 1,
+			"message": "EU DESCUBRO"
+		}
+	],
+	"Obituaries": []
+}

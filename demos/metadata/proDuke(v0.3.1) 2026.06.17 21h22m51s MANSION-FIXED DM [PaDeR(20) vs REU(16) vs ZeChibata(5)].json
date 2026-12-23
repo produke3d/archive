@@ -1,0 +1,133 @@
+{
+	"Id": "83732bd9272a8309f33f4f4350500fcb58a451bc2acaa59f067caceb92f0ae9f",
+	"Name": "proDuke(v0.3.1) 2026.06.17 21h22m51s MANSION-FIXED DM [PaDeR(20) vs REU(16) vs ZeChibata(5)].dmo",
+	"Inputs": 39402,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 508,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 16,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 5,
+			"Winner": false
+		}
+	],
+	"Tics": 13134,
+	"StartDateTime": "2026-06-17 21:22:51",
+	"EndDateTime": "2026-06-17 21:31:16",
+	"Duration": "00:08:25",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 479,
+			"type": "chat",
+			"pid": 2,
+			"message": "ERSUQNTING 40%"
+		},
+		{
+			"tic": 1753,
+			"type": "rts",
+			"pid": 2,
+			"message": ":-1"
+		},
+		{
+			"tic": 3416,
+			"type": "chat",
+			"pid": 1,
+			"message": "CARAI TA FODA ESSA KKKK"
+		},
+		{
+			"tic": 3707,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH\u000e"
+		},
+		{
+			"tic": 3713,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH.\u000f"
+		},
+		{
+			"tic": 3886,
+			"type": "chat",
+			"pid": 2,
+			"message": "MACE"
+		},
+		{
+			"tic": 4200,
+			"type": "chat",
+			"pid": 2,
+			"message": "PADER"
+		},
+		{
+			"tic": 4270,
+			"type": "chat",
+			"pid": 2,
+			"message": "O RUIM DO NN EH ISSO"
+		},
+		{
+			"tic": 4371,
+			"type": "chat",
+			"pid": 2,
+			"message": "FICA ENTRANDO GRNGO"
+		},
+		{
+			"tic": 4375,
+			"type": "chat",
+			"pid": 1,
+			"message": "EH"
+		},
+		{
+			"tic": 12022,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH"
+		}
+	],
+	"Obituaries": []
+}

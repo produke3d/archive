@@ -1,0 +1,202 @@
+{
+	"Id": "304943dfd4f6367ebe5dbfcf9985487ad6405ae591bc556cfd4e4ab6063972b9",
+	"Name": "proDuke(v0.4) 2026.11.08 08h16m58s E1L1 DM [P4FT(10) vs BO SINN(0)].dmo",
+	"Inputs": 39948,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "P4FT",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 10,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "BO SINN",
+			"Type": 0,
+			"Team": 1,
+			"Color": 16,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 19973,
+	"StartDateTime": "2026-11-08 02:16:58",
+	"EndDateTime": "2026-11-08 02:29:46",
+	"Duration": "00:12:48",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 19839,
+			"type": "chat",
+			"pid": 1,
+			"message": "GG"
+		},
+		{
+			"tic": 19861,
+			"type": "chat",
+			"pid": 0,
+			"message": "GG"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 4242,
+			"pid": 0,
+			"kid": 1,
+			"type": 3,
+			"frozen": 0,
+			"sect": 207,
+			"x": 8864,
+			"y": 61242,
+			"z": -16761
+		},
+		{
+			"tic": 6177,
+			"pid": 1,
+			"kid": 0,
+			"type": 3,
+			"frozen": 0,
+			"sect": 255,
+			"x": 12883,
+			"y": 57252,
+			"z": -76
+		},
+		{
+			"tic": 8111,
+			"pid": 1,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 302,
+			"x": 19984,
+			"y": 54921,
+			"z": -4131
+		},
+		{
+			"tic": 9554,
+			"pid": 1,
+			"kid": 1,
+			"type": 5,
+			"frozen": 0,
+			"sect": 302,
+			"x": 21673,
+			"y": 53148,
+			"z": -9448
+		},
+		{
+			"tic": 9650,
+			"pid": 1,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 302,
+			"x": 21646,
+			"y": 51938,
+			"z": -25594
+		},
+		{
+			"tic": 9730,
+			"pid": 1,
+			"kid": 0,
+			"type": 3,
+			"frozen": 0,
+			"sect": 302,
+			"x": 20485,
+			"y": 55334,
+			"z": -14711
+		},
+		{
+			"tic": 10610,
+			"pid": 1,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 302,
+			"x": 21945,
+			"y": 50981,
+			"z": -40958
+		},
+		{
+			"tic": 16762,
+			"pid": 1,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 151,
+			"x": 14764,
+			"y": 63835,
+			"z": -7937
+		},
+		{
+			"tic": 16928,
+			"pid": 1,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 255,
+			"x": 11200,
+			"y": 61800,
+			"z": -14047
+		},
+		{
+			"tic": 16978,
+			"pid": 1,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 151,
+			"x": 17448,
+			"y": 63182,
+			"z": -1160
+		},
+		{
+			"tic": 18473,
+			"pid": 1,
+			"kid": 0,
+			"type": 3,
+			"frozen": 0,
+			"sect": 255,
+			"x": 12170,
+			"y": 55346,
+			"z": -12203
+		},
+		{
+			"tic": 19739,
+			"pid": 1,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 302,
+			"x": 24605,
+			"y": 53569,
+			"z": -9416
+		}
+	]
+}

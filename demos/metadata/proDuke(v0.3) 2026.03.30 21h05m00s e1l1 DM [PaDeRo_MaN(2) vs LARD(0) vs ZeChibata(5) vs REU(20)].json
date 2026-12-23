@@ -1,0 +1,287 @@
+{
+	"Id": "6bd454ccca645d14ea228abe52439ce7c512a7800cd93c56ef1ab13fb0fdb57a",
+	"Name": "proDuke(v0.3) 2026.03.30 21h05m00s e1l1 DM [PaDeRo_MaN(2) vs LARD(0) vs ZeChibata(5) vs REU(20)].dmo",
+	"Inputs": 60689,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PaDeRo_MaN",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 5,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		}
+	],
+	"Tics": 17697,
+	"StartDateTime": "2026-03-30 21:05:00",
+	"EndDateTime": "2026-03-30 21:16:20",
+	"Duration": "00:11:20",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 124,
+			"type": "chat",
+			"pid": 0,
+			"message": "AGORA EU JOGO"
+		},
+		{
+			"tic": 2205,
+			"type": "chat",
+			"pid": 2,
+			"message": "SO ME RESTA DIFICULTAR"
+		},
+		{
+			"tic": 2250,
+			"type": "chat",
+			"pid": 2,
+			"message": "O REU MESMO"
+		},
+		{
+			"tic": 3511,
+			"type": "chat",
+			"pid": 0,
+			"message": "\\N POODE"
+		},
+		{
+			"tic": 3693,
+			"type": "chat",
+			"pid": 0,
+			"message": "HGELL TA VENDO VIDA "
+		},
+		{
+			"tic": 3799,
+			"type": "chat",
+			"pid": 0,
+			"message": "EM CIMA DA CABECA"
+		},
+		{
+			"tic": 3837,
+			"type": "chat",
+			"pid": 3,
+			"message": "ME DESCOBRIU"
+		},
+		{
+			"tic": 3860,
+			"type": "chat",
+			"pid": 3,
+			"message": "DROGA"
+		},
+		{
+			"tic": 4217,
+			"type": "chat",
+			"pid": 2,
+			"message": "REU PERSEGUE DIRETO"
+		},
+		{
+			"tic": 4241,
+			"type": "chat",
+			"pid": 0,
+			"message": "SO PODE"
+		},
+		{
+			"tic": 4251,
+			"type": "chat",
+			"pid": 2,
+			"message": "ATE MATAR"
+		},
+		{
+			"tic": 4453,
+			"type": "chat",
+			"pid": 0,
+			"message": "IGUAL A OPCAO Q TEM NO JOGO"
+		},
+		{
+			"tic": 4605,
+			"type": "chat",
+			"pid": 0,
+			"message": "NA DEMO"
+		},
+		{
+			"tic": 4897,
+			"type": "chat",
+			"pid": 0,
+			"message": "PORRA FICO LA DE PISTOLA E SAB"
+		},
+		{
+			"tic": 4983,
+			"type": "chat",
+			"pid": 0,
+			"message": "Q TINHA POUCO"
+		},
+		{
+			"tic": 5101,
+			"type": "chat",
+			"pid": 3,
+			"message": "EU OUVI VC GRITANDO ANTES PADE"
+		},
+		{
+			"tic": 5176,
+			"type": "chat",
+			"pid": 3,
+			"message": "PORRA"
+		},
+		{
+			"tic": 5432,
+			"type": "chat",
+			"pid": 0,
+			"message": "TEM VEZ Q GRINTA 3 VEZES E O C"
+		},
+		{
+			"tic": 5509,
+			"type": "chat",
+			"pid": 0,
+			"message": "CARA N MORRE"
+		},
+		{
+			"tic": 7330,
+			"type": "chat",
+			"pid": 0,
+			"message": "VAI CAGA"
+		},
+		{
+			"tic": 7463,
+			"type": "chat",
+			"pid": 0,
+			"message": "71 LIF"
+		},
+		{
+			"tic": 7571,
+			"type": "chat",
+			"pid": 0,
+			"message": "EU NA CORRIDA"
+		},
+		{
+			"tic": 7595,
+			"type": "chat",
+			"pid": 3,
+			"message": "PARODIA A SOMBRA"
+		},
+		{
+			"tic": 7628,
+			"type": "chat",
+			"pid": 3,
+			"message": "DO DRAL"
+		},
+		{
+			"tic": 7679,
+			"type": "chat",
+			"pid": 3,
+			"message": "DAQUI DE BAIXO"
+		},
+		{
+			"tic": 7710,
+			"type": "chat",
+			"pid": 3,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 7792,
+			"type": "chat",
+			"pid": 2,
+			"message": "CARALHO"
+		},
+		{
+			"tic": 7818,
+			"type": "chat",
+			"pid": 1,
+			"message": "ELE QUITOU"
+		},
+		{
+			"tic": 8022,
+			"type": "chat",
+			"pid": 3,
+			"message": "PADER EH FODA"
+		},
+		{
+			"tic": 8078,
+			"type": "chat",
+			"pid": 1,
+			"message": "SOH ELE POD GANHAR"
+		},
+		{
+			"tic": 8149,
+			"type": "chat",
+			"pid": 2,
+			"message": "OK SHOPPING DOS BAGOS"
+		},
+		{
+			"tic": 8178,
+			"type": "chat",
+			"pid": 1,
+			"message": "CARA PARECE CRIANCA"
+		},
+		{
+			"tic": 8208,
+			"type": "chat",
+			"pid": 2,
+			"message": "POIS E"
+		},
+		{
+			"tic": 17528,
+			"type": "chat",
+			"pid": 3,
+			"message": "BOM"
+		},
+		{
+			"tic": 17642,
+			"type": "chat",
+			"pid": 3,
+			"message": "Q MAP AGR?"
+		}
+	],
+	"Obituaries": []
+}

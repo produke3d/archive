@@ -1,0 +1,115 @@
+{
+	"Id": "d74862a04ac73f993a6ca1a5b943cafb1b5325aa3c0e8055be8be77bac84fd1e",
+	"Name": "proDuke(v0.3) 2025.12.26 23h24m34s e1l1 DM [ZECHIBATA(1) vs LARD(0) vs PaDer(0)].dmo",
+	"Inputs": 5295,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 1765,
+	"StartDateTime": "2025-12-26 23:24:34",
+	"EndDateTime": "2025-12-26 23:25:41",
+	"Duration": "00:01:07",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 95,
+			"type": "chat",
+			"pid": 0,
+			"message": "PODE ER TB"
+		},
+		{
+			"tic": 235,
+			"type": "chat",
+			"pid": 1,
+			"message": "EU TO SEM"
+		},
+		{
+			"tic": 941,
+			"type": "chat",
+			"pid": 1,
+			"message": "DE NOVO"
+		},
+		{
+			"tic": 1333,
+			"type": "chat",
+			"pid": 1,
+			"message": "ALOU"
+		},
+		{
+			"tic": 1383,
+			"type": "chat",
+			"pid": 0,
+			"message": "PROBLEMA NA CONEXAO"
+		},
+		{
+			"tic": 1513,
+			"type": "chat",
+			"pid": 1,
+			"message": "EH"
+		},
+		{
+			"tic": 1542,
+			"type": "chat",
+			"pid": 0,
+			"message": "NAO EH AQUI"
+		},
+		{
+			"tic": 1591,
+			"type": "chat",
+			"pid": 1,
+			"message": "TA LAGADO"
+		}
+	],
+	"Obituaries": []
+}

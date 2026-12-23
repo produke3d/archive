@@ -1,0 +1,119 @@
+{
+	"Id": "6f24eb77efad44339041145a8fbcc9adf661432440c34da2daa844c0a7939169",
+	"Name": "proDuke(v0.3.1) 2026.06.10 22h24m32s hhtdm DM [REU(0) vs Annihilat0r_LARD(1) vs LARD(0) vs ZE_CHIBATA(0)].dmo",
+	"Inputs": 2820,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "HHTDM",
+	"MapCRC": 430306480,
+	"ScoreLimit": 0,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "Annihilat0r_",
+			"Type": 0,
+			"Team": 0,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 705,
+	"StartDateTime": "2026-06-10 22:24:32",
+	"EndDateTime": "2026-06-10 22:24:59",
+	"Duration": "00:00:27",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 124,
+			"type": "chat",
+			"pid": 0,
+			"message": "HHTDM EH BUGADA"
+		},
+		{
+			"tic": 198,
+			"type": "chat",
+			"pid": 2,
+			"message": "BORA EP4"
+		},
+		{
+			"tic": 209,
+			"type": "chat",
+			"pid": 3,
+			"message": "PUS HHTDM"
+		},
+		{
+			"tic": 232,
+			"type": "chat",
+			"pid": 0,
+			"message": "VOU POR UM MAPA ERRADO NA PAST"
+		},
+		{
+			"tic": 295,
+			"type": "chat",
+			"pid": 0,
+			"message": "PRA NAO USAREM MAIS"
+		},
+		{
+			"tic": 460,
+			"type": "chat",
+			"pid": 0,
+			"message": "HHTDM EH CAGUED"
+		},
+		{
+			"tic": 540,
+			"type": "chat",
+			"pid": 0,
+			"message": "TEM QSER A NOVA VERSAO"
+		}
+	],
+	"Obituaries": []
+}

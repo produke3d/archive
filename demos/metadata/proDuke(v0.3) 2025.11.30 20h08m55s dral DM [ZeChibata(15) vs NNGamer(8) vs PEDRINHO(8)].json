@@ -1,0 +1,115 @@
+{
+	"Id": "d71a433a7105697eaf8700cb4a17848633d745de8788adc896ee85141714c849",
+	"Name": "proDuke(v0.3) 2025.11.30 20h08m55s dral DM [ZeChibata(15) vs NNGamer(8) vs PEDRINHO(8)].dmo",
+	"Inputs": 53979,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "DRAL",
+	"MapCRC": 3469524822,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 3,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 15,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "NNGamer",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 8,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "PEDRINHO",
+			"Type": 0,
+			"Team": 4,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 8,
+			"Winner": false
+		}
+	],
+	"Tics": 17993,
+	"StartDateTime": "2025-11-30 20:08:55",
+	"EndDateTime": "2025-11-30 20:20:27",
+	"Duration": "00:11:32",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 17010,
+			"type": "chat",
+			"pid": 2,
+			"message": "EITA"
+		},
+		{
+			"tic": 17086,
+			"type": "chat",
+			"pid": 2,
+			"message": "CRASHOU"
+		},
+		{
+			"tic": 17086,
+			"type": "chat",
+			"pid": 1,
+			"message": "PAUA"
+		},
+		{
+			"tic": 17097,
+			"type": "chat",
+			"pid": 2,
+			"message": "?"
+		},
+		{
+			"tic": 17361,
+			"type": "chat",
+			"pid": 2,
+			"message": "LAGOU"
+		},
+		{
+			"tic": 17421,
+			"type": "chat",
+			"pid": 0,
+			"message": "SO PQ TAVA GANHANDO KK"
+		},
+		{
+			"tic": 17448,
+			"type": "chat",
+			"pid": 1,
+			"message": "OUT"
+		},
+		{
+			"tic": 17721,
+			"type": "chat",
+			"pid": 2,
+			"message": "LAGZAO"
+		}
+	],
+	"Obituaries": []
+}

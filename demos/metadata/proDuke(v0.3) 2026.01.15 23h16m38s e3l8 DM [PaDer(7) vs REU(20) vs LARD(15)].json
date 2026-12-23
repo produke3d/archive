@@ -1,0 +1,193 @@
+{
+	"Id": "8b0ac8debcfedfd5ea6a013f376a98d0cf8724a4323cea9fee0a39fa9a2caa84",
+	"Name": "proDuke(v0.3) 2026.01.15 23h16m38s e3l8 DM [PaDer(7) vs REU(20) vs LARD(15)].dmo",
+	"Inputs": 78514,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 2,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2049927706,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 7,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 15,
+			"Winner": false
+		}
+	],
+	"Tics": 29086,
+	"StartDateTime": "2026-01-15 23:16:38",
+	"EndDateTime": "2026-01-15 23:35:16",
+	"Duration": "00:18:38",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 1043,
+			"type": "chat",
+			"pid": 0,
+			"message": "CARA"
+		},
+		{
+			"tic": 1136,
+			"type": "chat",
+			"pid": 0,
+			"message": "CARALHO"
+		},
+		{
+			"tic": 6490,
+			"type": "chat",
+			"pid": 1,
+			"message": "SAFDADO"
+		},
+		{
+			"tic": 7468,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH1\u001d"
+		},
+		{
+			"tic": 7473,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHu;"
+		},
+		{
+			"tic": 15221,
+			"type": "chat",
+			"pid": 1,
+			"message": "AHHHH"
+		},
+		{
+			"tic": 19061,
+			"type": "chat",
+			"pid": 2,
+			"message": "LAG"
+		},
+		{
+			"tic": 19122,
+			"type": "chat",
+			"pid": 1,
+			"message": "EH"
+		},
+		{
+			"tic": 19584,
+			"type": "chat",
+			"pid": 2,
+			"message": "VISH"
+		},
+		{
+			"tic": 19662,
+			"type": "chat",
+			"pid": 1,
+			"message": "SUX"
+		},
+		{
+			"tic": 20173,
+			"type": "chat",
+			"pid": 0,
+			"message": "VOU TER Q SAIR"
+		},
+		{
+			"tic": 20217,
+			"type": "chat",
+			"pid": 0,
+			"message": "FALO"
+		},
+		{
+			"tic": 20287,
+			"type": "chat",
+			"pid": 1,
+			"message": "GG PADER"
+		},
+		{
+			"tic": 20355,
+			"type": "chat",
+			"pid": 2,
+			"message": "GG"
+		},
+		{
+			"tic": 25882,
+			"type": "chat",
+			"pid": 1,
+			"message": "\\KKKK DROGA"
+		},
+		{
+			"tic": 25917,
+			"type": "chat",
+			"pid": 1,
+			"message": "SUXXXX"
+		},
+		{
+			"tic": 28477,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 28583,
+			"type": "chat",
+			"pid": 2,
+			"message": "ACHEI Q VC IA ENTRAR"
+		},
+		{
+			"tic": 28626,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKK"
+		},
+		{
+			"tic": 28932,
+			"type": "chat",
+			"pid": 2,
+			"message": "GG"
+		},
+		{
+			"tic": 28967,
+			"type": "chat",
+			"pid": 1,
+			"message": "GG"
+		}
+	],
+	"Obituaries": []
+}

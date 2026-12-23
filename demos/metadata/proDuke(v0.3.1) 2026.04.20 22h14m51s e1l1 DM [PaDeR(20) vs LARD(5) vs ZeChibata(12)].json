@@ -1,0 +1,697 @@
+{
+	"Id": "2cf6b6d372cc0e64246ea04694ce1587362e0cec4b8befdd8942e88e9ba2d1c4",
+	"Name": "proDuke(v0.3.1) 2026.04.20 22h14m51s e1l1 DM [PaDeR(20) vs LARD(5) vs ZeChibata(12)].dmo",
+	"Inputs": 87297,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 203981820,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 1,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 5,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 12,
+			"Winner": false
+		}
+	],
+	"Tics": 29099,
+	"StartDateTime": "2026-04-20 22:14:51",
+	"EndDateTime": "2026-04-20 22:33:30",
+	"Duration": "00:18:39",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 66,
+			"type": "chat",
+			"pid": 2,
+			"message": "Q FOI"
+		},
+		{
+			"tic": 101,
+			"type": "chat",
+			"pid": 3,
+			"message": "QUE?"
+		},
+		{
+			"tic": 152,
+			"type": "chat",
+			"pid": 2,
+			"message": "PORRRA"
+		},
+		{
+			"tic": 231,
+			"type": "chat",
+			"pid": 1,
+			"message": "VC N TA JOGANDO "
+		},
+		{
+			"tic": 331,
+			"type": "chat",
+			"pid": 2,
+			"message": "EUT AVA"
+		},
+		{
+			"tic": 344,
+			"type": "chat",
+			"pid": 3,
+			"message": "CLARO Q TA PADER"
+		},
+		{
+			"tic": 398,
+			"type": "chat",
+			"pid": 3,
+			"message": "CARALHO"
+		},
+		{
+			"tic": 479,
+			"type": "chat",
+			"pid": 3,
+			"message": "ATE PADER FULL ROX"
+		},
+		{
+			"tic": 524,
+			"type": "chat",
+			"pid": 3,
+			"message": "JOGANDO "
+		},
+		{
+			"tic": 594,
+			"type": "chat",
+			"pid": 3,
+			"message": "ELE ACHOU"
+		},
+		{
+			"tic": 685,
+			"type": "chat",
+			"pid": 3,
+			"message": "Q ESTAVAMOS DEIXANDO"
+		},
+		{
+			"tic": 830,
+			"type": "chat",
+			"pid": 2,
+			"message": "AI EH FODA"
+		},
+		{
+			"tic": 1549,
+			"type": "chat",
+			"pid": 2,
+			"message": "PORRA ATE DESANIMEI"
+		},
+		{
+			"tic": 4512,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 4514,
+			"type": "macro",
+			"pid": 2,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 4517,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 4519,
+			"type": "macro",
+			"pid": 2,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 4522,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 4525,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 4527,
+			"type": "macro",
+			"pid": 2,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 4529,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 4533,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 4536,
+			"type": "macro",
+			"pid": 2,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 4537,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 4539,
+			"type": "macro",
+			"pid": 2,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 4541,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 4545,
+			"type": "macro",
+			"pid": 2,
+			"message": "CACETINHO MAN: POH PARA"
+		},
+		{
+			"tic": 6414,
+			"type": "chat",
+			"pid": 1,
+			"message": "PORRA ZE "
+		},
+		{
+			"tic": 8907,
+			"type": "chat",
+			"pid": 3,
+			"message": "KK"
+		},
+		{
+			"tic": 11595,
+			"type": "chat",
+			"pid": 3,
+			"message": "EITA"
+		},
+		{
+			"tic": 11606,
+			"type": "chat",
+			"pid": 1,
+			"message": "PORRA VEIO"
+		},
+		{
+			"tic": 11838,
+			"type": "chat",
+			"pid": 1,
+			"message": "HJ VOU DORMIR SEM CHANCE"
+		},
+		{
+			"tic": 12015,
+			"type": "chat",
+			"pid": 2,
+			"message": "O CARA TA GANHANDO"
+		},
+		{
+			"tic": 12278,
+			"type": "chat",
+			"pid": 2,
+			"message": "TE RECLAMANDO DOQ"
+		},
+		{
+			"tic": 12442,
+			"type": "chat",
+			"pid": 1,
+			"message": "PORRA VEIO"
+		},
+		{
+			"tic": 12540,
+			"type": "chat",
+			"pid": 3,
+			"message": "PADER GANHA 15"
+		},
+		{
+			"tic": 12557,
+			"type": "chat",
+			"pid": 1,
+			"message": "ISSO Q FALO"
+		},
+		{
+			"tic": 12611,
+			"type": "chat",
+			"pid": 3,
+			"message": "QUANDO EU GANHO 1..."
+		},
+		{
+			"tic": 12671,
+			"type": "chat",
+			"pid": 1,
+			"message": "ASSIM TA SENDO"
+		},
+		{
+			"tic": 12690,
+			"type": "chat",
+			"pid": 3,
+			"message": "OU TENTO...."
+		},
+		{
+			"tic": 12851,
+			"type": "chat",
+			"pid": 2,
+			"message": "PADER N PODE PERDER NUNCA"
+		},
+		{
+			"tic": 13015,
+			"type": "chat",
+			"pid": 2,
+			"message": "SOH A GENTE PODE PERDER"
+		},
+		{
+			"tic": 13091,
+			"type": "chat",
+			"pid": 1,
+			"message": "PORRA TO COM RAIVA E N TO AFIM"
+		},
+		{
+			"tic": 13125,
+			"type": "chat",
+			"pid": 1,
+			"message": "MAIS"
+		},
+		{
+			"tic": 13547,
+			"type": "chat",
+			"pid": 3,
+			"message": "PADER, EH SO NAO LEVAR"
+		},
+		{
+			"tic": 13628,
+			"type": "chat",
+			"pid": 3,
+			"message": "TANTO A SERIO ASSIM CARA"
+		},
+		{
+			"tic": 13713,
+			"type": "chat",
+			"pid": 3,
+			"message": "TENTA CURTIR AS PARTIDAS"
+		},
+		{
+			"tic": 13800,
+			"type": "chat",
+			"pid": 3,
+			"message": "VC GANHA A MAIORIA"
+		},
+		{
+			"tic": 13804,
+			"type": "chat",
+			"pid": 2,
+			"message": "PADER, COME ALGUMA COISA AI"
+		},
+		{
+			"tic": 13860,
+			"type": "chat",
+			"pid": 3,
+			"message": "DE Q QFORMA...."
+		},
+		{
+			"tic": 13955,
+			"type": "chat",
+			"pid": 2,
+			"message": "TOMA UMA CERVA"
+		},
+		{
+			"tic": 13988,
+			"type": "chat",
+			"pid": 2,
+			"message": "E VOLTA"
+		},
+		{
+			"tic": 14203,
+			"type": "chat",
+			"pid": 3,
+			"message": "CARA, TEVE PARTIDA"
+		},
+		{
+			"tic": 14249,
+			"type": "chat",
+			"pid": 3,
+			"message": "EU COM -1"
+		},
+		{
+			"tic": 14310,
+			"type": "chat",
+			"pid": 3,
+			"message": "E EU RINDO AQUI"
+		},
+		{
+			"tic": 14360,
+			"type": "chat",
+			"pid": 3,
+			"message": "EU LEVO DE BOA"
+		},
+		{
+			"tic": 14447,
+			"type": "chat",
+			"pid": 2,
+			"message": "QUANTAS EU JA N PERDI"
+		},
+		{
+			"tic": 14602,
+			"type": "chat",
+			"pid": 2,
+			"message": "PRO PADER DE 20 A 5"
+		},
+		{
+			"tic": 14703,
+			"type": "chat",
+			"pid": 2,
+			"message": "E NUNCA RECLAMEI"
+		},
+		{
+			"tic": 14721,
+			"type": "chat",
+			"pid": 3,
+			"message": "SIM"
+		},
+		{
+			"tic": 15076,
+			"type": "chat",
+			"pid": 3,
+			"message": "SE QUISER, SE CONCENTRE"
+		},
+		{
+			"tic": 15145,
+			"type": "chat",
+			"pid": 3,
+			"message": "E PODE VIRAR ESSE JOGO"
+		},
+		{
+			"tic": 15907,
+			"type": "chat",
+			"pid": 1,
+			"message": "OILHA ISSO"
+		},
+		{
+			"tic": 16009,
+			"type": "chat",
+			"pid": 1,
+			"message": "ISSO Q TO FALANDO"
+		},
+		{
+			"tic": 16138,
+			"type": "chat",
+			"pid": 1,
+			"message": "TA TODA VEZ ISSO"
+		},
+		{
+			"tic": 16149,
+			"type": "chat",
+			"pid": 3,
+			"message": "SO VER A DEMO"
+		},
+		{
+			"tic": 16237,
+			"type": "chat",
+			"pid": 2,
+			"message": "OQ"
+		},
+		{
+			"tic": 16253,
+			"type": "chat",
+			"pid": 3,
+			"message": "EU TE ATINGI DE SHOTGUN"
+		},
+		{
+			"tic": 16369,
+			"type": "chat",
+			"pid": 1,
+			"message": "N E ISSO ZE"
+		},
+		{
+			"tic": 16474,
+			"type": "chat",
+			"pid": 2,
+			"message": "OQ ACONTECEU?"
+		},
+		{
+			"tic": 16520,
+			"type": "chat",
+			"pid": 3,
+			"message": "AI VC USOU RPG"
+		},
+		{
+			"tic": 16616,
+			"type": "chat",
+			"pid": 3,
+			"message": "ME MATOU MAS TE MATOU"
+		},
+		{
+			"tic": 16619,
+			"type": "chat",
+			"pid": 1,
+			"message": "E AZAR ASSIM ISSO FICO FULA "
+		},
+		{
+			"tic": 16769,
+			"type": "chat",
+			"pid": 3,
+			"message": "MAS EH DO JOGO CARA"
+		},
+		{
+			"tic": 16882,
+			"type": "chat",
+			"pid": 1,
+			"message": "RPG NA CARA OU DA DE CARA COM "
+		},
+		{
+			"tic": 16896,
+			"type": "chat",
+			"pid": 3,
+			"message": "NAO EH CULPA SUA"
+		},
+		{
+			"tic": 16972,
+			"type": "chat",
+			"pid": 3,
+			"message": "EU SEI"
+		},
+		{
+			"tic": 17260,
+			"type": "chat",
+			"pid": 2,
+			"message": "PADERO VC TEM Q ENTENDER QUE"
+		},
+		{
+			"tic": 17370,
+			"type": "chat",
+			"pid": 2,
+			"message": "A GENTE SOFRE COM ISSO"
+		},
+		{
+			"tic": 17400,
+			"type": "chat",
+			"pid": 2,
+			"message": "SEMPRE"
+		},
+		{
+			"tic": 17499,
+			"type": "chat",
+			"pid": 3,
+			"message": "COM CERTEZA"
+		},
+		{
+			"tic": 17547,
+			"type": "chat",
+			"pid": 2,
+			"message": "VC MATA EM SEQUENCIA"
+		},
+		{
+			"tic": 17638,
+			"type": "chat",
+			"pid": 3,
+			"message": "TA NO SANGUE"
+		},
+		{
+			"tic": 17649,
+			"type": "chat",
+			"pid": 2,
+			"message": "ACERTA RPG DO NADA"
+		},
+		{
+			"tic": 17812,
+			"type": "chat",
+			"pid": 3,
+			"message": "E NAO RECLAMAMOS"
+		},
+		{
+			"tic": 17849,
+			"type": "chat",
+			"pid": 2,
+			"message": "UM DIA VAI ACONTECER COM VC TB"
+		},
+		{
+			"tic": 18125,
+			"type": "chat",
+			"pid": 3,
+			"message": " E NUNUCA NUCA NUNCA"
+		},
+		{
+			"tic": 18187,
+			"type": "chat",
+			"pid": 3,
+			"message": "NUNCA VAMOS TE ZOAR"
+		},
+		{
+			"tic": 18445,
+			"type": "chat",
+			"pid": 2,
+			"message": "EH FODA PADER"
+		},
+		{
+			"tic": 18562,
+			"type": "chat",
+			"pid": 2,
+			"message": "QND VC GANHA"
+		},
+		{
+			"tic": 18631,
+			"type": "chat",
+			"pid": 2,
+			"message": "AI VC MANDA CUCUCUCUCU"
+		},
+		{
+			"tic": 18708,
+			"type": "chat",
+			"pid": 2,
+			"message": "APRENDER COM PAAAADER"
+		},
+		{
+			"tic": 18847,
+			"type": "chat",
+			"pid": 2,
+			"message": "E N PODEMOS NOS IRRITAR"
+		},
+		{
+			"tic": 23199,
+			"type": "chat",
+			"pid": 3,
+			"message": "LARD SUMIU"
+		},
+		{
+			"tic": 23275,
+			"type": "chat",
+			"pid": 2,
+			"message": "TO AQUI"
+		},
+		{
+			"tic": 24246,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKK"
+		},
+		{
+			"tic": 24328,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKKKKKKKKKKKKK"
+		},
+		{
+			"tic": 24544,
+			"type": "chat",
+			"pid": 2,
+			"message": "HJ PADER TA COM AZAR MSM"
+		},
+		{
+			"tic": 24579,
+			"type": "chat",
+			"pid": 2,
+			"message": "NOSSA"
+		},
+		{
+			"tic": 24760,
+			"type": "chat",
+			"pid": 2,
+			"message": "A PORTA FECHOU SOZINHA"
+		},
+		{
+			"tic": 24799,
+			"type": "chat",
+			"pid": 1,
+			"message": "VC VIU AQUILKO"
+		},
+		{
+			"tic": 24801,
+			"type": "chat",
+			"pid": 2,
+			"message": "BEM NA HORA"
+		},
+		{
+			"tic": 25067,
+			"type": "chat",
+			"pid": 1,
+			"message": "ASSIM TA E VARIAS JOGADAS"
+		},
+		{
+			"tic": 25122,
+			"type": "chat",
+			"pid": 1,
+			"message": ""
+		},
+		{
+			"tic": 29085,
+			"type": "chat",
+			"pid": 2,
+			"message": "TA COM CHEAT"
+		}
+	],
+	"Obituaries": []
+}

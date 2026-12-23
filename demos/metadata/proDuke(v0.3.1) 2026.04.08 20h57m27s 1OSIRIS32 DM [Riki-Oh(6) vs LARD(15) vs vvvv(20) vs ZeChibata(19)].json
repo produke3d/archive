@@ -1,0 +1,257 @@
+{
+	"Id": "89f0f19eeaad939430eaf238cbe39444eba7fd0bfed95235d053d5ecadde147a",
+	"Name": "proDuke(v0.3.1) 2026.04.08 20h57m27s 1OSIRIS32 DM [Riki-Oh(6) vs LARD(15) vs vvvv(20) vs ZeChibata(19)].dmo",
+	"Inputs": 34363,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "1OSIRIS32",
+	"MapCRC": 1002530821,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "Riki-Oh",
+			"Type": 0,
+			"Team": 1,
+			"Color": 16,
+			"Spectator": 0,
+			"Score": 6,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 15,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "vvvv",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 3,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 19,
+			"Winner": false
+		}
+	],
+	"Tics": 8611,
+	"StartDateTime": "2026-04-08 20:57:27",
+	"EndDateTime": "2026-04-08 21:02:58",
+	"Duration": "00:05:31",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 1983,
+			"type": "chat",
+			"pid": 3,
+			"message": "PAERO"
+		},
+		{
+			"tic": 2154,
+			"type": "chat",
+			"pid": 2,
+			"message": "AFTER THIS"
+		},
+		{
+			"tic": 8413,
+			"type": "chat",
+			"pid": 3,
+			"message": "ALMOST LOL"
+		},
+		{
+			"tic": 8485,
+			"type": "rts",
+			"pid": 2,
+			"message": ":4"
+		},
+		{
+			"tic": 8485,
+			"type": "rts",
+			"pid": 2,
+			"message": ":5"
+		},
+		{
+			"tic": 8489,
+			"type": "rts",
+			"pid": 2,
+			"message": ":5"
+		},
+		{
+			"tic": 8489,
+			"type": "rts",
+			"pid": 2,
+			"message": ":4"
+		},
+		{
+			"tic": 8492,
+			"type": "rts",
+			"pid": 2,
+			"message": ":5"
+		},
+		{
+			"tic": 8496,
+			"type": "rts",
+			"pid": 2,
+			"message": ":5"
+		},
+		{
+			"tic": 8527,
+			"type": "macro",
+			"pid": 2,
+			"message": "Damn, you're a retard!"
+		},
+		{
+			"tic": 8531,
+			"type": "macro",
+			"pid": 2,
+			"message": "Damn, you're a retard!"
+		},
+		{
+			"tic": 8534,
+			"type": "macro",
+			"pid": 2,
+			"message": "Damn, you're a retard!"
+		},
+		{
+			"tic": 8539,
+			"type": "macro",
+			"pid": 2,
+			"message": "Damn, you're a retard!"
+		},
+		{
+			"tic": 8541,
+			"type": "macro",
+			"pid": 2,
+			"message": "Damn, you're a retard!"
+		},
+		{
+			"tic": 8544,
+			"type": "macro",
+			"pid": 2,
+			"message": "Damn, you're a retard!"
+		},
+		{
+			"tic": 8546,
+			"type": "macro",
+			"pid": 2,
+			"message": "Damn, you're a retard!"
+		},
+		{
+			"tic": 8548,
+			"type": "macro",
+			"pid": 2,
+			"message": "Damn, you're a retard!"
+		},
+		{
+			"tic": 8551,
+			"type": "macro",
+			"pid": 2,
+			"message": "Damn, you're a retard!"
+		},
+		{
+			"tic": 8559,
+			"type": "macro",
+			"pid": 2,
+			"message": "Damn, you're a retard!"
+		},
+		{
+			"tic": 8561,
+			"type": "macro",
+			"pid": 2,
+			"message": "Damn, you're a retard!"
+		},
+		{
+			"tic": 8563,
+			"type": "macro",
+			"pid": 2,
+			"message": "Damn, you're a retard!"
+		},
+		{
+			"tic": 8566,
+			"type": "macro",
+			"pid": 2,
+			"message": "Damn, you're a retard!"
+		},
+		{
+			"tic": 8568,
+			"type": "macro",
+			"pid": 2,
+			"message": "Damn, you're a retard!"
+		},
+		{
+			"tic": 8571,
+			"type": "macro",
+			"pid": 2,
+			"message": "Damn, you're a retard!"
+		},
+		{
+			"tic": 8573,
+			"type": "macro",
+			"pid": 2,
+			"message": "Damn, you're a retard!"
+		},
+		{
+			"tic": 8575,
+			"type": "macro",
+			"pid": 2,
+			"message": "Damn, you're a retard!"
+		},
+		{
+			"tic": 8578,
+			"type": "macro",
+			"pid": 2,
+			"message": "Damn, you're a retard!"
+		},
+		{
+			"tic": 8581,
+			"type": "macro",
+			"pid": 2,
+			"message": "Damn, you're a retard!"
+		},
+		{
+			"tic": 8584,
+			"type": "macro",
+			"pid": 2,
+			"message": "Damn, you're a retard!"
+		},
+		{
+			"tic": 8586,
+			"type": "macro",
+			"pid": 2,
+			"message": "Damn, you're a retard!"
+		}
+	],
+	"Obituaries": []
+}

@@ -1,0 +1,147 @@
+{
+	"Id": "9289b88751f6fccd19032217cefd19c9dd38a7075362145f81d72dbd1b07a008",
+	"Name": "proDuke(v0.3.1) 2026.06.06 17h07m07s IOD2 DM [ZE_CHIBATA(16) vs UnDeR(20)].dmo",
+	"Inputs": 32874,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "IOD2",
+	"MapCRC": 2973208575,
+	"ScoreLimit": 0,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 16,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "UnDeRR|^",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 16460,
+	"StartDateTime": "2026-06-06 17:07:07",
+	"EndDateTime": "2026-06-06 17:17:40",
+	"Duration": "00:10:33",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 5669,
+			"type": "macro",
+			"pid": 1,
+			"message": "Ha ha ha...Wasted!"
+		},
+		{
+			"tic": 5673,
+			"type": "macro",
+			"pid": 1,
+			"message": "Ha ha ha...Wasted!"
+		},
+		{
+			"tic": 5676,
+			"type": "macro",
+			"pid": 1,
+			"message": "Ha ha ha...Wasted!"
+		},
+		{
+			"tic": 15849,
+			"type": "chat",
+			"pid": 1,
+			"message": "HAHQA"
+		},
+		{
+			"tic": 15884,
+			"type": "chat",
+			"pid": 0,
+			"message": "CANSEI KK"
+		},
+		{
+			"tic": 15946,
+			"type": "chat",
+			"pid": 1,
+			"message": "ZE VOU IR NESSA"
+		},
+		{
+			"tic": 16039,
+			"type": "chat",
+			"pid": 0,
+			"message": "VALEU PELA JONATNA"
+		},
+		{
+			"tic": 16043,
+			"type": "chat",
+			"pid": 1,
+			"message": "TOP A JOGATINA"
+		},
+		{
+			"tic": 16095,
+			"type": "chat",
+			"pid": 0,
+			"message": "SIM"
+		},
+		{
+			"tic": 16198,
+			"type": "chat",
+			"pid": 0,
+			"message": " ERECIDA"
+		},
+		{
+			"tic": 16201,
+			"type": "chat",
+			"pid": 1,
+			"message": "BOM FDS"
+		},
+		{
+			"tic": 16243,
+			"type": "chat",
+			"pid": 0,
+			"message": "MERECIDA"
+		},
+		{
+			"tic": 16277,
+			"type": "chat",
+			"pid": 0,
+			"message": "PRA VC TB"
+		},
+		{
+			"tic": 16315,
+			"type": "chat",
+			"pid": 0,
+			"message": "GG"
+		},
+		{
+			"tic": 16353,
+			"type": "chat",
+			"pid": 1,
+			"message": "TMJ"
+		}
+	],
+	"Obituaries": []
+}

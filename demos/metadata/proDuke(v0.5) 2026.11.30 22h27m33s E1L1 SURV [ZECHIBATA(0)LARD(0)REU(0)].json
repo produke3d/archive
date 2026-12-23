@@ -1,0 +1,175 @@
+{
+	"Id": "a29c865991f14594119334e26cf6e0802a6ce33f14099df66d024d4397f1cea6",
+	"Name": "proDuke(v0.5) 2026.11.30 22h27m33s E1L1 SURV [ZECHIBATA(0)LARD(0)REU(0)].dmo",
+	"Inputs": 5253,
+	"Version": 152,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 4,
+	"Mode": 6,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 5,
+	"NetFlagsA": 1348471561,
+	"NetFlagsB": 1,
+	"NetFlagsC": 1,
+	"WeapFlags": 1,
+	"InvFlags": 0,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 1,
+			"Spectator": 1,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 3,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 8,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 1751,
+	"StartDateTime": "2026-11-30 22:27:33",
+	"EndDateTime": "2026-11-30 22:28:40",
+	"Duration": "00:01:07",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 77,
+			"type": "chat",
+			"pid": 1,
+			"message": "NICE"
+		},
+		{
+			"tic": 80,
+			"type": "chat",
+			"pid": 0,
+			"message": "VIX"
+		},
+		{
+			"tic": 141,
+			"type": "chat",
+			"pid": 0,
+			"message": "CADE O FIM?"
+		},
+		{
+			"tic": 207,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKK NEM TERIA PQ"
+		},
+		{
+			"tic": 344,
+			"type": "chat",
+			"pid": 0,
+			"message": "MOSTRAR AS SCREENS NE"
+		},
+		{
+			"tic": 371,
+			"type": "chat",
+			"pid": 2,
+			"message": "NUNCA MOSTROU NO COOP"
+		},
+		{
+			"tic": 446,
+			"type": "chat",
+			"pid": 0,
+			"message": "VDD"
+		},
+		{
+			"tic": 592,
+			"type": "chat",
+			"pid": 2,
+			"message": "BOM"
+		},
+		{
+			"tic": 685,
+			"type": "chat",
+			"pid": 2,
+			"message": "A PRIN CIPIO ALL WAORKING"
+		},
+		{
+			"tic": 691,
+			"type": "chat",
+			"pid": 0,
+			"message": "BORA UM FFA?NEM DA TEMPO"
+		},
+		{
+			"tic": 704,
+			"type": "chat",
+			"pid": 1,
+			"message": "NEW GAME + AGORA"
+		},
+		{
+			"tic": 760,
+			"type": "chat",
+			"pid": 0,
+			"message": "SIM"
+		},
+		{
+			"tic": 876,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 931,
+			"type": "chat",
+			"pid": 0,
+			"message": "NEW GAME +"
+		},
+		{
+			"tic": 1012,
+			"type": "chat",
+			"pid": 0,
+			"message": "TIPO DOS RPG"
+		},
+		{
+			"tic": 1371,
+			"type": "chat",
+			"pid": 0,
+			"message": "CONTINUO COM 0 VIDAS"
+		},
+		{
+			"tic": 1535,
+			"type": "chat",
+			"pid": 2,
+			"message": "SIM"
+		},
+		{
+			"tic": 1690,
+			"type": "chat",
+			"pid": 2,
+			"message": "PQ A GENTYE NUNCA REINICIOU"
+		}
+	],
+	"Obituaries": []
+}

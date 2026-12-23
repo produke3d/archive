@@ -1,0 +1,121 @@
+{
+	"Id": "f5ff6c3d0a7927dde0deab9435ddc562919e64a46bd2b2e4e18019f9453c9f33",
+	"Name": "proDuke(v0.3) 2026.03.03 21h25m14s MANSION-FIXED DM [PaDeRo_MaN(0) vs ZECHIBATA(0) vs lard(0)].dmo",
+	"Inputs": 2208,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 10544124,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PaDeRo_MaN",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "lard",
+			"Type": 0,
+			"Team": 3,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 736,
+	"StartDateTime": "2026-03-03 21:25:14",
+	"EndDateTime": "2026-03-03 21:25:42",
+	"Duration": "00:00:28",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 53,
+			"type": "chat",
+			"pid": 2,
+			"message": "DNV"
+		},
+		{
+			"tic": 68,
+			"type": "chat",
+			"pid": 1,
+			"message": "PODE SER"
+		},
+		{
+			"tic": 310,
+			"type": "chat",
+			"pid": 2,
+			"message": "VO AVACALHAR AGORA"
+		},
+		{
+			"tic": 474,
+			"type": "chat",
+			"pid": 2,
+			"message": "LAG"
+		},
+		{
+			"tic": 521,
+			"type": "chat",
+			"pid": 0,
+			"message": "CARA DIREITO DE REVANCHGE "
+		},
+		{
+			"tic": 528,
+			"type": "chat",
+			"pid": 0,
+			"message": "Q TIPO"
+		},
+		{
+			"tic": 532,
+			"type": "chat",
+			"pid": 1,
+			"message": "SO ESSA LARD"
+		},
+		{
+			"tic": 640,
+			"type": "chat",
+			"pid": 0,
+			"message": "UE"
+		},
+		{
+			"tic": 672,
+			"type": "chat",
+			"pid": 2,
+			"message": "LAG"
+		}
+	],
+	"Obituaries": []
+}

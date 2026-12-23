@@ -1,0 +1,207 @@
+{
+	"Id": "8f59a7547c03106a08dc03432b969c019d88b8e19e3656b979960332d5f61ae2",
+	"Name": "proDuke(v0.4) 2026.08.19 21h25m21s MANSION-FIXED TDM [BLUE{ZECHIBATA(2)REU(1)} vs RED{PADER(0)LARDSON(0)}].dmo",
+	"Inputs": 8820,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 3,
+	"Mode": 2,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PADER",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "LARDSON",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 2205,
+	"StartDateTime": "2026-08-19 21:25:21",
+	"EndDateTime": "2026-08-19 21:26:45",
+	"Duration": "00:01:24",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 258,
+			"type": "chat",
+			"pid": 3,
+			"message": "REU LAGED"
+		},
+		{
+			"tic": 320,
+			"type": "chat",
+			"pid": 3,
+			"message": "PIUSCANDO RED"
+		},
+		{
+			"tic": 513,
+			"type": "chat",
+			"pid": 0,
+			"message": "JAJA ESTABILIZA"
+		},
+		{
+			"tic": 1395,
+			"type": "rts",
+			"pid": 0,
+			"message": "serjaoberranteiro_1.rts:0x5466ea93:0"
+		},
+		{
+			"tic": 1452,
+			"type": "chat",
+			"pid": 1,
+			"message": "A SEM CHANCE"
+		},
+		{
+			"tic": 1572,
+			"type": "chat",
+			"pid": 2,
+			"message": "TA MTO LAG?"
+		},
+		{
+			"tic": 1588,
+			"type": "chat",
+			"pid": 1,
+			"message": ""
+		},
+		{
+			"tic": 1649,
+			"type": "chat",
+			"pid": 3,
+			"message": "SIM"
+		},
+		{
+			"tic": 1699,
+			"type": "chat",
+			"pid": 1,
+			"message": "DEMAIS"
+		},
+		{
+			"tic": 1809,
+			"type": "chat",
+			"pid": 2,
+			"message": "FODA DO DUKE EH ISSO"
+		},
+		{
+			"tic": 1910,
+			"type": "chat",
+			"pid": 2,
+			"message": "PQ JURO Q AQ TA LISO"
+		},
+		{
+			"tic": 1992,
+			"type": "chat",
+			"pid": 2,
+			"message": "MAS EU TO LIGADO"
+		},
+		{
+			"tic": 1997,
+			"type": "chat",
+			"pid": 0,
+			"message": "AQU TB"
+		},
+		{
+			"tic": 2057,
+			"type": "chat",
+			"pid": 2,
+			"message": "DA ESSES LAGS"
+		},
+		{
+			"tic": 2091,
+			"type": "chat",
+			"pid": 3,
+			"message": "RESTART"
+		},
+		{
+			"tic": 2137,
+			"type": "chat",
+			"pid": 2,
+			"message": "UNILATERAIS MESMO"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 892,
+			"pid": 3,
+			"kid": 2,
+			"type": 3,
+			"frozen": 0,
+			"sect": 234,
+			"x": 5005,
+			"y": -4881,
+			"z": -34998
+		},
+		{
+			"tic": 1299,
+			"pid": 3,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 245,
+			"x": 8703,
+			"y": -9349,
+			"z": -35301
+		},
+		{
+			"tic": 1326,
+			"pid": 1,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 245,
+			"x": 8405,
+			"y": -10841,
+			"z": -35215
+		}
+	]
+}

@@ -1,0 +1,171 @@
+{
+	"Id": "339b953cd0e8512f4c01cb81b44d3324d8c872ca7a03acab247b70c5dc110845",
+	"Name": "proDuke(v0.3) 2026.04.04 23h05m05s e1l2 TDM [BLUE{P4ft(0)Riki-Oh(0)} vs RED{ZECHIBATA(0)LARD(0)PaDeRo_MaN(1)}].dmo",
+	"Inputs": 6020,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 1,
+	"Skill": 2,
+	"Mode": 2,
+	"Map": null,
+	"MapCRC": 2725301659,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 201359868,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "P4ft",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "Riki-Oh",
+			"Type": 0,
+			"Team": 1,
+			"Color": 16,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 4,
+			"Name": "PaDeRo_MaN",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		}
+	],
+	"Tics": 1204,
+	"StartDateTime": "2026-04-04 23:05:05",
+	"EndDateTime": "2026-04-04 23:05:51",
+	"Duration": "00:00:46",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 94,
+			"type": "chat",
+			"pid": 0,
+			"message": "GOOD LUCK"
+		},
+		{
+			"tic": 234,
+			"type": "chat",
+			"pid": 2,
+			"message": "TEAMS WRONG"
+		},
+		{
+			"tic": 336,
+			"type": "chat",
+			"pid": 0,
+			"message": "PADERO, VCS MATAM OS AZUIS"
+		},
+		{
+			"tic": 344,
+			"type": "chat",
+			"pid": 1,
+			"message": "YEA"
+		},
+		{
+			"tic": 486,
+			"type": "chat",
+			"pid": 1,
+			"message": "ME AND LARD"
+		},
+		{
+			"tic": 490,
+			"type": "chat",
+			"pid": 0,
+			"message": "CHANGE IN GAME"
+		},
+		{
+			"tic": 648,
+			"type": "chat",
+			"pid": 2,
+			"message": "I GO BLUE"
+		},
+		{
+			"tic": 720,
+			"type": "chat",
+			"pid": 0,
+			"message": "LARD PUT BLUE"
+		},
+		{
+			"tic": 791,
+			"type": "chat",
+			"pid": 0,
+			"message": "OK RESTART"
+		},
+		{
+			"tic": 911,
+			"type": "chat",
+			"pid": 0,
+			"message": "IT WILL FIX"
+		},
+		{
+			"tic": 952,
+			"type": "chat",
+			"pid": 1,
+			"message": "RDY"
+		},
+		{
+			"tic": 973,
+			"type": "chat",
+			"pid": 0,
+			"message": "COLORS."
+		},
+		{
+			"tic": 994,
+			"type": "chat",
+			"pid": 2,
+			"message": "MACE GOP RED"
+		},
+		{
+			"tic": 1136,
+			"type": "chat",
+			"pid": 0,
+			"message": "MACE, JUST RESTART"
+		}
+	],
+	"Obituaries": []
+}

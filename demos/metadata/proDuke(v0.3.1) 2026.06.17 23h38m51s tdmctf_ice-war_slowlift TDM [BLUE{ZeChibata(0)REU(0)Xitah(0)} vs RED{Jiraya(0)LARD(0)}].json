@@ -1,0 +1,93 @@
+{
+	"Id": "cf48da1e13dd70c6a382cb8fd228a79d88fa50ae6a635f6179382dd16703bc1c",
+	"Name": "proDuke(v0.3.1) 2026.06.17 23h38m51s tdmctf_ice-war_slowlift TDM [BLUE{ZeChibata(0)REU(0)Xitah(0)} vs RED{Jiraya(0)LARD(0)}].dmo",
+	"Inputs": 595,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 2,
+	"Map": "TDMCTF_ICE-WAR_SLOWLIFT",
+	"MapCRC": 2987840043,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 203998204,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "Jiraya",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "Xitah",
+			"Type": 0,
+			"Team": 1,
+			"Color": 3,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 4,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 119,
+	"StartDateTime": "2026-06-17 23:38:51",
+	"EndDateTime": "2026-06-17 23:38:55",
+	"Duration": "00:00:04",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 69,
+			"type": "chat",
+			"pid": 4,
+			"message": "TEM MT GENTE"
+		}
+	],
+	"Obituaries": []
+}

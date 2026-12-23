@@ -1,0 +1,169 @@
+{
+	"Id": "e2d130aea0fe376870150adce2d3428ef42e0f2e76bc8d2278bbc207f9e78898",
+	"Name": "proDuke(v0.3) 2026.04.04 23h40m18s mansion-fixed DM [LARD(20) vs PaDeRo_MaN(13) vs ZECHIBATA(9)].dmo",
+	"Inputs": 62073,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 1,
+			"Name": "PaDeRo_MaN",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 13,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 9,
+			"Winner": false
+		}
+	],
+	"Tics": 20691,
+	"StartDateTime": "2026-04-04 23:40:18",
+	"EndDateTime": "2026-04-04 23:53:33",
+	"Duration": "00:13:15",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 72,
+			"type": "chat",
+			"pid": 2,
+			"message": "MAS TB....."
+		},
+		{
+			"tic": 155,
+			"type": "chat",
+			"pid": 2,
+			"message": "A OUTRA SO CONSEGUI 2 FRAGS"
+		},
+		{
+			"tic": 2667,
+			"type": "chat",
+			"pid": 1,
+			"message": "MORRE ZE"
+		},
+		{
+			"tic": 2795,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 2905,
+			"type": "chat",
+			"pid": 2,
+			"message": "E VC COM 75HZ"
+		},
+		{
+			"tic": 2953,
+			"type": "chat",
+			"pid": 2,
+			"message": "E EU COM 60"
+		},
+		{
+			"tic": 2980,
+			"type": "chat",
+			"pid": 1,
+			"message": "GRITO 3 VEZES"
+		},
+		{
+			"tic": 2993,
+			"type": "chat",
+			"pid": 2,
+			"message": "MAS TA FODA"
+		},
+		{
+			"tic": 3111,
+			"type": "chat",
+			"pid": 2,
+			"message": "EU GRITO MAIS"
+		},
+		{
+			"tic": 3139,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKK"
+		},
+		{
+			"tic": 6221,
+			"type": "chat",
+			"pid": 2,
+			"message": "LAG ZERO"
+		},
+		{
+			"tic": 6281,
+			"type": "chat",
+			"pid": 2,
+			"message": "E SEM TREMEDEIRA"
+		},
+		{
+			"tic": 8938,
+			"type": "chat",
+			"pid": 1,
+			"message": "  "
+		},
+		{
+			"tic": 15349,
+			"type": "chat",
+			"pid": 1,
+			"message": "NOSSA"
+		},
+		{
+			"tic": 15433,
+			"type": "chat",
+			"pid": 0,
+			"message": "KRL"
+		},
+		{
+			"tic": 20625,
+			"type": "chat",
+			"pid": 0,
+			"message": "GG"
+		},
+		{
+			"tic": 20668,
+			"type": "chat",
+			"pid": 2,
+			"message": "ANSED"
+		}
+	],
+	"Obituaries": []
+}

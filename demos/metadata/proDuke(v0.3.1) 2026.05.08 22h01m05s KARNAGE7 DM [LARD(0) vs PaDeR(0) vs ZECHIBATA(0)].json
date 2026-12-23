@@ -1,0 +1,109 @@
+{
+	"Id": "01da213504c6127a4c6fb5301a4011fbbb1a9b013b0e470e486e3cf8a81be1e8",
+	"Name": "proDuke(v0.3.1) 2026.05.08 22h01m05s KARNAGE7 DM [LARD(0) vs PaDeR(0) vs ZECHIBATA(0)].dmo",
+	"Inputs": 2622,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "KARNAGE7",
+	"MapCRC": 2975596544,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 3,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 874,
+	"StartDateTime": "2026-05-08 22:01:05",
+	"EndDateTime": "2026-05-08 22:01:38",
+	"Duration": "00:00:33",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 164,
+			"type": "chat",
+			"pid": 1,
+			"message": "KARNAGE EH ARENA PURA KKK"
+		},
+		{
+			"tic": 440,
+			"type": "chat",
+			"pid": 3,
+			"message": "QUAL PADER GOSTA?"
+		},
+		{
+			"tic": 528,
+			"type": "chat",
+			"pid": 3,
+			"message": "HOTEL HELL?"
+		},
+		{
+			"tic": 567,
+			"type": "chat",
+			"pid": 1,
+			"message": "MINHA VEZ RECLAMAR DE MAPA"
+		},
+		{
+			"tic": 677,
+			"type": "chat",
+			"pid": 2,
+			"message": "PODE SER"
+		},
+		{
+			"tic": 778,
+			"type": "chat",
+			"pid": 1,
+			"message": "VAMO FAZER O GOSTO DO LARD HJ"
+		},
+		{
+			"tic": 852,
+			"type": "chat",
+			"pid": 1,
+			"message": "NAO DO PADER"
+		}
+	],
+	"Obituaries": []
+}

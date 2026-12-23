@@ -1,0 +1,113 @@
+{
+	"Id": "61602bebb1927d33a146ff237e021f2b83cb5dc6ab98093b080d3b0b9d525b5c",
+	"Name": "proDuke(v0.3) 2026.01.02 20h50m14s mansion-fixed DM [LARD(0) vs hdukerox(0) vs reu(0) vs ZECHIBATA(0)].dmo",
+	"Inputs": 3752,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "hdukerox",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 2,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 1015,
+	"StartDateTime": "2026-01-02 20:50:14",
+	"EndDateTime": "2026-01-02 20:50:53",
+	"Duration": "00:00:39",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 122,
+			"type": "chat",
+			"pid": 2,
+			"message": "Q"
+		},
+		{
+			"tic": 252,
+			"type": "chat",
+			"pid": 1,
+			"message": "Q ISSO"
+		},
+		{
+			"tic": 308,
+			"type": "chat",
+			"pid": 1,
+			"message": "KD MINHA MIRA"
+		},
+		{
+			"tic": 468,
+			"type": "chat",
+			"pid": 1,
+			"message": "MEU ART DE MIRA SUMIU"
+		},
+		{
+			"tic": 511,
+			"type": "chat",
+			"pid": 1,
+			"message": "TA SUX"
+		},
+		{
+			"tic": 736,
+			"type": "chat",
+			"pid": 1,
+			"message": "PORT SUX"
+		}
+	],
+	"Obituaries": []
+}

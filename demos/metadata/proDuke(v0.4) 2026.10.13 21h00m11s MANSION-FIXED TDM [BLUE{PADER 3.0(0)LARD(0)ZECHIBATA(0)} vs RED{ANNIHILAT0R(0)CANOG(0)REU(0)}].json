@@ -1,0 +1,127 @@
+{
+	"Id": "2c5c3c6262e850ac5ab1f4ec05bc9b8a7f8aa18f6d53042d4a209b6fbdea7eb2",
+	"Name": "proDuke(v0.4) 2026.10.13 21h00m11s MANSION-FIXED TDM [BLUE{PADER 3.0(0)LARD(0)ZECHIBATA(0)} vs RED{ANNIHILAT0R(0)CANOG(0)REU(0)}].dmo",
+	"Inputs": 1833,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 2,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 203998204,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PADER 3.0",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ANNIHILAT0R",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "CANOG",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 4,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 5,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 324,
+	"StartDateTime": "2026-10-13 21:00:11",
+	"EndDateTime": "2026-10-13 21:00:23",
+	"Duration": "00:00:12",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 78,
+			"type": "chat",
+			"pid": 4,
+			"message": "ESSA FOI ESQUENTATION"
+		},
+		{
+			"tic": 97,
+			"type": "chat",
+			"pid": 1,
+			"message": "GO NN"
+		},
+		{
+			"tic": 113,
+			"type": "chat",
+			"pid": 5,
+			"message": "IH SEM MAPA"
+		},
+		{
+			"tic": 152,
+			"type": "chat",
+			"pid": 1,
+			"message": "ALGUEM TA SEM"
+		},
+		{
+			"tic": 157,
+			"type": "chat",
+			"pid": 4,
+			"message": "VIXE DOIS NAO TEM O MAP"
+		}
+	],
+	"Obituaries": []
+}

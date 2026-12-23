@@ -1,0 +1,185 @@
+{
+	"Id": "6ad9e403b73b858cd9d79a514b1590029422a7f96b9c2d13312598a7907c0d87",
+	"Name": "proDuke(v0.3) 2026.04.03 01h04m27s damage TDM [BLUE{Annihilat0r(4)REU(16)} vs RED{LARD(9)ZeChibata(3)}].dmo",
+	"Inputs": 28448,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 2,
+	"Map": "DAMAGE",
+	"MapCRC": 103052369,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 201359868,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "Annihilat0r",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 4,
+			"Winner": true
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 9,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 3,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 16,
+			"Winner": true
+		}
+	],
+	"Tics": 7112,
+	"StartDateTime": "2026-04-03 01:04:27",
+	"EndDateTime": "2026-04-03 01:09:00",
+	"Duration": "00:04:33",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 317,
+			"type": "chat",
+			"pid": 1,
+			"message": "ERA ESSE ANNI?"
+		},
+		{
+			"tic": 1214,
+			"type": "chat",
+			"pid": 2,
+			"message": "HUNTER NO NN"
+		},
+		{
+			"tic": 1244,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKK"
+		},
+		{
+			"tic": 1475,
+			"type": "chat",
+			"pid": 3,
+			"message": "DEIXA LA"
+		},
+		{
+			"tic": 1542,
+			"type": "chat",
+			"pid": 3,
+			"message": "VAI QUERER IR JHDUKJE"
+		},
+		{
+			"tic": 1650,
+			"type": "chat",
+			"pid": 2,
+			"message": "KK"
+		},
+		{
+			"tic": 1681,
+			"type": "chat",
+			"pid": 2,
+			"message": "SIM"
+		},
+		{
+			"tic": 2185,
+			"type": "chat",
+			"pid": 2,
+			"message": "HUNTER TIPO RAFAB"
+		},
+		{
+			"tic": 2412,
+			"type": "chat",
+			"pid": 2,
+			"message": "VAI TER Q ANDAR 2 PASSOS PARA "
+		},
+		{
+			"tic": 3140,
+			"type": "chat",
+			"pid": 1,
+			"message": "LAG"
+		},
+		{
+			"tic": 3497,
+			"type": "chat",
+			"pid": 2,
+			"message": "MAL"
+		},
+		{
+			"tic": 6274,
+			"type": "chat",
+			"pid": 0,
+			"message": "XD"
+		},
+		{
+			"tic": 6299,
+			"type": "chat",
+			"pid": 2,
+			"message": "REU TA MTO FORTE"
+		},
+		{
+			"tic": 6347,
+			"type": "chat",
+			"pid": 3,
+			"message": "BOA ANNI"
+		},
+		{
+			"tic": 6452,
+			"type": "chat",
+			"pid": 2,
+			"message": "SO VEJO ALI, REU 16"
+		},
+		{
+			"tic": 6464,
+			"type": "chat",
+			"pid": 0,
+			"message": "SHOWWW"
+		},
+		{
+			"tic": 6512,
+			"type": "chat",
+			"pid": 1,
+			"message": "ERA ESSE MAPA?"
+		},
+		{
+			"tic": 6797,
+			"type": "chat",
+			"pid": 0,
+			"message": "ERA"
+		}
+	],
+	"Obituaries": []
+}

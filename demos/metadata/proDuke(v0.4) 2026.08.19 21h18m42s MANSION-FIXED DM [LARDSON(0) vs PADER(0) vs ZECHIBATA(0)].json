@@ -1,0 +1,79 @@
+{
+	"Id": "f6c1ab24815a118f48404d6ae9f93bb289e1ecaa46194d63106db63dda32db0f",
+	"Name": "proDuke(v0.4) 2026.08.19 21h18m42s MANSION-FIXED DM [LARDSON(0) vs PADER(0) vs ZECHIBATA(0)].dmo",
+	"Inputs": 339,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 3,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARDSON",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PADER",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 112,
+	"StartDateTime": "2026-08-19 21:18:42",
+	"EndDateTime": "2026-08-19 21:18:46",
+	"Duration": "00:00:04",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 90,
+			"type": "chat",
+			"pid": 0,
+			"message": "REU"
+		},
+		{
+			"tic": 92,
+			"type": "chat",
+			"pid": 1,
+			"message": "QUEM TAVA "
+		}
+	],
+	"Obituaries": []
+}

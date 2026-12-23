@@ -1,0 +1,87 @@
+{
+	"Id": "a26f7caf8ee8918bb50c8576e11c58bba58663f5aa83f4f3383ed9999072111d",
+	"Name": "proDuke(v0.4) 2026.09.09 20h51m35s MANSION-FIXED DM [LARD 5080(0) vs REU(0)].dmo",
+	"Inputs": 940,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 58364,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD 5080",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 3,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 498,
+	"StartDateTime": "2026-09-09 20:51:35",
+	"EndDateTime": "2026-09-09 20:51:54",
+	"Duration": "00:00:19",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 145,
+			"type": "chat",
+			"pid": 0,
+			"message": "CARAIO"
+		},
+		{
+			"tic": 157,
+			"type": "chat",
+			"pid": 1,
+			"message": "LAGZAO"
+		},
+		{
+			"tic": 182,
+			"type": "chat",
+			"pid": 0,
+			"message": "REDZAO"
+		},
+		{
+			"tic": 231,
+			"type": "chat",
+			"pid": 1,
+			"message": "TA SUX P KRL KKK"
+		},
+		{
+			"tic": 330,
+			"type": "chat",
+			"pid": 0,
+			"message": "SIM KKKK"
+		}
+	],
+	"Obituaries": []
+}

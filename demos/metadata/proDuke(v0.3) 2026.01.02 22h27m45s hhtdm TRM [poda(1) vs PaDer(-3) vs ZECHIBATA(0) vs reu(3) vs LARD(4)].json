@@ -1,0 +1,213 @@
+{
+	"Id": "ab6e45bcee0317f4b6386b5092c7376e3516cd8d84b5574b136049455a8c2617",
+	"Name": "proDuke(v0.3) 2026.01.02 22h27m45s hhtdm TRM [poda(1) vs PaDer(-3) vs ZECHIBATA(0) vs reu(3) vs LARD(4)].dmo",
+	"Inputs": 40939,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 9,
+	"Map": "HHTDM",
+	"MapCRC": 430306480,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 4228092,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 257,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "poda",
+			"Type": 0,
+			"Team": 1,
+			"Color": 3,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": -3,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 3,
+			"Winner": false
+		},
+		{
+			"Id": 4,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 4,
+			"Winner": false
+		}
+	],
+	"Tics": 8249,
+	"StartDateTime": "2026-01-02 22:27:45",
+	"EndDateTime": "2026-01-02 22:33:02",
+	"Duration": "00:05:17",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 180,
+			"type": "chat",
+			"pid": 1,
+			"message": "CARALHO"
+		},
+		{
+			"tic": 290,
+			"type": "chat",
+			"pid": 1,
+			"message": "A"
+		},
+		{
+			"tic": 375,
+			"type": "chat",
+			"pid": 3,
+			"message": "TERMINATOR"
+		},
+		{
+			"tic": 571,
+			"type": "chat",
+			"pid": 0,
+			"message": "BOLUNATOR"
+		},
+		{
+			"tic": 2349,
+			"type": "chat",
+			"pid": 3,
+			"message": "Q"
+		},
+		{
+			"tic": 2433,
+			"type": "chat",
+			"pid": 1,
+			"message": "PERA FONE KKKK"
+		},
+		{
+			"tic": 2520,
+			"type": "chat",
+			"pid": 3,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 2537,
+			"type": "chat",
+			"pid": 2,
+			"message": "OK"
+		},
+		{
+			"tic": 2623,
+			"type": "chat",
+			"pid": 1,
+			"message": "TO COM FONE E TA NA CAIXA"
+		},
+		{
+			"tic": 2667,
+			"type": "chat",
+			"pid": 1,
+			"message": ""
+		},
+		{
+			"tic": 5621,
+			"type": "chat",
+			"pid": 1,
+			"message": ""
+		},
+		{
+			"tic": 7209,
+			"type": "chat",
+			"pid": 3,
+			"message": "LAG TA FODA"
+		},
+		{
+			"tic": 7514,
+			"type": "chat",
+			"pid": 0,
+			"message": "YEAHHH"
+		},
+		{
+			"tic": 7642,
+			"type": "chat",
+			"pid": 4,
+			"message": "SAD"
+		},
+		{
+			"tic": 7659,
+			"type": "chat",
+			"pid": 0,
+			"message": "GTG, GGS "
+		},
+		{
+			"tic": 7776,
+			"type": "chat",
+			"pid": 3,
+			"message": "GGS"
+		},
+		{
+			"tic": 7800,
+			"type": "chat",
+			"pid": 0,
+			"message": "THANKS FOR GAMES"
+		},
+		{
+			"tic": 7878,
+			"type": "chat",
+			"pid": 4,
+			"message": "TY PAFT"
+		},
+		{
+			"tic": 8157,
+			"type": "chat",
+			"pid": 4,
+			"message": "VAMO REINICIAR ENTAO"
+		},
+		{
+			"tic": 8189,
+			"type": "chat",
+			"pid": 4,
+			"message": "SEM ELE"
+		},
+		{
+			"tic": 8249,
+			"type": "chat",
+			"pid": 2,
+			"message": "OK"
+		}
+	],
+	"Obituaries": []
+}

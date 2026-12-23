@@ -1,0 +1,175 @@
+{
+	"Id": "6923fa183d89ada442de1374470a67f4cb90c38a2913d41e013a3e302fb0bb21",
+	"Name": "proDuke(v0.3.1) 2026.04.28 21h13m11s e1l1 DM [reu(1) vs PaDeR(10) vs LARD(8)].dmo",
+	"Inputs": 74462,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 4,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 10,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 8,
+			"Winner": false
+		}
+	],
+	"Tics": 35280,
+	"StartDateTime": "2026-04-28 21:13:11",
+	"EndDateTime": "2026-04-28 21:35:47",
+	"Duration": "00:22:36",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 1756,
+			"type": "chat",
+			"pid": 1,
+			"message": "CAIUU ONDE LA HELL"
+		},
+		{
+			"tic": 1903,
+			"type": "chat",
+			"pid": 0,
+			"message": "JANELINHA"
+		},
+		{
+			"tic": 3395,
+			"type": "chat",
+			"pid": 0,
+			"message": "VO TER Q SAIR"
+		},
+		{
+			"tic": 3613,
+			"type": "chat",
+			"pid": 2,
+			"message": ""
+		},
+		{
+			"tic": 3626,
+			"type": "chat",
+			"pid": 0,
+			"message": "FICAREI PARED"
+		},
+		{
+			"tic": 3635,
+			"type": "chat",
+			"pid": 2,
+			"message": "OK"
+		},
+		{
+			"tic": 13297,
+			"type": "chat",
+			"pid": 2,
+			"message": "SOH FOGE"
+		},
+		{
+			"tic": 13412,
+			"type": "chat",
+			"pid": 2,
+			"message": "VOU ECLAMAR"
+		},
+		{
+			"tic": 13471,
+			"type": "chat",
+			"pid": 2,
+			"message": "CUCUCUCUCUCUC"
+		},
+		{
+			"tic": 13615,
+			"type": "macro",
+			"pid": 1,
+			"message": "CUCUCU PATINHO CUCUCU!"
+		},
+		{
+			"tic": 34759,
+			"type": "chat",
+			"pid": 2,
+			"message": "10"
+		},
+		{
+			"tic": 34763,
+			"type": "chat",
+			"pid": 1,
+			"message": "AE"
+		},
+		{
+			"tic": 34799,
+			"type": "chat",
+			"pid": 1,
+			"message": ""
+		},
+		{
+			"tic": 35104,
+			"type": "chat",
+			"pid": 2,
+			"message": "VOU TOMA RBANHO"
+		},
+		{
+			"tic": 35212,
+			"type": "chat",
+			"pid": 2,
+			"message": "DA TEMPO DO REU VOLTAR"
+		},
+		{
+			"tic": 35227,
+			"type": "chat",
+			"pid": 1,
+			"message": "BLZ"
+		},
+		{
+			"tic": 35246,
+			"type": "chat",
+			"pid": 1,
+			"message": ""
+		},
+		{
+			"tic": 35253,
+			"type": "chat",
+			"pid": 2,
+			"message": "JA VOLTO"
+		}
+	],
+	"Obituaries": []
+}

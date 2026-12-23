@@ -1,0 +1,91 @@
+{
+	"Id": "d981b9fede2e6b6d3d13fe56f4cea6cf315e0183474de1ca3458f6fe0106bb52",
+	"Name": "proDuke(v0.4) 2026.11.02 19h03m11s E1L2 DM [LEISEN(0) vs LARD(1) vs PADER 3.0(0)].dmo",
+	"Inputs": 1080,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 1,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2725301659,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 115580,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LEISEN",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "PADER 3.0",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 360,
+	"StartDateTime": "2026-11-02 19:03:11",
+	"EndDateTime": "2026-11-02 19:03:24",
+	"Duration": "00:00:13",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 124,
+			"type": "chat",
+			"pid": 2,
+			"message": "ESSA MUITO GRANDE"
+		},
+		{
+			"tic": 205,
+			"type": "chat",
+			"pid": 2,
+			"message": "N QUERO "
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 199,
+			"pid": 2,
+			"kid": 1,
+			"type": 6,
+			"frozen": 0,
+			"sect": 233,
+			"x": 2432,
+			"y": 34432,
+			"z": -1189
+		}
+	]
+}

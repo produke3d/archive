@@ -1,0 +1,231 @@
+{
+	"Id": "04666339f225f5c7238c11d3455210ba591daf50e3c5f05981e762505871df8c",
+	"Name": "proDuke(v0.5) 2026.11.28 21h32m35s E1L2 COOP [ZECHIBATA(4)REU(1)].dmo",
+	"Inputs": 5666,
+	"Version": 152,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 1,
+	"Skill": 1,
+	"Mode": 1,
+	"Map": null,
+	"MapCRC": 2725301659,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 777,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 0,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 4,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 8,
+			"Spectator": 1,
+			"Score": 1,
+			"Winner": false
+		}
+	],
+	"Tics": 2833,
+	"StartDateTime": "2026-11-28 21:32:35",
+	"EndDateTime": "2026-11-28 21:34:23",
+	"Duration": "00:01:48",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 118,
+			"type": "chat",
+			"pid": 1,
+			"message": "E AI"
+		},
+		{
+			"tic": 220,
+			"type": "chat",
+			"pid": 0,
+			"message": "AZUIL MAIS ESCRO"
+		},
+		{
+			"tic": 323,
+			"type": "chat",
+			"pid": 0,
+			"message": "TA TRANSPARENTE"
+		},
+		{
+			"tic": 371,
+			"type": "chat",
+			"pid": 0,
+			"message": "VC TA SCPEC"
+		},
+		{
+			"tic": 425,
+			"type": "chat",
+			"pid": 1,
+			"message": "ROXX"
+		},
+		{
+			"tic": 457,
+			"type": "chat",
+			"pid": 0,
+			"message": "NAO CONSIGO USAR O K"
+		},
+		{
+			"tic": 464,
+			"type": "chat",
+			"pid": 1,
+			"message": "ARRUMED"
+		},
+		{
+			"tic": 745,
+			"type": "chat",
+			"pid": 1,
+			"message": "ROX"
+		},
+		{
+			"tic": 781,
+			"type": "chat",
+			"pid": 1,
+			"message": "GOPRA SIM"
+		},
+		{
+			"tic": 827,
+			"type": "chat",
+			"pid": 1,
+			"message": "AGORA SIM,"
+		},
+		{
+			"tic": 949,
+			"type": "chat",
+			"pid": 1,
+			"message": "FUNFATING"
+		},
+		{
+			"tic": 1002,
+			"type": "chat",
+			"pid": 0,
+			"message": "Q SHOW"
+		},
+		{
+			"tic": 1188,
+			"type": "chat",
+			"pid": 0,
+			"message": "VEIO UM ALIADO DO NADA"
+		},
+		{
+			"tic": 1213,
+			"type": "macro",
+			"pid": 0,
+			"message": "HAHHAHAAHAHAAHAHAHAHAHHAHAAAH!!!!"
+		},
+		{
+			"tic": 1229,
+			"type": "chat",
+			"pid": 1,
+			"message": "TRABALHERA"
+		},
+		{
+			"tic": 1259,
+			"type": "chat",
+			"pid": 1,
+			"message": "DA PORRA"
+		},
+		{
+			"tic": 1299,
+			"type": "chat",
+			"pid": 0,
+			"message": "SIM"
+		},
+		{
+			"tic": 1337,
+			"type": "chat",
+			"pid": 0,
+			"message": "IMAGUNO"
+		},
+		{
+			"tic": 1384,
+			"type": "chat",
+			"pid": 0,
+			"message": "TA DE PARABENS"
+		},
+		{
+			"tic": 1981,
+			"type": "chat",
+			"pid": 1,
+			"message": "BOM ERA ISSO"
+		},
+		{
+			"tic": 2037,
+			"type": "chat",
+			"pid": 1,
+			"message": "TA FUNFANDO"
+		},
+		{
+			"tic": 2265,
+			"type": "chat",
+			"pid": 0,
+			"message": "SHOW"
+		},
+		{
+			"tic": 2374,
+			"type": "chat",
+			"pid": 0,
+			"message": "DEIXA EU VER ALGO"
+		},
+		{
+			"tic": 2464,
+			"type": "chat",
+			"pid": 0,
+			"message": "COMO EH O COMANDO"
+		},
+		{
+			"tic": 2464,
+			"type": "chat",
+			"pid": 1,
+			"message": "VE AI"
+		},
+		{
+			"tic": 2525,
+			"type": "chat",
+			"pid": 0,
+			"message": "PARA MUDAR DE MAPA"
+		},
+		{
+			"tic": 2563,
+			"type": "chat",
+			"pid": 0,
+			"message": "REG?"
+		},
+		{
+			"tic": 2638,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAP  1  2?"
+		},
+		{
+			"tic": 2753,
+			"type": "chat",
+			"pid": 1,
+			"message": "ISSO"
+		}
+	],
+	"Obituaries": []
+}

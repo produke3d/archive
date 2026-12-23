@@ -1,0 +1,81 @@
+{
+	"Id": "a0fd51746930e4bf55986c0f1d0aa8d09b9251a41d5016412456e29b2964cba7",
+	"Name": "proDuke(v0.5) 2026.12.18 20h48m24s E1L4 COOP [ANNIHILAT0R(0)REU(1)].dmo",
+	"Inputs": 2604,
+	"Version": 152,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 3,
+	"Skill": 3,
+	"Mode": 1,
+	"Map": null,
+	"MapCRC": 1615385986,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 33545,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 0,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ANNIHILAT0R",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 1,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		}
+	],
+	"Tics": 1301,
+	"StartDateTime": "2026-12-18 20:48:24",
+	"EndDateTime": "2026-12-18 20:49:14",
+	"Duration": "00:00:50",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 1025,
+			"type": "chat",
+			"pid": 0,
+			"message": "EU TO TESTANDO"
+		},
+		{
+			"tic": 1100,
+			"type": "chat",
+			"pid": 0,
+			"message": "DE TUDO JEITO A QUI"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 135,
+			"pid": 1,
+			"kid": 1,
+			"type": 42,
+			"frozen": 0,
+			"sect": -1,
+			"x": -34751,
+			"y": 21723,
+			"z": -38336
+		}
+	]
+}

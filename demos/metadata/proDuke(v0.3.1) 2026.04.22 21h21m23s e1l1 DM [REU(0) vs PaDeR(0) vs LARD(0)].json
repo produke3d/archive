@@ -1,0 +1,85 @@
+{
+	"Id": "38331e6d82fddd31d68e37e7f16862cda7392590fcdfeb5e7de816d7c221493d",
+	"Name": "proDuke(v0.3.1) 2026.04.22 21h21m23s e1l1 DM [REU(0) vs PaDeR(0) vs LARD(0)].dmo",
+	"Inputs": 1398,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 2147324,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 465,
+	"StartDateTime": "2026-04-22 21:21:23",
+	"EndDateTime": "2026-04-22 21:21:40",
+	"Duration": "00:00:17",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 135,
+			"type": "chat",
+			"pid": 0,
+			"message": "HMM"
+		},
+		{
+			"tic": 286,
+			"type": "chat",
+			"pid": 2,
+			"message": "SEM LAG"
+		},
+		{
+			"tic": 362,
+			"type": "chat",
+			"pid": 2,
+			"message": "ZE DE VOLTA"
+		}
+	],
+	"Obituaries": []
+}

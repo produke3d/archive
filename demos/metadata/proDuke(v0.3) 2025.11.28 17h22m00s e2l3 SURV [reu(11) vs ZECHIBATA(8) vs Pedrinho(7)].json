@@ -1,0 +1,97 @@
+{
+	"Id": "d91862e7d2f7a3a59a5a9c2ef9e9994f829332069d4a24cdef2ec0a21a631b2a",
+	"Name": "proDuke(v0.3) 2025.11.28 17h22m00s e2l3 SURV [reu(11) vs ZECHIBATA(8) vs Pedrinho(7)].dmo",
+	"Inputs": 9036,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 1,
+	"Level": 2,
+	"Skill": 3,
+	"Mode": 6,
+	"Map": null,
+	"MapCRC": 2412277853,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 7375625,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 0,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 2,
+			"Color": 14,
+			"Spectator": 0,
+			"Score": 11,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 8,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "Pedrinho",
+			"Type": 0,
+			"Team": 3,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 7,
+			"Winner": false
+		}
+	],
+	"Tics": 3011,
+	"StartDateTime": "2025-11-28 17:22:00",
+	"EndDateTime": "2025-11-28 17:23:55",
+	"Duration": "00:01:55",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 2075,
+			"type": "chat",
+			"pid": 0,
+			"message": "DA SIM"
+		},
+		{
+			"tic": 2113,
+			"type": "chat",
+			"pid": 0,
+			"message": "WARPEI"
+		},
+		{
+			"tic": 2144,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKK"
+		},
+		{
+			"tic": 2502,
+			"type": "chat",
+			"pid": 1,
+			"message": "EITA REU NO ELEVADOR EXIT"
+		},
+		{
+			"tic": 2934,
+			"type": "chat",
+			"pid": 1,
+			"message": "REU GAMERUN"
+		}
+	],
+	"Obituaries": []
+}

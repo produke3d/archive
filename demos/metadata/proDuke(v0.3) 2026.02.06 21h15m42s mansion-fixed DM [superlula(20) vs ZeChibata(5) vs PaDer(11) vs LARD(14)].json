@@ -1,0 +1,857 @@
+{
+	"Id": "96049804d6554d3f0ac01f58f4e0ddd3052c6148d33bc064f103faf0e09cc403",
+	"Name": "proDuke(v0.3) 2026.02.06 21h15m42s mansion-fixed DM [superlula(20) vs ZeChibata(5) vs PaDer(11) vs LARD(14)].dmo",
+	"Inputs": 74120,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "superlula",
+			"Type": 0,
+			"Team": 1,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 1,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 5,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 11,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "LARDBOZO",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 18530,
+	"StartDateTime": "2026-02-06 21:15:42",
+	"EndDateTime": "2026-02-06 21:27:34",
+	"Duration": "00:11:52",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 64,
+			"type": "chat",
+			"pid": 1,
+			"message": "ESQUENTAMENTO"
+		},
+		{
+			"tic": 17796,
+			"type": "chat",
+			"pid": 0,
+			"message": "ROX"
+		},
+		{
+			"tic": 17854,
+			"type": "chat",
+			"pid": 0,
+			"message": "LULALALA"
+		},
+		{
+			"tic": 17926,
+			"type": "chat",
+			"pid": 0,
+			"message": "BRILHA UMA ESTRELA"
+		},
+		{
+			"tic": 18042,
+			"type": "chat",
+			"pid": 0,
+			"message": "LULALA PRODUKE SUX"
+		},
+		{
+			"tic": 18169,
+			"type": "macro",
+			"pid": 0,
+			"message": "HAHHAHAAHAHAAHAHAHAHAHHAHAAAH!!\u0005G"
+		},
+		{
+			"tic": 18181,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUAHUAHUAAHUAHUAHUAAHUAH!\nG"
+		},
+		{
+			"tic": 18186,
+			"type": "macro",
+			"pid": 0,
+			"message": "HAHHAHAAHAHAAHAHAHAHAHHAHAAAH!!\rG"
+		},
+		{
+			"tic": 18189,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUAHUAHUAAHUAHUAHUAAHUAH!\u000fG"
+		},
+		{
+			"tic": 18191,
+			"type": "macro",
+			"pid": 0,
+			"message": "HAHHAHAAHAHAAHAHAHAHAHHAHAAAH!!\u0012G"
+		},
+		{
+			"tic": 18194,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUAHUAHUAAHUAHUAHUAAHUAH!\u0014G"
+		},
+		{
+			"tic": 18196,
+			"type": "macro",
+			"pid": 0,
+			"message": "HAHHAHAAHAHAAHAHAHAHAHHAHAAAH!!\u0018G"
+		},
+		{
+			"tic": 18200,
+			"type": "macro",
+			"pid": 0,
+			"message": "LALALALALALALA"
+		},
+		{
+			"tic": 18200,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUAHUAHUAAHUAHUAHUAAHUAH!\u001aG"
+		},
+		{
+			"tic": 18202,
+			"type": "macro",
+			"pid": 0,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 18205,
+			"type": "macro",
+			"pid": 0,
+			"message": "HAHHAHAAHAHAAHAHAHAHAHHAHAAAH!!\u001eG"
+		},
+		{
+			"tic": 18206,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUAHUAHUAAHUAHUAHUAAHUAH!\u001eG"
+		},
+		{
+			"tic": 18206,
+			"type": "macro",
+			"pid": 0,
+			"message": "LALALALALALALA"
+		},
+		{
+			"tic": 18208,
+			"type": "macro",
+			"pid": 0,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 18210,
+			"type": "macro",
+			"pid": 0,
+			"message": "LALALALALALALA"
+		},
+		{
+			"tic": 18210,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUAHUAHUAAHUAHUAHUAAHUAH!&G"
+		},
+		{
+			"tic": 18214,
+			"type": "macro",
+			"pid": 0,
+			"message": "LALALALALALALA"
+		},
+		{
+			"tic": 18214,
+			"type": "macro",
+			"pid": 0,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 18215,
+			"type": "macro",
+			"pid": 0,
+			"message": "HAHHAHAAHAHAAHAHAHAHAHHAHAAAH!!'G"
+		},
+		{
+			"tic": 18215,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUAHUAHUAAHUAHUAHUAAHUAH!)G"
+		},
+		{
+			"tic": 18217,
+			"type": "macro",
+			"pid": 0,
+			"message": "SE FUDEEEEEUUUUUUU!!!!!!!!"
+		},
+		{
+			"tic": 18219,
+			"type": "macro",
+			"pid": 0,
+			"message": "HAHHAHAAHAHAAHAHAHAHAHHAHAAAH!!+G"
+		},
+		{
+			"tic": 18219,
+			"type": "macro",
+			"pid": 0,
+			"message": "LALALALALALALA"
+		},
+		{
+			"tic": 18221,
+			"type": "macro",
+			"pid": 0,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 18225,
+			"type": "macro",
+			"pid": 0,
+			"message": ""
+		},
+		{
+			"tic": 18226,
+			"type": "macro",
+			"pid": 0,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 18227,
+			"type": "macro",
+			"pid": 0,
+			"message": "LALALALALALALA"
+		},
+		{
+			"tic": 18229,
+			"type": "macro",
+			"pid": 0,
+			"message": "SE FUDEEEEEUUUUUUU!!!!!!!!"
+		},
+		{
+			"tic": 18230,
+			"type": "macro",
+			"pid": 0,
+			"message": ""
+		},
+		{
+			"tic": 18230,
+			"type": "macro",
+			"pid": 0,
+			"message": "LALALALALALALA"
+		},
+		{
+			"tic": 18231,
+			"type": "macro",
+			"pid": 0,
+			"message": "HAHHAHAAHAHAAHAHAHAHAHHAHAAAH!!9G"
+		},
+		{
+			"tic": 18233,
+			"type": "macro",
+			"pid": 0,
+			"message": "SE FUDEEEEEUUUUUUU!!!!!!!!"
+		},
+		{
+			"tic": 18234,
+			"type": "macro",
+			"pid": 0,
+			"message": "HAHHAHAAHAHAAHAHAHAHAHHAHAAAH!!;G"
+		},
+		{
+			"tic": 18235,
+			"type": "macro",
+			"pid": 0,
+			"message": "LALALALALALALA"
+		},
+		{
+			"tic": 18237,
+			"type": "macro",
+			"pid": 0,
+			"message": "SE FUDEEEEEUUUUUUU!!!!!!!!"
+		},
+		{
+			"tic": 18238,
+			"type": "macro",
+			"pid": 0,
+			"message": "LALALALALALALA"
+		},
+		{
+			"tic": 18238,
+			"type": "macro",
+			"pid": 0,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 18239,
+			"type": "macro",
+			"pid": 0,
+			"message": "HAHHAHAAHAHAAHAHAHAHAHHAHAAAH!!AG"
+		},
+		{
+			"tic": 18241,
+			"type": "macro",
+			"pid": 0,
+			"message": "SE FUDEEEEEUUUUUUU!!!!!!!!"
+		},
+		{
+			"tic": 18242,
+			"type": "macro",
+			"pid": 0,
+			"message": "LALALALALALALA"
+		},
+		{
+			"tic": 18242,
+			"type": "macro",
+			"pid": 0,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 18243,
+			"type": "macro",
+			"pid": 0,
+			"message": "HAHHAHAAHAHAAHAHAHAHAHHAHAAAH!!EG"
+		},
+		{
+			"tic": 18245,
+			"type": "macro",
+			"pid": 0,
+			"message": "LALALALALALALA"
+		},
+		{
+			"tic": 18246,
+			"type": "macro",
+			"pid": 0,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 18246,
+			"type": "macro",
+			"pid": 0,
+			"message": "HAHHAHAAHAHAAHAHAHAHAHHAHAAAH!!GG"
+		},
+		{
+			"tic": 18247,
+			"type": "macro",
+			"pid": 0,
+			"message": "SE FUDEEEEEUUUUUUU!!!!!!!!"
+		},
+		{
+			"tic": 18249,
+			"type": "macro",
+			"pid": 0,
+			"message": "LALALALALALALA"
+		},
+		{
+			"tic": 18250,
+			"type": "macro",
+			"pid": 0,
+			"message": "HAHHAHAAHAHAAHAHAHAHAHHAHAAAH!!LG"
+		},
+		{
+			"tic": 18252,
+			"type": "macro",
+			"pid": 0,
+			"message": "SE FUDEEEEEUUUUUUU!!!!!!!!"
+		},
+		{
+			"tic": 18253,
+			"type": "macro",
+			"pid": 0,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 18254,
+			"type": "macro",
+			"pid": 0,
+			"message": "HAHHAHAAHAHAAHAHAHAHAHHAHAAAH!!NG"
+		},
+		{
+			"tic": 18254,
+			"type": "macro",
+			"pid": 0,
+			"message": "LALALALALALALA"
+		},
+		{
+			"tic": 18256,
+			"type": "macro",
+			"pid": 0,
+			"message": "SE FUDEEEEEUUUUUUU!!!!!!!!"
+		},
+		{
+			"tic": 18257,
+			"type": "macro",
+			"pid": 0,
+			"message": "LALALALALALALA"
+		},
+		{
+			"tic": 18257,
+			"type": "macro",
+			"pid": 0,
+			"message": "HAHHAHAAHAHAAHAHAHAHAHHAHAAAH!!TG"
+		},
+		{
+			"tic": 18260,
+			"type": "macro",
+			"pid": 0,
+			"message": "SE FUDEEEEEUUUUUUU!!!!!!!!"
+		},
+		{
+			"tic": 18261,
+			"type": "macro",
+			"pid": 0,
+			"message": "LALALALALALALA"
+		},
+		{
+			"tic": 18261,
+			"type": "macro",
+			"pid": 0,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 18264,
+			"type": "macro",
+			"pid": 0,
+			"message": "SE FUDEEEEEUUUUUUU!!!!!!!!"
+		},
+		{
+			"tic": 18265,
+			"type": "macro",
+			"pid": 0,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 18265,
+			"type": "macro",
+			"pid": 0,
+			"message": "LALALALALALALA"
+		},
+		{
+			"tic": 18267,
+			"type": "macro",
+			"pid": 0,
+			"message": "SE FUDEEEEEUUUUUUU!!!!!!!!"
+		},
+		{
+			"tic": 18268,
+			"type": "macro",
+			"pid": 0,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 18269,
+			"type": "macro",
+			"pid": 0,
+			"message": "HAHHAHAAHAHAAHAHAHAHAHHAHAAAH!!_G"
+		},
+		{
+			"tic": 18271,
+			"type": "macro",
+			"pid": 0,
+			"message": "SE FUDEEEEEUUUUUUU!!!!!!!!"
+		},
+		{
+			"tic": 18272,
+			"type": "macro",
+			"pid": 0,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 18272,
+			"type": "macro",
+			"pid": 0,
+			"message": "LALALALALALALA"
+		},
+		{
+			"tic": 18273,
+			"type": "macro",
+			"pid": 0,
+			"message": "HAHHAHAAHAHAAHAHAHAHAHHAHAAAH!!cG"
+		},
+		{
+			"tic": 18275,
+			"type": "macro",
+			"pid": 0,
+			"message": "SE FUDEEEEEUUUUUUU!!!!!!!!"
+		},
+		{
+			"tic": 18276,
+			"type": "macro",
+			"pid": 0,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 18277,
+			"type": "macro",
+			"pid": 0,
+			"message": "HAHHAHAAHAHAAHAHAHAHAHHAHAAAH!!eG"
+		},
+		{
+			"tic": 18277,
+			"type": "macro",
+			"pid": 0,
+			"message": "LALALALALALALA"
+		},
+		{
+			"tic": 18280,
+			"type": "macro",
+			"pid": 0,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 18280,
+			"type": "macro",
+			"pid": 0,
+			"message": "SE FUDEEEEEUUUUUUU!!!!!!!!"
+		},
+		{
+			"tic": 18281,
+			"type": "macro",
+			"pid": 0,
+			"message": "LALALALALALALA"
+		},
+		{
+			"tic": 18283,
+			"type": "macro",
+			"pid": 0,
+			"message": "SE FUDEEEEEUUUUUUU!!!!!!!!"
+		},
+		{
+			"tic": 18284,
+			"type": "macro",
+			"pid": 0,
+			"message": "HAHHAHAAHAHAAHAHAHAHAHHAHAAAH!!lG"
+		},
+		{
+			"tic": 18284,
+			"type": "macro",
+			"pid": 0,
+			"message": "LALALALALALALA"
+		},
+		{
+			"tic": 18287,
+			"type": "macro",
+			"pid": 0,
+			"message": "SE FUDEEEEEUUUUUUU!!!!!!!!"
+		},
+		{
+			"tic": 18288,
+			"type": "macro",
+			"pid": 0,
+			"message": "HAHHAHAAHAHAAHAHAHAHAHHAHAAAH!!qG"
+		},
+		{
+			"tic": 18289,
+			"type": "macro",
+			"pid": 0,
+			"message": "LALALALALALALA"
+		},
+		{
+			"tic": 18290,
+			"type": "macro",
+			"pid": 0,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 18291,
+			"type": "macro",
+			"pid": 0,
+			"message": "SE FUDEEEEEUUUUUUU!!!!!!!!"
+		},
+		{
+			"tic": 18293,
+			"type": "macro",
+			"pid": 0,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 18294,
+			"type": "macro",
+			"pid": 0,
+			"message": "HAHHAHAAHAHAAHAHAHAHAHHAHAAAH!!vG"
+		},
+		{
+			"tic": 18294,
+			"type": "macro",
+			"pid": 0,
+			"message": "LALALALALALALA"
+		},
+		{
+			"tic": 18296,
+			"type": "macro",
+			"pid": 0,
+			"message": "SE FUDEEEEEUUUUUUU!!!!!!!!"
+		},
+		{
+			"tic": 18297,
+			"type": "macro",
+			"pid": 0,
+			"message": "HAHHAHAAHAHAAHAHAHAHAHHAHAAAH!!zG"
+		},
+		{
+			"tic": 18298,
+			"type": "macro",
+			"pid": 0,
+			"message": "LALALALALALALA"
+		},
+		{
+			"tic": 18298,
+			"type": "macro",
+			"pid": 0,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 18302,
+			"type": "macro",
+			"pid": 0,
+			"message": "SE FUDEEEEEUUUUUUU!!!!!!!!"
+		},
+		{
+			"tic": 18302,
+			"type": "macro",
+			"pid": 0,
+			"message": "HAHHAHAAHAHAAHAHAHAHAHHAHAAAH!!~G"
+		},
+		{
+			"tic": 18302,
+			"type": "macro",
+			"pid": 0,
+			"message": "Damn, you're ugly."
+		},
+		{
+			"tic": 18303,
+			"type": "macro",
+			"pid": 0,
+			"message": "LALALALALALALA"
+		},
+		{
+			"tic": 18303,
+			"type": "macro",
+			"pid": 0,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 18306,
+			"type": "macro",
+			"pid": 0,
+			"message": "SE FUDEEEEEUUUUUUU!!!!!!!!"
+		},
+		{
+			"tic": 18307,
+			"type": "macro",
+			"pid": 0,
+			"message": "Damn, you're ugly."
+		},
+		{
+			"tic": 18307,
+			"type": "macro",
+			"pid": 0,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 18310,
+			"type": "macro",
+			"pid": 0,
+			"message": "SE FUDEEEEEUUUUUUU!!!!!!!!"
+		},
+		{
+			"tic": 18311,
+			"type": "macro",
+			"pid": 0,
+			"message": "Ha ha ha...Wasted!"
+		},
+		{
+			"tic": 18311,
+			"type": "macro",
+			"pid": 0,
+			"message": "HAHHAHAAHAHAAHAHAHAHAHHAHAAAH!!G"
+		},
+		{
+			"tic": 18312,
+			"type": "macro",
+			"pid": 0,
+			"message": "Damn, you're ugly."
+		},
+		{
+			"tic": 18312,
+			"type": "macro",
+			"pid": 0,
+			"message": "LALALALALALALA"
+		},
+		{
+			"tic": 18314,
+			"type": "macro",
+			"pid": 0,
+			"message": "Ha ha ha...Wasted!"
+		},
+		{
+			"tic": 18315,
+			"type": "macro",
+			"pid": 0,
+			"message": "SE FUDEEEEEUUUUUUU!!!!!!!!"
+		},
+		{
+			"tic": 18315,
+			"type": "macro",
+			"pid": 0,
+			"message": "Damn, you're ugly."
+		},
+		{
+			"tic": 18317,
+			"type": "macro",
+			"pid": 0,
+			"message": "HAHHAHAAHAHAAHAHAHAHAHHAHAAAH!!G"
+		},
+		{
+			"tic": 18317,
+			"type": "macro",
+			"pid": 0,
+			"message": "Ha ha ha...Wasted!"
+		},
+		{
+			"tic": 18318,
+			"type": "macro",
+			"pid": 0,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 18319,
+			"type": "macro",
+			"pid": 0,
+			"message": "Damn, you're ugly."
+		},
+		{
+			"tic": 18324,
+			"type": "macro",
+			"pid": 0,
+			"message": "HAHHAHAAHAHAAHAHAHAHAHHAHAAAH!!G"
+		},
+		{
+			"tic": 18324,
+			"type": "macro",
+			"pid": 0,
+			"message": "Damn, you're ugly."
+		},
+		{
+			"tic": 18330,
+			"type": "macro",
+			"pid": 0,
+			"message": "SE FUDEEEEEUUUUUUU!!!!!!!!"
+		},
+		{
+			"tic": 18330,
+			"type": "macro",
+			"pid": 0,
+			"message": "Ha ha ha...Wasted!"
+		},
+		{
+			"tic": 18333,
+			"type": "macro",
+			"pid": 0,
+			"message": "Damn, you're ugly."
+		},
+		{
+			"tic": 18334,
+			"type": "macro",
+			"pid": 0,
+			"message": "SE FUDEEEEEUUUUUUU!!!!!!!!"
+		},
+		{
+			"tic": 18337,
+			"type": "macro",
+			"pid": 0,
+			"message": "Damn, you're ugly."
+		},
+		{
+			"tic": 18338,
+			"type": "macro",
+			"pid": 0,
+			"message": "SE FUDEEEEEUUUUUUU!!!!!!!!"
+		},
+		{
+			"tic": 18342,
+			"type": "macro",
+			"pid": 0,
+			"message": "SE FUDEEEEEUUUUUUU!!!!!!!!"
+		},
+		{
+			"tic": 18345,
+			"type": "macro",
+			"pid": 0,
+			"message": "Ha ha ha...Wasted!"
+		},
+		{
+			"tic": 18345,
+			"type": "macro",
+			"pid": 0,
+			"message": "SE FUDEEEEEUUUUUUU!!!!!!!!"
+		},
+		{
+			"tic": 18346,
+			"type": "macro",
+			"pid": 0,
+			"message": "Damn, you're ugly."
+		},
+		{
+			"tic": 18347,
+			"type": "macro",
+			"pid": 0,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 18349,
+			"type": "macro",
+			"pid": 0,
+			"message": "HAHHAHAAHAHAAHAHAHAHAHHAHAAAH!!ãG"
+		},
+		{
+			"tic": 18403,
+			"type": "chat",
+			"pid": 3,
+			"message": "NEXT"
+		}
+	],
+	"Obituaries": []
+}

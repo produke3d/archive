@@ -1,0 +1,387 @@
+{
+	"Id": "0963de3b9734ff88e33ae70b345477e6824da4bd9bae48079fd2bbe33c2947da",
+	"Name": "proDuke(v0.3) 2026.01.02 21h27m57s e1l2 TDM [BLUE{DORK~P4ft(11)reu(9)} vs RED{LARD(3)ZeChibata(5)PaDer(5)}].dmo",
+	"Inputs": 113350,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 1,
+	"Skill": 0,
+	"Mode": 2,
+	"Map": null,
+	"MapCRC": 2725301659,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 201909244,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 3,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 2,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 5,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "DORK~P4ft",
+			"Type": 0,
+			"Team": 1,
+			"Color": 3,
+			"Spectator": 0,
+			"Score": 11,
+			"Winner": true
+		},
+		{
+			"Id": 3,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 9,
+			"Winner": true
+		},
+		{
+			"Id": 4,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 5,
+			"Winner": false
+		}
+	],
+	"Tics": 22767,
+	"StartDateTime": "2026-01-02 21:27:57",
+	"EndDateTime": "2026-01-02 21:42:32",
+	"Duration": "00:14:35",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 74,
+			"type": "chat",
+			"pid": 1,
+			"message": "ACHO Q AGORA NO DA MAIS"
+		},
+		{
+			"tic": 463,
+			"type": "chat",
+			"pid": 0,
+			"message": "JOGAMOS VARIAS SEM OUT"
+		},
+		{
+			"tic": 527,
+			"type": "chat",
+			"pid": 0,
+			"message": "COMECOU DO NADA"
+		},
+		{
+			"tic": 3258,
+			"type": "chat",
+			"pid": 0,
+			"message": "KRL"
+		},
+		{
+			"tic": 3312,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKKKK"
+		},
+		{
+			"tic": 4722,
+			"type": "team",
+			"pid": 3,
+			"message": "CARAI"
+		},
+		{
+			"tic": 4845,
+			"type": "chat",
+			"pid": 4,
+			"message": "N  MORRE SAFADI"
+		},
+		{
+			"tic": 4880,
+			"type": "chat",
+			"pid": 3,
+			"message": "KKK NOSSA"
+		},
+		{
+			"tic": 5175,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKKKKKKK"
+		},
+		{
+			"tic": 5180,
+			"type": "team",
+			"pid": 3,
+			"message": "UE"
+		},
+		{
+			"tic": 5266,
+			"type": "chat",
+			"pid": 0,
+			"message": "DEU CERTO"
+		},
+		{
+			"tic": 5272,
+			"type": "team",
+			"pid": 3,
+			"message": "UE KKK"
+		},
+		{
+			"tic": 5415,
+			"type": "chat",
+			"pid": 3,
+			"message": "KKKK CARAI"
+		},
+		{
+			"tic": 7228,
+			"type": "chat",
+			"pid": 3,
+			"message": "PQP"
+		},
+		{
+			"tic": 9412,
+			"type": "chat",
+			"pid": 3,
+			"message": "KKKK SAFADO"
+		},
+		{
+			"tic": 9484,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 12238,
+			"type": "chat",
+			"pid": 3,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 12266,
+			"type": "chat",
+			"pid": 4,
+			"message": "PORRA Q BURRO"
+		},
+		{
+			"tic": 12481,
+			"type": "chat",
+			"pid": 4,
+			"message": "ESSA POORTA AI COM ROIDS"
+		},
+		{
+			"tic": 12641,
+			"type": "chat",
+			"pid": 4,
+			"message": "MESMO SABENDO DA SQUISH"
+		},
+		{
+			"tic": 12834,
+			"type": "chat",
+			"pid": 3,
+			"message": "DEP[ENDE DO LADO"
+		},
+		{
+			"tic": 15636,
+			"type": "chat",
+			"pid": 3,
+			"message": "SUXXX"
+		},
+		{
+			"tic": 16050,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKK"
+		},
+		{
+			"tic": 16069,
+			"type": "chat",
+			"pid": 3,
+			"message": "OOPS"
+		},
+		{
+			"tic": 17936,
+			"type": "chat",
+			"pid": 4,
+			"message": "P;ORRA OS DOIS Q FOI ISSO"
+		},
+		{
+			"tic": 18418,
+			"type": "chat",
+			"pid": 3,
+			"message": "PQP"
+		},
+		{
+			"tic": 18474,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKKKKKKKKKKKK"
+		},
+		{
+			"tic": 18536,
+			"type": "chat",
+			"pid": 0,
+			"message": "KRL"
+		},
+		{
+			"tic": 18701,
+			"type": "chat",
+			"pid": 0,
+			"message": "EU SOH N ABRI"
+		},
+		{
+			"tic": 18778,
+			"type": "chat",
+			"pid": 0,
+			"message": "PQ ERREI A MIRA"
+		},
+		{
+			"tic": 18811,
+			"type": "chat",
+			"pid": 0,
+			"message": "DA PORTA"
+		},
+		{
+			"tic": 18855,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 18925,
+			"type": "chat",
+			"pid": 0,
+			"message": "SE N TINHA MORRIDO"
+		},
+		{
+			"tic": 18985,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKKKKKK"
+		},
+		{
+			"tic": 21527,
+			"type": "chat",
+			"pid": 0,
+			"message": "GG"
+		},
+		{
+			"tic": 21553,
+			"type": "chat",
+			"pid": 4,
+			"message": "Q CAGADA"
+		},
+		{
+			"tic": 21555,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKK"
+		},
+		{
+			"tic": 21590,
+			"type": "chat",
+			"pid": 2,
+			"message": "BOA"
+		},
+		{
+			"tic": 21614,
+			"type": "chat",
+			"pid": 4,
+			"message": "KKKK"
+		},
+		{
+			"tic": 21730,
+			"type": "chat",
+			"pid": 0,
+			"message": "NEXT"
+		},
+		{
+			"tic": 21907,
+			"type": "chat",
+			"pid": 0,
+			"message": "51?"
+		},
+		{
+			"tic": 21986,
+			"type": "chat",
+			"pid": 1,
+			"message": "BOA!"
+		},
+		{
+			"tic": 22039,
+			"type": "chat",
+			"pid": 1,
+			"message": "BORA PADER"
+		},
+		{
+			"tic": 22045,
+			"type": "chat",
+			"pid": 4,
+			"message": ""
+		},
+		{
+			"tic": 22253,
+			"type": "chat",
+			"pid": 4,
+			"message": "JOGA VCS UMA AE"
+		},
+		{
+			"tic": 22428,
+			"type": "chat",
+			"pid": 3,
+			"message": "APDER DESANIMOU"
+		},
+		{
+			"tic": 22430,
+			"type": "chat",
+			"pid": 0,
+			"message": "OK"
+		},
+		{
+			"tic": 22455,
+			"type": "chat",
+			"pid": 1,
+			"message": "PADER CANSED"
+		},
+		{
+			"tic": 22520,
+			"type": "chat",
+			"pid": 1,
+			"message": "OK BORA NOIS"
+		},
+		{
+			"tic": 22671,
+			"type": "chat",
+			"pid": 0,
+			"message": "ELE RECLAMA"
+		}
+	],
+	"Obituaries": []
+}

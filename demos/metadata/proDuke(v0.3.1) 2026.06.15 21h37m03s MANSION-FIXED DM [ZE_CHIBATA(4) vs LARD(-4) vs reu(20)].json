@@ -1,0 +1,109 @@
+{
+	"Id": "00beaddb767aa0e43cbf2d146848d2ab518d43c0236ef54a011ce2118ae23c4e",
+	"Name": "proDuke(v0.3.1) 2026.06.15 21h37m03s MANSION-FIXED DM [ZE_CHIBATA(4) vs LARD(-4) vs reu(20)].dmo",
+	"Inputs": 31206,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 4,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": -4,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 10402,
+	"StartDateTime": "2026-06-15 21:37:03",
+	"EndDateTime": "2026-06-15 21:43:43",
+	"Duration": "00:06:40",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 320,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: Tiles pra que?"
+		},
+		{
+			"tic": 5398,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUNTER: Tiles pra que?"
+		},
+		{
+			"tic": 5526,
+			"type": "macro",
+			"pid": 1,
+			"message": "Damn, you're ugly."
+		},
+		{
+			"tic": 5548,
+			"type": "macro",
+			"pid": 1,
+			"message": "PADER: SIM, TILES Ã CHEAT"
+		},
+		{
+			"tic": 5589,
+			"type": "macro",
+			"pid": 1,
+			"message": "TILERO_MAN: QUERO TILES"
+		},
+		{
+			"tic": 5600,
+			"type": "macro",
+			"pid": 1,
+			"message": "TILERO_MAN: QUERO TILES"
+		},
+		{
+			"tic": 5823,
+			"type": "macro",
+			"pid": 0,
+			"message": "RB: So vou se for EPISODIO 4!"
+		}
+	],
+	"Obituaries": []
+}

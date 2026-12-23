@@ -1,0 +1,78 @@
+{
+	"Id": "af741c341e00af567ec7429c6edaba04059240c7dddc87c6ccabc8c372cebca3",
+	"Name": "proDuke(v0.5) 2026.12.01 21h59m11s E4L2 COOP [DRAL(0)LARD(0)REU(0)].dmo",
+	"Inputs": 4067,
+	"Version": 152,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 3,
+	"Level": 1,
+	"Skill": 1,
+	"Mode": 1,
+	"Map": null,
+	"MapCRC": 2286715019,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 58121,
+	"NetFlagsB": 1,
+	"NetFlagsC": 1,
+	"WeapFlags": 1,
+	"InvFlags": 0,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "DRAL",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 3,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 1,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 1367,
+	"StartDateTime": "2026-12-01 21:59:11",
+	"EndDateTime": "2026-12-01 22:00:03",
+	"Duration": "00:00:52",
+	"Finished": false,
+	"Chat": [],
+	"Obituaries": [
+		{
+			"tic": 994,
+			"pid": 0,
+			"kid": 0,
+			"type": 32,
+			"frozen": 0,
+			"sect": 330,
+			"x": 37558,
+			"y": 50330,
+			"z": -3656
+		}
+	]
+}

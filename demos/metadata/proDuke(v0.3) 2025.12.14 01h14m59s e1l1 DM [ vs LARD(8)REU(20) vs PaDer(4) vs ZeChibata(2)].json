@@ -1,0 +1,227 @@
+{
+	"Id": "c41724253b69af9dbf8817f02d78bdd1a05232c2a0be76a308c2534e2667fe7a",
+	"Name": "proDuke(v0.3) 2025.12.14 01h14m59s e1l1 DM [ vs LARD(8)REU(20) vs PaDer(4) vs ZeChibata(2)].dmo",
+	"Inputs": 73367,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 4,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 8,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 7,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 2,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 4,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 4,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 7,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		}
+	],
+	"Tics": 18418,
+	"StartDateTime": "2025-12-14 01:14:59",
+	"EndDateTime": "2025-12-14 01:26:47",
+	"Duration": "00:11:48",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 4311,
+			"type": "chat",
+			"pid": 3,
+			"message": "REU TA UM DEMONIO"
+		},
+		{
+			"tic": 5238,
+			"type": "chat",
+			"pid": 2,
+			"message": "PARA REU TA TELEGUIADO A RPG"
+		},
+		{
+			"tic": 5462,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 5515,
+			"type": "chat",
+			"pid": 1,
+			"message": "DPS VE A DEMO"
+		},
+		{
+			"tic": 5570,
+			"type": "chat",
+			"pid": 1,
+			"message": "TO CAGANDO P KRL"
+		},
+		{
+			"tic": 6805,
+			"type": "chat",
+			"pid": 3,
+			"message": "TOU JGANDO NA DOIDA JA"
+		},
+		{
+			"tic": 13811,
+			"type": "chat",
+			"pid": 0,
+			"message": "CADE O PADERO?"
+		},
+		{
+			"tic": 13943,
+			"type": "chat",
+			"pid": 1,
+			"message": "CHOROU SERA?"
+		},
+		{
+			"tic": 14034,
+			"type": "chat",
+			"pid": 0,
+			"message": "CTZ"
+		},
+		{
+			"tic": 16547,
+			"type": "chat",
+			"pid": 0,
+			"message": "PQP"
+		},
+		{
+			"tic": 17042,
+			"type": "chat",
+			"pid": 0,
+			"message": "PADERO PEIDOU NO MAPA"
+		},
+		{
+			"tic": 17116,
+			"type": "chat",
+			"pid": 0,
+			"message": "Q ELE MESMO PEDIU"
+		},
+		{
+			"tic": 17240,
+			"type": "chat",
+			"pid": 0,
+			"message": "AI EH DE CAIR OS BUTIA"
+		},
+		{
+			"tic": 17247,
+			"type": "chat",
+			"pid": 1,
+			"message": "TA LOKO"
+		},
+		{
+			"tic": 17292,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 17307,
+			"type": "chat",
+			"pid": 0,
+			"message": "DOS BOOOOOOLSO"
+		},
+		{
+			"tic": 17601,
+			"type": "chat",
+			"pid": 3,
+			"message": "O DONO DA BOLA LEVOU"
+		},
+		{
+			"tic": 17645,
+			"type": "chat",
+			"pid": 3,
+			"message": "A BOLA EMBORA"
+		},
+		{
+			"tic": 17968,
+			"type": "chat",
+			"pid": 3,
+			"message": "OK GG"
+		},
+		{
+			"tic": 18030,
+			"type": "chat",
+			"pid": 0,
+			"message": "GG"
+		},
+		{
+			"tic": 18060,
+			"type": "chat",
+			"pid": 0,
+			"message": "CANSED"
+		},
+		{
+			"tic": 18077,
+			"type": "chat",
+			"pid": 3,
+			"message": "MTO CANSED"
+		},
+		{
+			"tic": 18145,
+			"type": "chat",
+			"pid": 1,
+			"message": "GG"
+		},
+		{
+			"tic": 18261,
+			"type": "chat",
+			"pid": 0,
+			"message": "PADER PEIDED"
+		},
+		{
+			"tic": 18382,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKK"
+		}
+	],
+	"Obituaries": []
+}

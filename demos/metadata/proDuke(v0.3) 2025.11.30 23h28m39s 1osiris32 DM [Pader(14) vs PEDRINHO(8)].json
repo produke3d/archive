@@ -1,0 +1,175 @@
+{
+	"Id": "ce5a06380b9b8a4090ec578b33fcc7040878c3a214d57080e88805780958603d",
+	"Name": "proDuke(v0.3) 2025.11.30 23h28m39s 1osiris32 DM [Pader(14) vs PEDRINHO(8)].dmo",
+	"Inputs": 38910,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "1OSIRIS32",
+	"MapCRC": 1002530821,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "Pader",
+			"Type": 0,
+			"Team": 4,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 14,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "IOD*P4ft*",
+			"Type": 0,
+			"Team": 4,
+			"Color": 11,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "PEDRINHO",
+			"Type": 0,
+			"Team": 3,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 8,
+			"Winner": false
+		}
+	],
+	"Tics": 13001,
+	"StartDateTime": "2025-11-30 23:28:39",
+	"EndDateTime": "2025-11-30 23:36:59",
+	"Duration": "00:08:20",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 1284,
+			"type": "chat",
+			"pid": 0,
+			"message": "HUB E AI O Q LARD"
+		},
+		{
+			"tic": 1413,
+			"type": "chat",
+			"pid": 2,
+			"message": "CROSSHAIR"
+		},
+		{
+			"tic": 11009,
+			"type": "chat",
+			"pid": 2,
+			"message": "PROXIMO"
+		},
+		{
+			"tic": 11073,
+			"type": "chat",
+			"pid": 0,
+			"message": "BOA"
+		},
+		{
+			"tic": 11082,
+			"type": "chat",
+			"pid": 1,
+			"message": "GG"
+		},
+		{
+			"tic": 11249,
+			"type": "chat",
+			"pid": 0,
+			"message": "AI PISTOLA "
+		},
+		{
+			"tic": 11291,
+			"type": "chat",
+			"pid": 0,
+			"message": ""
+		},
+		{
+			"tic": 11408,
+			"type": "chat",
+			"pid": 0,
+			"message": "VAI MANSION DE NOVO"
+		},
+		{
+			"tic": 11490,
+			"type": "chat",
+			"pid": 0,
+			"message": "PRA FECHA"
+		},
+		{
+			"tic": 11529,
+			"type": "chat",
+			"pid": 2,
+			"message": "NAO"
+		},
+		{
+			"tic": 11675,
+			"type": "chat",
+			"pid": 1,
+			"message": "IOD2?"
+		},
+		{
+			"tic": 11675,
+			"type": "chat",
+			"pid": 0,
+			"message": "ENMTAO HJOLLY"
+		},
+		{
+			"tic": 11784,
+			"type": "chat",
+			"pid": 0,
+			"message": "HOLLYY"
+		},
+		{
+			"tic": 12040,
+			"type": "chat",
+			"pid": 1,
+			"message": "L.A KK"
+		},
+		{
+			"tic": 12343,
+			"type": "chat",
+			"pid": 2,
+			"message": "COLOCA AI"
+		},
+		{
+			"tic": 12545,
+			"type": "chat",
+			"pid": 0,
+			"message": "VAI LARD"
+		},
+		{
+			"tic": 12788,
+			"type": "chat",
+			"pid": 0,
+			"message": "HOLLY OU LA RUMBLE"
+		},
+		{
+			"tic": 12903,
+			"type": "chat",
+			"pid": 2,
+			"message": "VC Q ESCOLHE O MAPA VC Q COLOC"
+		}
+	],
+	"Obituaries": []
+}

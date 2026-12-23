@@ -1,0 +1,87 @@
+{
+	"Id": "970f9111994fdaabc0f522a2f2ac29e38bde2ac7a35ba45d3cc4042eab80adf8",
+	"Name": "proDuke(v0.3.1) 2026.06.06 16h10m05s 1osiris32 DM [ZE_CHIBATA(15) vs UnDeR(21)].dmo",
+	"Inputs": 42674,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "1OSIRIS32",
+	"MapCRC": 1002530821,
+	"ScoreLimit": 0,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 15,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "UnDeRR|^",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 21337,
+	"StartDateTime": "2026-06-06 16:10:05",
+	"EndDateTime": "2026-06-06 16:23:45",
+	"Duration": "00:13:40",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 84,
+			"type": "chat",
+			"pid": 0,
+			"message": "MASSA"
+		},
+		{
+			"tic": 1091,
+			"type": "chat",
+			"pid": 0,
+			"message": "EITA"
+		},
+		{
+			"tic": 21037,
+			"type": "chat",
+			"pid": 0,
+			"message": "TA JA BOM KK"
+		},
+		{
+			"tic": 21236,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH DE 20"
+		},
+		{
+			"tic": 21286,
+			"type": "chat",
+			"pid": 0,
+			"message": "BORA UMA SSL2"
+		}
+	],
+	"Obituaries": []
+}

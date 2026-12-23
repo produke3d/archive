@@ -1,0 +1,327 @@
+{
+	"Id": "8d15ea58ca35ca9444d233b84a6e3af9e1e1edabd00cb3d73e076ef440c8d548",
+	"Name": "proDuke(v0.3.1) 2026.06.21 20h47m01s ECLIPSE69 TDM [BROWN{ZE_CHIBATA(8)}].dmo",
+	"Inputs": 45582,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 2,
+	"Map": "ECLIPSE69",
+	"MapCRC": 1485604142,
+	"ScoreLimit": 10,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 4,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 8,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "Annihilat0r_",
+			"Type": 0,
+			"Team": 0,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 22791,
+	"StartDateTime": "2026-06-21 20:47:01",
+	"EndDateTime": "2026-06-21 21:01:37",
+	"Duration": "00:14:36",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 159,
+			"type": "chat",
+			"pid": 0,
+			"message": "EITA TA BRANCO?"
+		},
+		{
+			"tic": 344,
+			"type": "chat",
+			"pid": 1,
+			"message": "O.O"
+		},
+		{
+			"tic": 456,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKK"
+		},
+		{
+			"tic": 551,
+			"type": "chat",
+			"pid": 0,
+			"message": "DEIXA RODANDO A DEMO"
+		},
+		{
+			"tic": 603,
+			"type": "chat",
+			"pid": 1,
+			"message": "EU SOU LUZ!"
+		},
+		{
+			"tic": 608,
+			"type": "chat",
+			"pid": 0,
+			"message": "TA GRAVANDO"
+		},
+		{
+			"tic": 764,
+			"type": "chat",
+			"pid": 0,
+			"message": "CARA Q LOUCURA"
+		},
+		{
+			"tic": 912,
+			"type": "chat",
+			"pid": 0,
+			"message": "TAMOS FAZNEDO ERRADO"
+		},
+		{
+			"tic": 1111,
+			"type": "chat",
+			"pid": 1,
+			"message": "FODA QUE NAO"
+		},
+		{
+			"tic": 1237,
+			"type": "chat",
+			"pid": 1,
+			"message": "PARECE QUE TA TUDO CERTO"
+		},
+		{
+			"tic": 1391,
+			"type": "chat",
+			"pid": 1,
+			"message": "E TA RODANDO DE BOAS"
+		},
+		{
+			"tic": 1550,
+			"type": "chat",
+			"pid": 1,
+			"message": "EU SOU O DUKER BRANCO"
+		},
+		{
+			"tic": 1621,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKKKKK"
+		},
+		{
+			"tic": 2413,
+			"type": "chat",
+			"pid": 1,
+			"message": "EU SOU O DUKER BRANCO :)"
+		},
+		{
+			"tic": 2490,
+			"type": "chat",
+			"pid": 0,
+			"message": "TAVA FALANDO COM O HELL"
+		},
+		{
+			"tic": 2547,
+			"type": "chat",
+			"pid": 0,
+			"message": "TOU RINDO MTO AQUI"
+		},
+		{
+			"tic": 2615,
+			"type": "chat",
+			"pid": 0,
+			"message": "MA DE NERVOSO TB"
+		},
+		{
+			"tic": 2696,
+			"type": "chat",
+			"pid": 0,
+			"message": "VAMOS JOGAR MESMO ASSIM"
+		},
+		{
+			"tic": 3104,
+			"type": "chat",
+			"pid": 1,
+			"message": "SERA QUE VOCE CONSEGUE"
+		},
+		{
+			"tic": 3264,
+			"type": "chat",
+			"pid": 1,
+			"message": "COM MEUS PODERES WHITE"
+		},
+		{
+			"tic": 3305,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKK"
+		},
+		{
+			"tic": 3390,
+			"type": "chat",
+			"pid": 0,
+			"message": "VAMOS VER"
+		},
+		{
+			"tic": 13367,
+			"type": "chat",
+			"pid": 1,
+			"message": "EU SOU O DUKER BRANCO"
+		},
+		{
+			"tic": 13439,
+			"type": "macro",
+			"pid": 0,
+			"message": "HAHHAHAAHAHAAHAHAHAHAHHAHAAAH!!n5"
+		},
+		{
+			"tic": 13678,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKK"
+		},
+		{
+			"tic": 20072,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKK"
+		},
+		{
+			"tic": 20087,
+			"type": "chat",
+			"pid": 1,
+			"message": "EU SOU O DUKER BRANCO"
+		},
+		{
+			"tic": 20188,
+			"type": "chat",
+			"pid": 1,
+			"message": "HAHAHA"
+		},
+		{
+			"tic": 20279,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 20617,
+			"type": "chat",
+			"pid": 1,
+			"message": "NAO APARECEU"
+		},
+		{
+			"tic": 20669,
+			"type": "chat",
+			"pid": 1,
+			"message": "MEU NICK"
+		},
+		{
+			"tic": 20817,
+			"type": "chat",
+			"pid": 0,
+			"message": "TOU GRAVANDO"
+		},
+		{
+			"tic": 20937,
+			"type": "chat",
+			"pid": 1,
+			"message": "QUE DOIDEIRA"
+		},
+		{
+			"tic": 20971,
+			"type": "chat",
+			"pid": 1,
+			"message": "HAHA"
+		},
+		{
+			"tic": 20977,
+			"type": "chat",
+			"pid": 0,
+			"message": "ME DA 1MIN"
+		},
+		{
+			"tic": 22340,
+			"type": "chat",
+			"pid": 0,
+			"message": "CARA E NEM CHEGOU A 10"
+		},
+		{
+			"tic": 22428,
+			"type": "chat",
+			"pid": 0,
+			"message": "TOU MANDANDO DEMO PARA"
+		},
+		{
+			"tic": 22452,
+			"type": "chat",
+			"pid": 0,
+			"message": "REU"
+		},
+		{
+			"tic": 22490,
+			"type": "chat",
+			"pid": 0,
+			"message": "SO +1MIN"
+		},
+		{
+			"tic": 22496,
+			"type": "chat",
+			"pid": 0,
+			"message": ""
+		},
+		{
+			"tic": 22523,
+			"type": "chat",
+			"pid": 1,
+			"message": "SIM"
+		},
+		{
+			"tic": 22595,
+			"type": "chat",
+			"pid": 1,
+			"message": "HAHA"
+		},
+		{
+			"tic": 22596,
+			"type": "chat",
+			"pid": 0,
+			"message": "E VAMOS HOLLY ASSIMN MESMO"
+		},
+		{
+			"tic": 22656,
+			"type": "chat",
+			"pid": 0,
+			"message": "SO 1 MIN"
+		},
+		{
+			"tic": 22746,
+			"type": "chat",
+			"pid": 1,
+			"message": "BLZ"
+		}
+	],
+	"Obituaries": []
+}

@@ -1,0 +1,95 @@
+{
+	"Id": "e9ca530411a80ffc15fcc3cbac48098cfec717c7b219a54d55536a4833601781",
+	"Name": "proDuke(v0.3) 2026.01.07 22h08m58s mansion-fixed TDM [BLUE{reu(0)ZECHIBATA(0)} vs RED{LARD(1)PaDer(3)}].dmo",
+	"Inputs": 8564,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 2,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 201884668,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 1,
+			"Color": 16,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 3,
+			"Winner": false
+		}
+	],
+	"Tics": 2141,
+	"StartDateTime": "2026-01-07 22:08:58",
+	"EndDateTime": "2026-01-07 22:10:20",
+	"Duration": "00:01:22",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 1944,
+			"type": "chat",
+			"pid": 0,
+			"message": "OUT SUX"
+		},
+		{
+			"tic": 1958,
+			"type": "chat",
+			"pid": 2,
+			"message": "Q MERDA"
+		},
+		{
+			"tic": 2038,
+			"type": "chat",
+			"pid": 0,
+			"message": "TEMO Q RESOLVE ESSA MERDA"
+		}
+	],
+	"Obituaries": []
+}

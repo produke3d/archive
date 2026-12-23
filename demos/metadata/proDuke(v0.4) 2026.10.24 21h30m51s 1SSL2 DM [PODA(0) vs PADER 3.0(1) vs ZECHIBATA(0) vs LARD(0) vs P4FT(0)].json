@@ -1,0 +1,120 @@
+{
+	"Id": "e647e79ddf83feb46ca2d94bda191c2898ff07b44bf43878c9d2521aef8b79ac",
+	"Name": "proDuke(v0.4) 2026.10.24 21h30m51s 1SSL2 DM [PODA(0) vs PADER 3.0(1) vs ZECHIBATA(0) vs LARD(0) vs P4FT(0)].dmo",
+	"Inputs": 1565,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "1SSL2",
+	"MapCRC": 3380941664,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PODA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PADER 3.0",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 3,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 4,
+			"Name": "P4FT",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 313,
+	"StartDateTime": "2026-10-24 21:30:51",
+	"EndDateTime": "2026-10-24 21:31:03",
+	"Duration": "00:00:12",
+	"Finished": false,
+	"Chat": [],
+	"Obituaries": [
+		{
+			"tic": 205,
+			"pid": 2,
+			"kid": 3,
+			"type": 5,
+			"frozen": 0,
+			"sect": 13,
+			"x": 1373,
+			"y": -5033,
+			"z": -25839
+		},
+		{
+			"tic": 205,
+			"pid": 3,
+			"kid": 3,
+			"type": 5,
+			"frozen": 0,
+			"sect": 13,
+			"x": 2048,
+			"y": -5038,
+			"z": -25673
+		},
+		{
+			"tic": 246,
+			"pid": 4,
+			"kid": 1,
+			"type": 4,
+			"frozen": 0,
+			"sect": 7,
+			"x": 4877,
+			"y": 4197,
+			"z": -24634
+		}
+	]
+}

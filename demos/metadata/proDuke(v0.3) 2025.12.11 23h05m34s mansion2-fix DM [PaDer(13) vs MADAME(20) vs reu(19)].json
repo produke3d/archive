@@ -1,0 +1,493 @@
+{
+	"Id": "e508f38f40cc81bc37e113a33fd7ffc79d6ffa917613ab0152a272d5c18f5e32",
+	"Name": "proDuke(v0.3) 2025.12.11 23h05m34s mansion2-fix DM [PaDer(13) vs MADAME(20) vs reu(19)].dmo",
+	"Inputs": 88812,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "MANSION2-FIX",
+	"MapCRC": 2858509641,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 1,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 5,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 13,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "Madameo",
+			"Type": 0,
+			"Team": 7,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 5,
+			"Color": 14,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 29604,
+	"StartDateTime": "2025-12-11 23:05:34",
+	"EndDateTime": "2025-12-11 23:24:32",
+	"Duration": "00:18:58",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 1487,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHÔ\u0005"
+		},
+		{
+			"tic": 1492,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHØ\u0005"
+		},
+		{
+			"tic": 1496,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHH\t"
+		},
+		{
+			"tic": 2376,
+			"type": "chat",
+			"pid": 2,
+			"message": "CUCUCUCUUCUC"
+		},
+		{
+			"tic": 2672,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHr\n"
+		},
+		{
+			"tic": 2674,
+			"type": "chat",
+			"pid": 3,
+			"message": "PQP"
+		},
+		{
+			"tic": 4983,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKKKKKKKKK"
+		},
+		{
+			"tic": 5027,
+			"type": "chat",
+			"pid": 2,
+			"message": "KRL"
+		},
+		{
+			"tic": 5066,
+			"type": "chat",
+			"pid": 3,
+			"message": "CARAIO"
+		},
+		{
+			"tic": 5082,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKKKK"
+		},
+		{
+			"tic": 5171,
+			"type": "chat",
+			"pid": 3,
+			"message": "CRESCEU MO FAST"
+		},
+		{
+			"tic": 7448,
+			"type": "chat",
+			"pid": 1,
+			"message": "PUTZ"
+		},
+		{
+			"tic": 7556,
+			"type": "chat",
+			"pid": 1,
+			"message": "4 LIFE"
+		},
+		{
+			"tic": 8764,
+			"type": "chat",
+			"pid": 3,
+			"message": "\\JKKKKKKK"
+		},
+		{
+			"tic": 8808,
+			"type": "chat",
+			"pid": 3,
+			"message": "KKKKKKK"
+		},
+		{
+			"tic": 8848,
+			"type": "chat",
+			"pid": 1,
+			"message": "CRASH NA AGUA"
+		},
+		{
+			"tic": 8850,
+			"type": "chat",
+			"pid": 3,
+			"message": "KKKK"
+		},
+		{
+			"tic": 8982,
+			"type": "chat",
+			"pid": 2,
+			"message": "Q MERDA"
+		},
+		{
+			"tic": 9037,
+			"type": "chat",
+			"pid": 3,
+			"message": "NAO EH"
+		},
+		{
+			"tic": 9083,
+			"type": "chat",
+			"pid": 3,
+			"message": "EH NO CANTO"
+		},
+		{
+			"tic": 9094,
+			"type": "chat",
+			"pid": 2,
+			"message": "EU ACHEI Q TINHA ARRUMADO TODO"
+		},
+		{
+			"tic": 9116,
+			"type": "chat",
+			"pid": 3,
+			"message": "VIU"
+		},
+		{
+			"tic": 9341,
+			"type": "chat",
+			"pid": 1,
+			"message": "VIXE NEM SABIA DISSO"
+		},
+		{
+			"tic": 9353,
+			"type": "chat",
+			"pid": 3,
+			"message": "EH NO CANTO DA BANEHIRA"
+		},
+		{
+			"tic": 9783,
+			"type": "chat",
+			"pid": 2,
+			"message": "VO REVISAR TODAS AS AGUAS"
+		},
+		{
+			"tic": 9907,
+			"type": "chat",
+			"pid": 2,
+			"message": "E LANCAR OUTRO FIX"
+		},
+		{
+			"tic": 9949,
+			"type": "chat",
+			"pid": 2,
+			"message": "DESSA PORRA"
+		},
+		{
+			"tic": 9974,
+			"type": "chat",
+			"pid": 3,
+			"message": "EH OUTRA COISA"
+		},
+		{
+			"tic": 10046,
+			"type": "chat",
+			"pid": 3,
+			"message": "A AGUA TA CERTA"
+		},
+		{
+			"tic": 10268,
+			"type": "chat",
+			"pid": 2,
+			"message": "PUTZ"
+		},
+		{
+			"tic": 10464,
+			"type": "chat",
+			"pid": 3,
+			"message": "VEM AQ NA BANEHRA RET"
+		},
+		{
+			"tic": 10493,
+			"type": "chat",
+			"pid": 3,
+			"message": "RED"
+		},
+		{
+			"tic": 10808,
+			"type": "chat",
+			"pid": 2,
+			"message": "AAA"
+		},
+		{
+			"tic": 10884,
+			"type": "chat",
+			"pid": 2,
+			"message": "AI N TEM JEITO"
+		},
+		{
+			"tic": 10990,
+			"type": "chat",
+			"pid": 3,
+			"message": "SIM"
+		},
+		{
+			"tic": 11026,
+			"type": "chat",
+			"pid": 3,
+			"message": "BOM, GO"
+		},
+		{
+			"tic": 11086,
+			"type": "chat",
+			"pid": 2,
+			"message": "VOU TER Q RANCAR ESSE DEGRAU"
+		},
+		{
+			"tic": 11998,
+			"type": "chat",
+			"pid": 3,
+			"message": "CARAI"
+		},
+		{
+			"tic": 12066,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 12496,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH\u00055"
+		},
+		{
+			"tic": 13573,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH\n5"
+		},
+		{
+			"tic": 13578,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHCK"
+		},
+		{
+			"tic": 19267,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 19432,
+			"type": "chat",
+			"pid": 1,
+			"message": "[PUTYZ TO FEIO ESSA"
+		},
+		{
+			"tic": 19632,
+			"type": "chat",
+			"pid": 2,
+			"message": "GARGANTEADOOOOOOOOR"
+		},
+		{
+			"tic": 19983,
+			"type": "chat",
+			"pid": 1,
+			"message": "CUCUU"
+		},
+		{
+			"tic": 20351,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHO"
+		},
+		{
+			"tic": 20356,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHO"
+		},
+		{
+			"tic": 20361,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHO"
+		},
+		{
+			"tic": 20366,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH®O"
+		},
+		{
+			"tic": 20398,
+			"type": "macro",
+			"pid": 1,
+			"message": "SE LASCOUUUUU KKKKKKKK"
+		},
+		{
+			"tic": 20403,
+			"type": "macro",
+			"pid": 1,
+			"message": "SE LASCOUUUUU KKKKKKKK"
+		},
+		{
+			"tic": 20409,
+			"type": "macro",
+			"pid": 1,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 20415,
+			"type": "macro",
+			"pid": 1,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 20419,
+			"type": "macro",
+			"pid": 1,
+			"message": "PATOOOOOOOOOOOO!!!!!!!!!!!!!!"
+		},
+		{
+			"tic": 22781,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH\u0003Y"
+		},
+		{
+			"tic": 22787,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHeh"
+		},
+		{
+			"tic": 26725,
+			"type": "chat",
+			"pid": 3,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 28417,
+			"type": "chat",
+			"pid": 2,
+			"message": "GG"
+		},
+		{
+			"tic": 28455,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 28509,
+			"type": "chat",
+			"pid": 1,
+			"message": "CAGADA"
+		},
+		{
+			"tic": 28535,
+			"type": "chat",
+			"pid": 3,
+			"message": "KKK FODA"
+		},
+		{
+			"tic": 28568,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKK"
+		},
+		{
+			"tic": 28639,
+			"type": "chat",
+			"pid": 1,
+			"message": ""
+		},
+		{
+			"tic": 28723,
+			"type": "chat",
+			"pid": 2,
+			"message": "FRIAMENTO CALCULADO PADER"
+		},
+		{
+			"tic": 28862,
+			"type": "chat",
+			"pid": 1,
+			"message": "HOLLY OU CHEGA?"
+		},
+		{
+			"tic": 29182,
+			"type": "chat",
+			"pid": 1,
+			"message": "?"
+		},
+		{
+			"tic": 29212,
+			"type": "chat",
+			"pid": 2,
+			"message": "SOH PADER ESCOLHE MAPA"
+		},
+		{
+			"tic": 29303,
+			"type": "chat",
+			"pid": 3,
+			"message": "BORA IOD2"
+		},
+		{
+			"tic": 29338,
+			"type": "chat",
+			"pid": 1,
+			"message": "SIM SO EU"
+		},
+		{
+			"tic": 29373,
+			"type": "chat",
+			"pid": 1,
+			"message": ""
+		}
+	],
+	"Obituaries": []
+}

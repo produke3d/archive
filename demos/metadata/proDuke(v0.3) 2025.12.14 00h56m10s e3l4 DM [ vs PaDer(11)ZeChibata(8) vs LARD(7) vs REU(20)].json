@@ -1,0 +1,125 @@
+{
+	"Id": "fb5040fc65d96b4338b5a4d40905b11f8d1b61b7acbed929360c3d98296b181a",
+	"Name": "proDuke(v0.3) 2025.12.14 00h56m10s e3l4 DM [ vs PaDer(11)ZeChibata(8) vs LARD(7) vs REU(20)].dmo",
+	"Inputs": 72277,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 2,
+	"Level": 3,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 84795113,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 4,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 11,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 5,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 8,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 4,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 7,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 4,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		}
+	],
+	"Tics": 18157,
+	"StartDateTime": "2025-12-14 00:56:10",
+	"EndDateTime": "2025-12-14 01:07:48",
+	"Duration": "00:11:38",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 7886,
+			"type": "chat",
+			"pid": 3,
+			"message": "CARAI"
+		},
+		{
+			"tic": 17242,
+			"type": "chat",
+			"pid": 2,
+			"message": "51"
+		},
+		{
+			"tic": 17298,
+			"type": "chat",
+			"pid": 1,
+			"message": "DUPLA HOLLY , DRAIL OU 51"
+		},
+		{
+			"tic": 17843,
+			"type": "chat",
+			"pid": 3,
+			"message": "Q TAL U M2X2"
+		},
+		{
+			"tic": 17895,
+			"type": "chat",
+			"pid": 3,
+			"message": "E UE ZE"
+		},
+		{
+			"tic": 17959,
+			"type": "chat",
+			"pid": 3,
+			"message": "EU E ZE"
+		},
+		{
+			"tic": 17985,
+			"type": "chat",
+			"pid": 2,
+			"message": "OK"
+		},
+		{
+			"tic": 18063,
+			"type": "chat",
+			"pid": 1,
+			"message": "OK"
+		}
+	],
+	"Obituaries": []
+}

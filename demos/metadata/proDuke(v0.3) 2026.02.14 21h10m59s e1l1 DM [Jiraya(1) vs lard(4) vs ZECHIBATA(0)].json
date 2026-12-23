@@ -1,0 +1,85 @@
+{
+	"Id": "87f48bba5a4f4cc8687b642c90506dccdbae3327605ebc16f6751cb45b447c3a",
+	"Name": "proDuke(v0.3) 2026.02.14 21h10m59s e1l1 DM [Jiraya(1) vs lard(4) vs ZECHIBATA(0)].dmo",
+	"Inputs": 18454,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 58364,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "Jiraya",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "lard",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 4,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 6171,
+	"StartDateTime": "2026-02-14 21:10:59",
+	"EndDateTime": "2026-02-14 21:14:56",
+	"Duration": "00:03:57",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 49,
+			"type": "chat",
+			"pid": 2,
+			"message": "AE"
+		},
+		{
+			"tic": 608,
+			"type": "chat",
+			"pid": 2,
+			"message": "TILES PRA QUE KK"
+		},
+		{
+			"tic": 6047,
+			"type": "chat",
+			"pid": 2,
+			"message": "PADER"
+		}
+	],
+	"Obituaries": []
+}

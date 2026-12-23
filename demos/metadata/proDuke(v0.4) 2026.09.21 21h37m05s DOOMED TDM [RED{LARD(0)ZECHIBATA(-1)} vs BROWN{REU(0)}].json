@@ -1,0 +1,139 @@
+{
+	"Id": "5bece30a56101c8e2035c5f0eca65bd8faa38d7b3a1bea617e65169f22d2dc60",
+	"Name": "proDuke(v0.4) 2026.09.21 21h37m05s DOOMED TDM [RED{LARD(0)ZECHIBATA(-1)} vs BROWN{REU(0)}].dmo",
+	"Inputs": 5404,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 2,
+	"Map": "DOOMED",
+	"MapCRC": 391645401,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 4,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": -1,
+			"Winner": false
+		}
+	],
+	"Tics": 1814,
+	"StartDateTime": "2026-09-21 21:37:05",
+	"EndDateTime": "2026-09-21 21:38:14",
+	"Duration": "00:01:09",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 142,
+			"type": "chat",
+			"pid": 1,
+			"message": "ZE TA SEM"
+		},
+		{
+			"tic": 228,
+			"type": "chat",
+			"pid": 2,
+			"message": "DEIXA EU POR"
+		},
+		{
+			"tic": 254,
+			"type": "chat",
+			"pid": 2,
+			"message": "PERA"
+		},
+		{
+			"tic": 511,
+			"type": "chat",
+			"pid": 1,
+			"message": "EITA"
+		},
+		{
+			"tic": 555,
+			"type": "chat",
+			"pid": 1,
+			"message": "TA ERRADO"
+		},
+		{
+			"tic": 623,
+			"type": "chat",
+			"pid": 1,
+			"message": "N EH ESSE N"
+		},
+		{
+			"tic": 822,
+			"type": "chat",
+			"pid": 0,
+			"message": "ESSE EH O M AP 1"
+		},
+		{
+			"tic": 884,
+			"type": "chat",
+			"pid": 0,
+			"message": "E1M1 DO DOOM 1"
+		},
+		{
+			"tic": 1005,
+			"type": "chat",
+			"pid": 2,
+			"message": "PERA AI"
+		},
+		{
+			"tic": 1754,
+			"type": "chat",
+			"pid": 1,
+			"message": "GO NN"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 1298,
+			"pid": 2,
+			"kid": 2,
+			"type": 41,
+			"frozen": 0,
+			"sect": 81,
+			"x": 9105,
+			"y": 23699,
+			"z": -33024
+		}
+	]
+}

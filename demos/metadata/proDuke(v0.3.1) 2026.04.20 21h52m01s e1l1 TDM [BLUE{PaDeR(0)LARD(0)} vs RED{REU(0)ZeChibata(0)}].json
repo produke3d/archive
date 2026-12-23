@@ -1,0 +1,89 @@
+{
+	"Id": "ab6d57a131caef73927e1d12a312db5367de7c9a5cc0e36f1043af2c6a195a74",
+	"Name": "proDuke(v0.3.1) 2026.04.20 21h52m01s e1l1 TDM [BLUE{PaDeR(0)LARD(0)} vs RED{REU(0)ZeChibata(0)}].dmo",
+	"Inputs": 1380,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 2,
+	"Mode": 2,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 203981820,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 345,
+	"StartDateTime": "2026-04-20 21:52:01",
+	"EndDateTime": "2026-04-20 21:52:14",
+	"Duration": "00:00:13",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 76,
+			"type": "chat",
+			"pid": 2,
+			"message": "EITA AGORA O PAU COME"
+		},
+		{
+			"tic": 208,
+			"type": "chat",
+			"pid": 3,
+			"message": "BOTA MANAION"
+		}
+	],
+	"Obituaries": []
+}

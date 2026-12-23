@@ -1,0 +1,113 @@
+{
+	"Id": "a7ceb4b42b319aae439ef3e3c0ce007a9c67cd854ece28ff7379711b399bb269",
+	"Name": "proDuke(v0.3) 2026.02.05 22h45m21s e1l1 DM [lard(0) vs PaDer(0) vs reu(0) vs ZECHIBATA(0)].dmo",
+	"Inputs": 2239,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "lard",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 4,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 566,
+	"StartDateTime": "2026-02-05 22:45:21",
+	"EndDateTime": "2026-02-05 22:45:42",
+	"Duration": "00:00:21",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 79,
+			"type": "chat",
+			"pid": 2,
+			"message": "VM TDM ENTAO"
+		},
+		{
+			"tic": 124,
+			"type": "chat",
+			"pid": 3,
+			"message": "PODE SER TDM"
+		},
+		{
+			"tic": 130,
+			"type": "chat",
+			"pid": 1,
+			"message": "TA MUITO FRESCURA FFA"
+		},
+		{
+			"tic": 149,
+			"type": "chat",
+			"pid": 1,
+			"message": ""
+		},
+		{
+			"tic": 465,
+			"type": "chat",
+			"pid": 2,
+			"message": "GOP TDM"
+		},
+		{
+			"tic": 511,
+			"type": "chat",
+			"pid": 2,
+			"message": "GO NN"
+		}
+	],
+	"Obituaries": []
+}

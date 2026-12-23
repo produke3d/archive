@@ -1,0 +1,295 @@
+{
+	"Id": "ecc3e88b189eab0788618766771dc1d3fa8676edc33c7375b2d809ad757559b9",
+	"Name": "proDuke(v0.3) 2026.02.08 01h51m14s ledgesc0 TDM [RED{superlula(6)ZECHIBATA(-8)}].dmo",
+	"Inputs": 92189,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 2,
+	"Map": "LEDGESC0",
+	"MapCRC": 2869622246,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 208200700,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "superlula",
+			"Type": 0,
+			"Team": 2,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 6,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": -8,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "lard",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 30784,
+	"StartDateTime": "2026-02-08 01:51:14",
+	"EndDateTime": "2026-02-08 02:10:58",
+	"Duration": "00:19:44",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 1201,
+			"type": "chat",
+			"pid": 2,
+			"message": "NICE"
+		},
+		{
+			"tic": 1217,
+			"type": "macro",
+			"pid": 2,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 3897,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKK POQP"
+		},
+		{
+			"tic": 7003,
+			"type": "macro",
+			"pid": 2,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 7008,
+			"type": "macro",
+			"pid": 2,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 7013,
+			"type": "macro",
+			"pid": 2,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 7017,
+			"type": "macro",
+			"pid": 2,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 7021,
+			"type": "macro",
+			"pid": 2,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 7460,
+			"type": "chat",
+			"pid": 0,
+			"message": "ESSE MAPA ALEJA A MENTE"
+		},
+		{
+			"tic": 7528,
+			"type": "chat",
+			"pid": 2,
+			"message": "EU ROX"
+		},
+		{
+			"tic": 7755,
+			"type": "chat",
+			"pid": 0,
+			"message": "VO FICAR MORTO"
+		},
+		{
+			"tic": 7956,
+			"type": "chat",
+			"pid": 2,
+			"message": "VO FICA TBM "
+		},
+		{
+			"tic": 8006,
+			"type": "chat",
+			"pid": 0,
+			"message": "VAI LA ZE"
+		},
+		{
+			"tic": 8100,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH TATICA NOSSA"
+		},
+		{
+			"tic": 8463,
+			"type": "chat",
+			"pid": 2,
+			"message": "TO NO SECRET"
+		},
+		{
+			"tic": 8503,
+			"type": "chat",
+			"pid": 2,
+			"message": "DO MAPA"
+		},
+		{
+			"tic": 9960,
+			"type": "chat",
+			"pid": 0,
+			"message": "AQUI SO ROLA COM FORCE RESPAWN"
+		},
+		{
+			"tic": 10044,
+			"type": "chat",
+			"pid": 2,
+			"message": "LARD WINZ"
+		},
+		{
+			"tic": 10236,
+			"type": "chat",
+			"pid": 0,
+			"message": "SE ZE FICAR MORTO EU GANHO HEI"
+		},
+		{
+			"tic": 10273,
+			"type": "chat",
+			"pid": 0,
+			"message": ";)"
+		},
+		{
+			"tic": 10344,
+			"type": "chat",
+			"pid": 0,
+			"message": "JA TE PROVEI ISSO"
+		},
+		{
+			"tic": 10379,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKK"
+		},
+		{
+			"tic": 10709,
+			"type": "chat",
+			"pid": 2,
+			"message": "CLAUDIO SUX"
+		},
+		{
+			"tic": 10923,
+			"type": "chat",
+			"pid": 0,
+			"message": "CLAUDIO THE DUKE KING"
+		},
+		{
+			"tic": 11351,
+			"type": "chat",
+			"pid": 0,
+			"message": "VOLTEI VEM LARD"
+		},
+		{
+			"tic": 11435,
+			"type": "chat",
+			"pid": 0,
+			"message": "ZE CAMPERA"
+		},
+		{
+			"tic": 15678,
+			"type": "chat",
+			"pid": 0,
+			"message": "DESSA VEZ NAO VAI ROLAR"
+		},
+		{
+			"tic": 15731,
+			"type": "chat",
+			"pid": 0,
+			"message": ":)"
+		},
+		{
+			"tic": 15875,
+			"type": "chat",
+			"pid": 2,
+			"message": "EU MEGA ROX"
+		},
+		{
+			"tic": 15914,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAPA SUGA MENTE"
+		},
+		{
+			"tic": 16057,
+			"type": "chat",
+			"pid": 0,
+			"message": "VC FULL PATOX"
+		},
+		{
+			"tic": 20074,
+			"type": "chat",
+			"pid": 0,
+			"message": "BOERA AREA51?"
+		},
+		{
+			"tic": 30198,
+			"type": "chat",
+			"pid": 2,
+			"message": "EU ROX"
+		},
+		{
+			"tic": 30213,
+			"type": "chat",
+			"pid": 0,
+			"message": "PORTSUX"
+		},
+		{
+			"tic": 30343,
+			"type": "chat",
+			"pid": 0,
+			"message": "EU ROX"
+		},
+		{
+			"tic": 30397,
+			"type": "chat",
+			"pid": 1,
+			"message": "PODEMOS IR AGORA"
+		},
+		{
+			"tic": 30482,
+			"type": "chat",
+			"pid": 1,
+			"message": "NUM MAPA Q PRESTE?"
+		},
+		{
+			"tic": 30537,
+			"type": "chat",
+			"pid": 0,
+			"message": "POE AE"
+		}
+	],
+	"Obituaries": []
+}

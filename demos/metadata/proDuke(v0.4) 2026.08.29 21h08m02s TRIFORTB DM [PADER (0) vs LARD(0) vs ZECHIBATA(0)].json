@@ -1,0 +1,73 @@
+{
+	"Id": "490e9fcf396c796a6eded4df8000289d427851afb7c911ef57c98280a6c8f1d4",
+	"Name": "proDuke(v0.4) 2026.08.29 21h08m02s TRIFORTB DM [PADER (0) vs LARD(0) vs ZECHIBATA(0)].dmo",
+	"Inputs": 705,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "TRIFORTB",
+	"MapCRC": 69732546,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PADER ",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 235,
+	"StartDateTime": "2026-08-29 21:08:02",
+	"EndDateTime": "2026-08-29 21:08:11",
+	"Duration": "00:00:09",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 225,
+			"type": "chat",
+			"pid": 2,
+			"message": "POE RICOCHET ENTAO"
+		}
+	],
+	"Obituaries": []
+}

@@ -1,0 +1,295 @@
+{
+	"Id": "e8112d43025aa34c4ba0bf7846dfc7046dacf3e20029689d54f94b841bec00cb",
+	"Name": "proDuke(v0.3) 2026.03.04 22h02m39s e4l2 DM [REU(20) vs lard(13) vs ^_UnDeR_^(4)].dmo",
+	"Inputs": 86164,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 3,
+	"Level": 1,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2286715019,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 10544124,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 1,
+			"Name": "lard",
+			"Type": 0,
+			"Team": 3,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 13,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "^|UnDeR|^",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 28764,
+	"StartDateTime": "2026-03-04 22:02:39",
+	"EndDateTime": "2026-03-04 22:21:05",
+	"Duration": "00:18:26",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 6864,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 6892,
+			"type": "chat",
+			"pid": 0,
+			"message": "SAFADO"
+		},
+		{
+			"tic": 6923,
+			"type": "macro",
+			"pid": 2,
+			"message": "Ha ha ha...Wasted!"
+		},
+		{
+			"tic": 6927,
+			"type": "macro",
+			"pid": 2,
+			"message": "Ha ha ha...Wasted!"
+		},
+		{
+			"tic": 6993,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 8284,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKKK"
+		},
+		{
+			"tic": 8317,
+			"type": "chat",
+			"pid": 0,
+			"message": "COMO"
+		},
+		{
+			"tic": 9105,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 9109,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 9114,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 9119,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 9123,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 9128,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 9132,
+			"type": "macro",
+			"pid": 1,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 11158,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 11159,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 11187,
+			"type": "chat",
+			"pid": 1,
+			"message": "SABIA"
+		},
+		{
+			"tic": 11241,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKK"
+		},
+		{
+			"tic": 14898,
+			"type": "macro",
+			"pid": 2,
+			"message": "You suck!"
+		},
+		{
+			"tic": 14947,
+			"type": "macro",
+			"pid": 2,
+			"message": "Hmmm....Payback time."
+		},
+		{
+			"tic": 15033,
+			"type": "chat",
+			"pid": 0,
+			"message": "KLKKKKKK"
+		},
+		{
+			"tic": 19830,
+			"type": "chat",
+			"pid": 0,
+			"message": "\\KKKKKKKKK"
+		},
+		{
+			"tic": 19840,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKK"
+		},
+		{
+			"tic": 22083,
+			"type": "macro",
+			"pid": 2,
+			"message": "Hmmm....Payback time."
+		},
+		{
+			"tic": 22087,
+			"type": "macro",
+			"pid": 2,
+			"message": "Hmmm....Payback time."
+		},
+		{
+			"tic": 22343,
+			"type": "macro",
+			"pid": 2,
+			"message": "Hmmm....Payback time."
+		},
+		{
+			"tic": 22347,
+			"type": "macro",
+			"pid": 2,
+			"message": "Hmmm....Payback time."
+		},
+		{
+			"tic": 25509,
+			"type": "chat",
+			"pid": 0,
+			"message": "CARAI"
+		},
+		{
+			"tic": 25512,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKK"
+		},
+		{
+			"tic": 28137,
+			"type": "chat",
+			"pid": 2,
+			"message": "HAHAH\\"
+		},
+		{
+			"tic": 28234,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKKK"
+		},
+		{
+			"tic": 28276,
+			"type": "chat",
+			"pid": 1,
+			"message": "GGS"
+		},
+		{
+			"tic": 28322,
+			"type": "chat",
+			"pid": 2,
+			"message": "GALERA TO INDO NESSA"
+		},
+		{
+			"tic": 28459,
+			"type": "chat",
+			"pid": 1,
+			"message": "TBM"
+		},
+		{
+			"tic": 28459,
+			"type": "chat",
+			"pid": 0,
+			"message": "BLZ, VLW UNDER"
+		},
+		{
+			"tic": 28531,
+			"type": "chat",
+			"pid": 1,
+			"message": "FLWWWW"
+		},
+		{
+			"tic": 28583,
+			"type": "chat",
+			"pid": 2,
+			"message": "VALEU "
+		},
+		{
+			"tic": 28591,
+			"type": "chat",
+			"pid": 0,
+			"message": "FLWWEWW"
+		}
+	],
+	"Obituaries": []
+}

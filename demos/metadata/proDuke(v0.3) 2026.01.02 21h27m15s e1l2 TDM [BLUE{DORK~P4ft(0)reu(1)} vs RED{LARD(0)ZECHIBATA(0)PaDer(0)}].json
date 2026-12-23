@@ -1,0 +1,153 @@
+{
+	"Id": "0d73b63fa8aa1b4f0f6435b0380c51311db6498f7cd0e4f05f1784f98a0420bf",
+	"Name": "proDuke(v0.3) 2026.01.02 21h27m15s e1l2 TDM [BLUE{DORK~P4ft(0)reu(1)} vs RED{LARD(0)ZECHIBATA(0)PaDer(0)}].dmo",
+	"Inputs": 6090,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 1,
+	"Skill": 0,
+	"Mode": 2,
+	"Map": null,
+	"MapCRC": 2725301659,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 201909244,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "DORK~P4ft",
+			"Type": 0,
+			"Team": 1,
+			"Color": 3,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 4,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 1218,
+	"StartDateTime": "2026-01-02 21:27:15",
+	"EndDateTime": "2026-01-02 21:28:01",
+	"Duration": "00:00:46",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 69,
+			"type": "chat",
+			"pid": 1,
+			"message": "RED IS GOOD"
+		},
+		{
+			"tic": 562,
+			"type": "chat",
+			"pid": 2,
+			"message": "NO OUTLINES"
+		},
+		{
+			"tic": 747,
+			"type": "chat",
+			"pid": 0,
+			"message": "YEAH"
+		},
+		{
+			"tic": 827,
+			"type": "chat",
+			"pid": 0,
+			"message": "FUICK"
+		},
+		{
+			"tic": 865,
+			"type": "team",
+			"pid": 3,
+			"message": "MAS Q MERDA"
+		},
+		{
+			"tic": 909,
+			"type": "chat",
+			"pid": 4,
+			"message": ""
+		},
+		{
+			"tic": 914,
+			"type": "chat",
+			"pid": 0,
+			"message": "PQP"
+		},
+		{
+			"tic": 1029,
+			"type": "chat",
+			"pid": 1,
+			"message": "OUTS WITH 5 PEOPLE?"
+		},
+		{
+			"tic": 1114,
+			"type": "chat",
+			"pid": 3,
+			"message": "SUXXX"
+		},
+		{
+			"tic": 1124,
+			"type": "chat",
+			"pid": 1,
+			"message": "RESET"
+		},
+		{
+			"tic": 1205,
+			"type": "chat",
+			"pid": 2,
+			"message": "RESET"
+		}
+	],
+	"Obituaries": []
+}

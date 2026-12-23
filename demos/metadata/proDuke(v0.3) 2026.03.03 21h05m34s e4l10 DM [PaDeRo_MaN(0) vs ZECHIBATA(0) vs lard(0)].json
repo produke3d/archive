@@ -1,0 +1,66 @@
+{
+	"Id": "d938c38cd490a712f663a40b1fd34d9325c33792499765ec413c79f65c0778be",
+	"Name": "proDuke(v0.3) 2026.03.03 21h05m34s e4l10 DM [PaDeRo_MaN(0) vs ZECHIBATA(0) vs lard(0)].dmo",
+	"Inputs": 207,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 3,
+	"Level": 9,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2317507015,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 10544124,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PaDeRo_MaN",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "lard",
+			"Type": 0,
+			"Team": 3,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 69,
+	"StartDateTime": "2026-03-03 21:05:34",
+	"EndDateTime": "2026-03-03 21:05:36",
+	"Duration": "00:00:02",
+	"Finished": false,
+	"Chat": [],
+	"Obituaries": []
+}

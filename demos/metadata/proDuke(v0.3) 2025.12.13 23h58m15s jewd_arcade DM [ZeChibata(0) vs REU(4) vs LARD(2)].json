@@ -1,0 +1,121 @@
+{
+	"Id": "de61d322aaff3e2f8ed9c428337e235d18ae0cf50d087abb88098601d0ab5bfd",
+	"Name": "proDuke(v0.3) 2025.12.13 23h58m15s jewd_arcade DM [ZeChibata(0) vs REU(4) vs LARD(2)].dmo",
+	"Inputs": 15681,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "JEWD_ARCADE",
+	"MapCRC": 2026434016,
+	"ScoreLimit": 10,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 4,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 4,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		}
+	],
+	"Tics": 5227,
+	"StartDateTime": "2025-12-13 23:58:15",
+	"EndDateTime": "2025-12-14 00:01:36",
+	"Duration": "00:03:21",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 2514,
+			"type": "chat",
+			"pid": 2,
+			"message": "MEIO KARNAGE ESSE MAPA"
+		},
+		{
+			"tic": 5040,
+			"type": "chat",
+			"pid": 2,
+			"message": "ACABANDO ESAS VOU JANTAR"
+		},
+		{
+			"tic": 5081,
+			"type": "chat",
+			"pid": 2,
+			"message": "DAI VOLTO"
+		},
+		{
+			"tic": 5210,
+			"type": "chat",
+			"pid": 1,
+			"message": "BLW"
+		},
+		{
+			"tic": 5227,
+			"type": "chat",
+			"pid": 1,
+			"message": "BLKZ"
+		},
+		{
+			"tic": 5227,
+			"type": "chat",
+			"pid": 1,
+			"message": "EITA"
+		},
+		{
+			"tic": 5227,
+			"type": "chat",
+			"pid": 0,
+			"message": "OU AQUI AINDA"
+		},
+		{
+			"tic": 5227,
+			"type": "chat",
+			"pid": 1,
+			"message": "TESTE"
+		},
+		{
+			"tic": 5227,
+			"type": "chat",
+			"pid": 1,
+			"message": "SUX"
+		}
+	],
+	"Obituaries": []
+}

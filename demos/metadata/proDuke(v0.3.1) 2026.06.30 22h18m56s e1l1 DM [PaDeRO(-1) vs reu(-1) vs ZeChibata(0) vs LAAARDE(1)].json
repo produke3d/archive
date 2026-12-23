@@ -1,0 +1,149 @@
+{
+	"Id": "63bf4297e94cd964bc3c80bec4c517f714cc2d1c3a3af92427f0c4954af2c616",
+	"Name": "proDuke(v0.3.1) 2026.06.30 22h18m56s e1l1 DM [PaDeRO(-1) vs reu(-1) vs ZeChibata(0) vs LAAARDE(1)].dmo",
+	"Inputs": 8380,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 0,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PaDeROo",
+			"Type": 0,
+			"Team": 4,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": -1,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 3,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "LAAARDE",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		}
+	],
+	"Tics": 2095,
+	"StartDateTime": "2026-06-30 22:18:56",
+	"EndDateTime": "2026-06-30 22:20:16",
+	"Duration": "00:01:20",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 970,
+			"type": "chat",
+			"pid": 0,
+			"message": "DA ONDE VEIOP SAFADO"
+		},
+		{
+			"tic": 1117,
+			"type": "chat",
+			"pid": 1,
+			"message": "FIZ DNCLIP"
+		},
+		{
+			"tic": 1472,
+			"type": "chat",
+			"pid": 0,
+			"message": "N DUVIDO"
+		},
+		{
+			"tic": 1599,
+			"type": "chat",
+			"pid": 2,
+			"message": "TA SEM KEUYS"
+		},
+		{
+			"tic": 1650,
+			"type": "chat",
+			"pid": 2,
+			"message": "KEYS"
+		},
+		{
+			"tic": 1736,
+			"type": "chat",
+			"pid": 2,
+			"message": "EH O PRODUKE.JSON"
+		},
+		{
+			"tic": 1805,
+			"type": "chat",
+			"pid": 2,
+			"message": "COM INVITEMS"
+		},
+		{
+			"tic": 1819,
+			"type": "chat",
+			"pid": 1,
+			"message": "NOSSA"
+		},
+		{
+			"tic": 1876,
+			"type": "chat",
+			"pid": 1,
+			"message": "Q BIARRO"
+		},
+		{
+			"tic": 1924,
+			"type": "chat",
+			"pid": 1,
+			"message": "BZIARO"
+		},
+		{
+			"tic": 2047,
+			"type": "chat",
+			"pid": 2,
+			"message": "ESTAH \"\""
+		},
+		{
+			"tic": 2087,
+			"type": "chat",
+			"pid": 2,
+			"message": "ASPAS"
+		}
+	],
+	"Obituaries": []
+}

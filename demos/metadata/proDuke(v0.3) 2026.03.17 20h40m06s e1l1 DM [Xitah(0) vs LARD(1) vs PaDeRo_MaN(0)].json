@@ -1,0 +1,271 @@
+{
+	"Id": "bd798c86d8ab649b4135b91de78386bd934f040250ffde3a252d8a38c503511c",
+	"Name": "proDuke(v0.3) 2026.03.17 20h40m06s e1l1 DM [Xitah(0) vs LARD(1) vs PaDeRo_MaN(0)].dmo",
+	"Inputs": 14133,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "Xitah",
+			"Type": 0,
+			"Team": 1,
+			"Color": 3,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "PaDeRo_MaN",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 4711,
+	"StartDateTime": "2026-03-17 20:40:06",
+	"EndDateTime": "2026-03-17 20:43:07",
+	"Duration": "00:03:01",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 145,
+			"type": "chat",
+			"pid": 1,
+			"message": "QUAL MAPA?"
+		},
+		{
+			"tic": 221,
+			"type": "chat",
+			"pid": 1,
+			"message": "NEM MUDEI"
+		},
+		{
+			"tic": 958,
+			"type": "chat",
+			"pid": 0,
+			"message": "QUER IR 2X1 EM VC PADEIRO?"
+		},
+		{
+			"tic": 1101,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKK"
+		},
+		{
+			"tic": 1290,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUNTER: PRODUKE.COM.BR"
+		},
+		{
+			"tic": 1304,
+			"type": "chat",
+			"pid": 0,
+			"message": "VC E O BONZAO DO DKE"
+		},
+		{
+			"tic": 1470,
+			"type": "chat",
+			"pid": 0,
+			"message": "BORA"
+		},
+		{
+			"tic": 1572,
+			"type": "chat",
+			"pid": 1,
+			"message": "NNN"
+		},
+		{
+			"tic": 1634,
+			"type": "chat",
+			"pid": 1,
+			"message": "GO NORMAL"
+		},
+		{
+			"tic": 1672,
+			"type": "chat",
+			"pid": 0,
+			"message": "SIM"
+		},
+		{
+			"tic": 1698,
+			"type": "chat",
+			"pid": 1,
+			"message": "DPS MUDAMOS"
+		},
+		{
+			"tic": 1706,
+			"type": "chat",
+			"pid": 2,
+			"message": "VC E O BONZAO ME GANHOU NA MAN"
+		},
+		{
+			"tic": 1722,
+			"type": "chat",
+			"pid": 2,
+			"message": ""
+		},
+		{
+			"tic": 1800,
+			"type": "chat",
+			"pid": 2,
+			"message": "MANSION"
+		},
+		{
+			"tic": 2034,
+			"type": "chat",
+			"pid": 0,
+			"message": "MANSION [E ,APA CUSTOM"
+		},
+		{
+			"tic": 2271,
+			"type": "chat",
+			"pid": 0,
+			"message": "HH E O MAPAP"
+		},
+		{
+			"tic": 2487,
+			"type": "chat",
+			"pid": 2,
+			"message": "MAS E DE LA Q VC TA GARGANTEAN"
+		},
+		{
+			"tic": 2589,
+			"type": "chat",
+			"pid": 2,
+			"message": "GARGANTEANDO"
+		},
+		{
+			"tic": 2695,
+			"type": "chat",
+			"pid": 1,
+			"message": "JOGAAAAR"
+		},
+		{
+			"tic": 2718,
+			"type": "chat",
+			"pid": 0,
+			"message": "NDA DECIDEM HH?"
+		},
+		{
+			"tic": 2869,
+			"type": "chat",
+			"pid": 0,
+			"message": "NUNCA FALEI NADA"
+		},
+		{
+			"tic": 2958,
+			"type": "chat",
+			"pid": 0,
+			"message": "VC Q FALOU"
+		},
+		{
+			"tic": 2988,
+			"type": "chat",
+			"pid": 2,
+			"message": "ACHEI Q JA TAVA VALENDO"
+		},
+		{
+			"tic": 3060,
+			"type": "chat",
+			"pid": 0,
+			"message": "DE RESLTIADO"
+		},
+		{
+			"tic": 3445,
+			"type": "chat",
+			"pid": 0,
+			"message": "VC QUE FALOU DE RESULTADO"
+		},
+		{
+			"tic": 3508,
+			"type": "chat",
+			"pid": 0,
+			"message": ""
+		},
+		{
+			"tic": 3598,
+			"type": "chat",
+			"pid": 0,
+			"message": "COM DESCULPA"
+		},
+		{
+			"tic": 3924,
+			"type": "chat",
+			"pid": 2,
+			"message": "COMECA AI DECIDEM"
+		},
+		{
+			"tic": 4142,
+			"type": "chat",
+			"pid": 1,
+			"message": "VAO FICAR PAPAGAIAGEM?"
+		},
+		{
+			"tic": 4212,
+			"type": "chat",
+			"pid": 1,
+			"message": "OU VAO JOGAR?"
+		},
+		{
+			"tic": 4317,
+			"type": "chat",
+			"pid": 2,
+			"message": "SIM ELE N PARA "
+		},
+		{
+			"tic": 4433,
+			"type": "chat",
+			"pid": 2,
+			"message": "VAMOS JOGA OU N"
+		},
+		{
+			"tic": 4580,
+			"type": "chat",
+			"pid": 0,
+			"message": "PAREI"
+		},
+		{
+			"tic": 4624,
+			"type": "chat",
+			"pid": 2,
+			"message": "O XITA ESTA AI"
+		}
+	],
+	"Obituaries": []
+}

@@ -1,0 +1,139 @@
+{
+	"Id": "8e9d6f16c840e1316c721ce55b136d66c3ac1c14fdf7deaf88905a53ed785df4",
+	"Name": "proDuke(v0.3.1) 2026.05.30 22h01m21s HFIOD2 DM [Jiraya(9) vs LARD(20) vs ZECHIBATA(10)].dmo",
+	"Inputs": 31650,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "HFIOD2",
+	"MapCRC": 3450001864,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "Jirayaaya",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 3,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 10,
+			"Winner": false
+		}
+	],
+	"Tics": 10550,
+	"StartDateTime": "2026-05-30 22:01:21",
+	"EndDateTime": "2026-05-30 22:08:06",
+	"Duration": "00:06:45",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 286,
+			"type": "chat",
+			"pid": 1,
+			"message": "XO AGITAR LA NO GRUPO"
+		},
+		{
+			"tic": 386,
+			"type": "chat",
+			"pid": 2,
+			"message": "OK"
+		},
+		{
+			"tic": 3550,
+			"type": "chat",
+			"pid": 0,
+			"message": "ESMAGUEI PEQUENO"
+		},
+		{
+			"tic": 3581,
+			"type": "chat",
+			"pid": 0,
+			"message": "KK"
+		},
+		{
+			"tic": 3691,
+			"type": "chat",
+			"pid": 1,
+			"message": "NOSSA"
+		},
+		{
+			"tic": 3728,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKK"
+		},
+		{
+			"tic": 4059,
+			"type": "chat",
+			"pid": 2,
+			"message": "O PEQUEN POLEGAR"
+		},
+		{
+			"tic": 8890,
+			"type": "chat",
+			"pid": 1,
+			"message": "DROGA KKKKKK"
+		},
+		{
+			"tic": 8988,
+			"type": "chat",
+			"pid": 2,
+			"message": "NA AGUA KK"
+		},
+		{
+			"tic": 10464,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKK"
+		},
+		{
+			"tic": 10499,
+			"type": "chat",
+			"pid": 0,
+			"message": "GG"
+		},
+		{
+			"tic": 10505,
+			"type": "chat",
+			"pid": 1,
+			"message": "GG"
+		}
+	],
+	"Obituaries": []
+}

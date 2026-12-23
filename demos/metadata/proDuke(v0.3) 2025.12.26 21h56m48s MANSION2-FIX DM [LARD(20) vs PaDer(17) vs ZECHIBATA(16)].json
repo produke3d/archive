@@ -1,0 +1,925 @@
+{
+	"Id": "a408f0a7c17be8c35bb96ede45b15cb33f2954c023489a5db3b55a65d03e8f0e",
+	"Name": "proDuke(v0.3) 2025.12.26 21h56m48s MANSION2-FIX DM [LARD(20) vs PaDer(17) vs ZECHIBATA(16)].dmo",
+	"Inputs": 129691,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "MANSION2-FIX",
+	"MapCRC": 2858509641,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 1,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 17,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 16,
+			"Winner": false
+		}
+	],
+	"Tics": 43231,
+	"StartDateTime": "2025-12-26 21:56:48",
+	"EndDateTime": "2025-12-26 22:24:30",
+	"Duration": "00:27:42",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 109,
+			"type": "chat",
+			"pid": 0,
+			"message": "JOGANDO IGUAL HAULER"
+		},
+		{
+			"tic": 272,
+			"type": "chat",
+			"pid": 2,
+			"message": "EU TENHO"
+		},
+		{
+			"tic": 362,
+			"type": "chat",
+			"pid": 0,
+			"message": "PESADELO DO PADER"
+		},
+		{
+			"tic": 453,
+			"type": "chat",
+			"pid": 2,
+			"message": "Q ME ADAPTAR COM VOCS"
+		},
+		{
+			"tic": 1855,
+			"type": "chat",
+			"pid": 0,
+			"message": "HMMM"
+		},
+		{
+			"tic": 1906,
+			"type": "chat",
+			"pid": 0,
+			"message": "SEM OUT"
+		},
+		{
+			"tic": 1942,
+			"type": "chat",
+			"pid": 0,
+			"message": "ATE AGORA"
+		},
+		{
+			"tic": 1965,
+			"type": "chat",
+			"pid": 0,
+			"message": "ROX"
+		},
+		{
+			"tic": 2224,
+			"type": "chat",
+			"pid": 2,
+			"message": "SIM MEIO ALEATORY"
+		},
+		{
+			"tic": 2339,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH"
+		},
+		{
+			"tic": 3300,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHê\f"
+		},
+		{
+			"tic": 3306,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHð\f"
+		},
+		{
+			"tic": 3312,
+			"type": "macro",
+			"pid": 2,
+			"message": "HUNTER: Como ousa?"
+		},
+		{
+			"tic": 4103,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH\r\u0010"
+		},
+		{
+			"tic": 4109,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH¼\u0014"
+		},
+		{
+			"tic": 5308,
+			"type": "chat",
+			"pid": 1,
+			"message": "PUTA MERDA"
+		},
+		{
+			"tic": 5510,
+			"type": "chat",
+			"pid": 1,
+			"message": "LARD"
+		},
+		{
+			"tic": 5513,
+			"type": "chat",
+			"pid": 0,
+			"message": "Q HOUVE"
+		},
+		{
+			"tic": 5703,
+			"type": "chat",
+			"pid": 1,
+			"message": "VIU N SEI SE EU"
+		},
+		{
+			"tic": 5776,
+			"type": "chat",
+			"pid": 1,
+			"message": "TINHA 1"
+		},
+		{
+			"tic": 5924,
+			"type": "chat",
+			"pid": 1,
+			"message": "MAS N FIQUEI NEGATIVO"
+		},
+		{
+			"tic": 6113,
+			"type": "chat",
+			"pid": 2,
+			"message": "VC TINHA 1"
+		},
+		{
+			"tic": 6189,
+			"type": "chat",
+			"pid": 0,
+			"message": "CONFERE NA DMO DEPOIS"
+		},
+		{
+			"tic": 6209,
+			"type": "chat",
+			"pid": 2,
+			"message": "VCS SE MATARAM"
+		},
+		{
+			"tic": 6250,
+			"type": "chat",
+			"pid": 2,
+			"message": "ISSO"
+		},
+		{
+			"tic": 6296,
+			"type": "chat",
+			"pid": 0,
+			"message": "S"
+		},
+		{
+			"tic": 6353,
+			"type": "chat",
+			"pid": 1,
+			"message": "SIM ACHEI Q N TINHA"
+		},
+		{
+			"tic": 6398,
+			"type": "chat",
+			"pid": 1,
+			"message": "BLZ"
+		},
+		{
+			"tic": 6516,
+			"type": "chat",
+			"pid": 1,
+			"message": "MELHOR KJKKK"
+		},
+		{
+			"tic": 6714,
+			"type": "chat",
+			"pid": 0,
+			"message": "A GENTE SE MATOU"
+		},
+		{
+			"tic": 6768,
+			"type": "chat",
+			"pid": 0,
+			"message": "DE JET"
+		},
+		{
+			"tic": 6835,
+			"type": "chat",
+			"pid": 2,
+			"message": "ISSO"
+		},
+		{
+			"tic": 6853,
+			"type": "chat",
+			"pid": 0,
+			"message": "AQUELA HORA"
+		},
+		{
+			"tic": 6912,
+			"type": "chat",
+			"pid": 1,
+			"message": "SIM MAS TINHA 0"
+		},
+		{
+			"tic": 7025,
+			"type": "chat",
+			"pid": 1,
+			"message": "AGORA ME MATEI DE NOVO"
+		},
+		{
+			"tic": 7044,
+			"type": "chat",
+			"pid": 2,
+			"message": "EU VI 1 AQUI"
+		},
+		{
+			"tic": 7121,
+			"type": "chat",
+			"pid": 2,
+			"message": "DAUI FICOU 0"
+		},
+		{
+			"tic": 7204,
+			"type": "chat",
+			"pid": 0,
+			"message": "VC MATOU O ZE"
+		},
+		{
+			"tic": 7278,
+			"type": "chat",
+			"pid": 0,
+			"message": "COM TRIP"
+		},
+		{
+			"tic": 7414,
+			"type": "chat",
+			"pid": 0,
+			"message": "N TA ACOSTUMADO"
+		},
+		{
+			"tic": 7501,
+			"type": "chat",
+			"pid": 0,
+			"message": "A GANHAR PONTO DO NADA"
+		},
+		{
+			"tic": 7557,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKKKKK"
+		},
+		{
+			"tic": 7630,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKK OK BO"
+		},
+		{
+			"tic": 7713,
+			"type": "chat",
+			"pid": 1,
+			"message": "N ARMEI"
+		},
+		{
+			"tic": 7714,
+			"type": "chat",
+			"pid": 0,
+			"message": "BOM GOL KKK"
+		},
+		{
+			"tic": 7834,
+			"type": "chat",
+			"pid": 0,
+			"message": "ARMOUR SIM"
+		},
+		{
+			"tic": 7892,
+			"type": "chat",
+			"pid": 1,
+			"message": "TRIP"
+		},
+		{
+			"tic": 7927,
+			"type": "chat",
+			"pid": 0,
+			"message": "OLHA DMO DEPOIS"
+		},
+		{
+			"tic": 8073,
+			"type": "chat",
+			"pid": 1,
+			"message": "PIPE"
+		},
+		{
+			"tic": 8107,
+			"type": "chat",
+			"pid": 0,
+			"message": "EU VI A KILL SUA COM TRIP"
+		},
+		{
+			"tic": 8270,
+			"type": "chat",
+			"pid": 1,
+			"message": "BLZ"
+		},
+		{
+			"tic": 8338,
+			"type": "chat",
+			"pid": 0,
+			"message": "GOL"
+		},
+		{
+			"tic": 8372,
+			"type": "chat",
+			"pid": 1,
+			"message": "DEVO TA DOIDO"
+		},
+		{
+			"tic": 8456,
+			"type": "chat",
+			"pid": 2,
+			"message": "PADER TRIPEIRO"
+		},
+		{
+			"tic": 8625,
+			"type": "chat",
+			"pid": 1,
+			"message": "Q SUSTO"
+		},
+		{
+			"tic": 8685,
+			"type": "chat",
+			"pid": 0,
+			"message": "PODE SER Q"
+		},
+		{
+			"tic": 8704,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKK"
+		},
+		{
+			"tic": 8827,
+			"type": "chat",
+			"pid": 0,
+			"message": "O PADER ESTOUROU UMA TRIP"
+		},
+		{
+			"tic": 8928,
+			"type": "chat",
+			"pid": 0,
+			"message": "AI O OWNER VIRA ELE"
+		},
+		{
+			"tic": 9064,
+			"type": "chat",
+			"pid": 0,
+			"message": "E ELE GANHA UMA LKILL"
+		},
+		{
+			"tic": 9106,
+			"type": "chat",
+			"pid": 0,
+			"message": "DE TRIP"
+		},
+		{
+			"tic": 9186,
+			"type": "chat",
+			"pid": 2,
+			"message": "SIM"
+		},
+		{
+			"tic": 9210,
+			"type": "chat",
+			"pid": 1,
+			"message": "ACHO Q SIM"
+		},
+		{
+			"tic": 9217,
+			"type": "chat",
+			"pid": 2,
+			"message": "OK BORA"
+		},
+		{
+			"tic": 9257,
+			"type": "chat",
+			"pid": 0,
+			"message": "MSM SEM TER PLANTADO"
+		},
+		{
+			"tic": 9258,
+			"type": "chat",
+			"pid": 1,
+			"message": "TIPO"
+		},
+		{
+			"tic": 9347,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH ASSIM MESMO"
+		},
+		{
+			"tic": 9447,
+			"type": "chat",
+			"pid": 1,
+			"message": "ME MATEI NA MINHA PROPRIMA"
+		},
+		{
+			"tic": 9592,
+			"type": "chat",
+			"pid": 1,
+			"message": "PROPRIA PIPE"
+		},
+		{
+			"tic": 9743,
+			"type": "chat",
+			"pid": 0,
+			"message": "ISSO EU VI"
+		},
+		{
+			"tic": 9818,
+			"type": "chat",
+			"pid": 2,
+			"message": "SIM FOI ESSA Q TE DEIXOU DE 1 "
+		},
+		{
+			"tic": 9848,
+			"type": "chat",
+			"pid": 0,
+			"message": "A GENTE VE NA DMO DEPOIS"
+		},
+		{
+			"tic": 9849,
+			"type": "chat",
+			"pid": 2,
+			"message": "PARA 0"
+		},
+		{
+			"tic": 9923,
+			"type": "chat",
+			"pid": 1,
+			"message": "N E BUG"
+		},
+		{
+			"tic": 10083,
+			"type": "chat",
+			"pid": 2,
+			"message": "NAO EH BUG"
+		},
+		{
+			"tic": 10134,
+			"type": "chat",
+			"pid": 1,
+			"message": "FIZ PONTO E PERDI PONTO EM MIN"
+		},
+		{
+			"tic": 10315,
+			"type": "chat",
+			"pid": 2,
+			"message": "OK BORA"
+		},
+		{
+			"tic": 10404,
+			"type": "chat",
+			"pid": 0,
+			"message": "LETS GO"
+		},
+		{
+			"tic": 10558,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 10563,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 12533,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH±:"
+		},
+		{
+			"tic": 15025,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH¶:"
+		},
+		{
+			"tic": 15030,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHÑ:"
+		},
+		{
+			"tic": 15057,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 15062,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 15066,
+			"type": "macro",
+			"pid": 0,
+			"message": "GARGANTEADOR| CUCUCU"
+		},
+		{
+			"tic": 15168,
+			"type": "chat",
+			"pid": 1,
+			"message": "PUTA MERDA CARA"
+		},
+		{
+			"tic": 15303,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 15341,
+			"type": "chat",
+			"pid": 2,
+			"message": "CALMA RESPIRA"
+		},
+		{
+			"tic": 15372,
+			"type": "chat",
+			"pid": 1,
+			"message": "ME MATEI 4 OU 5 VEZES"
+		},
+		{
+			"tic": 15374,
+			"type": "chat",
+			"pid": 0,
+			"message": "OLHGA AI"
+		},
+		{
+			"tic": 15414,
+			"type": "chat",
+			"pid": 1,
+			"message": ""
+		},
+		{
+			"tic": 15422,
+			"type": "chat",
+			"pid": 2,
+			"message": "TOU ESQUENTANDOI TB"
+		},
+		{
+			"tic": 15479,
+			"type": "chat",
+			"pid": 0,
+			"message": "TRIPEEEEEIRO"
+		},
+		{
+			"tic": 15504,
+			"type": "chat",
+			"pid": 2,
+			"message": "PERDI FEIO NA OSIRIS"
+		},
+		{
+			"tic": 15637,
+			"type": "chat",
+			"pid": 0,
+			"message": "PLANTOU O PAO EXPLOSIVO"
+		},
+		{
+			"tic": 15708,
+			"type": "chat",
+			"pid": 1,
+			"message": ""
+		},
+		{
+			"tic": 15859,
+			"type": "chat",
+			"pid": 1,
+			"message": "ODEIO LAZER"
+		},
+		{
+			"tic": 16186,
+			"type": "chat",
+			"pid": 2,
+			"message": "EU TB"
+		},
+		{
+			"tic": 16321,
+			"type": "chat",
+			"pid": 0,
+			"message": "TRIP ROX"
+		},
+		{
+			"tic": 16425,
+			"type": "chat",
+			"pid": 0,
+			"message": "PIRIRIRIR BOOOOOM"
+		},
+		{
+			"tic": 16474,
+			"type": "chat",
+			"pid": 2,
+			"message": "BORA PEGAR LARD"
+		},
+		{
+			"tic": 16609,
+			"type": "chat",
+			"pid": 1,
+			"message": "VOU VIRAR"
+		},
+		{
+			"tic": 16673,
+			"type": "chat",
+			"pid": 2,
+			"message": "TODO MUNDO NO AZUL"
+		},
+		{
+			"tic": 20071,
+			"type": "chat",
+			"pid": 0,
+			"message": "OLHA"
+		},
+		{
+			"tic": 20099,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHN"
+		},
+		{
+			"tic": 20103,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH¡N"
+		},
+		{
+			"tic": 20129,
+			"type": "chat",
+			"pid": 0,
+			"message": "QUE SAFADO"
+		},
+		{
+			"tic": 20378,
+			"type": "chat",
+			"pid": 0,
+			"message": "PAO CALABREADO EXPLOSIVO"
+		},
+		{
+			"tic": 21412,
+			"type": "chat",
+			"pid": 1,
+			"message": "PORRA VEIO"
+		},
+		{
+			"tic": 21549,
+			"type": "chat",
+			"pid": 1,
+			"message": "AI NA DA PRA JOGA"
+		},
+		{
+			"tic": 21730,
+			"type": "chat",
+			"pid": 1,
+			"message": "CARA UMA COISA ME ME DESANIMA"
+		},
+		{
+			"tic": 21759,
+			"type": "chat",
+			"pid": 0,
+			"message": "PQ"
+		},
+		{
+			"tic": 21908,
+			"type": "chat",
+			"pid": 1,
+			"message": "Q DA VIBTADADE DE PARA"
+		},
+		{
+			"tic": 21913,
+			"type": "chat",
+			"pid": 2,
+			"message": "A GENTE MARCA DE JOGAR SEM TRI"
+		},
+		{
+			"tic": 21951,
+			"type": "chat",
+			"pid": 2,
+			"message": "TRIP ENTAO"
+		},
+		{
+			"tic": 21981,
+			"type": "chat",
+			"pid": 1,
+			"message": "E ME MATAR"
+		},
+		{
+			"tic": 22294,
+			"type": "chat",
+			"pid": 0,
+			"message": "P[ADERO TA CHOIRANDO SOH"
+		},
+		{
+			"tic": 22380,
+			"type": "chat",
+			"pid": 0,
+			"message": "N EH A TRIP N"
+		},
+		{
+			"tic": 22549,
+			"type": "chat",
+			"pid": 2,
+			"message": "VC EXAGERA"
+		},
+		{
+			"tic": 22614,
+			"type": "chat",
+			"pid": 0,
+			"message": "COMEU O PAO QUE MAMMON AMACOU"
+		},
+		{
+			"tic": 37277,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHA"
+		},
+		{
+			"tic": 40001,
+			"type": "chat",
+			"pid": 0,
+			"message": "MINHA COMIDA CHJEGOU"
+		},
+		{
+			"tic": 40366,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 40374,
+			"type": "chat",
+			"pid": 2,
+			"message": "OK PAUSE"
+		},
+		{
+			"tic": 40456,
+			"type": "chat",
+			"pid": 1,
+			"message": "MUITA SORTE"
+		},
+		{
+			"tic": 40482,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAIS UM"
+		},
+		{
+			"tic": 40550,
+			"type": "chat",
+			"pid": 2,
+			"message": "OK"
+		},
+		{
+			"tic": 40552,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKK"
+		},
+		{
+			"tic": 40589,
+			"type": "chat",
+			"pid": 0,
+			"message": "CAGUEI"
+		},
+		{
+			"tic": 40843,
+			"type": "chat",
+			"pid": 1,
+			"message": "TA LOCO CARA "
+		},
+		{
+			"tic": 41053,
+			"type": "chat",
+			"pid": 1,
+			"message": "COMO PODE TER TANTO AZAR"
+		},
+		{
+			"tic": 41368,
+			"type": "chat",
+			"pid": 0,
+			"message": "VC TBM"
+		},
+		{
+			"tic": 41497,
+			"type": "chat",
+			"pid": 0,
+			"message": "DA MT SORTE AS VEZES"
+		},
+		{
+			"tic": 41823,
+			"type": "chat",
+			"pid": 0,
+			"message": "TIPO AGORA"
+		},
+		{
+			"tic": 41872,
+			"type": "chat",
+			"pid": 0,
+			"message": "ESSE ZE AI"
+		},
+		{
+			"tic": 41958,
+			"type": "chat",
+			"pid": 0,
+			"message": "SAFADISSIMO"
+		},
+		{
+			"tic": 41972,
+			"type": "macro",
+			"pid": 2,
+			"message": "HAHHAHAAHAHAAHAHAHAHAHHAHAAAH!!"
+		},
+		{
+			"tic": 43008,
+			"type": "chat",
+			"pid": 0,
+			"message": "GG"
+		},
+		{
+			"tic": 43017,
+			"type": "chat",
+			"pid": 2,
+			"message": "KK"
+		},
+		{
+			"tic": 43092,
+			"type": "chat",
+			"pid": 0,
+			"message": "VOU COMER"
+		},
+		{
+			"tic": 43136,
+			"type": "chat",
+			"pid": 0,
+			"message": "JA VOLTO"
+		},
+		{
+			"tic": 43169,
+			"type": "chat",
+			"pid": 2,
+			"message": "OK "
+		}
+	],
+	"Obituaries": []
+}

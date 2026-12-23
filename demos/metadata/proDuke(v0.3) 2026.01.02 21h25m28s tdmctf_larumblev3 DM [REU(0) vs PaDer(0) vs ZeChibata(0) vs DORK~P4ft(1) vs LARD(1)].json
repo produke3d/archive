@@ -1,0 +1,129 @@
+{
+	"Id": "74d72782fb9c48fbefefd82b95afec3afe8e85398c5bee6552441f951731cfee",
+	"Name": "proDuke(v0.3) 2026.01.02 21h25m28s tdmctf_larumblev3 DM [REU(0) vs PaDer(0) vs ZeChibata(0) vs DORK~P4ft(1) vs LARD(1)].dmo",
+	"Inputs": 2930,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "TDMCTF_LARUMBLEV3",
+	"MapCRC": 880318076,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 2,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "DORK~P4ft",
+			"Type": 0,
+			"Team": 1,
+			"Color": 3,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 4,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		}
+	],
+	"Tics": 586,
+	"StartDateTime": "2026-01-02 21:25:28",
+	"EndDateTime": "2026-01-02 21:25:50",
+	"Duration": "00:00:22",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 77,
+			"type": "chat",
+			"pid": 4,
+			"message": "ULTIMA TENTTIVA"
+		},
+		{
+			"tic": 586,
+			"type": "chat",
+			"pid": 3,
+			"message": "PADER CRASHING KKKK"
+		},
+		{
+			"tic": 586,
+			"type": "chat",
+			"pid": 1,
+			"message": "EU"
+		},
+		{
+			"tic": 586,
+			"type": "chat",
+			"pid": 1,
+			"message": "TO AQUI"
+		},
+		{
+			"tic": 586,
+			"type": "chat",
+			"pid": 0,
+			"message": "TRISTE"
+		},
+		{
+			"tic": 586,
+			"type": "chat",
+			"pid": 3,
+			"message": "KK"
+		},
+		{
+			"tic": 586,
+			"type": "chat",
+			"pid": 2,
+			"message": "TO AQUI"
+		}
+	],
+	"Obituaries": []
+}

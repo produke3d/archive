@@ -1,0 +1,123 @@
+{
+	"Id": "9bf2d40288a323bb292bbc38890d893b7422c6f41e6036698df49be40c386cd0",
+	"Name": "proDuke(v0.3) 2026.02.08 20h15m49s e4l11 TDM [BLUE{rb(0)ZeChibata(0)superlula(1)} vs RED{lard(0)REU(1)}].dmo",
+	"Inputs": 5010,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 3,
+	"Level": 10,
+	"Skill": 0,
+	"Mode": 2,
+	"Map": null,
+	"MapCRC": 3848014213,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 201901052,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "lard",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "rb",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 4,
+			"Name": "superlula",
+			"Type": 0,
+			"Team": 1,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		}
+	],
+	"Tics": 1002,
+	"StartDateTime": "2026-02-08 20:15:49",
+	"EndDateTime": "2026-02-08 20:16:27",
+	"Duration": "00:00:38",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 238,
+			"type": "chat",
+			"pid": 0,
+			"message": "SE PADER VIESSE"
+		},
+		{
+			"tic": 349,
+			"type": "chat",
+			"pid": 0,
+			"message": "N DARIA PRA IR EP4"
+		},
+		{
+			"tic": 382,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKK"
+		},
+		{
+			"tic": 382,
+			"type": "chat",
+			"pid": 2,
+			"message": "ELE VIRAH"
+		},
+		{
+			"tic": 977,
+			"type": "chat",
+			"pid": 4,
+			"message": "PQP"
+		},
+		{
+			"tic": 983,
+			"type": "chat",
+			"pid": 3,
+			"message": "SUX"
+		}
+	],
+	"Obituaries": []
+}

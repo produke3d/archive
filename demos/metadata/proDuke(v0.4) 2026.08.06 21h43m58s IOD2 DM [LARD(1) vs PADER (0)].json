@@ -1,0 +1,68 @@
+{
+	"Id": "cd011f904c6f48b5c7312834478674da0a2ababf5b3420549565b748d08354f2",
+	"Name": "proDuke(v0.4) 2026.08.06 21h43m58s IOD2 DM [LARD(1) vs PADER (0)].dmo",
+	"Inputs": 254,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "IOD2",
+	"MapCRC": 2973208575,
+	"ScoreLimit": 10,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 58364,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PADER ",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 127,
+	"StartDateTime": "2026-08-06 21:43:58",
+	"EndDateTime": "2026-08-06 21:44:02",
+	"Duration": "00:00:04",
+	"Finished": false,
+	"Chat": [],
+	"Obituaries": [
+		{
+			"tic": 82,
+			"pid": 1,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 8,
+			"x": -2139,
+			"y": 2395,
+			"z": -12373
+		}
+	]
+}

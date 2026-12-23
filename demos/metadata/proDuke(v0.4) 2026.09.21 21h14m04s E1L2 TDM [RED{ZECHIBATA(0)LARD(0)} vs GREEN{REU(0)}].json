@@ -1,0 +1,85 @@
+{
+	"Id": "ae86464eda095aed8de925af7592719e73f7816112d7db0f9543fe8ee137944f",
+	"Name": "proDuke(v0.4) 2026.09.21 21h14m04s E1L2 TDM [RED{ZECHIBATA(0)LARD(0)} vs GREEN{REU(0)}].dmo",
+	"Inputs": 1356,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 1,
+	"Skill": 2,
+	"Mode": 2,
+	"Map": null,
+	"MapCRC": 2725301659,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 3,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 452,
+	"StartDateTime": "2026-09-21 21:14:04",
+	"EndDateTime": "2026-09-21 21:14:21",
+	"Duration": "00:00:17",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 175,
+			"type": "chat",
+			"pid": 0,
+			"message": "ARRUMEM TEAM DE VCS"
+		},
+		{
+			"tic": 332,
+			"type": "chat",
+			"pid": 2,
+			"message": "VOU REED"
+		},
+		{
+			"tic": 422,
+			"type": "chat",
+			"pid": 1,
+			"message": "OK"
+		}
+	],
+	"Obituaries": []
+}

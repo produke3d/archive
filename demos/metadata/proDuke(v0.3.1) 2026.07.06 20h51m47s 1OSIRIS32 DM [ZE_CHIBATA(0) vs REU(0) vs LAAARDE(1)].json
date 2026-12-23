@@ -1,0 +1,187 @@
+{
+	"Id": "124daac37436591eaf8d260ad24c4b3e1f1f9b99bcf1e40247b688021cccde00",
+	"Name": "proDuke(v0.3.1) 2026.07.06 20h51m47s 1OSIRIS32 DM [ZE_CHIBATA(0) vs REU(0) vs LAAARDE(1)].dmo",
+	"Inputs": 6102,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 3,
+	"Mode": 0,
+	"Map": "1OSIRIS32",
+	"MapCRC": 1002530821,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LAAARDE",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		}
+	],
+	"Tics": 2034,
+	"StartDateTime": "2026-07-06 20:51:47",
+	"EndDateTime": "2026-07-06 20:53:05",
+	"Duration": "00:01:18",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 47,
+			"type": "chat",
+			"pid": 0,
+			"message": "AH ENTENDI"
+		},
+		{
+			"tic": 76,
+			"type": "chat",
+			"pid": 0,
+			"message": "PERA"
+		},
+		{
+			"tic": 143,
+			"type": "chat",
+			"pid": 1,
+			"message": "SEMPRE TRAVA UM POUCO"
+		},
+		{
+			"tic": 189,
+			"type": "chat",
+			"pid": 0,
+			"message": "OK VAMOS AQUI"
+		},
+		{
+			"tic": 241,
+			"type": "chat",
+			"pid": 1,
+			"message": "NO INITINGO SOUND"
+		},
+		{
+			"tic": 385,
+			"type": "chat",
+			"pid": 0,
+			"message": "AH"
+		},
+		{
+			"tic": 437,
+			"type": "chat",
+			"pid": 1,
+			"message": "E SOH NA PRIMERA VEZ"
+		},
+		{
+			"tic": 452,
+			"type": "chat",
+			"pid": 0,
+			"message": "SERIA INTERESANTE"
+		},
+		{
+			"tic": 574,
+			"type": "chat",
+			"pid": 0,
+			"message": "POR QUEM MUDOU A FASE?"
+		},
+		{
+			"tic": 623,
+			"type": "chat",
+			"pid": 2,
+			"message": "DEPOIS DESENTOPE O CANO"
+		},
+		{
+			"tic": 817,
+			"type": "chat",
+			"pid": 1,
+			"message": "VOU POR NO TODO"
+		},
+		{
+			"tic": 1040,
+			"type": "chat",
+			"pid": 0,
+			"message": "SHOW"
+		},
+		{
+			"tic": 1106,
+			"type": "chat",
+			"pid": 0,
+			"message": "VCS SAO OS CARAS"
+		},
+		{
+			"tic": 1217,
+			"type": "chat",
+			"pid": 0,
+			"message": "EU SOU ANTIGAO"
+		},
+		{
+			"tic": 1465,
+			"type": "chat",
+			"pid": 0,
+			"message": "E SO VEJO O FUTURO"
+		},
+		{
+			"tic": 1516,
+			"type": "chat",
+			"pid": 0,
+			"message": "NO PRODUKE"
+		},
+		{
+			"tic": 1595,
+			"type": "chat",
+			"pid": 0,
+			"message": "NADA DE DITADURAS"
+		},
+		{
+			"tic": 1728,
+			"type": "chat",
+			"pid": 0,
+			"message": "NAO EXISTE ISSO DE `DUKE ANTIG"
+		},
+		{
+			"tic": 1776,
+			"type": "chat",
+			"pid": 0,
+			"message": "AO`."
+		},
+		{
+			"tic": 1933,
+			"type": "chat",
+			"pid": 0,
+			"message": "ISSO ERA ENTRE CLAS"
+		}
+	],
+	"Obituaries": []
+}

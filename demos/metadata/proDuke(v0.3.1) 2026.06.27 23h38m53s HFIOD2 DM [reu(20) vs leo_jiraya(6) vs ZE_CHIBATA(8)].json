@@ -1,0 +1,79 @@
+{
+	"Id": "7a781325ed903d0f33f3a2eacdbe9ca0621b8d009f06b5bdb47ebcc3dc3bacfb",
+	"Name": "proDuke(v0.3.1) 2026.06.27 23h38m53s HFIOD2 DM [reu(20) vs leo_jiraya(6) vs ZE_CHIBATA(8)].dmo",
+	"Inputs": 17547,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 3,
+	"Mode": 0,
+	"Map": "HFIOD2",
+	"MapCRC": 3450001864,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 0,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "leo_jiraya",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 6,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 8,
+			"Winner": false
+		}
+	],
+	"Tics": 5849,
+	"StartDateTime": "2026-06-27 23:38:53",
+	"EndDateTime": "2026-06-27 23:42:37",
+	"Duration": "00:03:44",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 76,
+			"type": "chat",
+			"pid": 2,
+			"message": "KK ESREVO RPAIDO"
+		},
+		{
+			"tic": 605,
+			"type": "chat",
+			"pid": 2,
+			"message": "VINGUED"
+		}
+	],
+	"Obituaries": []
+}

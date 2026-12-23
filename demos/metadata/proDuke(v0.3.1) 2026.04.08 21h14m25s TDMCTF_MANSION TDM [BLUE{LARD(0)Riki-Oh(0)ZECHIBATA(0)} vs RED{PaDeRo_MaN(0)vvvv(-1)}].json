@@ -1,0 +1,159 @@
+{
+	"Id": "8e12017c9875bb0f12a093f1e5fafef4b53698c76104fb768ec55c62c86f2419",
+	"Name": "proDuke(v0.3.1) 2026.04.08 21h14m25s TDMCTF_MANSION TDM [BLUE{LARD(0)Riki-Oh(0)ZECHIBATA(0)} vs RED{PaDeRo_MaN(0)vvvv(-1)}].dmo",
+	"Inputs": 7355,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 2,
+	"Map": "TDMCTF_MANSION",
+	"MapCRC": 64486710,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 201884668,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PaDeRo_MaN",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "Riki-Oh",
+			"Type": 0,
+			"Team": 1,
+			"Color": 16,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 4,
+			"Name": "vvvv",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": -1,
+			"Winner": false
+		}
+	],
+	"Tics": 1471,
+	"StartDateTime": "2026-04-08 21:14:25",
+	"EndDateTime": "2026-04-08 21:15:21",
+	"Duration": "00:00:56",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 78,
+			"type": "chat",
+			"pid": 4,
+			"message": "AGAIN"
+		},
+		{
+			"tic": 144,
+			"type": "chat",
+			"pid": 0,
+			"message": "SHIT WTF"
+		},
+		{
+			"tic": 247,
+			"type": "chat",
+			"pid": 4,
+			"message": "AGAIN"
+		},
+		{
+			"tic": 327,
+			"type": "chat",
+			"pid": 0,
+			"message": "I GOT WRONG MAP"
+		},
+		{
+			"tic": 341,
+			"type": "chat",
+			"pid": 4,
+			"message": "DONT LEAVE"
+		},
+		{
+			"tic": 549,
+			"type": "chat",
+			"pid": 3,
+			"message": "JUST PUT HTE MAPE"
+		},
+		{
+			"tic": 615,
+			"type": "chat",
+			"pid": 3,
+			"message": "IN THE FOLDER"
+		},
+		{
+			"tic": 668,
+			"type": "chat",
+			"pid": 3,
+			"message": "THEN SAY OK"
+		},
+		{
+			"tic": 747,
+			"type": "chat",
+			"pid": 3,
+			"message": "AND WE WILL RESTART"
+		},
+		{
+			"tic": 798,
+			"type": "chat",
+			"pid": 3,
+			"message": "WITHOUT LEAVING"
+		},
+		{
+			"tic": 835,
+			"type": "chat",
+			"pid": 0,
+			"message": "WAIT"
+		},
+		{
+			"tic": 928,
+			"type": "chat",
+			"pid": 3,
+			"message": "OK"
+		}
+	],
+	"Obituaries": []
+}

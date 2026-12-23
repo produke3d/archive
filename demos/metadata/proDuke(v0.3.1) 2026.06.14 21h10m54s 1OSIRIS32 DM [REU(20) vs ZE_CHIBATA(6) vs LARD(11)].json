@@ -1,0 +1,103 @@
+{
+	"Id": "cd5fdb91f1d43fc177d44a619ccc135a47cd2295b67a4c559d4f4418d1667985",
+	"Name": "proDuke(v0.3.1) 2026.06.14 21h10m54s 1OSIRIS32 DM [REU(20) vs ZE_CHIBATA(6) vs LARD(11)].dmo",
+	"Inputs": 26526,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "1OSIRIS32",
+	"MapCRC": 1002530821,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 1,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 6,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 11,
+			"Winner": false
+		}
+	],
+	"Tics": 8842,
+	"StartDateTime": "2026-06-14 21:10:54",
+	"EndDateTime": "2026-06-14 21:16:34",
+	"Duration": "00:05:40",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 3380,
+			"type": "chat",
+			"pid": 1,
+			"message": "TEM COMO DESATIVAR"
+		},
+		{
+			"tic": 3460,
+			"type": "chat",
+			"pid": 1,
+			"message": "ACELERACAO DO MOUSE"
+		},
+		{
+			"tic": 3516,
+			"type": "chat",
+			"pid": 1,
+			"message": "NO DUKE? OU "
+		},
+		{
+			"tic": 3583,
+			"type": "chat",
+			"pid": 1,
+			"message": "EH NO WINDOWS ISSO?"
+		},
+		{
+			"tic": 3672,
+			"type": "chat",
+			"pid": 0,
+			"message": "SIM WINDOWS"
+		},
+		{
+			"tic": 3717,
+			"type": "chat",
+			"pid": 2,
+			"message": "EH"
+		}
+	],
+	"Obituaries": []
+}

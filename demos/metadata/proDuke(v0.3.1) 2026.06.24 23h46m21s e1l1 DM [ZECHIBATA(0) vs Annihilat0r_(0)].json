@@ -1,0 +1,105 @@
+{
+	"Id": "038977b1b6194fccf04c343ea2becd1db7c5799ce0ef42366c11bcdba22e846e",
+	"Name": "proDuke(v0.3.1) 2026.06.24 23h46m21s e1l1 DM [ZECHIBATA(0) vs Annihilat0r_(0)].dmo",
+	"Inputs": 4582,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 4,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 9212,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "Annihilat0r_",
+			"Type": 0,
+			"Team": 0,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 2290,
+	"StartDateTime": "2026-06-24 23:46:21",
+	"EndDateTime": "2026-06-24 23:47:49",
+	"Duration": "00:01:28",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 86,
+			"type": "chat",
+			"pid": 0,
+			"message": "PUS NO EXIT"
+		},
+		{
+			"tic": 92,
+			"type": "chat",
+			"pid": 0,
+			"message": ""
+		},
+		{
+			"tic": 213,
+			"type": "chat",
+			"pid": 0,
+			"message": "TENTA EXITAR A FASE"
+		},
+		{
+			"tic": 595,
+			"type": "chat",
+			"pid": 1,
+			"message": "COMO ASSIM"
+		},
+		{
+			"tic": 741,
+			"type": "chat",
+			"pid": 0,
+			"message": "NUKE BUTTON"
+		},
+		{
+			"tic": 819,
+			"type": "chat",
+			"pid": 1,
+			"message": "AHHH"
+		},
+		{
+			"tic": 881,
+			"type": "chat",
+			"pid": 0,
+			"message": "NAO EH PRA PASSAR"
+		},
+		{
+			"tic": 917,
+			"type": "chat",
+			"pid": 0,
+			"message": "DE FASE"
+		}
+	],
+	"Obituaries": []
+}

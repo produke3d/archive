@@ -1,0 +1,101 @@
+{
+	"Id": "634d6da764ffff9842979b6b68fe15d6ca638852982e00090a8beb6c71b4fb80",
+	"Name": "proDuke(v0.3) 2026.01.07 21h36m40s e4l2 TDM [BLUE{rb(3)LARD(-1)} vs RED{REU(6)ZeChibata(-4)}].dmo",
+	"Inputs": 32992,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 3,
+	"Level": 1,
+	"Skill": 0,
+	"Mode": 2,
+	"Map": null,
+	"MapCRC": 2286715019,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 201884668,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 16,
+			"Spectator": 0,
+			"Score": 6,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "rb",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 3,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 2,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": -4,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": -1,
+			"Winner": false
+		}
+	],
+	"Tics": 8248,
+	"StartDateTime": "2026-01-07 21:36:40",
+	"EndDateTime": "2026-01-07 21:41:57",
+	"Duration": "00:05:17",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 137,
+			"type": "chat",
+			"pid": 2,
+			"message": "ESSA RAFAB GANHA"
+		},
+		{
+			"tic": 3474,
+			"type": "chat",
+			"pid": 2,
+			"message": "VIX"
+		},
+		{
+			"tic": 8248,
+			"type": "chat",
+			"pid": 0,
+			"message": "TESTWE"
+		},
+		{
+			"tic": 8248,
+			"type": "chat",
+			"pid": 2,
+			"message": "TESTE"
+		}
+	],
+	"Obituaries": []
+}

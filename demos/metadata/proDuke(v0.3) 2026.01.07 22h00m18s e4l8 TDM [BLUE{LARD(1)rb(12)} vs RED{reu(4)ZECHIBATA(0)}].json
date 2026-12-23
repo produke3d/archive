@@ -1,0 +1,179 @@
+{
+	"Id": "1d10d201b16152de8eadf19fec194e22fd647cfb85335160d1dcb2cc2ad2aa94",
+	"Name": "proDuke(v0.3) 2026.01.07 22h00m18s e4l8 TDM [BLUE{LARD(1)rb(12)} vs RED{reu(4)ZECHIBATA(0)}].dmo",
+	"Inputs": 46195,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 3,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 2,
+	"Map": null,
+	"MapCRC": 3021250992,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 201884668,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 2,
+			"Color": 16,
+			"Spectator": 0,
+			"Score": 4,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "rb",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 12,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 11684,
+	"StartDateTime": "2026-01-07 22:00:18",
+	"EndDateTime": "2026-01-07 22:07:47",
+	"Duration": "00:07:29",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 1156,
+			"type": "chat",
+			"pid": 0,
+			"message": "PERA"
+		},
+		{
+			"tic": 1186,
+			"type": "chat",
+			"pid": 0,
+			"message": "1 SEG"
+		},
+		{
+			"tic": 1256,
+			"type": "chat",
+			"pid": 0,
+			"message": "PADERO FALOU LA"
+		},
+		{
+			"tic": 1311,
+			"type": "chat",
+			"pid": 0,
+			"message": "TALVEZ ELE VENHA"
+		},
+		{
+			"tic": 1376,
+			"type": "chat",
+			"pid": 3,
+			"message": "OK"
+		},
+		{
+			"tic": 1384,
+			"type": "chat",
+			"pid": 1,
+			"message": "OK"
+		},
+		{
+			"tic": 1592,
+			"type": "chat",
+			"pid": 0,
+			"message": "GO"
+		},
+		{
+			"tic": 6642,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKK"
+		},
+		{
+			"tic": 6727,
+			"type": "chat",
+			"pid": 1,
+			"message": "TA FODA"
+		},
+		{
+			"tic": 11075,
+			"type": "chat",
+			"pid": 1,
+			"message": "LAG"
+		},
+		{
+			"tic": 11075,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH"
+		},
+		{
+			"tic": 11075,
+			"type": "chat",
+			"pid": 0,
+			"message": "TO AQUI"
+		},
+		{
+			"tic": 11259,
+			"type": "chat",
+			"pid": 2,
+			"message": "REU PUXOU CABO KK"
+		},
+		{
+			"tic": 11288,
+			"type": "chat",
+			"pid": 2,
+			"message": "VAO COM PADER"
+		},
+		{
+			"tic": 11471,
+			"type": "chat",
+			"pid": 3,
+			"message": "EITA OUT?"
+		},
+		{
+			"tic": 11573,
+			"type": "chat",
+			"pid": 3,
+			"message": "BORA COM PADER"
+		},
+		{
+			"tic": 11613,
+			"type": "chat",
+			"pid": 2,
+			"message": "S"
+		}
+	],
+	"Obituaries": []
+}

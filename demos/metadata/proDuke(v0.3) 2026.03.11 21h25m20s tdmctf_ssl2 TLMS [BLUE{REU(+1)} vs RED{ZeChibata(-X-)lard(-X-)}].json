@@ -1,0 +1,109 @@
+{
+	"Id": "4b167298bf493737ee928277d28c7783e077e8225e73f1fd35eca0364759393b",
+	"Name": "proDuke(v0.3) 2026.03.11 21h25m20s tdmctf_ssl2 TLMS [BLUE{REU(+1)} vs RED{ZeChibata(-X-)lard(-X-)}].dmo",
+	"Inputs": 7770,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 8,
+	"Map": "TDMCTF_SSL2",
+	"MapCRC": 4157264310,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 3,
+	"NetFlagsA": 201884668,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": -1,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "lard",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": -1,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": true
+		}
+	],
+	"Tics": 2590,
+	"StartDateTime": "2026-03-11 21:25:20",
+	"EndDateTime": "2026-03-11 21:26:59",
+	"Duration": "00:01:39",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 618,
+			"type": "chat",
+			"pid": 0,
+			"message": "TA BONITONA A FASE"
+		},
+		{
+			"tic": 2175,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKKKK"
+		},
+		{
+			"tic": 2436,
+			"type": "chat",
+			"pid": 1,
+			"message": "FICOU TOP PRA KRL"
+		},
+		{
+			"tic": 2465,
+			"type": "chat",
+			"pid": 0,
+			"message": "REVANCHE"
+		},
+		{
+			"tic": 2472,
+			"type": "chat",
+			"pid": 1,
+			"message": "O MAPA"
+		},
+		{
+			"tic": 2493,
+			"type": "chat",
+			"pid": 2,
+			"message": "OXE"
+		},
+		{
+			"tic": 2494,
+			"type": "chat",
+			"pid": 0,
+			"message": "NA HORA"
+		}
+	],
+	"Obituaries": []
+}

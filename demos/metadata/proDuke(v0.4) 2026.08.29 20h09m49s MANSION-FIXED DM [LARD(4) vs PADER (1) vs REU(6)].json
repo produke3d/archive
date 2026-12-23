@@ -1,0 +1,391 @@
+{
+	"Id": "22a001c4189f44f520c8f8338f0618fb35a9e0e734f1ebd5ad5fae4ad91fa89d",
+	"Name": "proDuke(v0.4) 2026.08.29 20h09m49s MANSION-FIXED DM [LARD(4) vs PADER (1) vs REU(6)].dmo",
+	"Inputs": 20982,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 58364,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 4,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PADER ",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 4,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 6,
+			"Winner": false
+		}
+	],
+	"Tics": 6993,
+	"StartDateTime": "2026-08-29 20:09:49",
+	"EndDateTime": "2026-08-29 20:14:17",
+	"Duration": "00:04:28",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 1411,
+			"type": "rts",
+			"pid": 0,
+			"message": "riba_1.rts:0x91f9bd7e:3"
+		},
+		{
+			"tic": 2069,
+			"type": "chat",
+			"pid": 1,
+			"message": "TO SEM RTS "
+		},
+		{
+			"tic": 2809,
+			"type": "rts",
+			"pid": 1,
+			"message": "padero_1.rts:0xdb7852c3:-1"
+		},
+		{
+			"tic": 2999,
+			"type": "chat",
+			"pid": 1,
+			"message": "TENHO Q POR TODOS"
+		},
+		{
+			"tic": 3140,
+			"type": "chat",
+			"pid": 1,
+			"message": "JA TINHA  FEITO ISSO"
+		},
+		{
+			"tic": 3186,
+			"type": "chat",
+			"pid": 0,
+			"message": "TA SEM NENHUM?"
+		},
+		{
+			"tic": 3575,
+			"type": "rts",
+			"pid": 0,
+			"message": "riba_1.rts:0x91f9bd7e:8"
+		},
+		{
+			"tic": 3752,
+			"type": "chat",
+			"pid": 1,
+			"message": "TENHO Q IR EM F8 E POR TODOS D"
+		},
+		{
+			"tic": 3763,
+			"type": "rts",
+			"pid": 2,
+			"message": "padero_2.rts:0xa1e4183a:-1"
+		},
+		{
+			"tic": 3831,
+			"type": "chat",
+			"pid": 1,
+			"message": "D NOVO"
+		},
+		{
+			"tic": 4194,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH SOH QUITAR NORMAL"
+		},
+		{
+			"tic": 4222,
+			"type": "chat",
+			"pid": 0,
+			"message": "Q SALVA"
+		},
+		{
+			"tic": 4368,
+			"type": "macro",
+			"pid": 1,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH"
+		},
+		{
+			"tic": 4646,
+			"type": "rts",
+			"pid": 1,
+			"message": "padero_1.rts:0xdb7852c3:-1"
+		},
+		{
+			"tic": 5310,
+			"type": "chat",
+			"pid": 0,
+			"message": "ZE"
+		},
+		{
+			"tic": 5585,
+			"type": "chat",
+			"pid": 1,
+			"message": "JOGUEI VCS AI TA LAG ISSOI"
+		},
+		{
+			"tic": 5662,
+			"type": "chat",
+			"pid": 1,
+			"message": ""
+		},
+		{
+			"tic": 5762,
+			"type": "chat",
+			"pid": 0,
+			"message": "AQUI TA LISO"
+		},
+		{
+			"tic": 5909,
+			"type": "chat",
+			"pid": 2,
+			"message": "AQ MELHOROU "
+		},
+		{
+			"tic": 5992,
+			"type": "chat",
+			"pid": 2,
+			"message": "DPS Q O DRAL RESTARTOU"
+		},
+		{
+			"tic": 6066,
+			"type": "chat",
+			"pid": 2,
+			"message": "O PC DELE"
+		},
+		{
+			"tic": 6153,
+			"type": "chat",
+			"pid": 1,
+			"message": "CARA VC FOI MORTO ARRECEM  TEM"
+		},
+		{
+			"tic": 6179,
+			"type": "chat",
+			"pid": 1,
+			"message": ""
+		},
+		{
+			"tic": 6363,
+			"type": "chat",
+			"pid": 2,
+			"message": "EU ACREDITO PADER"
+		},
+		{
+			"tic": 6390,
+			"type": "chat",
+			"pid": 1,
+			"message": "TMENMPO DEPOIS AQUI PELO JREU"
+		},
+		{
+			"tic": 6459,
+			"type": "chat",
+			"pid": 2,
+			"message": "O LAG NAO EH IGUAL KKKK"
+		},
+		{
+			"tic": 6804,
+			"type": "chat",
+			"pid": 1,
+			"message": "ANTES ALIO NO CINEMA E LARD VE"
+		},
+		{
+			"tic": 6814,
+			"type": "chat",
+			"pid": 0,
+			"message": "VAMO PEGA O ZE"
+		},
+		{
+			"tic": 6819,
+			"type": "chat",
+			"pid": 2,
+			"message": "TA VM LA INCLUIR ZE ENTAO"
+		},
+		{
+			"tic": 6879,
+			"type": "chat",
+			"pid": 1,
+			"message": "VEIO PRA FORA"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 260,
+			"pid": 2,
+			"kid": 1,
+			"type": 5,
+			"frozen": 0,
+			"sect": 151,
+			"x": 2634,
+			"y": -10455,
+			"z": -44401
+		},
+		{
+			"tic": 533,
+			"pid": 1,
+			"kid": 2,
+			"type": 5,
+			"frozen": 0,
+			"sect": 165,
+			"x": -7465,
+			"y": -326,
+			"z": -35245
+		},
+		{
+			"tic": 640,
+			"pid": 2,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 234,
+			"x": -10661,
+			"y": -5769,
+			"z": -35249
+		},
+		{
+			"tic": 834,
+			"pid": 1,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 234,
+			"x": -9316,
+			"y": -5442,
+			"z": -34731
+		},
+		{
+			"tic": 1059,
+			"pid": 1,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 241,
+			"x": -12319,
+			"y": -8513,
+			"z": -50688
+		},
+		{
+			"tic": 1825,
+			"pid": 0,
+			"kid": 2,
+			"type": 5,
+			"frozen": 0,
+			"sect": 69,
+			"x": 2172,
+			"y": -77,
+			"z": -4320
+		},
+		{
+			"tic": 2049,
+			"pid": 0,
+			"kid": 2,
+			"type": 5,
+			"frozen": 0,
+			"sect": 151,
+			"x": 2480,
+			"y": -6653,
+			"z": -35840
+		},
+		{
+			"tic": 2869,
+			"pid": 2,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 151,
+			"x": 1975,
+			"y": -7497,
+			"z": -44032
+		},
+		{
+			"tic": 3903,
+			"pid": 0,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 234,
+			"x": 3435,
+			"y": -5022,
+			"z": -35257
+		},
+		{
+			"tic": 4470,
+			"pid": 0,
+			"kid": 2,
+			"type": 5,
+			"frozen": 0,
+			"sect": 256,
+			"x": 16000,
+			"y": 16032,
+			"z": 44392
+		},
+		{
+			"tic": 4841,
+			"pid": 0,
+			"kid": 2,
+			"type": 3,
+			"frozen": 0,
+			"sect": 69,
+			"x": -538,
+			"y": -1337,
+			"z": -47104
+		},
+		{
+			"tic": 5107,
+			"pid": 0,
+			"kid": 2,
+			"type": 5,
+			"frozen": 0,
+			"sect": 72,
+			"x": 322,
+			"y": 5377,
+			"z": -727
+		},
+		{
+			"tic": 5553,
+			"pid": 2,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 234,
+			"x": -3138,
+			"y": -5336,
+			"z": -34928
+		}
+	]
+}

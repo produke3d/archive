@@ -1,0 +1,157 @@
+{
+	"Id": "5f7aa9ed374583eb063ddc92b13aa148bb1effac5afbd6ffcffe8223c536ced5",
+	"Name": "proDuke(v0.3.1) 2026.06.17 21h30m10s MANSION-FIXED DM [PaDeR(11) vs REU(20) vs ZeChibata(10)].dmo",
+	"Inputs": 42909,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 508,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 11,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 2,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 10,
+			"Winner": false
+		}
+	],
+	"Tics": 14303,
+	"StartDateTime": "2026-06-17 21:30:10",
+	"EndDateTime": "2026-06-17 21:39:20",
+	"Duration": "00:09:10",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 162,
+			"type": "chat",
+			"pid": 2,
+			"message": "ESQUENTING 55%"
+		},
+		{
+			"tic": 2382,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHS\t"
+		},
+		{
+			"tic": 2387,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH\\\u000e"
+		},
+		{
+			"tic": 3676,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHb\u000e"
+		},
+		{
+			"tic": 3682,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH¢\u000e"
+		},
+		{
+			"tic": 3746,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 5495,
+			"type": "chat",
+			"pid": 0,
+			"message": "PORRA"
+		},
+		{
+			"tic": 5860,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHé\u0016"
+		},
+		{
+			"tic": 5865,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH§("
+		},
+		{
+			"tic": 10407,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKK SAFADO"
+		},
+		{
+			"tic": 13817,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHþ5"
+		},
+		{
+			"tic": 13822,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHP7"
+		},
+		{
+			"tic": 14160,
+			"type": "chat",
+			"pid": 2,
+			"message": "EU FAZER 10 JA EH"
+		},
+		{
+			"tic": 14208,
+			"type": "chat",
+			"pid": 2,
+			"message": "UMA VITGORIA"
+		},
+		{
+			"tic": 14267,
+			"type": "chat",
+			"pid": 0,
+			"message": "AE"
+		}
+	],
+	"Obituaries": []
+}

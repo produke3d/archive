@@ -1,0 +1,127 @@
+{
+	"Id": "9378a8a44cb3436611b42a9bb4052f88104527c1f09aca5aa39e7563ee84f0b0",
+	"Name": "proDuke(v0.3) 2026.04.03 23h05m08s GTS-2 DM [ZeChibata(17) vs LARD(20) vs Riki-Oh(16)].dmo",
+	"Inputs": 62958,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "GTS-2",
+	"MapCRC": 1157845854,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 33276,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 17,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 2,
+			"Name": "Riki-Oh",
+			"Type": 0,
+			"Team": 1,
+			"Color": 16,
+			"Spectator": 0,
+			"Score": 16,
+			"Winner": false
+		}
+	],
+	"Tics": 20986,
+	"StartDateTime": "2026-04-03 23:05:08",
+	"EndDateTime": "2026-04-03 23:18:35",
+	"Duration": "00:13:27",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 116,
+			"type": "chat",
+			"pid": 0,
+			"message": "I GUESS MACE LOVE THIS LEVEL"
+		},
+		{
+			"tic": 142,
+			"type": "chat",
+			"pid": 0,
+			"message": "LOL"
+		},
+		{
+			"tic": 305,
+			"type": "chat",
+			"pid": 0,
+			"message": "THIS OUT MIGHT BE"
+		},
+		{
+			"tic": 384,
+			"type": "chat",
+			"pid": 0,
+			"message": "OUTDATED JSON"
+		},
+		{
+			"tic": 499,
+			"type": "chat",
+			"pid": 1,
+			"message": "YEAH"
+		},
+		{
+			"tic": 637,
+			"type": "chat",
+			"pid": 1,
+			"message": "OUTDATED JS"
+		},
+		{
+			"tic": 686,
+			"type": "chat",
+			"pid": 1,
+			"message": "MAAAAYBE"
+		},
+		{
+			"tic": 20811,
+			"type": "chat",
+			"pid": 0,
+			"message": "LOL"
+		},
+		{
+			"tic": 20814,
+			"type": "chat",
+			"pid": 1,
+			"message": "GG"
+		},
+		{
+			"tic": 20889,
+			"type": "chat",
+			"pid": 2,
+			"message": "GG"
+		}
+	],
+	"Obituaries": []
+}

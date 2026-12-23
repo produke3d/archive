@@ -1,0 +1,233 @@
+{
+	"Id": "87f0b05eb40c4bf29727cbac150579f102a279fb4cdbab51cfa57b9474b0f176",
+	"Name": "proDuke(v0.3) 2025.12.09 21h15m08s e1l2 DM [PEDRINHO(6) vs ZeChibata(9) vs reu(6) vs PaDer(10)].dmo",
+	"Inputs": 44824,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 1,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2725301659,
+	"ScoreLimit": 10,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 254972,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PEDRINHO",
+			"Type": 0,
+			"Team": 7,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 6,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 4,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 9,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 7,
+			"Color": 14,
+			"Spectator": 0,
+			"Score": 6,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 4,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 10,
+			"Winner": true
+		}
+	],
+	"Tics": 11206,
+	"StartDateTime": "2025-12-09 21:15:08",
+	"EndDateTime": "2025-12-09 21:22:19",
+	"Duration": "00:07:11",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 124,
+			"type": "chat",
+			"pid": 2,
+			"message": "EH OFORCE RESPAWN SOH POD"
+		},
+		{
+			"tic": 206,
+			"type": "chat",
+			"pid": 1,
+			"message": "EH COMO SE FOSSE ERRO NO PRIME"
+		},
+		{
+			"tic": 218,
+			"type": "chat",
+			"pid": 2,
+			"message": "QUANDO UM VEM"
+		},
+		{
+			"tic": 248,
+			"type": "chat",
+			"pid": 1,
+			"message": "RESPAWN"
+		},
+		{
+			"tic": 286,
+			"type": "chat",
+			"pid": 0,
+			"message": "EH"
+		},
+		{
+			"tic": 295,
+			"type": "chat",
+			"pid": 2,
+			"message": "E SE MATA NA RPG"
+		},
+		{
+			"tic": 349,
+			"type": "chat",
+			"pid": 2,
+			"message": "NO OUTRO"
+		},
+		{
+			"tic": 411,
+			"type": "chat",
+			"pid": 2,
+			"message": "SEMPRE DEU OUT"
+		},
+		{
+			"tic": 713,
+			"type": "chat",
+			"pid": 2,
+			"message": "AS DUAS VEZES FOI ISSO"
+		},
+		{
+			"tic": 2120,
+			"type": "chat",
+			"pid": 0,
+			"message": "CUCUCUCU"
+		},
+		{
+			"tic": 2270,
+			"type": "chat",
+			"pid": 3,
+			"message": "VC TEM SORTRE"
+		},
+		{
+			"tic": 2848,
+			"type": "macro",
+			"pid": 3,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH5\r"
+		},
+		{
+			"tic": 3381,
+			"type": "chat",
+			"pid": 1,
+			"message": "CARAI"
+		},
+		{
+			"tic": 6759,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKK"
+		},
+		{
+			"tic": 7692,
+			"type": "chat",
+			"pid": 1,
+			"message": "EITA"
+		},
+		{
+			"tic": 7747,
+			"type": "chat",
+			"pid": 1,
+			"message": "ME FALVEI"
+		},
+		{
+			"tic": 10836,
+			"type": "macro",
+			"pid": 3,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHY*"
+		},
+		{
+			"tic": 10841,
+			"type": "macro",
+			"pid": 3,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH^*"
+		},
+		{
+			"tic": 10846,
+			"type": "macro",
+			"pid": 3,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUHb*"
+		},
+		{
+			"tic": 10850,
+			"type": "macro",
+			"pid": 3,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH*"
+		},
+		{
+			"tic": 10900,
+			"type": "chat",
+			"pid": 0,
+			"message": "TAVA 10"
+		},
+		{
+			"tic": 10919,
+			"type": "chat",
+			"pid": 1,
+			"message": "BOA"
+		},
+		{
+			"tic": 10930,
+			"type": "chat",
+			"pid": 2,
+			"message": "BOAS"
+		},
+		{
+			"tic": 10935,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKK"
+		},
+		{
+			"tic": 10998,
+			"type": "chat",
+			"pid": 1,
+			"message": "FOI DE 10 MESMO"
+		},
+		{
+			"tic": 11079,
+			"type": "chat",
+			"pid": 1,
+			"message": "10 A 9"
+		}
+	],
+	"Obituaries": []
+}

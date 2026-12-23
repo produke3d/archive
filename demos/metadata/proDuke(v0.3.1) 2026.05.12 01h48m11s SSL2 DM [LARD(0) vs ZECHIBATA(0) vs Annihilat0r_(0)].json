@@ -1,0 +1,91 @@
+{
+	"Id": "61c150b5a2b1e7bebdf0ecd5245a1a77c40ee8fc42ff5402054194ba18891291",
+	"Name": "proDuke(v0.3.1) 2026.05.12 01h48m11s SSL2 DM [LARD(0) vs ZECHIBATA(0) vs Annihilat0r_(0)].dmo",
+	"Inputs": 3135,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "SSL2",
+	"MapCRC": 3380941664,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 3,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "Annihilat0r_",
+			"Type": 0,
+			"Team": 0,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 1045,
+	"StartDateTime": "2026-05-12 01:48:11",
+	"EndDateTime": "2026-05-12 01:48:51",
+	"Duration": "00:00:40",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 138,
+			"type": "chat",
+			"pid": 0,
+			"message": "VCS N TEM"
+		},
+		{
+			"tic": 220,
+			"type": "chat",
+			"pid": 0,
+			"message": "O DOGBALL?"
+		},
+		{
+			"tic": 251,
+			"type": "chat",
+			"pid": 0,
+			"message": "XO VER"
+		},
+		{
+			"tic": 758,
+			"type": "chat",
+			"pid": 2,
+			"message": "ESSE MAPA EH DIFERNTE"
+		}
+	],
+	"Obituaries": []
+}

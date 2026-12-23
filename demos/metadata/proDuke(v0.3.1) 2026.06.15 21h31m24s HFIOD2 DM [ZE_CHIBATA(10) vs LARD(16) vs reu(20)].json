@@ -1,0 +1,109 @@
+{
+	"Id": "66284bb294f327f9f55eb56579be6d49536898185cb1d979349f4b1e1098b2d0",
+	"Name": "proDuke(v0.3.1) 2026.06.15 21h31m24s HFIOD2 DM [ZE_CHIBATA(10) vs LARD(16) vs reu(20)].dmo",
+	"Inputs": 30387,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "HFIOD2",
+	"MapCRC": 3450001864,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZE_CHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 10,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 16,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 10129,
+	"StartDateTime": "2026-06-15 21:31:24",
+	"EndDateTime": "2026-06-15 21:37:53",
+	"Duration": "00:06:29",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 561,
+			"type": "chat",
+			"pid": 0,
+			"message": "EITA"
+		},
+		{
+			"tic": 619,
+			"type": "chat",
+			"pid": 1,
+			"message": "LAG"
+		},
+		{
+			"tic": 680,
+			"type": "chat",
+			"pid": 2,
+			"message": "EH"
+		},
+		{
+			"tic": 754,
+			"type": "chat",
+			"pid": 1,
+			"message": "HUNTER"
+		},
+		{
+			"tic": 782,
+			"type": "chat",
+			"pid": 0,
+			"message": "MOVEFIFOSIZ 1  X LAG 0"
+		},
+		{
+			"tic": 813,
+			"type": "chat",
+			"pid": 1,
+			"message": "INVADING"
+		},
+		{
+			"tic": 9627,
+			"type": "chat",
+			"pid": 1,
+			"message": "KKKKKK"
+		}
+	],
+	"Obituaries": []
+}

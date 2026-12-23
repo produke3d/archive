@@ -1,0 +1,263 @@
+{
+	"Id": "8143734b3b936531f63516be7ba509124fd15e2dcc1465909ef3a338f23b348d",
+	"Name": "proDuke(v0.3.1) 2026.05.31 22h39m04s mansion-fixed DM [ZeChibata(8) vs PaDeR(6) vs LARD(10) vs reu(20)].dmo",
+	"Inputs": 51708,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 3,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 8,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 6,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 10,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		}
+	],
+	"Tics": 12927,
+	"StartDateTime": "2026-05-31 22:39:04",
+	"EndDateTime": "2026-05-31 22:47:21",
+	"Duration": "00:08:17",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 897,
+			"type": "macro",
+			"pid": 2,
+			"message": "Damn, you're ugly."
+		},
+		{
+			"tic": 947,
+			"type": "macro",
+			"pid": 2,
+			"message": "PADER: SIM, TILES Ã CHEAT"
+		},
+		{
+			"tic": 1493,
+			"type": "macro",
+			"pid": 2,
+			"message": "TILERO_MAN: QUERO TILES"
+		},
+		{
+			"tic": 2054,
+			"type": "chat",
+			"pid": 1,
+			"message": "PORRA NEM DEU ND "
+		},
+		{
+			"tic": 2145,
+			"type": "chat",
+			"pid": 1,
+			"message": "Q VARZEA"
+		},
+		{
+			"tic": 6868,
+			"type": "chat",
+			"pid": 2,
+			"message": "KKKKKKKK"
+		},
+		{
+			"tic": 7242,
+			"type": "chat",
+			"pid": 1,
+			"message": "BORA TDM POR FAVOR Q VARZEA"
+		},
+		{
+			"tic": 7437,
+			"type": "chat",
+			"pid": 0,
+			"message": "CALMA AQUI EH  "
+		},
+		{
+			"tic": 7489,
+			"type": "chat",
+			"pid": 0,
+			"message": "PRA ESQUENTARE"
+		},
+		{
+			"tic": 7740,
+			"type": "chat",
+			"pid": 3,
+			"message": "BROA ACABAR"
+		},
+		{
+			"tic": 7791,
+			"type": "chat",
+			"pid": 1,
+			"message": ""
+		},
+		{
+			"tic": 7805,
+			"type": "chat",
+			"pid": 3,
+			"message": "DAI VM TDM"
+		},
+		{
+			"tic": 7901,
+			"type": "chat",
+			"pid": 0,
+			"message": "OK"
+		},
+		{
+			"tic": 8099,
+			"type": "chat",
+			"pid": 0,
+			"message": "CONEXAO LISA"
+		},
+		{
+			"tic": 8150,
+			"type": "chat",
+			"pid": 1,
+			"message": "CARA JOGA EQUIPE COM, OS PIA L"
+		},
+		{
+			"tic": 8189,
+			"type": "chat",
+			"pid": 1,
+			"message": "LA"
+		},
+		{
+			"tic": 8401,
+			"type": "chat",
+			"pid": 1,
+			"message": "VI A MERDA Q E ISSO AQUI FFA"
+		},
+		{
+			"tic": 8493,
+			"type": "chat",
+			"pid": 1,
+			"message": ""
+		},
+		{
+			"tic": 8755,
+			"type": "chat",
+			"pid": 2,
+			"message": "QQ CE TA FALANDO AI PADER"
+		},
+		{
+			"tic": 8792,
+			"type": "chat",
+			"pid": 0,
+			"message": "MERDA NADA"
+		},
+		{
+			"tic": 8965,
+			"type": "chat",
+			"pid": 1,
+			"message": "FFA E MERDA"
+		},
+		{
+			"tic": 8986,
+			"type": "chat",
+			"pid": 3,
+			"message": "\\CALMA ACABAMO ESSA"
+		},
+		{
+			"tic": 9043,
+			"type": "chat",
+			"pid": 3,
+			"message": "E DAI VAMOS TDM"
+		},
+		{
+			"tic": 9104,
+			"type": "chat",
+			"pid": 3,
+			"message": "PADER"
+		},
+		{
+			"tic": 9166,
+			"type": "chat",
+			"pid": 0,
+			"message": "EU JOGO DUKE ATE HOJE"
+		},
+		{
+			"tic": 9212,
+			"type": "chat",
+			"pid": 0,
+			"message": "POR CAUSA DO FFA"
+		},
+		{
+			"tic": 9321,
+			"type": "chat",
+			"pid": 2,
+			"message": "TA IRRITADO LOGO CEDO PRA Q "
+		},
+		{
+			"tic": 9351,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAS TOPO TDM TB"
+		},
+		{
+			"tic": 9363,
+			"type": "chat",
+			"pid": 2,
+			"message": "ISSO"
+		},
+		{
+			"tic": 12726,
+			"type": "chat",
+			"pid": 3,
+			"message": "TA EU E ZSE"
+		},
+		{
+			"tic": 12816,
+			"type": "chat",
+			"pid": 3,
+			"message": "ZE, TEAM 1"
+		}
+	],
+	"Obituaries": []
+}

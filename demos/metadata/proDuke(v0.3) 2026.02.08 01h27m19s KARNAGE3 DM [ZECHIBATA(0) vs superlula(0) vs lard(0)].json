@@ -1,0 +1,73 @@
+{
+	"Id": "93a532f59b41b06e89a09756ffc38c3ab0addb1c08246df0c8308c8a7833cd26",
+	"Name": "proDuke(v0.3) 2026.02.08 01h27m19s KARNAGE3 DM [ZECHIBATA(0) vs superlula(0) vs lard(0)].dmo",
+	"Inputs": 402,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": "KARNAGE3",
+	"MapCRC": 2908490177,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "superlula",
+			"Type": 0,
+			"Team": 1,
+			"Color": 2,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "lard",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 134,
+	"StartDateTime": "2026-02-08 01:27:19",
+	"EndDateTime": "2026-02-08 01:27:24",
+	"Duration": "00:00:05",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 74,
+			"type": "chat",
+			"pid": 1,
+			"message": "NAO TENHO"
+		}
+	],
+	"Obituaries": []
+}

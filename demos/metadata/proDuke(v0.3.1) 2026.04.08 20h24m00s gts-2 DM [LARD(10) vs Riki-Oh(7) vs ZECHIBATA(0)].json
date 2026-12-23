@@ -1,0 +1,109 @@
+{
+	"Id": "88887a548dc60928e31f61b06d5187b2771c265849eaec876171e6d2c0806789",
+	"Name": "proDuke(v0.3.1) 2026.04.08 20h24m00s gts-2 DM [LARD(10) vs Riki-Oh(7) vs ZECHIBATA(0)].dmo",
+	"Inputs": 22795,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "GTS-2",
+	"MapCRC": 1157845854,
+	"ScoreLimit": 10,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 10,
+			"Winner": true
+		},
+		{
+			"Id": 1,
+			"Name": "Riki-Oh",
+			"Type": 0,
+			"Team": 1,
+			"Color": 16,
+			"Spectator": 0,
+			"Score": 7,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 7611,
+	"StartDateTime": "2026-04-08 20:24:00",
+	"EndDateTime": "2026-04-08 20:28:52",
+	"Duration": "00:04:52",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 98,
+			"type": "chat",
+			"pid": 2,
+			"message": "GREAET"
+		},
+		{
+			"tic": 225,
+			"type": "chat",
+			"pid": 2,
+			"message": "LEVEL MACE LOVE SLOL"
+		},
+		{
+			"tic": 2295,
+			"type": "chat",
+			"pid": 2,
+			"message": "ONLY SAYING"
+		},
+		{
+			"tic": 2356,
+			"type": "chat",
+			"pid": 2,
+			"message": "WARMUP MODE"
+		},
+		{
+			"tic": 2394,
+			"type": "chat",
+			"pid": 2,
+			"message": "LOL"
+		},
+		{
+			"tic": 3354,
+			"type": "chat",
+			"pid": 2,
+			"message": "PATOLINO MIGHT BE HUNTER"
+		},
+		{
+			"tic": 7529,
+			"type": "chat",
+			"pid": 0,
+			"message": "LETS GET THE REST"
+		}
+	],
+	"Obituaries": []
+}

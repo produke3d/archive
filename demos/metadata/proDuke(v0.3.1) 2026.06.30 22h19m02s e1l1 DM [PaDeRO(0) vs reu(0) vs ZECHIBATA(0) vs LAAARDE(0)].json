@@ -1,0 +1,167 @@
+{
+	"Id": "8d706afc904c1358b8434c6a783e3fda927b649c6d996a6f72a9d68583e30b06",
+	"Name": "proDuke(v0.3.1) 2026.06.30 22h19m02s e1l1 DM [PaDeRO(0) vs reu(0) vs ZECHIBATA(0) vs LAAARDE(0)].dmo",
+	"Inputs": 6732,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 0,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PaDeROo",
+			"Type": 0,
+			"Team": 4,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 3,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "LAAARDE",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 1683,
+	"StartDateTime": "2026-06-30 22:19:02",
+	"EndDateTime": "2026-06-30 22:20:06",
+	"Duration": "00:01:04",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 582,
+			"type": "chat",
+			"pid": 0,
+			"message": "CARA"
+		},
+		{
+			"tic": 640,
+			"type": "chat",
+			"pid": 1,
+			"message": "Q"
+		},
+		{
+			"tic": 712,
+			"type": "chat",
+			"pid": 0,
+			"message": "Q TA ACONTECENDO"
+		},
+		{
+			"tic": 819,
+			"type": "chat",
+			"pid": 1,
+			"message": "EU SEI LKA"
+		},
+		{
+			"tic": 863,
+			"type": "chat",
+			"pid": 2,
+			"message": "CORRIGIU?"
+		},
+		{
+			"tic": 864,
+			"type": "chat",
+			"pid": 1,
+			"message": "MNANDA FOTO"
+		},
+		{
+			"tic": 886,
+			"type": "chat",
+			"pid": 3,
+			"message": "CLAUDIO INVASION"
+		},
+		{
+			"tic": 904,
+			"type": "chat",
+			"pid": 0,
+			"message": "TECLA DE ARMA BUGO"
+		},
+		{
+			"tic": 910,
+			"type": "chat",
+			"pid": 1,
+			"message": "TIURA FOTO"
+		},
+		{
+			"tic": 973,
+			"type": "chat",
+			"pid": 1,
+			"message": "COM SEU CEL"
+		},
+		{
+			"tic": 1133,
+			"type": "chat",
+			"pid": 0,
+			"message": "VAI ENTENDER "
+		},
+		{
+			"tic": 1213,
+			"type": "chat",
+			"pid": 1,
+			"message": "EU SEI LA"
+		},
+		{
+			"tic": 1291,
+			"type": "chat",
+			"pid": 1,
+			"message": "AQ TA NORMAL"
+		},
+		{
+			"tic": 1392,
+			"type": "chat",
+			"pid": 0,
+			"message": "VAI DE NOVO DEVE SER LAG"
+		},
+		{
+			"tic": 1426,
+			"type": "chat",
+			"pid": 1,
+			"message": "VE NO CFG AI"
+		}
+	],
+	"Obituaries": []
+}

@@ -1,0 +1,73 @@
+{
+	"Id": "94cd258e27f533224bc61140e1fcfc7b2d3cd5acb9d472e48dfb89442612a1c2",
+	"Name": "proDuke(v0.3.1) 2026.04.20 21h09m55s e1l1 DM [ZECHIBATA(0) vs PaDeR(0) vs LARD(0)].dmo",
+	"Inputs": 816,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 50172,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 272,
+	"StartDateTime": "2026-04-20 21:09:55",
+	"EndDateTime": "2026-04-20 21:10:05",
+	"Duration": "00:00:10",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 165,
+			"type": "chat",
+			"pid": 0,
+			"message": "UMA COISA Q DESCOBRI"
+		}
+	],
+	"Obituaries": []
+}

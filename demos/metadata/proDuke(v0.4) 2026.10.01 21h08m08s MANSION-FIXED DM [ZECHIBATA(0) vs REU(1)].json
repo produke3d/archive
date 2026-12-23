@@ -1,0 +1,93 @@
+{
+	"Id": "6a547e05c5c620a760b48bea0d69619396a984afa6f0eaf7dea679de3f4ffc8a",
+	"Name": "proDuke(v0.4) 2026.10.01 21h08m08s MANSION-FIXED DM [ZECHIBATA(0) vs REU(1)].dmo",
+	"Inputs": 8744,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 508,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		}
+	],
+	"Tics": 4372,
+	"StartDateTime": "2026-10-01 21:08:08",
+	"EndDateTime": "2026-10-01 21:10:56",
+	"Duration": "00:02:48",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 4100,
+			"type": "chat",
+			"pid": 0,
+			"message": "EITA"
+		},
+		{
+			"tic": 4227,
+			"type": "chat",
+			"pid": 1,
+			"message": "SUX"
+		},
+		{
+			"tic": 4272,
+			"type": "chat",
+			"pid": 0,
+			"message": "COMECOU"
+		},
+		{
+			"tic": 4328,
+			"type": "chat",
+			"pid": 0,
+			"message": "AQUI AINDA 2MS"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 1547,
+			"pid": 0,
+			"kid": 1,
+			"type": 5,
+			"frozen": 0,
+			"sect": 234,
+			"x": -5692,
+			"y": -5578,
+			"z": -34999
+		}
+	]
+}

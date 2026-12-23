@@ -1,0 +1,259 @@
+{
+	"Id": "3e7c342a8c47edcaa134bf5e2b91d1022eee6bae582aabfa18cf19933e717f43",
+	"Name": "proDuke(v0.4) 2026.10.15 00h13m27s E1L1 DM [REU(0) vs DUKEPLAYER2(0) vs ZECHIBATA(0)].dmo",
+	"Inputs": 12783,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 0,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 1020,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "DUKEPLAYER2",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 5002,
+	"StartDateTime": "2026-10-15 00:13:27",
+	"EndDateTime": "2026-10-15 00:16:39",
+	"Duration": "00:03:12",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 57,
+			"type": "rts",
+			"pid": 2,
+			"message": "padero_1.rts:0xdb7852c3:-1"
+		},
+		{
+			"tic": 117,
+			"type": "chat",
+			"pid": 0,
+			"message": "FUNFATING"
+		},
+		{
+			"tic": 117,
+			"type": "chat",
+			"pid": 1,
+			"message": "TA FUNCIONANDO"
+		},
+		{
+			"tic": 231,
+			"type": "chat",
+			"pid": 2,
+			"message": "SIM"
+		},
+		{
+			"tic": 777,
+			"type": "chat",
+			"pid": 0,
+			"message": "BOM EH ISSO"
+		},
+		{
+			"tic": 872,
+			"type": "rts",
+			"pid": 2,
+			"message": "padero_1.rts:0xdb7852c3:0"
+		},
+		{
+			"tic": 888,
+			"type": "chat",
+			"pid": 0,
+			"message": "MAIS ALGO P TESTAR?"
+		},
+		{
+			"tic": 1121,
+			"type": "chat",
+			"pid": 2,
+			"message": "NAO"
+		},
+		{
+			"tic": 1256,
+			"type": "chat",
+			"pid": 2,
+			"message": "DESCOBRIMOS 2 COISAS"
+		},
+		{
+			"tic": 1351,
+			"type": "chat",
+			"pid": 2,
+			"message": "1 - PROBLEMA QUANDO EU CRIO"
+		},
+		{
+			"tic": 1382,
+			"type": "chat",
+			"pid": 0,
+			"message": "HM"
+		},
+		{
+			"tic": 1435,
+			"type": "chat",
+			"pid": 2,
+			"message": "PODE SER OISA DE ROTER"
+		},
+		{
+			"tic": 1521,
+			"type": "chat",
+			"pid": 2,
+			"message": "2 - SERVE LIBERA"
+		},
+		{
+			"tic": 1567,
+			"type": "chat",
+			"pid": 2,
+			"message": "EH MAIS RAPIDO"
+		},
+		{
+			"tic": 1784,
+			"type": "chat",
+			"pid": 1,
+			"message": "SIM"
+		},
+		{
+			"tic": 1830,
+			"type": "chat",
+			"pid": 0,
+			"message": "TENDI"
+		},
+		{
+			"tic": 1945,
+			"type": "chat",
+			"pid": 0,
+			"message": "BOM FALTRA AINDA"
+		},
+		{
+			"tic": 2024,
+			"type": "chat",
+			"pid": 0,
+			"message": "VER PQ PRA ALGFUMS NEM ABRE"
+		},
+		{
+			"tic": 2245,
+			"type": "chat",
+			"pid": 2,
+			"message": "AS UNDER FALOU"
+		},
+		{
+			"tic": 2326,
+			"type": "chat",
+			"pid": 2,
+			"message": "ELE DISSE Q ABRIU"
+		},
+		{
+			"tic": 2401,
+			"type": "chat",
+			"pid": 2,
+			"message": "NAO SEI SE VC VIU"
+		},
+		{
+			"tic": 2476,
+			"type": "chat",
+			"pid": 2,
+			"message": "ANTE DELE ENTRAR NO IC2"
+		},
+		{
+			"tic": 2506,
+			"type": "chat",
+			"pid": 0,
+			"message": "UE?"
+		},
+		{
+			"tic": 2576,
+			"type": "chat",
+			"pid": 2,
+			"message": "ELE REINICIOU E FALOU"
+		},
+		{
+			"tic": 2619,
+			"type": "chat",
+			"pid": 2,
+			"message": "Q DEU CERTO"
+		},
+		{
+			"tic": 2718,
+			"type": "chat",
+			"pid": 2,
+			"message": "VOU TE MARCAR NO ZAP"
+		},
+		{
+			"tic": 2992,
+			"type": "chat",
+			"pid": 1,
+			"message": "ABRIU O AT NO PC DO UNDER"
+		},
+		{
+			"tic": 3099,
+			"type": "chat",
+			"pid": 1,
+			"message": "??"
+		},
+		{
+			"tic": 3655,
+			"type": "chat",
+			"pid": 2,
+			"message": "SIM"
+		},
+		{
+			"tic": 3682,
+			"type": "chat",
+			"pid": 0,
+			"message": "BOM GO WATS"
+		},
+		{
+			"tic": 3775,
+			"type": "chat",
+			"pid": 0,
+			"message": "AQ RUIM DE DIGITAR"
+		},
+		{
+			"tic": 3885,
+			"type": "chat",
+			"pid": 1,
+			"message": "SHOW"
+		}
+	],
+	"Obituaries": []
+}

@@ -1,0 +1,257 @@
+{
+	"Id": "4bf742134aa605d5d1c0cc70f136185db385cc2775d4a20c4657d167b57c5318",
+	"Name": "proDuke(v0.4) 2026.08.30 23h35m29s E4L7 DM [REU(0) vs ZECHIBATA(2) vs LARD(7)].dmo",
+	"Inputs": 52955,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 3,
+	"Level": 6,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 1582824188,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 58364,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 3,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 7,
+			"Winner": false
+		}
+	],
+	"Tics": 17678,
+	"StartDateTime": "2026-08-30 23:35:29",
+	"EndDateTime": "2026-08-30 23:46:48",
+	"Duration": "00:11:19",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 7499,
+			"type": "chat",
+			"pid": 2,
+			"message": "REU TA AI?"
+		},
+		{
+			"tic": 7626,
+			"type": "chat",
+			"pid": 1,
+			"message": "REU ACHEI ELE PARED"
+		},
+		{
+			"tic": 7737,
+			"type": "chat",
+			"pid": 1,
+			"message": "DAI EU MATED"
+		},
+		{
+			"tic": 7745,
+			"type": "chat",
+			"pid": 2,
+			"message": "AH "
+		},
+		{
+			"tic": 7817,
+			"type": "chat",
+			"pid": 1,
+			"message": "E ELE NAO ESTA"
+		},
+		{
+			"tic": 7864,
+			"type": "chat",
+			"pid": 1,
+			"message": "JOGADED"
+		},
+		{
+			"tic": 14971,
+			"type": "chat",
+			"pid": 2,
+			"message": "MAPA MEIO BUFED"
+		},
+		{
+			"tic": 15112,
+			"type": "chat",
+			"pid": 1,
+			"message": "POIS E"
+		},
+		{
+			"tic": 15400,
+			"type": "chat",
+			"pid": 2,
+			"message": "PADERO IRIA DETESTAR"
+		},
+		{
+			"tic": 15448,
+			"type": "chat",
+			"pid": 1,
+			"message": "MTA PLATAFORMA"
+		},
+		{
+			"tic": 15465,
+			"type": "chat",
+			"pid": 2,
+			"message": "MAS EH UMA OPCAOI"
+		},
+		{
+			"tic": 15610,
+			"type": "chat",
+			"pid": 1,
+			"message": "SIM"
+		},
+		{
+			"tic": 17028,
+			"type": "chat",
+			"pid": 0,
+			"message": "BAH PERAI Q TO TROCANDO IDEIA "
+		},
+		{
+			"tic": 17104,
+			"type": "chat",
+			"pid": 0,
+			"message": "KKKKKK VAO JOGANDO"
+		},
+		{
+			"tic": 17455,
+			"type": "chat",
+			"pid": 2,
+			"message": "VOU MAPSTER ENQUANTO ISSO"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 842,
+			"pid": 1,
+			"kid": 2,
+			"type": 5,
+			"frozen": 0,
+			"sect": 255,
+			"x": 47371,
+			"y": -6954,
+			"z": -84992
+		},
+		{
+			"tic": 1157,
+			"pid": 1,
+			"kid": 2,
+			"type": 2,
+			"frozen": 0,
+			"sect": 244,
+			"x": 44453,
+			"y": -9203,
+			"z": -87400
+		},
+		{
+			"tic": 2767,
+			"pid": 0,
+			"kid": 1,
+			"type": 6,
+			"frozen": 0,
+			"sect": 271,
+			"x": 14589,
+			"y": -10998,
+			"z": -47212
+		},
+		{
+			"tic": 4874,
+			"pid": 1,
+			"kid": 2,
+			"type": 5,
+			"frozen": 0,
+			"sect": 245,
+			"x": 35736,
+			"y": -3559,
+			"z": -66628
+		},
+		{
+			"tic": 7018,
+			"pid": 2,
+			"kid": 1,
+			"type": 7,
+			"frozen": 0,
+			"sect": 238,
+			"x": 35969,
+			"y": -13641,
+			"z": -73398
+		},
+		{
+			"tic": 9906,
+			"pid": 1,
+			"kid": 2,
+			"type": 3,
+			"frozen": 0,
+			"sect": 216,
+			"x": 32035,
+			"y": -12796,
+			"z": -85248
+		},
+		{
+			"tic": 14051,
+			"pid": 1,
+			"kid": 2,
+			"type": 3,
+			"frozen": 0,
+			"sect": 215,
+			"x": 27841,
+			"y": -6732,
+			"z": -83613
+		},
+		{
+			"tic": 14267,
+			"pid": 1,
+			"kid": 2,
+			"type": 5,
+			"frozen": 0,
+			"sect": 193,
+			"x": 23589,
+			"y": -11053,
+			"z": -85096
+		},
+		{
+			"tic": 16987,
+			"pid": 1,
+			"kid": 2,
+			"type": 5,
+			"frozen": 0,
+			"sect": 206,
+			"x": 25945,
+			"y": -731,
+			"z": -107008
+		}
+	]
+}

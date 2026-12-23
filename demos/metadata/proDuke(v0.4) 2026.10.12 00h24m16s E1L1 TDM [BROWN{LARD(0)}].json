@@ -1,0 +1,56 @@
+{
+	"Id": "f43214a92b72e2d25ec1a8ff72bb2e1f21df1f6f2647fcde30b92e245a674af2",
+	"Name": "proDuke(v0.4) 2026.10.12 00h24m16s E1L1 TDM [BROWN{LARD(0)}].dmo",
+	"Inputs": 1006,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 2,
+	"Mode": 2,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 201884668,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 0,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD-NOTE",
+			"Type": 0,
+			"Team": 1,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 4,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		}
+	],
+	"Tics": 532,
+	"StartDateTime": "2026-10-12 00:24:16",
+	"EndDateTime": "2026-10-12 00:24:36",
+	"Duration": "00:00:20",
+	"Finished": false,
+	"Chat": [],
+	"Obituaries": []
+}

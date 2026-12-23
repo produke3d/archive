@@ -1,0 +1,97 @@
+{
+	"Id": "25e6e62e55adaf53ebdc236e480ad0d1ab88a0cf847e219c328e689395b9247b",
+	"Name": "proDuke(v0.3) 2025.12.11 22h26m39s e1l1 DM [PaDer(0) vs Pedrinho(0) vs REU(-1)].dmo",
+	"Inputs": 2064,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		0,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 0,
+	"Skill": 0,
+	"Mode": 0,
+	"Map": null,
+	"MapCRC": 2276580917,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 91132,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 129,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PaDer",
+			"Type": 0,
+			"Team": 1,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "Pedrinho",
+			"Type": 0,
+			"Team": 3,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 14,
+			"Spectator": 0,
+			"Score": -1,
+			"Winner": false
+		}
+	],
+	"Tics": 688,
+	"StartDateTime": "2025-12-11 22:26:39",
+	"EndDateTime": "2025-12-11 22:27:05",
+	"Duration": "00:00:26",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 238,
+			"type": "chat",
+			"pid": 2,
+			"message": "JA MORRI"
+		},
+		{
+			"tic": 288,
+			"type": "chat",
+			"pid": 1,
+			"message": "EH N EH"
+		},
+		{
+			"tic": 293,
+			"type": "chat",
+			"pid": 2,
+			"message": "ANTES DE NASCER"
+		},
+		{
+			"tic": 392,
+			"type": "chat",
+			"pid": 2,
+			"message": "NEM APERTEI PRA NASCER"
+		},
+		{
+			"tic": 486,
+			"type": "chat",
+			"pid": 1,
+			"message": "OXE"
+		}
+	],
+	"Obituaries": []
+}

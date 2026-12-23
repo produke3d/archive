@@ -1,0 +1,414 @@
+{
+	"Id": "8ed325fbad7f70b4719b03ed6ccdffb7cc0cd0e596231a38bc89c391d0f0e8a1",
+	"Name": "proDuke(v0.4) 2026.12.12 14h21m58s 1OSIRIS32 DM [^_UNDER_^(6) vs PADER 3.1(14) vs LEISEN(0) vs ZECHIBATA(4)].dmo",
+	"Inputs": 19976,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 1,
+	"Mode": 0,
+	"Map": "1OSIRIS32",
+	"MapCRC": 1002530821,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 33788,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "^|UNDER|^",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 6,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "PADER 3.1",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 14,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "LEISEN",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 2,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 4,
+			"Winner": false
+		}
+	],
+	"Tics": 4994,
+	"StartDateTime": "2026-12-12 14:21:58",
+	"EndDateTime": "2026-12-12 14:25:10",
+	"Duration": "00:03:12",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 4173,
+			"type": "chat",
+			"pid": 0,
+			"message": "LAG"
+		},
+		{
+			"tic": 4225,
+			"type": "chat",
+			"pid": 1,
+			"message": "ZE TA LAGADO"
+		},
+		{
+			"tic": 4288,
+			"type": "chat",
+			"pid": 3,
+			"message": "LEISED RE"
+		},
+		{
+			"tic": 4400,
+			"type": "chat",
+			"pid": 3,
+			"message": "AQUI LEISEN FICOU RED"
+		},
+		{
+			"tic": 4495,
+			"type": "chat",
+			"pid": 3,
+			"message": "FODA Q NO JOGO"
+		},
+		{
+			"tic": 4564,
+			"type": "chat",
+			"pid": 3,
+			"message": "NAO DA PRA JULGAR"
+		},
+		{
+			"tic": 4584,
+			"type": "chat",
+			"pid": 0,
+			"message": "LEISEN TA JOGANDO"
+		},
+		{
+			"tic": 4636,
+			"type": "chat",
+			"pid": 3,
+			"message": "DE CARA QU TA RED"
+		},
+		{
+			"tic": 4752,
+			"type": "chat",
+			"pid": 3,
+			"message": "AGORA TA VERDE"
+		},
+		{
+			"tic": 4994,
+			"type": "chat",
+			"pid": 1,
+			"message": "ANTES TAVA O ZE"
+		},
+		{
+			"tic": 4994,
+			"type": "chat",
+			"pid": 1,
+			"message": "AQUI TA O ZE"
+		},
+		{
+			"tic": 4994,
+			"type": "chat",
+			"pid": 0,
+			"message": "TRAVOU"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 236,
+			"pid": 2,
+			"kid": 1,
+			"type": 2,
+			"frozen": 0,
+			"sect": 54,
+			"x": 48348,
+			"y": 43749,
+			"z": 41937
+		},
+		{
+			"tic": 467,
+			"pid": 2,
+			"kid": 3,
+			"type": 4,
+			"frozen": 0,
+			"sect": 40,
+			"x": 47153,
+			"y": 54149,
+			"z": -1184
+		},
+		{
+			"tic": 693,
+			"pid": 0,
+			"kid": 1,
+			"type": 3,
+			"frozen": 0,
+			"sect": 53,
+			"x": 36384,
+			"y": 54590,
+			"z": 39448
+		},
+		{
+			"tic": 828,
+			"pid": 3,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 57,
+			"x": 28942,
+			"y": 31223,
+			"z": -1339
+		},
+		{
+			"tic": 927,
+			"pid": 0,
+			"kid": 3,
+			"type": 2,
+			"frozen": 0,
+			"sect": 19,
+			"x": 27999,
+			"y": 46575,
+			"z": 39864
+		},
+		{
+			"tic": 1118,
+			"pid": 3,
+			"kid": 1,
+			"type": 3,
+			"frozen": 0,
+			"sect": 54,
+			"x": 46624,
+			"y": 47243,
+			"z": 39778
+		},
+		{
+			"tic": 1271,
+			"pid": 3,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 18,
+			"x": 29049,
+			"y": 42731,
+			"z": 39766
+		},
+		{
+			"tic": 1420,
+			"pid": 0,
+			"kid": 1,
+			"type": 3,
+			"frozen": 0,
+			"sect": 54,
+			"x": 37532,
+			"y": 50005,
+			"z": 39795
+		},
+		{
+			"tic": 1571,
+			"pid": 3,
+			"kid": 1,
+			"type": 3,
+			"frozen": 0,
+			"sect": 11,
+			"x": 32186,
+			"y": 49167,
+			"z": 39778
+		},
+		{
+			"tic": 1641,
+			"pid": 1,
+			"kid": 0,
+			"type": 3,
+			"frozen": 0,
+			"sect": 19,
+			"x": 28328,
+			"y": 46282,
+			"z": 32581
+		},
+		{
+			"tic": 1773,
+			"pid": 3,
+			"kid": 1,
+			"type": 3,
+			"frozen": 0,
+			"sect": 18,
+			"x": 29830,
+			"y": 44753,
+			"z": 39778
+		},
+		{
+			"tic": 1830,
+			"pid": 0,
+			"kid": 1,
+			"type": 3,
+			"frozen": 0,
+			"sect": 2,
+			"x": 27301,
+			"y": 39045,
+			"z": 39511
+		},
+		{
+			"tic": 1985,
+			"pid": 1,
+			"kid": 3,
+			"type": 2,
+			"frozen": 0,
+			"sect": 12,
+			"x": 29322,
+			"y": 37515,
+			"z": 34968
+		},
+		{
+			"tic": 2132,
+			"pid": 0,
+			"kid": 1,
+			"type": 2,
+			"frozen": 0,
+			"sect": 6,
+			"x": 38221,
+			"y": 44035,
+			"z": 42454
+		},
+		{
+			"tic": 2552,
+			"pid": 1,
+			"kid": 0,
+			"type": 3,
+			"frozen": 0,
+			"sect": 54,
+			"x": 46303,
+			"y": 48405,
+			"z": 39866
+		},
+		{
+			"tic": 2829,
+			"pid": 3,
+			"kid": 1,
+			"type": 3,
+			"frozen": 0,
+			"sect": 53,
+			"x": 41990,
+			"y": 52934,
+			"z": 39776
+		},
+		{
+			"tic": 3021,
+			"pid": 3,
+			"kid": 1,
+			"type": 3,
+			"frozen": 0,
+			"sect": 57,
+			"x": 29615,
+			"y": 29208,
+			"z": -1036
+		},
+		{
+			"tic": 3159,
+			"pid": 1,
+			"kid": 0,
+			"type": 3,
+			"frozen": 0,
+			"sect": 8,
+			"x": 38537,
+			"y": 32091,
+			"z": 1356
+		},
+		{
+			"tic": 3187,
+			"pid": 3,
+			"kid": 0,
+			"type": 3,
+			"frozen": 0,
+			"sect": 56,
+			"x": 43219,
+			"y": 29320,
+			"z": -1216
+		},
+		{
+			"tic": 3305,
+			"pid": 3,
+			"kid": 1,
+			"type": 3,
+			"frozen": 0,
+			"sect": 11,
+			"x": 31877,
+			"y": 51812,
+			"z": 39778
+		},
+		{
+			"tic": 3431,
+			"pid": 3,
+			"kid": 1,
+			"type": 3,
+			"frozen": 0,
+			"sect": 20,
+			"x": 29894,
+			"y": 52383,
+			"z": 39778
+		},
+		{
+			"tic": 3659,
+			"pid": 3,
+			"kid": 1,
+			"type": 3,
+			"frozen": 0,
+			"sect": 58,
+			"x": 30848,
+			"y": 29067,
+			"z": -1439
+		},
+		{
+			"tic": 3748,
+			"pid": 0,
+			"kid": 1,
+			"type": 3,
+			"frozen": 0,
+			"sect": 12,
+			"x": 29929,
+			"y": 36689,
+			"z": 28084
+		},
+		{
+			"tic": 3885,
+			"pid": 1,
+			"kid": 3,
+			"type": 2,
+			"frozen": 0,
+			"sect": 6,
+			"x": 31855,
+			"y": 44017,
+			"z": 40384
+		}
+	]
+}

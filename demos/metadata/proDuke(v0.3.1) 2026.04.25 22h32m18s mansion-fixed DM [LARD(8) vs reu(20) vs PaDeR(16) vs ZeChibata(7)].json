@@ -1,0 +1,95 @@
+{
+	"Id": "79296f279fe75c59e87e7e5ee91a30909a72458cdec8e774e4aed4d2febb8304",
+	"Name": "proDuke(v0.3.1) 2026.04.25 22h32m18s mansion-fixed DM [LARD(8) vs reu(20) vs PaDeR(16) vs ZeChibata(7)].dmo",
+	"Inputs": 45424,
+	"Version": 150,
+	"GRPCRC": [
+		4248686577,
+		1326611113,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 0,
+	"Map": "MANSION-FIXED",
+	"MapCRC": 4026546431,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 2147324,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 8,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "reu",
+			"Type": 0,
+			"Team": 2,
+			"Color": 12,
+			"Spectator": 0,
+			"Score": 20,
+			"Winner": true
+		},
+		{
+			"Id": 2,
+			"Name": "PaDeR",
+			"Type": 0,
+			"Team": 1,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 16,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "ZeChibata",
+			"Type": 0,
+			"Team": 2,
+			"Color": 0,
+			"Spectator": 0,
+			"Score": 7,
+			"Winner": false
+		}
+	],
+	"Tics": 11356,
+	"StartDateTime": "2026-04-25 22:32:18",
+	"EndDateTime": "2026-04-25 22:39:34",
+	"Duration": "00:07:16",
+	"Finished": true,
+	"Chat": [
+		{
+			"tic": 2857,
+			"type": "chat",
+			"pid": 3,
+			"message": "QUANDO TENHO UMA CHANCE"
+		},
+		{
+			"tic": 2917,
+			"type": "chat",
+			"pid": 3,
+			"message": "A PORTA SQUISHA"
+		},
+		{
+			"tic": 2948,
+			"type": "chat",
+			"pid": 3,
+			"message": "EH A VIDA"
+		}
+	],
+	"Obituaries": []
+}

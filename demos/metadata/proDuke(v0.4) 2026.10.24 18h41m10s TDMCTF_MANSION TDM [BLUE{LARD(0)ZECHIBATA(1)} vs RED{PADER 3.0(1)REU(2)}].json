@@ -1,0 +1,408 @@
+{
+	"Id": "e32c4d0d91c9192e716d7d76d5fb4a905396d5068f8f3d1eaee3bdcdda0daca0",
+	"Name": "proDuke(v0.4) 2026.10.24 18h41m10s TDMCTF_MANSION TDM [BLUE{LARD(0)ZECHIBATA(1)} vs RED{PADER 3.0(1)REU(2)}].dmo",
+	"Inputs": 16276,
+	"Version": 151,
+	"GRPCRC": [
+		4248686577,
+		99894851,
+		0,
+		0
+	],
+	"Volume": 0,
+	"Level": 7,
+	"Skill": 2,
+	"Mode": 2,
+	"Map": "TDMCTF_MANSION",
+	"MapCRC": 3625912936,
+	"ScoreLimit": 20,
+	"TimeLimit": 0,
+	"ExtraLives": 0,
+	"NetFlagsA": 201909244,
+	"NetFlagsB": 0,
+	"NetFlagsC": 0,
+	"WeapFlags": 1,
+	"InvFlags": 1,
+	"SessionFlags": 8,
+	"Players": [
+		{
+			"Id": 0,
+			"Name": "PADER 3.0",
+			"Type": 0,
+			"Team": 2,
+			"Color": 7,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		},
+		{
+			"Id": 1,
+			"Name": "LARD",
+			"Type": 0,
+			"Team": 1,
+			"Color": 3,
+			"Spectator": 0,
+			"Score": 0,
+			"Winner": false
+		},
+		{
+			"Id": 2,
+			"Name": "REU",
+			"Type": 0,
+			"Team": 2,
+			"Color": 3,
+			"Spectator": 0,
+			"Score": 2,
+			"Winner": false
+		},
+		{
+			"Id": 3,
+			"Name": "ZECHIBATA",
+			"Type": 0,
+			"Team": 1,
+			"Color": 1,
+			"Spectator": 0,
+			"Score": 1,
+			"Winner": false
+		}
+	],
+	"Tics": 4069,
+	"StartDateTime": "2026-10-24 18:41:10",
+	"EndDateTime": "2026-10-24 18:43:46",
+	"Duration": "00:02:36",
+	"Finished": false,
+	"Chat": [
+		{
+			"tic": 264,
+			"type": "chat",
+			"pid": 1,
+			"message": "BORA PEGA ESSES PETISTA ZE"
+		},
+		{
+			"tic": 281,
+			"type": "chat",
+			"pid": 3,
+			"message": "AGORA PUS O LINK CORRETO"
+		},
+		{
+			"tic": 483,
+			"type": "chat",
+			"pid": 3,
+			"message": "BORA"
+		},
+		{
+			"tic": 548,
+			"type": "rts",
+			"pid": 3,
+			"message": "padero_4.rts:0xf406a988:-1"
+		},
+		{
+			"tic": 991,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH"
+		},
+		{
+			"tic": 997,
+			"type": "macro",
+			"pid": 0,
+			"message": "HUAHUAHUHAUHAHUAHUAHUAHUAHUAHUH"
+		},
+		{
+			"tic": 1343,
+			"type": "rts",
+			"pid": 3,
+			"message": "padero_3.rts:0x8b4af2a9:7"
+		},
+		{
+			"tic": 1591,
+			"type": "chat",
+			"pid": 1,
+			"message": "NOSSA"
+		},
+		{
+			"tic": 1663,
+			"type": "chat",
+			"pid": 1,
+			"message": "TA NA MANSION ERRADA"
+		},
+		{
+			"tic": 1695,
+			"type": "chat",
+			"pid": 1,
+			"message": "MAS OK"
+		},
+		{
+			"tic": 1858,
+			"type": "chat",
+			"pid": 0,
+			"message": "PORQ"
+		},
+		{
+			"tic": 1961,
+			"type": "chat",
+			"pid": 1,
+			"message": "DUPLICADA"
+		},
+		{
+			"tic": 2064,
+			"type": "chat",
+			"pid": 0,
+			"message": "EU SEI"
+		},
+		{
+			"tic": 2223,
+			"type": "chat",
+			"pid": 0,
+			"message": "EU VI Q COLOCUO AGORA VAI"
+		},
+		{
+			"tic": 2338,
+			"type": "chat",
+			"pid": 2,
+			"message": "E DEVE ATE SER A VERSAO ERRADA"
+		},
+		{
+			"tic": 2378,
+			"type": "chat",
+			"pid": 2,
+			"message": "DO MAPA"
+		},
+		{
+			"tic": 2441,
+			"type": "chat",
+			"pid": 2,
+			"message": "XO CONFERIR"
+		},
+		{
+			"tic": 2473,
+			"type": "chat",
+			"pid": 1,
+			"message": "EH KKK"
+		},
+		{
+			"tic": 2691,
+			"type": "chat",
+			"pid": 2,
+			"message": "TU TEM Q APAGAR ISSO"
+		},
+		{
+			"tic": 2847,
+			"type": "rts",
+			"pid": 0,
+			"message": "padero_1.rts:0xdb7852c3:-1"
+		},
+		{
+			"tic": 2870,
+			"type": "chat",
+			"pid": 3,
+			"message": "MAS QUAL PROBLEMA ESSA TEM?"
+		},
+		{
+			"tic": 2964,
+			"type": "rts",
+			"pid": 3,
+			"message": "padero_3.rts:0x8b4af2a9:7"
+		},
+		{
+			"tic": 2984,
+			"type": "chat",
+			"pid": 2,
+			"message": "BUGS"
+		},
+		{
+			"tic": 3060,
+			"type": "chat",
+			"pid": 1,
+			"message": "VAI DAR OUT"
+		},
+		{
+			"tic": 3068,
+			"type": "chat",
+			"pid": 3,
+			"message": "VIX"
+		},
+		{
+			"tic": 3178,
+			"type": "chat",
+			"pid": 1,
+			"message": "VOU TROCAR"
+		},
+		{
+			"tic": 3209,
+			"type": "chat",
+			"pid": 1,
+			"message": "PERAE"
+		},
+		{
+			"tic": 3335,
+			"type": "chat",
+			"pid": 2,
+			"message": "AH N"
+		},
+		{
+			"tic": 3368,
+			"type": "chat",
+			"pid": 2,
+			"message": "TA CERTO"
+		},
+		{
+			"tic": 3426,
+			"type": "chat",
+			"pid": 2,
+			"message": "ESSA TA CORRETA"
+		},
+		{
+			"tic": 3443,
+			"type": "chat",
+			"pid": 2,
+			"message": "GO"
+		},
+		{
+			"tic": 3445,
+			"type": "chat",
+			"pid": 3,
+			"message": "TA OK"
+		},
+		{
+			"tic": 3474,
+			"type": "chat",
+			"pid": 3,
+			"message": "DEIXA"
+		},
+		{
+			"tic": 3515,
+			"type": "chat",
+			"pid": 3,
+			"message": "KKK"
+		},
+		{
+			"tic": 3546,
+			"type": "chat",
+			"pid": 1,
+			"message": "A SUA REU"
+		},
+		{
+			"tic": 3621,
+			"type": "chat",
+			"pid": 1,
+			"message": "A MINHA TA DIFERENTE"
+		},
+		{
+			"tic": 3737,
+			"type": "chat",
+			"pid": 1,
+			"message": "LEMBRA?"
+		},
+		{
+			"tic": 3754,
+			"type": "chat",
+			"pid": 2,
+			"message": "MAS COMO Q N TA"
+		},
+		{
+			"tic": 3842,
+			"type": "chat",
+			"pid": 1,
+			"message": "N PEGA PELO CRC"
+		},
+		{
+			"tic": 3863,
+			"type": "chat",
+			"pid": 2,
+			"message": "DANDO OUT?"
+		},
+		{
+			"tic": 3895,
+			"type": "chat",
+			"pid": 1,
+			"message": "N SEI COMO"
+		},
+		{
+			"tic": 3911,
+			"type": "chat",
+			"pid": 2,
+			"message": "PELO CRC"
+		},
+		{
+			"tic": 3923,
+			"type": "chat",
+			"pid": 0,
+			"message": "PARA DE FALA PORRA"
+		},
+		{
+			"tic": 3981,
+			"type": "chat",
+			"pid": 0,
+			"message": "E JOGA"
+		}
+	],
+	"Obituaries": [
+		{
+			"tic": 950,
+			"pid": 1,
+			"kid": 1,
+			"type": 5,
+			"frozen": 0,
+			"sect": 172,
+			"x": -11369,
+			"y": -7330,
+			"z": -41456
+		},
+		{
+			"tic": 1089,
+			"pid": 1,
+			"kid": 0,
+			"type": 5,
+			"frozen": 0,
+			"sect": 133,
+			"x": -18931,
+			"y": -859,
+			"z": -2259
+		},
+		{
+			"tic": 1257,
+			"pid": 1,
+			"kid": 2,
+			"type": 5,
+			"frozen": 0,
+			"sect": 151,
+			"x": 2403,
+			"y": -9556,
+			"z": -35078
+		},
+		{
+			"tic": 1366,
+			"pid": 2,
+			"kid": 1,
+			"type": 3,
+			"frozen": 0,
+			"sect": 72,
+			"x": 2445,
+			"y": -2598,
+			"z": -51200
+		},
+		{
+			"tic": 1376,
+			"pid": 1,
+			"kid": 2,
+			"type": 5,
+			"frozen": 0,
+			"sect": 230,
+			"x": 4077,
+			"y": -5013,
+			"z": -48352
+		},
+		{
+			"tic": 2275,
+			"pid": 2,
+			"kid": 3,
+			"type": 7,
+			"frozen": 0,
+			"sect": 457,
+			"x": 16923,
+			"y": 33467,
+			"z": -1280
+		}
+	]
+}
